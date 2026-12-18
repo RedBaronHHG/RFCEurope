@@ -16,6 +16,8 @@ Check the file [`ChangeLog.txt`](ChangeLog.txt) for all modifications.
 
 ## ️⚙️ Installation
 
+Download the zip archive 'RFCEurope-1.7.0.zip' from the [release section](https://github.com/RedBaronHHG/RFCEurope/releases).
+
 1. Unpack the zip archive into `My Games/Beyond the Sword/Mods/`, so that you get the folder `My Games/Beyond the Sword/Mods/RFCEurope`.
 2. Optional, for the better readable Tahoma interface font: copy the file `RFCEurope/Resource/Themes/Civ4/Civ4Theme_Common.thm` into the same path under the Civilization IV install folder (`Beyond the Sword/Mods/RFCEurope/Resource/Themes/Civ4/`). Without this step the game keeps RFCE's original font.
 
