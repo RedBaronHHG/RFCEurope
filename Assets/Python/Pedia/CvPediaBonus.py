@@ -24,14 +24,21 @@ class CvPediaBonus:
         self.iBonus = -1
         self.top = main
 
-        self.X_BONUS_PANE = self.top.X_PEDIA_PAGE + 20  # 470
+        # HHG - start: common page layout (picture + key facts / effects / requires | allows / Civilopedia text), every
+        # block as wide as the page; was a mix of 265-325 wide blocks with the yields and improvements beside the effects
+        X0 = self.top.X_PEDIA_PAGE + 20
+        R = self.top.W_SCREEN - 24
+        GAP = 5
+        HALF = (R - X0 - GAP) / 2
+
+        self.X_BONUS_PANE = X0
         self.Y_BONUS_PANE = 55
-        self.W_BONUS_PANE = 325
+        self.W_BONUS_PANE = R - X0
         self.H_BONUS_PANE = 116
 
-        self.X_BONUS_ANIMATION = self.X_BONUS_PANE + self.W_BONUS_PANE + 15
-        self.Y_BONUS_ANIMATION = self.Y_BONUS_PANE + 7
-        self.W_BONUS_ANIMATION = 1000 - self.X_BONUS_ANIMATION
+        self.W_BONUS_ANIMATION = 180
+        self.X_BONUS_ANIMATION = R - self.W_BONUS_ANIMATION - 5
+        self.Y_BONUS_ANIMATION = self.Y_BONUS_PANE + 3
         self.H_BONUS_ANIMATION = 110
         self.X_ROTATION_BONUS_ANIMATION = -20
         self.Z_ROTATION_BONUS_ANIMATION = 30
@@ -43,43 +50,32 @@ class CvPediaBonus:
         self.H_ICON = 100
         self.ICON_SIZE = 64
 
-        self.X_STATS_PANE = self.X_BONUS_PANE + 110
-        self.Y_STATS_PANE = self.Y_BONUS_PANE + 35
-        self.W_STATS_PANE = 240
-        self.H_STATS_PANE = 200
+        # key facts: yields of the resource and of its improvements
+        self.X_STATS_PANE = self.X_BONUS_PANE + 118
+        self.Y_STATS_PANE = self.Y_BONUS_PANE + 8
+        self.W_STATS_PANE = self.X_BONUS_ANIMATION - 10 - self.X_STATS_PANE
+        self.H_STATS_PANE = self.H_BONUS_PANE - 16
 
-        iWidthBuffer = 10
-        iHeightBuffer = 0
-
-        self.X_IMPROVEMENTS_PANE = self.X_BONUS_PANE
-        self.Y_IMPROVEMENTS_PANE = self.Y_BONUS_PANE + self.H_BONUS_PANE + iHeightBuffer
-        self.W_IMPROVEMENTS_PANE = 265
-        self.H_IMPROVEMENTS_PANE = 110
-
-        self.X_EFFECTS_PANE = self.X_IMPROVEMENTS_PANE + self.W_IMPROVEMENTS_PANE + iWidthBuffer
-        self.Y_EFFECTS_PANE = self.Y_BONUS_PANE + self.H_BONUS_PANE + iHeightBuffer
-        self.W_EFFECTS_PANE = 1000 - self.X_EFFECTS_PANE
+        self.X_EFFECTS_PANE = X0
+        self.Y_EFFECTS_PANE = self.Y_BONUS_PANE + self.H_BONUS_PANE + GAP
+        self.W_EFFECTS_PANE = R - X0
         self.H_EFFECTS_PANE = 110
 
-        self.X_REQUIRES = self.X_BONUS_PANE
-        self.Y_REQUIRES = self.Y_IMPROVEMENTS_PANE + self.H_IMPROVEMENTS_PANE + iHeightBuffer
-        self.W_REQUIRES = 265
+        self.X_REQUIRES = X0
+        self.Y_REQUIRES = self.Y_EFFECTS_PANE + self.H_EFFECTS_PANE + GAP
+        self.W_REQUIRES = HALF
         self.H_REQUIRES = 110
 
-        self.X_BUILDINGS = self.X_IMPROVEMENTS_PANE + self.W_IMPROVEMENTS_PANE + iWidthBuffer
-        self.Y_BUILDINGS = self.Y_EFFECTS_PANE + self.H_EFFECTS_PANE + iHeightBuffer
-        self.W_BUILDINGS = 1000 - self.X_EFFECTS_PANE
-        self.H_BUILDINGS = 110
-
-        self.X_ALLOWS_PANE = self.X_BONUS_PANE
-        self.Y_ALLOWS_PANE = self.Y_REQUIRES + self.H_REQUIRES + iHeightBuffer
-        self.W_ALLOWS_PANE = 1000 - self.X_ALLOWS_PANE
+        self.X_ALLOWS_PANE = X0 + HALF + GAP
+        self.Y_ALLOWS_PANE = self.Y_REQUIRES
+        self.W_ALLOWS_PANE = R - self.X_ALLOWS_PANE
         self.H_ALLOWS_PANE = 110
 
-        self.X_HISTORY_PANE = self.X_BONUS_PANE
-        self.Y_HISTORY_PANE = self.Y_ALLOWS_PANE + self.H_ALLOWS_PANE + iHeightBuffer
-        self.W_HISTORY_PANE = 1000 - self.X_HISTORY_PANE
-        self.H_HISTORY_PANE = 210
+        self.X_HISTORY_PANE = X0
+        self.Y_HISTORY_PANE = self.Y_REQUIRES + self.H_REQUIRES + GAP
+        self.W_HISTORY_PANE = R - X0
+        self.H_HISTORY_PANE = 700 - self.Y_HISTORY_PANE
+        # HHG - end
 
     # Screen construction function
     def interfaceScreen(self, iBonus):
@@ -191,11 +187,7 @@ class CvPediaBonus:
 
         self.placeStats()
 
-        self.placeYield()
-
-        self.placeRequires()
-
-        self.placeBuildings()
+        self.placeRequires()  # HHG: tech, improvements and buildings giving the resource (were separate blocks)
         self.placeAllows()
 
         self.placeSpecial()
@@ -242,65 +234,29 @@ class CvPediaBonus:
                     CvUtil.FONT_LEFT_JUSTIFY,
                 )
 
-    def placeYield(self):
-
-        screen = self.top.getScreen()
-
-        panelName = self.top.getNextWidgetName()
-        screen.addPanel(
-            panelName,
-            text("TXT_KEY_PEDIA_CATEGORY_IMPROVEMENT"),
-            "",
-            True,
-            True,
-            self.X_IMPROVEMENTS_PANE,
-            self.Y_IMPROVEMENTS_PANE,
-            self.W_IMPROVEMENTS_PANE,
-            self.H_IMPROVEMENTS_PANE,
-            PanelStyles.PANEL_STYLE_BLUE50,
-        )
-
-        bonusInfo = gc.getBonusInfo(self.iBonus)
-
+        # HHG - start: yields with each improvement (was a separate "Improvements" block beside the effects)
         for j in range(gc.getNumImprovementInfos()):
-            bFirst = True
-            szYield = u""
-            bEffect = False
+            improvementInfo = gc.getImprovementInfo(j)
+            lYields = []
             for k in range(YieldTypes.NUM_YIELD_TYPES):
-                iYieldChange = gc.getImprovementInfo(j).getImprovementBonusYield(self.iBonus, k)
+                iYieldChange = improvementInfo.getImprovementBonusYield(self.iBonus, k)
                 if iYieldChange != 0:
-                    bEffect = True
-                    iYieldChange += gc.getImprovementInfo(j).getYieldChange(k)
-
-                    if bFirst:
-                        bFirst = False
-                    else:
-                        szYield += ", "
-
+                    iYieldChange += improvementInfo.getYieldChange(k)
                     if iYieldChange > 0:
                         sign = "+"
                     else:
                         sign = ""
-
-                    szYield += u"%s%i%c" % (sign, iYieldChange, gc.getYieldInfo(k).getChar())
-
-            if bEffect:
-                childPanelName = self.top.getNextWidgetName()
-                screen.attachPanel(
-                    panelName, childPanelName, "", "", False, False, PanelStyles.PANEL_STYLE_EMPTY
-                )
-                screen.attachLabel(childPanelName, "", "  ")
-                screen.attachImageButton(
-                    childPanelName,
-                    "",
-                    gc.getImprovementInfo(j).getButton(),
-                    GenericButtonSizes.BUTTON_SIZE_CUSTOM,
+                    lYields.append(u"%s%i%c" % (sign, iYieldChange, gc.getYieldInfo(k).getChar()))
+            if lYields:
+                screen.appendListBoxString(
+                    panelName,
+                    u"%s: %s" % (improvementInfo.getDescription(), u", ".join(lYields)),
                     WidgetTypes.WIDGET_PEDIA_JUMP_TO_IMPROVEMENT,
                     j,
                     1,
-                    False,
+                    CvUtil.FONT_LEFT_JUSTIFY,
                 )
-                screen.attachLabel(childPanelName, "", szYield)
+        # HHG - end
 
     def placeSpecial(self):
 
@@ -379,6 +335,35 @@ class CvPediaBonus:
             )
             screen.attachLabel(panelName, "", u"(" + text("TXT_KEY_PEDIA_BONUS_TRADE") + u")")
 
+        # HHG - start: the improvements that work the resource and the buildings that provide it (were own blocks)
+        for j in range(gc.getNumImprovementInfos()):
+            for k in range(YieldTypes.NUM_YIELD_TYPES):
+                if gc.getImprovementInfo(j).getImprovementBonusYield(self.iBonus, k) != 0:
+                    screen.attachImageButton(
+                        panelName,
+                        "",
+                        gc.getImprovementInfo(j).getButton(),
+                        GenericButtonSizes.BUTTON_SIZE_CUSTOM,
+                        WidgetTypes.WIDGET_PEDIA_JUMP_TO_IMPROVEMENT,
+                        j,
+                        1,
+                        False,
+                    )
+                    break
+        for iBuilding in range(gc.getNumBuildingInfos()):
+            if gc.getBuildingInfo(iBuilding).getFreeBonus() == self.iBonus:
+                screen.attachImageButton(
+                    panelName,
+                    "",
+                    gc.getBuildingInfo(iBuilding).getButton(),
+                    GenericButtonSizes.BUTTON_SIZE_CUSTOM,
+                    WidgetTypes.WIDGET_PEDIA_JUMP_TO_BUILDING,
+                    iBuilding,
+                    1,
+                    False,
+                )
+        # HHG - end
+
     def placeHistory(self):
 
         screen = self.top.getScreen()
@@ -414,39 +399,6 @@ class CvPediaBonus:
         )
 
     #         screen.attachMultilineText( panelName, textName, gc.getBonusInfo(self.iBonus).getCivilopedia(), WidgetTypes.WIDGET_GENERAL, -1, -1, CvUtil.FONT_LEFT_JUSTIFY )
-
-    def placeBuildings(self):
-
-        screen = self.top.getScreen()
-
-        panelName = self.top.getNextWidgetName()
-        screen.addPanel(
-            panelName,
-            text("TXT_KEY_PEDIA_CATEGORY_BUILDING"),
-            "",
-            False,
-            True,
-            self.X_BUILDINGS,
-            self.Y_BUILDINGS,
-            self.W_BUILDINGS,
-            self.H_BUILDINGS,
-            PanelStyles.PANEL_STYLE_BLUE50,
-        )
-
-        screen.attachLabel(panelName, "", "  ")
-
-        for iBuilding in range(gc.getNumBuildingInfos()):
-            if gc.getBuildingInfo(iBuilding).getFreeBonus() == self.iBonus:
-                screen.attachImageButton(
-                    panelName,
-                    "",
-                    gc.getBuildingInfo(iBuilding).getButton(),
-                    GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                    WidgetTypes.WIDGET_PEDIA_JUMP_TO_BUILDING,
-                    iBuilding,
-                    1,
-                    False,
-                )
 
     def placeAllows(self):
 

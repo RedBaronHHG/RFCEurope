@@ -370,30 +370,31 @@ with GFC_Control
 
 			with SF_CtrlTheme_Civ4_Control_Font
 			{
-//				GFont	.Size0_Normal			=	GFont("Sylfaen",		"Regular",		10, GFlags(GFontFeature, GFC_FONT_ALPHA));
-//				GFont	.Size0_Bold				=	GFont("Sylfaen",		"Bold",			10, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ALPHA));
-//				GFont	.Size0_Italic			=	GFont("Sylfaen",		"Italic",		10, GFlags(GFontFeature, GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
-//				GFont	.Size0_BoldItalic		=	GFont("Sylfaen",		"Bold Italic",	10, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
+//				HHG (2026-12-10): font = stock BtS (Tahoma 11/12/14/15/18; RFCE: Sylfaen 10/12/14/16/22); colours and everything else = RFCE
+//				GFont	.Size0_Normal			=	GFont("Tahoma",		"Regular",		11, GFlags(GFontFeature, GFC_FONT_ALPHA));
+//				GFont	.Size0_Bold				=	GFont("Tahoma",		"Bold",			11, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ALPHA));
+//				GFont	.Size0_Italic			=	GFont("Tahoma",		"Italic",		11, GFlags(GFontFeature, GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
+//				GFont	.Size0_BoldItalic		=	GFont("Tahoma",		"Bold Italic",	11, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
 
-				GFont	.Size1_Normal			=	GFont("Sylfaen",		"Regular",		12, GFlags(GFontFeature, GFC_FONT_ALPHA));
-//				GFont	.Size1_Bold				=	GFont("Sylfaen",		"Bold",			12, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ALPHA));
-//				GFont	.Size1_Italic			=	GFont("Sylfaen",		"Italic",		12, GFlags(GFontFeature, GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
-//				GFont	.Size1_BoldItalic		=	GFont("Sylfaen",		"Bold Italic",	12, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
+				GFont	.Size1_Normal			=	GFont("Tahoma",		"Regular",		12, GFlags(GFontFeature, GFC_FONT_ALPHA));
+//				GFont	.Size1_Bold				=	GFont("Tahoma",		"Bold",			12, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ALPHA));
+//				GFont	.Size1_Italic			=	GFont("Tahoma",		"Italic",		12, GFlags(GFontFeature, GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
+//				GFont	.Size1_BoldItalic		=	GFont("Tahoma",		"Bold Italic",	12, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
 
-				GFont	.Size2_Normal			=	GFont("Sylfaen",		"Regular",		14, GFlags(GFontFeature, GFC_FONT_ALPHA));
-				GFont	.Size2_Bold				=	GFont("Sylfaen",		"Bold",			14, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ALPHA));
-				GFont	.Size2_Italic			=	GFont("Sylfaen",		"Italic",		14, GFlags(GFontFeature, GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
-//				GFont	.Size2_BoldItalic		=	GFont("Sylfaen",		"Bold Italic",	14, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
+				GFont	.Size2_Normal			=	GFont("Tahoma",		"Regular",		14, GFlags(GFontFeature, GFC_FONT_ALPHA));
+				GFont	.Size2_Bold				=	GFont("Tahoma",		"Bold",			14, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ALPHA));
+				GFont	.Size2_Italic			=	GFont("Tahoma",		"Italic",		14, GFlags(GFontFeature, GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
+//				GFont	.Size2_BoldItalic		=	GFont("Tahoma",		"Bold Italic",	14, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
 
-				GFont	.Size3_Normal			=	GFont("Sylfaen",		"Regular",		16, GFlags(GFontFeature, GFC_FONT_ALPHA));
-				GFont	.Size3_Bold				=	GFont("Sylfaen",		"Bold",			16, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ALPHA));
-//				GFont	.Size3_Italic			=	GFont("Sylfaen",		"Italic",		16, GFlags(GFontFeature, GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
-//				GFont	.Size3_BoldItalic		=	GFont("Sylfaen",		"Bold Italic",	16, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
+				GFont	.Size3_Normal			=	GFont("Tahoma",		"Regular",		15, GFlags(GFontFeature, GFC_FONT_ALPHA));
+				GFont	.Size3_Bold				=	GFont("Tahoma",		"Bold",			15, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ALPHA));
+//				GFont	.Size3_Italic			=	GFont("Tahoma",		"Italic",		15, GFlags(GFontFeature, GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
+//				GFont	.Size3_BoldItalic		=	GFont("Tahoma",		"Bold Italic",	15, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
 
-				GFont	.Size4_Normal			=	GFont("Sylfaen",		"Regular",		22, GFlags(GFontFeature, GFC_FONT_ALPHA));
-				GFont	.Size4_Bold				=	GFont("Sylfaen",		"Bold",			22, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ALPHA));
-//				GFont	.Size4_Italic			=	GFont("Sylfaen",		"Italic",		22, GFlags(GFontFeature, GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
-//				GFont	.Size4_BoldItalic		=	GFont("Sylfaen",		"Bold Italic",	22, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
+				GFont	.Size4_Normal			=	GFont("Tahoma",		"Regular",		18, GFlags(GFontFeature, GFC_FONT_ALPHA));
+				GFont	.Size4_Bold				=	GFont("Tahoma",		"Bold",			18, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ALPHA));
+//				GFont	.Size4_Italic			=	GFont("Tahoma",		"Italic",		18, GFlags(GFontFeature, GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
+//				GFont	.Size4_BoldItalic		=	GFont("Tahoma",		"Bold Italic",	18, GFlags(GFontFeature, GFC_FONT_BOLD,	GFC_FONT_ITALIC, GFC_FONT_ALPHA), 0, GRectMargin(1));
 			}
 			
 			.Normal								=	SF_CtrlTheme_Civ4_Control_Font_Size3_Normal;

@@ -1,3 +1,4 @@
+# HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 from Enum import IntEnum
 
 
@@ -919,7 +920,7 @@ class AreaType(IntEnum):
     BROADER = 2
 
 
-class ProvinceType(IntEnum):
+class ProvinceLevel(IntEnum):
     NONE = 0
     CONTESTED = 1
     POTENTIAL = 2
@@ -953,14 +954,14 @@ class Province(IntEnum):
     ANDALUSIA = 9
     BRETAGNE = 10
     NORMANDY = 11
-    AQUITAINE = 12
+    AQUITANIA = 12  # HHG: renamed (was AQUITAINE)
     ILE_DE_FRANCE = 13
     PROVENCE = 14
     BURGUNDY = 15
     ORLEANS = 16
     CHAMPAGNE = 17
     FLANDERS = 18
-    NETHERLANDS = 19
+    HOLLAND = 19  # HHG: renamed (was NETHERLANDS)
     LONDON = 20
     WESSEX = 21
     WALES = 22
@@ -990,21 +991,21 @@ class Province(IntEnum):
     BRANDENBURG = 46
     HOLSTEIN = 47
     PRUSSIA = 48
-    DUMMY = 49
+    UNUSED_49 = 49  # HHG: renamed (was DUMMY)
     POMERANIA = 50
-    GALICJA = 51
+    HALYCH = 51  # HHG: renamed (was GALICJA)
     GREATER_POLAND = 52
     MASOVIA = 53
     LESSER_POLAND = 54
-    SUVALKIJA = 55
+    SUDOVIA = 55  # HHG: renamed (was SUVALKIJA)
     LITHUANIA = 56
     LIVONIA = 57
     ESTONIA = 58
-    DUMMY_2 = 59
+    UNUSED_59 = 59  # HHG: renamed (was DUMMY_2)
     CARINTHIA = 60
     AUSTRIA = 61
     SLAVONIA = 62
-    DUMMY_3 = 63
+    UNUSED_63 = 63  # HHG: renamed (was DUMMY_3)
     TRANSYLVANIA = 64
     HUNGARY = 65
     MORAVIA = 66
@@ -1093,26 +1094,7 @@ class Province(IntEnum):
     PICARDY = 149
 
 
-class Region(IntEnum):
-    IBERIA = 0
-    FRANCE = 1
-    BURGUNDY = 2
-    BRITAIN = 3
-    SCANDINAVIA = 4
-    GERMANY = 5
-    POLAND = 6
-    LITHUANIA = 7
-    AUSTRIA = 8
-    HUNGARY = 9
-    BALKANS = 10
-    GREECE = 11
-    ASIA_MINOR = 12
-    MIDDLE_EAST = 13
-    AFRICA = 14
-    KIEV = 15
-    ITALY = 16
-    SWISS = 17
-    NOT_EUROPE = 18
+# HHG: class Region removed - mercenary areas and the land outside Europe are regions in Provinces/CIV4RegionInfos.xml
 
 
 class Lake(IntEnum):

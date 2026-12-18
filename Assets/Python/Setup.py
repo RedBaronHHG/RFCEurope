@@ -1,12 +1,12 @@
 from CvPythonExtensions import CyGlobalContext
-from CoreTypes import Area, AreaType
+from CoreTypes import Area, AreaType, Province, ProvinceLevel
 from Events import handler
 from Core import (
     civilizations,
     get_data_from_upside_down_map,
-    get_data_from_province_map,
     location,
-    log,
+    debug,
+    warn,
     plot as _plot,
     location as _location,
     plots,
@@ -22,25 +22,26 @@ gc = CyGlobalContext()
 
 @handler("GameStart")
 def setup_gamestart():
-    log("GameStart")
+    debug("game", "Setup: game start")
     setup()
     data.setup()
 
 
 @handler("OnLoad")
 def setup_on_load():
-    log("OnLoad")
+    debug("game", "Setup: game load")
     setup()
+    gc.updateWithinSpawnDate()  # HHG: birth culture switch is not saved (DLL), recompute it after a load
 
 
 def setup():
     init_player_maps()
     update_core()
     set_vizualization_areas()
-    update_province_id()
+    check_provinces()
     update_city_name()
     update_lake_id()
-    log("Setup.setup()")
+    debug("game", "Setup.setup()")
 
 
 def init_player_maps():
@@ -51,9 +52,20 @@ def init_player_maps():
             gc.setWarsMap(civ.id, y, x, WARS_MAP[civ.key][y][x])
 
 
-def update_province_id():
-    for plot in plots.all().entities():
-        plot.setProvinceID(get_data_from_province_map(plot))
+def check_provinces():
+    # HHG: the DLL reads the provinces from Provinces/CIV4ProvinceInfos.xml; CoreTypes.Province must match it
+    # (same names, same order); the per-plot province id comes from the DLL map (was update_province_id)
+    if gc.getNumProvinceInfos() != len(Province):
+        warn("provinces", "%d in CIV4ProvinceInfos.xml, %d in CoreTypes.Province", (gc.getNumProvinceInfos(), len(Province)))
+    for province in Province:
+        if gc.getInfoTypeForString("PROVINCE_" + province.name) != province.value:
+            warn("provinces", "PROVINCE_%s is not entry %d of CIV4ProvinceInfos.xml", (province.name, province.value))
+    # HHG: CoreTypes.ProvinceLevel must match Provinces/CIV4ProvinceLevelInfos.xml (same names, same order)
+    if gc.getNumProvinceLevelInfos() != len(ProvinceLevel):
+        warn("provinces", "%d levels in CIV4ProvinceLevelInfos.xml, %d in CoreTypes.ProvinceLevel", (gc.getNumProvinceLevelInfos(), len(ProvinceLevel)))
+    for level in ProvinceLevel:
+        if gc.getInfoTypeForString("PROVINCELEVEL_" + level.name) != level.value:
+            warn("provinces", "PROVINCELEVEL_%s is not entry %d of CIV4ProvinceLevelInfos.xml", (level.name, level.value))
 
 
 def update_city_name():

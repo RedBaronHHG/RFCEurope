@@ -9,7 +9,11 @@
 			<Gender>Female</Gender>
 			<Plural>1</Plural>
 		</French>
-		<German>Peoples of %s1</German>
+		<German>
+			<Text>V&#246;lker von %s1:V&#246;lker von %s1:V&#246;lker von %s1</Text>
+			<Gender>Female:Female:Female</Gender>
+			<Plural>0:0:0</Plural>
+		</German>
 		<Italian>Peoples of %s1</Italian>
 		<Spanish>Peoples of %s1</Spanish>
 	</TEXT>
@@ -21,7 +25,11 @@
 			<Gender>Female</Gender>
 			<Plural>1</Plural>
 		</French>
-		<German>%s2 Peoples</German>
+		<German>
+			<Text>%s1 V&#246;lker</Text>
+			<Gender>Female</Gender>
+			<Plural>1</Plural>
+		</German>
 		<Italian>%s2 Peoples</Italian>
 		<Spanish>%s2 Peoples</Spanish>
 	</TEXT>
@@ -33,7 +41,11 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
-		<German>Empire of %s1</German>
+		<German>
+			<Text>Reich von %s2:Reich von %s2:Reich von %s2</Text>
+			<Gender>Neuter:Neuter:Neuter</Gender>
+			<Plural>0:0:0</Plural>
+		</German>
 		<Italian>Empire of %s1</Italian>
 		<Spanish>Esmpire of %s1</Spanish>
 	</TEXT>
@@ -93,7 +105,11 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
-		<German>%s2 Kingdom</German>
+		<German>
+			<Text>%s2-K&#246;nigreich:%s2-K&#246;nigreich:%s2-K&#246;nigreich</Text>
+			<Gender>Neuter:Neuter:Neuter</Gender>
+			<Plural>0:0:0</Plural>
+		</German>
 		<Italian>%s2 Kingdom</Italian>
 		<Spanish>%s2 Kingdom</Spanish>
 	</TEXT>
@@ -148,13 +164,16 @@
 	<TEXT>
 		<Tag>TXT_KEY_CITY_STATES_OF</Tag>
 		<English>City States of %s1</English>
-		<French>City States of %s1</French>
 		<French>
 			<Text>Cit&#233;s-&#201;tats de %s1</Text>
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</French>
-		<German>City States of %s1</German>
+		<German>
+			<Text>Stadtstaaten %s1:Stadtstaaten %s1:Stadtstaaten %s1</Text>
+			<Gender>Female:Female:Female</Gender>
+			<Plural>0:0:0</Plural>
+		</German>
 		<Italian>City States of %s1</Italian>
 		<Spanish>City States of %s1</Spanish>
 	</TEXT>
@@ -199,7 +218,7 @@
 			<Plural>0</Plural>
 		</French>
 		<German>
-			<Text>%s2 Kaliphat:%s2 Kaliphat:%s2 Kaliphat</Text>
+			<Text>%s2 Kalifat:%s2 Kalifat:%s2 Kalifat</Text>
 			<Gender>Neuter:Neuter:Neuter</Gender>
 			<Plural>0:0:0</Plural>
 		</German>
@@ -290,7 +309,7 @@
 		<Tag>TXT_KEY_CONFEDERACY_ADJECTIVE</Tag>
 		<English>%s2 Confederacy</English>
 		<French>Conf&#233;d&#233;ration %s2</French>
-		<German>%s2 Confederacy</German>
+		<German>%s2 Konf&#246;deration</German>
 		<Italian>%s2 Confederacy</Italian>
 		<Spanish>%s2 Confederacy</Spanish>
 	</TEXT>
@@ -326,7 +345,11 @@
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</French>
-		<German>%s2 Islamic Republic</German>
+		<German>
+			<Text>Islamischen Republik %s1:Islamischen Republik %s1:Islamischen Republik %s1</Text>
+			<Gender>Male:Male:Male</Gender>
+			<Plural>0:0:0</Plural>
+		</German>
 		<Italian>%s2 Islamic Republic</Italian>
 		<Spanish>%s2 Islamic Republic</Spanish>
 	</TEXT>
@@ -362,7 +385,11 @@
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</French>
-		<German>%s2 Confederation</German>
+		<German>
+			<Text>Mandat %s2:Mandat %s2:Mandat %s2</Text>
+			<Gender>Neuter:Neuter:Neuter</Gender>
+			<Plural>0:0:0</Plural>
+		</German>
 		<Italian>%s2 Confederation</Italian>
 		<Spanish>%s2 Confederation</Spanish>
 	</TEXT>

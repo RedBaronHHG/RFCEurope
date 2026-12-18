@@ -1,30 +1,48 @@
-from Core import get_scenario, civilization, civilizations, player, year, cities
+# HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
+from CvPythonExtensions import CyGlobalContext
+from Core import get_scenario, civilization, civilizations, player, plot, year, cities, turn
 from RFCUtils import refreshStabilityOverlay
-from ProvinceMapData import PROVINCES_MAP
-from CoreTypes import Province, Event, Scenario, ProvinceType
+from CoreTypes import Province, Event, Scenario, ProvinceLevel
 from Events import handler
+
+gc = CyGlobalContext()
 
 
 @handler("GameStart")
 def setup():
-    # set the initial situation for all players
-    for civ in civilizations().main():
-        for type, provinces in civ.location.provinces.items():
-            for province in provinces:
-                civ.player.setProvinceType(province, type)
-    # update provinces for the 1200 AD Scenario
+    # HHG: the start levels come from the civ entries (CIV4CivilizationInfos.xml <ProvinceLevels>), set by the DLL when
+    # the players are created; a 1200 AD start replays the province changes of the births and dates before its start
+    # turn, in time order (the dates were left out before, e.g. Norway/Denmark kept southern Italy as contested)
     if get_scenario() == Scenario.i1200AD:
-        for civ in civilizations().main():
+        lChanges = []
+        for civ in civilizations().majors():  # HHG: was main() - skipped Cordoba/Burgundy (not playable in 1200 AD)
             if year(civ.date.birth) < year(1200):
-                onSpawn(civ.id)
+                lChanges.append((year(civ.date.birth), 0, civ.id, None))
+            events = civ.event.provinces.get(Event.ON_DATETURN)
+            if events is not None:
+                for dateturn, provinces in events.items():
+                    if year(dateturn) < turn():
+                        lChanges.append((year(dateturn), 1, civ.id, provinces))
+        lChanges.sort()
+        for iTurn, iKind, iCiv, provinces in lChanges:
+            if iKind == 0:
+                onSpawn(iCiv)
+            else:
+                for province, province_level in provinces:
+                    player(iCiv).setProvinceLevel(province, province_level)
+
+
+def getStartProvinceLevel(iPlayer, iProvince):
+    # HHG: the start level of a province for the player's civ (CIV4CivilizationInfos.xml <ProvinceLevels>)
+    return gc.getCivilizationInfo(gc.getPlayer(iPlayer).getCivilizationType()).getProvinceLevel(iProvince)
 
 
 def onSpawn(iPlayer):
     # when a new nations spawns, old nations in the region should lose some of their provinces
     events = civilization(iPlayer).event.provinces.get(Event.ON_SPAWN)
     if events is not None:
-        for civ, province, province_type in events:
-            player(civ).setProvinceType(province, province_type)
+        for civ, province, province_level in events:
+            player(civ).setProvinceLevel(province, province_level)
 
     refreshStabilityOverlay()
 
@@ -36,17 +54,17 @@ def checkTurn(iGameTurn):
         if events is not None:
             for dateturn, provinces in events.items():
                 if iGameTurn == year(dateturn):
-                    for province, province_type in provinces:
-                        civ.player.setProvinceType(province, province_type)
+                    for province, province_level in provinces:
+                        civ.player.setProvinceLevel(province, province_level)
 
 
 def onCityBuilt(iPlayer, x, y):
     if iPlayer not in civilizations().main().ids():
         return
     civ = civilization(iPlayer)
-    province = PROVINCES_MAP[y][x]
-    if civ.player.getProvinceType(province) == ProvinceType.POTENTIAL:
-        civ.player.setProvinceType(province, ProvinceType.HISTORICAL)
+    province = plot(x, y).getProvinceID()
+    if civ.player.getProvinceLevel(province) == ProvinceLevel.POTENTIAL:
+        civ.player.setProvinceLevel(province, ProvinceLevel.HISTORICAL)
         refreshStabilityOverlay()
 
 
@@ -56,8 +74,8 @@ def onCityAcquired(owner, iPlayer, city, bConquest, bTrade):
         return
     civ = civilization(iPlayer)
     province = city.getProvince()
-    if civ.player.getProvinceType(province) == ProvinceType.POTENTIAL:
-        civ.player.setProvinceType(province, ProvinceType.HISTORICAL)
+    if civ.player.getProvinceLevel(province) == ProvinceLevel.POTENTIAL:
+        civ.player.setProvinceLevel(province, ProvinceLevel.HISTORICAL)
         refreshStabilityOverlay()
 
 
@@ -65,31 +83,22 @@ def updatePotential(iPlayer):
     civ = civilization(iPlayer)
     for city in cities.owner(iPlayer).entities():
         province = city.getProvince()
-        if civ.player.getProvinceType(province) == ProvinceType.POTENTIAL:
-            civ.player.setProvinceType(province, ProvinceType.HISTORICAL)
+        if civ.player.getProvinceLevel(province) == ProvinceLevel.POTENTIAL:
+            civ.player.setProvinceLevel(province, ProvinceLevel.HISTORICAL)
     refreshStabilityOverlay()
 
 
 def onRespawn(iPlayer):
     # Absinthe: reset the original potential provinces, but only if they wasn't changed to something entirely different later on
     civ = civilization(iPlayer)
-    for province in civ.location.provinces[ProvinceType.HISTORICAL]:
-        if civ.player.getProvinceType(province) == ProvinceType.HISTORICAL:
-            civ.player.setProvinceType(province, ProvinceType.POTENTIAL)
+    for province in Province:
+        if getStartProvinceLevel(iPlayer, province) != ProvinceLevel.HISTORICAL:
+            continue
+        if civ.player.getProvinceLevel(province) == ProvinceLevel.HISTORICAL:
+            civ.player.setProvinceLevel(province, ProvinceLevel.POTENTIAL)
 
     # Absinthe: special respawn conditions
     events = civ.event.provinces.get(Event.ON_RESPAWN)
     if events is not None:
-        for province, province_type in events:
-            civ.player.setProvinceType(province, province_type)
-
-
-def resetProvinces(iPlayer):
-    # Absinthe: keep in mind that this will reset all to the initial status, so won't take later province changes into account
-    civ = civilization(iPlayer)
-    for province in Province:
-        civ.player.setProvinceType(province, ProvinceType.NONE)
-
-    for type, provinces in civ.location.provinces.items():
-        for province in provinces:
-            civ.player.setProvinceType(province, type)
+        for province, province_level in events:
+            civ.player.setProvinceLevel(province, province_level)

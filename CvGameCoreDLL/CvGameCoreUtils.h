@@ -352,6 +352,9 @@ int pathHeuristic(int iFromX, int iFromY, int iToX, int iToY);
 int pathCost(FAStarNode *parent, FAStarNode *node, int data, const void *pointer, FAStar *finder);
 int pathValid(FAStarNode *parent, FAStarNode *node, int data, const void *pointer, FAStar *finder);
 int pathAdd(FAStarNode *parent, FAStarNode *node, int data, const void *pointer, FAStar *finder);
+// HHG: speed - per-search memo of the path callbacks, only inside CvSelectionGroup::generatePath
+void HHGPathMemoBegin();
+void HHGPathMemoEnd();
 int stepDestValid(int iToX, int iToY, const void *pointer, FAStar *finder);
 int stepHeuristic(int iFromX, int iFromY, int iToX, int iToY);
 int stepValid(FAStarNode *parent, FAStarNode *node, int data, const void *pointer, FAStar *finder);

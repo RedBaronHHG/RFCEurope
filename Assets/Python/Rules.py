@@ -74,7 +74,8 @@ def free_food_on_city_built(city):
 def spawn_barbs_when_pillage_cottage(pUnit, iImprovement, iRoute, iOwner):
     if plot(pUnit).countTotalCulture() == 0:
         if Improvement.COTTAGE <= iImprovement <= Improvement.TOWN:
-            Barbs.onImprovementDestroyed(location(pUnit))
+            x, y = location(pUnit)
+            Barbs.onImprovementDestroyed(x, y)
 
 
 @handler("unitPillage")

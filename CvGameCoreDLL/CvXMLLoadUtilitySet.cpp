@@ -13,6 +13,7 @@
 #include "FProfiler.h"
 #include "FVariableSystem.h"
 #include "CvGameCoreUtils.h"
+#include "CvRhyes.h" // HHG: initProvinceMap
 
 // Macro for Setting Global Art Defines
 #define INIT_XML_GLOBAL_LOAD(xmlInfoPath, infoArray, numInfos) SetGlobalClassInfo(infoArray, xmlInfoPath, numInfos);
@@ -724,9 +725,20 @@ bool CvXMLLoadUtility::LoadPreMenuGlobals()
   }
   LoadGlobalClassInfo(GC.getUnitArtStyleTypeInfo(), "CIV4UnitArtStyleTypeInfos", "Civilizations",
                       "Civ4UnitArtStyleTypeInfos/UnitArtStyleTypeInfos/UnitArtStyleTypeInfo", false);
+  // HHG - start: provinces and province levels before the civilizations (their <ProvinceLevels> name both, 2026-12-14)
+  LoadGlobalClassInfo(GC.getProvinceInfo(), "CIV4ProvinceInfos", "Provinces", "Civ4ProvinceInfos/ProvinceInfos/ProvinceInfo",
+                      false);
+  LoadGlobalClassInfo(GC.getProvinceLevelInfo(), "CIV4ProvinceLevelInfos", "Provinces",
+                      "Civ4ProvinceLevelInfos/ProvinceLevelInfos/ProvinceLevelInfo", false);
+  // HHG - end
   LoadGlobalClassInfo(GC.getCivilizationInfo(), "CIV4CivilizationInfos", "Civilizations",
                       "Civ4CivilizationInfos/CivilizationInfos/CivilizationInfo", true,
                       &CvDLLUtilityIFaceBase::createCivilizationInfoCacheObject);
+  // HHG - start: province model (2026-12-10, as RFCCW): the province map (fills provinceMap) and the regions
+  LoadGlobalClassInfo(GC.getProvinceMapInfo(), "CIV4MapInfos", "Maps", "Civ4MapInfos/MapInfos/MapInfo", false);
+  initProvinceMap();
+  LoadGlobalClassInfo(GC.getRegionInfo(), "CIV4RegionInfos", "Provinces", "Civ4RegionInfos/RegionInfos/RegionInfo", false);
+  // HHG - end
   LoadGlobalClassInfo(GC.getHints(), "CIV4Hints", "GameInfo", "Civ4Hints/HintInfos/HintInfo", false);
   LoadGlobalClassInfo(GC.getMainMenus(), "CIV4MainMenus", "Art", "Civ4MainMenus/MainMenus/MainMenu", false);
   LoadGlobalClassInfo(GC.getSlideShowInfo(), "CIV4SlideShowInfos", "Interface",

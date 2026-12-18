@@ -6430,6 +6430,7 @@ CvBuildingInfo::CvBuildingInfo()
       m_piReligionChange(NULL), m_piSpecialistCount(NULL), m_piFreeSpecialistCount(NULL), m_piBonusHealthChanges(NULL),
       m_piBonusHappinessChanges(NULL), m_piBonusProductionModifier(NULL), m_piUnitCombatFreeExperience(NULL),
       m_piDomainFreeExperience(NULL), m_piDomainProductionModifier(NULL), m_piBuildingHappinessChanges(NULL),
+      m_piBuildingCostModifier(NULL), m_iCapitalBuildingCostModifier(0), // HHG
       m_piPrereqNumOfBuildingClass(NULL), m_piFlavorValue(NULL), m_piImprovementFreeSpecialist(NULL),
       m_pbCommerceFlexible(NULL), m_pbCommerceChangeOriginalOwner(NULL), m_pbBuildingClassNeededInCity(NULL),
       m_ppaiSpecialistYieldChange(NULL),
@@ -6481,6 +6482,7 @@ CvBuildingInfo::~CvBuildingInfo()
   SAFE_DELETE_ARRAY(m_piDomainFreeExperience);
   SAFE_DELETE_ARRAY(m_piDomainProductionModifier);
   SAFE_DELETE_ARRAY(m_piBuildingHappinessChanges);
+  SAFE_DELETE_ARRAY(m_piBuildingCostModifier); // HHG
   SAFE_DELETE_ARRAY(m_piPrereqNumOfBuildingClass);
   SAFE_DELETE_ARRAY(m_piFlavorValue);
   SAFE_DELETE_ARRAY(m_piImprovementFreeSpecialist);
@@ -7423,6 +7425,20 @@ int CvBuildingInfo::getBuildingHappinessChanges(int i) const
   return m_piBuildingHappinessChanges ? m_piBuildingHappinessChanges[i] : -1;
 }
 
+// HHG - start: wonder cost discounts for the owner (CIV4BuildingInfos.xml <BuildingCostModifiers>, <iCapitalBuildingCostModifier>)
+int CvBuildingInfo::getBuildingCostModifier(int i) const
+{
+  FAssertMsg(i < GC.getNumBuildingClassInfos(), "Index out of bounds");
+  FAssertMsg(i > -1, "Index out of bounds");
+  return (m_piBuildingCostModifier && i >= 0) ? m_piBuildingCostModifier[i] : 0;
+}
+
+int CvBuildingInfo::getCapitalBuildingCostModifier() const
+{
+  return m_iCapitalBuildingCostModifier;
+}
+// HHG - end
+
 int CvBuildingInfo::getPrereqNumOfBuildingClass(int i) const
 {
   FAssertMsg(i < GC.getNumBuildingClassInfos(), "Index out of bounds");
@@ -7935,6 +7951,12 @@ void CvBuildingInfo::read(FDataStreamBase *stream)
     stream->Read(NUM_COMMERCE_TYPES, m_ppaiBonusCommerceModifier[i]);
   }
   //BCM: End
+
+  // HHG: wonder cost discounts
+  SAFE_DELETE_ARRAY(m_piBuildingCostModifier);
+  m_piBuildingCostModifier = new int[GC.getNumBuildingClassInfos()];
+  stream->Read(GC.getNumBuildingClassInfos(), m_piBuildingCostModifier);
+  stream->Read(&m_iCapitalBuildingCostModifier);
 }
 
 //
@@ -8138,6 +8160,10 @@ void CvBuildingInfo::write(FDataStreamBase *stream)
     stream->Write(NUM_COMMERCE_TYPES, m_ppaiBonusCommerceModifier[i]);
   }
   //BCM: End
+
+  // HHG: wonder cost discounts
+  stream->Write(GC.getNumBuildingClassInfos(), m_piBuildingCostModifier);
+  stream->Write(m_iCapitalBuildingCostModifier);
 }
 
 //
@@ -8836,6 +8862,12 @@ bool CvBuildingInfo::read(CvXMLLoadUtility *pXML)
   pXML->SetVariableListTagPair(&m_piBuildingHappinessChanges, "BuildingHappinessChanges",
                                sizeof(GC.getBuildingClassInfo((BuildingClassTypes)0)), GC.getNumBuildingClassInfos());
 
+  // HHG - start: wonder cost discounts for the owner (Borgund, Blue Mosque; was Python getBuildingCostMod, never reached)
+  pXML->SetVariableListTagPair(&m_piBuildingCostModifier, "BuildingCostModifiers",
+                               sizeof(GC.getBuildingClassInfo((BuildingClassTypes)0)), GC.getNumBuildingClassInfos());
+  pXML->GetChildXmlValByName(&m_iCapitalBuildingCostModifier, "iCapitalBuildingCostModifier");
+  // HHG - end
+
   return true;
 }
 
@@ -9340,7 +9372,7 @@ CvCivilizationInfo::CvCivilizationInfo()
       m_piDCNCicivc(NULL), m_piDCNOrCicivc1(NULL), m_piDCNOrCicivc2(NULL), m_piDCNVassalOf(NULL),
       m_piDCNGenericVassal(NULL), m_piDCNMasterOf(NULL), m_piDCNMasterOf2(NULL), m_piDCNGenericMaster(NULL),
       m_piDCNAfterTurn(NULL), m_pszDCNName(NULL), m_pszDCNTempMasterOf(NULL), m_pszDCNTempMasterOf2(NULL),
-      m_pszDCNTempVassalOf(NULL), m_iNumDCNConditions(0)
+      m_pszDCNTempVassalOf(NULL), m_iNumDCNConditions(0), m_piProvinceLevels(NULL)
 {
 }
 
@@ -9353,6 +9385,7 @@ CvCivilizationInfo::CvCivilizationInfo()
 //------------------------------------------------------------------------------------------------------
 CvCivilizationInfo::~CvCivilizationInfo()
 {
+  SAFE_DELETE_ARRAY(m_piProvinceLevels); // HHG
   SAFE_DELETE_ARRAY(m_piCivilizationBuildings);
   SAFE_DELETE_ARRAY(m_piCivilizationUnits);
   SAFE_DELETE_ARRAY(m_piCivilizationFreeUnitsClass);
@@ -9598,6 +9631,14 @@ int CvCivilizationInfo::getDCNCondCondSpecificProvince(int iIndex) const
 {
   return m_piDCNCondSpecificProvince[iIndex];
 };
+int CvCivilizationInfo::getProvinceLevel(int iProvince) const
+{ // HHG: start province level of the civ, 0 (PROVINCELEVEL_NONE) when not listed
+  if ((m_piProvinceLevels == NULL) || (iProvince < 0) || (iProvince >= GC.getNumProvinceInfos()))
+  {
+    return 0;
+  }
+  return m_piProvinceLevels[iProvince];
+}
 bool CvCivilizationInfo::getDCNCondHasRespawned(int iIndex) const
 {
   return (m_piDCNCondHasRespawned[iIndex] == 1);
@@ -9835,6 +9876,11 @@ void CvCivilizationInfo::read(FDataStreamBase *stream)
   SAFE_DELETE_ARRAY(m_paszCityNames);
   m_paszCityNames = new CvString[m_iNumCityNames];
   stream->ReadString(m_iNumCityNames, m_paszCityNames);
+
+  // HHG: start province levels
+  SAFE_DELETE_ARRAY(m_piProvinceLevels);
+  m_piProvinceLevels = new int[GC.getNumProvinceInfos()];
+  stream->Read(GC.getNumProvinceInfos(), m_piProvinceLevels);
 }
 
 void CvCivilizationInfo::write(FDataStreamBase *stream)
@@ -9904,6 +9950,7 @@ void CvCivilizationInfo::write(FDataStreamBase *stream)
   stream->Write(GC.getNumTechInfos(), m_pbCivilizationFreeTechs);
   stream->Write(GC.getNumTechInfos(), m_pbCivilizationDisableTechs);
   stream->WriteString(m_iNumCityNames, m_paszCityNames);
+  stream->Write(GC.getNumProvinceInfos(), m_piProvinceLevels); // HHG: start province levels
 }
 
 bool CvCivilizationInfo::read(CvXMLLoadUtility *pXML)
@@ -10226,6 +10273,39 @@ bool CvCivilizationInfo::read(CvXMLLoadUtility *pXML)
                                GC.getNumLeaderHeadInfos());
 
   pXML->GetChildXmlValByName(szTextVal, "CivilizationSelectionSound");
+
+  // HHG - start: start province levels (<ProvinceLevels>: ProvinceType + ProvinceLevelType pairs, unlisted = 0 = NONE);
+  // province and province level infos are loaded before the civilizations
+  SAFE_DELETE_ARRAY(m_piProvinceLevels);
+  m_piProvinceLevels = new int[GC.getNumProvinceInfos()];
+  for (int iP = 0; iP < GC.getNumProvinceInfos(); iP++)
+  {
+    m_piProvinceLevels[iP] = 0;
+  }
+  if (gDLL->getXMLIFace()->SetToChildByTagName(pXML->GetXML(), "ProvinceLevels"))
+  {
+    int iNumLevels = gDLL->getXMLIFace()->NumOfChildrenByTagName(pXML->GetXML(), "ProvinceLevel");
+    if ((iNumLevels > 0) && gDLL->getXMLIFace()->SetToChildByTagName(pXML->GetXML(), "ProvinceLevel"))
+    {
+      for (int iL = 0; iL < iNumLevels; iL++)
+      {
+        CvString szProvince;
+        CvString szLevel;
+        pXML->GetChildXmlValByName(szProvince, "ProvinceType");
+        pXML->GetChildXmlValByName(szLevel, "ProvinceLevelType");
+        int iProvince = pXML->FindInInfoClass(szProvince);
+        int iLevel = pXML->FindInInfoClass(szLevel);
+        if ((iProvince >= 0) && (iProvince < GC.getNumProvinceInfos()) && (iLevel >= 0))
+        {
+          m_piProvinceLevels[iProvince] = iLevel;
+        }
+        gDLL->getXMLIFace()->NextSibling(pXML->GetXML());
+      }
+      gDLL->getXMLIFace()->SetToParent(pXML->GetXML());
+    }
+    gDLL->getXMLIFace()->SetToParent(pXML->GetXML());
+  }
+  // HHG - end
 
   return true;
 }
@@ -23172,3 +23252,311 @@ bool CvMainMenuInfo::read(CvXMLLoadUtility *pXML)
 
   return true;
 }
+
+// HHG - start: province model (2026-12-10, as RFCCW)
+//------------------------------------------------------------------------------------------------------
+//
+//  CvProvinceInfo
+//
+
+CvProvinceInfo::CvProvinceInfo() : m_iMapID(-1), m_bWater(false), m_bBarbarian(false)
+{
+}
+
+CvProvinceInfo::~CvProvinceInfo()
+{
+}
+
+int CvProvinceInfo::getMapID() const
+{
+  return m_iMapID;
+}
+
+bool CvProvinceInfo::isWater() const
+{
+  return m_bWater;
+}
+
+bool CvProvinceInfo::isBarbarian() const
+{
+  return m_bBarbarian;
+}
+
+bool CvProvinceInfo::read(CvXMLLoadUtility *pXML)
+{
+  if (!CvInfoBase::read(pXML))
+  {
+    return false;
+  }
+
+  pXML->GetChildXmlValByName(&m_iMapID, "iMapID");
+  pXML->GetChildXmlValByName(&m_bWater, "bWater");
+  pXML->GetChildXmlValByName(&m_bBarbarian, "bBarbarian");
+
+  return true;
+}
+
+//------------------------------------------------------------------------------------------------------
+//
+//  CvProvinceMapInfo
+//
+
+CvProvinceMapInfo::CvProvinceMapInfo() : m_iWidth(0), m_iHeight(0), m_piPlotMapID(NULL)
+{
+}
+
+CvProvinceMapInfo::~CvProvinceMapInfo()
+{
+  SAFE_DELETE_ARRAY(m_piPlotMapID);
+}
+
+int CvProvinceMapInfo::getWidth() const
+{
+  return m_iWidth;
+}
+
+int CvProvinceMapInfo::getHeight() const
+{
+  return m_iHeight;
+}
+
+int CvProvinceMapInfo::getPlotMapID(int iX, int iY) const
+{
+  return m_piPlotMapID[iY * m_iWidth + iX];
+}
+
+// numbers of one row; writes at most iMax of them to piOut (if not NULL), returns how many the row has
+static int readProvinceRow(const char *szRow, int *piOut, int iMax)
+{
+  int iCount = 0;
+  char *pEnd;
+  while (true)
+  {
+    long lValue = strtol(szRow, &pEnd, 10);
+    if (pEnd == szRow)
+    {
+      break;
+    }
+    if (piOut != NULL && iCount < iMax)
+    {
+      piOut[iCount] = (int)lValue;
+    }
+    ++iCount;
+    szRow = pEnd;
+  }
+  return iCount;
+}
+
+bool CvProvinceMapInfo::read(CvXMLLoadUtility *pXML)
+{
+  if (!CvInfoBase::read(pXML))
+  {
+    return false;
+  }
+
+  CvString *paszRows = NULL;
+  int iNumRows = 0;
+  if (gDLL->getXMLIFace()->SetToChildByTagName(pXML->GetXML(), "ProvinceRows"))
+  {
+    pXML->SetStringList(&paszRows, &iNumRows);
+    gDLL->getXMLIFace()->SetToParent(pXML->GetXML());
+  }
+
+  m_iHeight = iNumRows;
+  m_iWidth = (iNumRows > 0) ? readProvinceRow(paszRows[0].c_str(), NULL, 0) : 0;
+  SAFE_DELETE_ARRAY(m_piPlotMapID);
+  m_piPlotMapID = new int[m_iWidth * m_iHeight];
+  for (int iRow = 0; iRow < iNumRows; ++iRow)
+  {
+    // the first row is the northern edge (iY = height - 1)
+    readProvinceRow(paszRows[iRow].c_str(), &m_piPlotMapID[(m_iHeight - 1 - iRow) * m_iWidth], m_iWidth);
+  }
+  SAFE_DELETE_ARRAY(paszRows);
+
+  return true;
+}
+
+//------------------------------------------------------------------------------------------------------
+//
+//  CvRegionInfo (2026-12-10)
+//
+
+CvRegionInfo::CvRegionInfo()
+{
+}
+
+CvRegionInfo::~CvRegionInfo()
+{
+}
+
+int CvRegionInfo::getNumProvinces() const
+{
+  return (int)m_aiProvinces.size();
+}
+
+int CvRegionInfo::getProvince(int iIndex) const
+{
+  FAssert(iIndex >= 0 && iIndex < getNumProvinces());
+  return m_aiProvinces[iIndex];
+}
+
+int CvRegionInfo::getNumTextKeys() const
+{
+  return (int)m_aszTextKeys.size();
+}
+
+const CvWString &CvRegionInfo::getTextKey(int iIndex) const
+{
+  return m_aszTextKeys[iIndex];
+}
+
+CvWString CvRegionInfo::getProvinceList() const
+{
+  CvWString szList;
+  int iNum = getNumProvinces();
+  for (int iI = 0; iI < iNum; ++iI)
+  {
+    if (iI > 0)
+    {
+      if (iI == iNum - 1)
+      {
+        szList += L" ";
+        szList += gDLL->getText("TXT_KEY_UHV_LIST_AND");
+        szList += L" ";
+      }
+      else
+      {
+        szList += L", ";
+      }
+    }
+    szList += GC.getProvinceInfo((ProvinceTypes)getProvince(iI)).getDescription();
+  }
+  return szList;
+}
+
+bool CvRegionInfo::read(CvXMLLoadUtility *pXML)
+{
+  if (!CvInfoBase::read(pXML))
+  {
+    return false;
+  }
+
+  m_aiProvinces.clear();
+  if (gDLL->getXMLIFace()->SetToChildByTagName(pXML->GetXML(), "Provinces"))
+  {
+    CvString *paszProvinces = NULL;
+    int iNumProvinces = 0;
+    pXML->SetStringList(&paszProvinces, &iNumProvinces);
+    for (int iI = 0; iI < iNumProvinces; ++iI)
+    {
+      m_aiProvinces.push_back(pXML->FindInInfoClass(paszProvinces[iI]));
+    }
+    SAFE_DELETE_ARRAY(paszProvinces);
+    gDLL->getXMLIFace()->SetToParent(pXML->GetXML());
+  }
+
+  m_aszTextKeys.clear();
+  if (gDLL->getXMLIFace()->SetToChildByTagName(pXML->GetXML(), "TextKeys"))
+  {
+    CvString *paszKeys = NULL;
+    int iNumKeys = 0;
+    pXML->SetStringList(&paszKeys, &iNumKeys);
+    for (int iI = 0; iI < iNumKeys; ++iI)
+    {
+      m_aszTextKeys.push_back(CvWString(paszKeys[iI]));
+    }
+    SAFE_DELETE_ARRAY(paszKeys);
+    gDLL->getXMLIFace()->SetToParent(pXML->GetXML());
+  }
+
+  return true;
+}
+
+//------------------------------------------------------------------------------------------------------
+//
+//  CvProvinceLevelInfo (2026-12-14)
+//
+
+CvProvinceLevelInfo::CvProvinceLevelInfo() : m_iCultureNumerator(1), m_iCultureDenominator(1), m_iFoundingStability(0), m_iCityStability(0), m_iForeignCityStability(0), m_iCityLostStability(0), m_iCityLostSwing(0), m_iCityConqueredStability(0), m_iCityConqueredSwing(0)
+{
+}
+
+CvProvinceLevelInfo::~CvProvinceLevelInfo()
+{
+}
+
+const char *CvProvinceLevelInfo::getColor() const
+{
+  return m_szColor.GetCString();
+}
+
+int CvProvinceLevelInfo::getCultureNumerator() const
+{
+  return m_iCultureNumerator;
+}
+
+int CvProvinceLevelInfo::getCultureDenominator() const
+{
+  return m_iCultureDenominator;
+}
+
+int CvProvinceLevelInfo::getFoundingStability() const
+{
+  return m_iFoundingStability;
+}
+
+int CvProvinceLevelInfo::getCityStability() const
+{
+  return m_iCityStability;
+}
+
+int CvProvinceLevelInfo::getForeignCityStability() const
+{
+  return m_iForeignCityStability;
+}
+
+int CvProvinceLevelInfo::getCityLostStability() const
+{
+  return m_iCityLostStability;
+}
+
+int CvProvinceLevelInfo::getCityLostSwing() const
+{
+  return m_iCityLostSwing;
+}
+
+int CvProvinceLevelInfo::getCityConqueredStability() const
+{
+  return m_iCityConqueredStability;
+}
+
+int CvProvinceLevelInfo::getCityConqueredSwing() const
+{
+  return m_iCityConqueredSwing;
+}
+
+bool CvProvinceLevelInfo::read(CvXMLLoadUtility *pXML)
+{
+  if (!CvInfoBase::read(pXML))
+  {
+    return false;
+  }
+
+  pXML->GetChildXmlValByName(m_szColor, "Color");
+  pXML->GetChildXmlValByName(&m_iCultureNumerator, "iCultureNumerator");
+  pXML->GetChildXmlValByName(&m_iCultureDenominator, "iCultureDenominator");
+  pXML->GetChildXmlValByName(&m_iFoundingStability, "iFoundingStability");
+  pXML->GetChildXmlValByName(&m_iCityStability, "iCityStability");
+  pXML->GetChildXmlValByName(&m_iForeignCityStability, "iForeignCityStability");
+  pXML->GetChildXmlValByName(&m_iCityLostStability, "iCityLostStability");
+  pXML->GetChildXmlValByName(&m_iCityLostSwing, "iCityLostSwing");
+  pXML->GetChildXmlValByName(&m_iCityConqueredStability, "iCityConqueredStability");
+  pXML->GetChildXmlValByName(&m_iCityConqueredSwing, "iCityConqueredSwing");
+  if (m_iCultureDenominator <= 0)
+  {
+    m_iCultureDenominator = 1;
+  }
+
+  return true;
+}
+// HHG - end

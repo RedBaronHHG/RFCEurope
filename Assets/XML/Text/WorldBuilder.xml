@@ -69,7 +69,7 @@
 		<Tag>TXT_KEY_WB_RAZE_CITY</Tag>
 		<English>Raze City</English>
 		<French>Raze City</French>
-		<German>Raze City</German>
+		<German>Stadt schleifen</German>
 		<Italian>Raze City</Italian>
 		<Spanish>Raze City</Spanish>
 	</TEXT>
@@ -261,7 +261,7 @@
 		<Tag>TXT_KEY_WB_ERASE_ALL_PLOTS</Tag>
 		<English>Erase all plots</English>
 		<French>Effacer toutes les cases</French>
-		<German>Alle Felder l&#246;schen</German>
+		<German>Alle Gel&#228;ndefelder l&#246;schen</German>
 		<Italian>Erase all plots</Italian>
 		<Spanish>Erase all plots</Spanish>
 	</TEXT>
@@ -277,7 +277,7 @@
 		<Tag>TXT_KEY_REVEAL_PLOT</Tag>
 		<English>Reveal Plot</English>
 		<French>R&#233;v&#233;ler case</French>
-		<German>Feld sichtbar</German>
+		<German>Gel&#228;ndefeld sichtbar</German>
 		<Italian>Reveal Plot</Italian>
 		<Spanish>Revelar casilla</Spanish>
 	</TEXT>

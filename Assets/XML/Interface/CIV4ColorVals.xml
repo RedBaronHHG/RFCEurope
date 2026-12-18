@@ -1182,5 +1182,13 @@
 			<fBlue>0.32</fBlue>
 			<fAlpha>1.00</fAlpha>
 		</ColorVal>
+		<!-- HHG: added - BUG's French/German/Italian/Spanish gold-per-turn warning uses [COLOR_ORANGE] (English: COLOR_PLAYER_ORANGE_TEXT); same values -->
+		<ColorVal>
+			<Type>COLOR_ORANGE</Type>
+			<fRed>1.0</fRed>
+			<fGreen>0.48</fGreen>
+			<fBlue>0.0</fBlue>
+			<fAlpha>1.00</fAlpha>
+		</ColorVal>
 	</ColorVals>
 </Civ4ColorVals>

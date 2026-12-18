@@ -391,7 +391,7 @@ def showTechSplash(argsList):
 victoryScreen = CvVictoryScreen.CvVictoryScreen(VICTORY_SCREEN)
 
 
-def showVictoryScreen():
+def showVictoryScreen(argsList=None):  # HHG: BUTTONPOPUP_PYTHON_SCREEN and showSpaceShip pass an argument list
     if CyGame().getActivePlayer() > -1:
         victoryScreen.interfaceScreen()
 
@@ -1047,6 +1047,16 @@ HandleInputMap = {
 ## Handle Navigation Map
 #######################################################################################
 HandleNavigationMap = {}
+
+
+# HHG - start: answers of the queued event popups (Core.event_popup); the DLL calls popup callbacks in this module
+def event_popup_callback(argsList):
+    import Core
+
+    return Core.event_popup_callback(argsList)
+
+
+# HHG - end
 
 
 # BUG - Options - start

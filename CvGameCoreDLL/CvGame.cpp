@@ -460,6 +460,10 @@ void CvGame::reset(HandicapTypes eHandicap, bool bConstructorCall)
   // Uninit class
   uninit();
 
+  // HHG: the birth culture switch is a global, not saved and set only in doTurn - a new game must not inherit the
+  // previous game's value (it refused the scenario's start culture in the core rectangles of later-born civs)
+  withinSpawnDate = false;
+
   m_iElapsedGameTurns = 0;
   m_iStartTurn = 0;
   m_iStartYear = 0;
@@ -5645,10 +5649,9 @@ void CvGame::doTurn()
   int iLoopPlayer;
   int iI;
 
-  // TODO rewrite this with m_bTurnPlayed
   //Rhye - start
   for (iI = 0; iI < MAX_PLAYERS; iI++)
-    turnPlayed[iI] = 0;
+    GET_PLAYER((PlayerTypes)iI).setTurnPlayed(false); // HHG: was turnPlayed[iI] = 0 (the TODO above it is done)
   //Rhye - end
 
   // TODO clean this

@@ -152,7 +152,7 @@ class CvEspionageAdvisor:
         screen.setLabel(
             "EspionageTitle",
             "Background",
-            u"<font=4b>ESPIONAGE ADVISOR</font>",
+            u"<font=4b>" + text("TXT_KEY_ESPIONAGE_SCREEN").upper() + u"</font>",  # HHG: text key (was an English literal)
             CvUtil.FONT_CENTER_JUSTIFY,
             self.X_TITLE,
             self.Y_TITLE,
@@ -165,7 +165,7 @@ class CvEspionageAdvisor:
         screen.setText(
             "EspionageExit",
             "Background",
-            u"<font=4>EXIT</font>",
+            u"<font=4>" + text("TXT_KEY_PEDIA_SCREEN_EXIT").upper() + u"</font>",  # HHG: text key (was an English literal)
             CvUtil.FONT_RIGHT_JUSTIFY,
             self.X_EXIT,
             self.Y_EXIT,
@@ -192,7 +192,7 @@ class CvEspionageAdvisor:
         # Weight Reset
         screen.setButtonGFC(
             "WeightResetButton",
-            "Reset Weights",
+            text("TXT_KEY_ESPIONAGE_SCREEN_RESET_WEIGHTS"),  # HHG: text key (was an English literal)
             "",
             self.X_WEIGHT_RESET,
             self.Y_WEIGHT_RESET,
@@ -592,10 +592,10 @@ class CvEspionageAdvisor:
                 TableStyles.TABLE_STYLE_STANDARD,
             )
             screen.setTableColumnHeader(
-                "CityTable", 0, u"<font=2>Known Cities</font>", self.W_CITY_LIST - 102
+                "CityTable", 0, u"<font=2>" + text("TXT_KEY_CONCEPT_CITIES") + u"</font>", self.W_CITY_LIST - 102  # HHG: text key (was an English literal)
             )
-            screen.setTableColumnHeader("CityTable", 1, u"<font=2>Spies</font>", 50)
-            screen.setTableColumnHeader("CityTable", 2, u"<font=2>Cost</font>", 50)
+            screen.setTableColumnHeader("CityTable", 1, u"<font=2>" + text("TXT_KEY_CONCEPT_SPIES") + u"</font>", 50)  # HHG: text key (was an English literal)
+            screen.setTableColumnHeader("CityTable", 2, u"<font=2>" + text("TXT_KEY_ESPIONAGE_SCREEN_COST") + u"</font>", 50)  # HHG: text key (was an English literal)
             screen.setStyle("CityTable", "Table_StandardCiv_Style")
             screen.enableSelect("CityTable", True)
 
@@ -697,7 +697,7 @@ class CvEspionageAdvisor:
             # Go to City Button
             screen.setButtonGFC(
                 "ViewButton",
-                "Go to City",
+                text("TXT_KEY_ESPIONAGE_SCREEN_GO_TO_CITY"),  # HHG: text key (was an English literal)
                 "",
                 self.X_GO_TO_CITY,
                 self.Y_GO_TO_CITY,
@@ -715,7 +715,7 @@ class CvEspionageAdvisor:
             # Investigate City Button
             screen.setButtonGFC(
                 "InvestigateButton",
-                "Investigate City",
+                text("TXT_KEY_ESPIONAGE_INVESTIGATE_CITY"),  # HHG: text key (was an English literal)
                 "",
                 self.X_INVESTIGATE_CITY,
                 self.Y_INVESTIGATE_CITY,
@@ -751,9 +751,9 @@ class CvEspionageAdvisor:
                 TableStyles.TABLE_STYLE_STANDARD,
             )
             screen.setTableColumnHeader(
-                "PassiveTable", 0, u"<font=2>Passive Missions</font>", self.W_PASSIVE_MISSIONS - 62
+                "PassiveTable", 0, u"<font=2>" + text("TXT_KEY_ESPIONAGE_SCREEN_PASSIVE_EFFECTS") + u"</font>", self.W_PASSIVE_MISSIONS - 62  # HHG: text key (was an English literal)
             )
-            screen.setTableColumnHeader("PassiveTable", 1, u"<font=2>Cost</font>", 60)
+            screen.setTableColumnHeader("PassiveTable", 1, u"<font=2>" + text("TXT_KEY_ESPIONAGE_SCREEN_COST") + u"</font>", 60)  # HHG: text key (was an English literal)
 
             screen.addTableControlGFC(
                 "ActiveTable",
@@ -769,9 +769,9 @@ class CvEspionageAdvisor:
                 TableStyles.TABLE_STYLE_STANDARD,
             )
             screen.setTableColumnHeader(
-                "ActiveTable", 0, u"<font=2>Active Missions</font>", self.W_ACTIVE_MISSIONS - 62
+                "ActiveTable", 0, u"<font=2>" + text("TXT_KEY_ESPIONAGE_SCREEN_MISSIONS") + u"</font>", self.W_ACTIVE_MISSIONS - 62  # HHG: text key (was an English literal)
             )
-            screen.setTableColumnHeader("ActiveTable", 1, u"<font=2>Cost</font>", 60)
+            screen.setTableColumnHeader("ActiveTable", 1, u"<font=2>" + text("TXT_KEY_ESPIONAGE_SCREEN_COST") + u"</font>", 60)  # HHG: text key (was an English literal)
 
             for iLoopMission in xrange(gc.getNumEspionageMissionInfos()):
                 pMission = gc.getEspionageMissionInfo(iLoopMission)

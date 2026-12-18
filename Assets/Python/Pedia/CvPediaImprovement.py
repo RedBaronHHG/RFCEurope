@@ -25,44 +25,52 @@ class CvPediaImprovement:
         self.iImprovement = -1
         self.top = main
 
-        self.X_UPPER_PANE = self.top.X_PEDIA_PAGE + 20
-        self.Y_UPPER_PANE = self.top.Y_PEDIA_PAGE + 5
-        self.W_UPPER_PANE = 250
-        self.H_UPPER_PANE = 210
+        # HHG - start: common page layout (picture + yields + model / effects / requires | resource yields; was a 250 x 210 picture block, the yields and resource yields side by side and requires and effects stacked below the yields), every block as wide as the page
+        X0 = self.top.X_PEDIA_PAGE + 20
+        R = self.top.W_SCREEN - 24
+        GAP = 5
+        HALF = (R - X0 - GAP) / 2
 
-        self.X_IMPROVENEMT_ANIMATION = self.X_UPPER_PANE + self.W_UPPER_PANE + 10
+        self.X_UPPER_PANE = X0
+        self.Y_UPPER_PANE = self.top.Y_PEDIA_PAGE + 4
+        self.W_UPPER_PANE = 116
+        self.H_UPPER_PANE = 150
+
+        self.W_IMPROVENEMT_ANIMATION = 180
+        self.X_IMPROVENEMT_ANIMATION = R - self.W_IMPROVENEMT_ANIMATION
         self.Y_IMPROVENEMT_ANIMATION = self.Y_UPPER_PANE + 7
-        self.W_IMPROVENEMT_ANIMATION = 1000 - self.X_IMPROVENEMT_ANIMATION
         self.H_IMPROVENEMT_ANIMATION = self.H_UPPER_PANE - 7
         self.X_ROTATION_IMPROVENEMT_ANIMATION = -20
         self.Z_ROTATION_IMPROVENEMT_ANIMATION = 30
         self.SCALE_ANIMATION = 0.7
 
-        self.W_ICON = 150
-        self.H_ICON = 150
+        self.W_ICON = 100
+        self.H_ICON = 100
         self.X_ICON = self.X_UPPER_PANE + (self.W_UPPER_PANE - self.W_ICON) / 2
         self.Y_ICON = self.Y_UPPER_PANE + (self.H_UPPER_PANE - self.H_ICON) / 2
         self.ICON_SIZE = 64
 
-        self.X_IMPROVEMENTS_PANE = self.X_UPPER_PANE
-        self.Y_IMPROVEMENTS_PANE = self.Y_UPPER_PANE + self.H_UPPER_PANE + 10
-        self.W_IMPROVEMENTS_PANE = 360
-        self.H_IMPROVEMENTS_PANE = 180
+        # key facts: the yields of the improvement, between the picture and the model
+        self.X_IMPROVEMENTS_PANE = self.X_UPPER_PANE + self.W_UPPER_PANE + GAP
+        self.Y_IMPROVEMENTS_PANE = self.Y_UPPER_PANE
+        self.W_IMPROVEMENTS_PANE = self.X_IMPROVENEMT_ANIMATION - GAP - self.X_IMPROVEMENTS_PANE
+        self.H_IMPROVEMENTS_PANE = self.H_UPPER_PANE
 
-        self.X_BONUS_YIELDS_PANE = self.X_IMPROVEMENTS_PANE + self.W_IMPROVEMENTS_PANE + 10
-        self.Y_BONUS_YIELDS_PANE = self.Y_UPPER_PANE + self.H_UPPER_PANE + 10
-        self.W_BONUS_YIELDS_PANE = 1000 - self.X_BONUS_YIELDS_PANE
-        self.H_BONUS_YIELDS_PANE = 700 - self.Y_BONUS_YIELDS_PANE - 20
+        self.X_EFFECTS = X0
+        self.Y_EFFECTS = self.Y_UPPER_PANE + self.H_UPPER_PANE + GAP
+        self.W_EFFECTS = R - X0
+        self.H_EFFECTS = 130
 
-        self.X_REQUIRES = self.X_UPPER_PANE
-        self.Y_REQUIRES = self.Y_IMPROVEMENTS_PANE + self.H_IMPROVEMENTS_PANE
-        self.W_REQUIRES = self.W_IMPROVEMENTS_PANE
-        self.H_REQUIRES = 110
+        self.X_REQUIRES = X0
+        self.Y_REQUIRES = self.Y_EFFECTS + self.H_EFFECTS + GAP
+        self.W_REQUIRES = HALF
+        self.H_REQUIRES = 700 - self.Y_REQUIRES
 
-        self.X_EFFECTS = self.X_UPPER_PANE
-        self.Y_EFFECTS = self.Y_REQUIRES + self.H_REQUIRES
-        self.W_EFFECTS = self.W_IMPROVEMENTS_PANE
-        self.H_EFFECTS = 700 - self.Y_EFFECTS - 20
+        self.X_BONUS_YIELDS_PANE = X0 + HALF + GAP
+        self.Y_BONUS_YIELDS_PANE = self.Y_REQUIRES
+        self.W_BONUS_YIELDS_PANE = R - self.X_BONUS_YIELDS_PANE
+        self.H_BONUS_YIELDS_PANE = self.H_REQUIRES
+        # HHG - end
 
     # Screen construction function
     def interfaceScreen(self, iImprovement):

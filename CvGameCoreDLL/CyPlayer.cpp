@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 //
 // Python wrapper class for CvPlayer
 //
@@ -2467,18 +2468,22 @@ bool CyPlayer::getUHV2of3()
 {
   return m_pPlayer->getUHV2of3();
 };
+std::wstring CyPlayer::getUHVText(int iUHV) const
+{ // HHG: goal regions
+  return m_pPlayer ? m_pPlayer->getUHVTextForPython(iUHV) : std::wstring();
+}
 std::wstring CyPlayer::getUHVDescription(int iUHV) const
 {
   return m_pPlayer ? m_pPlayer->getUHVDescription(iUHV) : std::wstring();
 }
 
-void CyPlayer::setProvinceType(int iProvince, int iType)
+void CyPlayer::setProvinceLevel(int iProvince, int iType)
 {
-  m_pPlayer->setProvinceType(iProvince, iType);
+  m_pPlayer->setProvinceLevel(iProvince, iType);
 };
-int CyPlayer::getProvinceType(int iProvince)
+int CyPlayer::getProvinceLevel(int iProvince)
 {
-  return m_pPlayer->getProvinceType(iProvince);
+  return m_pPlayer->getProvinceLevel(iProvince);
 };
 int CyPlayer::getProvinceCurrentState(int iProvince)
 {
@@ -2546,9 +2551,9 @@ void CyPlayer::setPicklefreeParameter(int iParam, int iNewValue)
 {
   m_pPlayer->setPicklefreeParameter(iParam, iNewValue);
 };
-int CyPlayer::getForeignCitiesInMyProvinceType(int iProvinceType)
+int CyPlayer::getForeignCitiesInMyProvinceLevel(int iProvinceLevel)
 {
-  return m_pPlayer->getForeignCitiesInMyProvinceType(iProvinceType);
+  return m_pPlayer->getForeignCitiesInMyProvinceLevel(iProvinceLevel);
 };
 int CyPlayer::getMaster()
 {

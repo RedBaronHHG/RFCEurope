@@ -4,6 +4,7 @@
 <!-- Copyright Firaxis Games 2005 -->
 <!-- -->
 <!-- Civilization Infos -->
+<!-- HHG 2026-12-14: <ProvinceLevels> per civ = the start province levels (formerly LocationsData.CIV_PROVINCES); unlisted = PROVINCELEVEL_NONE -->
 <Civ4CivilizationInfos xmlns="x-schema:CIV4CivilizationsSchema.xml">
 	<CivilizationInfos>
 		<CivilizationInfo>
@@ -1008,6 +1009,188 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_BYZANTIUM_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_BYZANTIUM_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CONSTANTINOPLE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THRACE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THESSALY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THESSALONIKI</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_EPIRUS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOREA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_OPSIKION</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PAPHLAGONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THRAKESION</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CILICIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ANATOLIKON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARMENIAKON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CHARSIANON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_COLONEA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ANTIOCHIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOESIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SERBIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MACEDONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARBERIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CYPRUS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CRETE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_RHODES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SYRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LEBANON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_JERUSALEM</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_EGYPT</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CYRENAICA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CALABRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_APULIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SICILY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MALTA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TRIPOLITANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_IFRIQIYA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CRIMEA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARABIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BOSNIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SLAVONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_DALMATIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VERONA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LOMBARDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LIGURIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TUSCANY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LATIUM</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SARDINIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CORSICA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_FRANCE</Type>
@@ -1652,7 +1835,7 @@
 					<DCNConditionMasterlOf>NONE</DCNConditionMasterlOf>
 					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
 					<DCNConditionGenericMasterl>0</DCNConditionGenericMasterl>
-					<DCNConditionAfterTurn>86</DCNConditionAfterTurn>
+					<DCNConditionAfterTurn>197</DCNConditionAfterTurn><!-- HHG: was 86 (844 -> 1190, period names) -->
 					<DCNConditionConqNumOfProvincesOfTypeType>0</DCNConditionConqNumOfProvincesOfTypeType>
 					<DCNConditionConqNumOfProvincesOfTypeNum>4</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
@@ -1670,7 +1853,7 @@
 					<DCNConditionMasterlOf>NONE</DCNConditionMasterlOf>
 					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
 					<DCNConditionGenericMasterl>0</DCNConditionGenericMasterl>
-					<DCNConditionAfterTurn>86</DCNConditionAfterTurn>
+					<DCNConditionAfterTurn>197</DCNConditionAfterTurn><!-- HHG: was 86 (844 -> 1190, period names) -->
 					<DCNConditionConqNumOfProvincesOfTypeType>1</DCNConditionConqNumOfProvincesOfTypeType>
 					<DCNConditionConqNumOfProvincesOfTypeNum>7</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
@@ -1688,7 +1871,7 @@
 					<DCNConditionMasterlOf>NONE</DCNConditionMasterlOf>
 					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
 					<DCNConditionGenericMasterl>0</DCNConditionGenericMasterl>
-					<DCNConditionAfterTurn>129</DCNConditionAfterTurn>
+					<DCNConditionAfterTurn>197</DCNConditionAfterTurn><!-- HHG: was 129 (987 -> 1190, period names) -->
 					<DCNConditionConqNumOfProvincesOfTypeType>0</DCNConditionConqNumOfProvincesOfTypeType>
 					<DCNConditionConqNumOfProvincesOfTypeNum>2</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
@@ -1706,7 +1889,7 @@
 					<DCNConditionMasterlOf>NONE</DCNConditionMasterlOf>
 					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
 					<DCNConditionGenericMasterl>0</DCNConditionGenericMasterl>
-					<DCNConditionAfterTurn>129</DCNConditionAfterTurn>
+					<DCNConditionAfterTurn>197</DCNConditionAfterTurn><!-- HHG: was 129 (987 -> 1190, period names) -->
 					<DCNConditionConqNumOfProvincesOfTypeType>1</DCNConditionConqNumOfProvincesOfTypeType>
 					<DCNConditionConqNumOfProvincesOfTypeNum>5</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
@@ -1796,7 +1979,7 @@
 					<DCNConditionMasterlOf>NONE</DCNConditionMasterlOf>
 					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
 					<DCNConditionGenericMasterl>0</DCNConditionGenericMasterl>
-					<DCNConditionAfterTurn>129</DCNConditionAfterTurn>
+					<DCNConditionAfterTurn>197</DCNConditionAfterTurn><!-- HHG: was 129 (987 -> 1190, period names) -->
 					<DCNConditionConqNumOfProvincesOfTypeType>0</DCNConditionConqNumOfProvincesOfTypeType>
 					<DCNConditionConqNumOfProvincesOfTypeNum>0</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
@@ -1933,6 +2116,96 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_FRANCE_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_FRANCE_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ILE_DE_FRANCE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ORLEANS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CHAMPAGNE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PICARDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORMANDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_AQUITANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LORRAINE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BRETAGNE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PROVENCE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BURGUNDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_FLANDERS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CATALONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARAGON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NAVARRE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HOLLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BAVARIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SAXONY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SWABIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_FRANCONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LOMBARDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LIGURIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CORSICA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_ARABIA</Type>
@@ -2474,6 +2747,76 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_ARABIA_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_ARABIA_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SYRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LEBANON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_JERUSALEM</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARABIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_EGYPT</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CYRENAICA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ANTIOCHIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CYPRUS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_IFRIQIYA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TRIPOLITANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ORAN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ALGIERS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SICILY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MALTA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CRETE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_RHODES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CILICIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_BULGARIA</Type>
@@ -3247,6 +3590,48 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_BULGARIA_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_BULGARIA_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOESIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MACEDONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_WALLACHIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THRACE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THESSALONIKI</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SERBIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BANAT</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_EPIRUS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARBERIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CONSTANTINOPLE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_CORDOBA</Type>
@@ -4736,6 +5121,68 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_ARABIA_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_ARABIA_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ANDALUSIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VALENCIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LA_MANCHA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TETOUAN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOROCCO</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_FEZ</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MARRAKESH</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CATALONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARAGON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BALEARS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LEON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LUSITANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NAVARRE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CASTILE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ORAN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_VENEZIA</Type>
@@ -4744,7 +5191,7 @@
 			<Adjective>TXT_KEY_CIV_VENEZIA_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_VENEZIA_PEDIA</Civilopedia>
 			<StartingYear>810AD</StartingYear>
-			<LoadingTime500>2</LoadingTime500>
+			<LoadingTime500>1</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_VEN</UP1>
 			<UP2>TXT_KEY_UP_VEN2</UP2>
@@ -5189,6 +5636,48 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_ITALY_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_ITALY_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VERONA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_DALMATIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TUSCANY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARBERIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CRETE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CYPRUS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_EPIRUS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOREA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_RHODES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CONSTANTINOPLE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_BURGUNDY</Type>
@@ -5197,7 +5686,7 @@
 			<Adjective>TXT_KEY_CIV_BURGUNDY_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_BURGUNDY_PEDIA</Civilopedia>
 			<StartingYear>843AD</StartingYear>
-			<LoadingTime500>2</LoadingTime500>
+			<LoadingTime500>1</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_BUR</UP1>
 			<UP2>TXT_KEY_UP_BUR2</UP2>
@@ -5985,6 +6474,64 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_FRANCE_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_FRANCE_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BURGUNDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PROVENCE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_FLANDERS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CHAMPAGNE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PICARDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ILE_DE_FRANCE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_AQUITANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ORLEANS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORMANDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LORRAINE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SWABIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LOMBARDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LIGURIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BRETAGNE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_GERMANY</Type>
@@ -5993,7 +6540,7 @@
 			<Adjective>TXT_KEY_CIV_GERMANY_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_GERMANY_PEDIA</Civilopedia>
 			<StartingYear>856AD</StartingYear>
-			<LoadingTime500>2</LoadingTime500>
+			<LoadingTime500>1</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_GER</UP1>
 			<UP2>TXT_KEY_UP_GER2</UP2>
@@ -6557,7 +7104,7 @@
 					<DCNConditionMasterlOf>NONE</DCNConditionMasterlOf>
 					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
 					<DCNConditionGenericMasterl>0</DCNConditionGenericMasterl>
-					<DCNConditionAfterTurn>121</DCNConditionAfterTurn>
+					<DCNConditionAfterTurn>218</DCNConditionAfterTurn><!-- HHG: was 121 (963 -> 1254, period names) -->
 					<DCNConditionConqNumOfProvincesOfTypeType>4</DCNConditionConqNumOfProvincesOfTypeType>
 					<DCNConditionConqNumOfProvincesOfTypeNum>7</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
@@ -6575,7 +7122,7 @@
 					<DCNConditionMasterlOf>NONE</DCNConditionMasterlOf>
 					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
 					<DCNConditionGenericMasterl>0</DCNConditionGenericMasterl>
-					<DCNConditionAfterTurn>103</DCNConditionAfterTurn>
+					<DCNConditionAfterTurn>121</DCNConditionAfterTurn><!-- HHG: was 103 (909 -> 962, period names) -->
 					<DCNConditionConqNumOfProvincesOfTypeType>0</DCNConditionConqNumOfProvincesOfTypeType>
 					<DCNConditionConqNumOfProvincesOfTypeNum>0</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
@@ -6723,6 +7270,100 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_HOLY_ROMAN_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_HOLY_ROMAN_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_FRANCONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LORRAINE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BAVARIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SWABIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SAXONY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BRANDENBURG</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BOHEMIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HOLSTEIN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_POMERANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HOLLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_FLANDERS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LOMBARDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CHAMPAGNE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PICARDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BURGUNDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LIGURIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VERONA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TUSCANY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_AUSTRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MORAVIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SILESIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_GREATER_POLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CARINTHIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_NOVGOROD</Type>
@@ -6731,7 +7372,7 @@
 			<Adjective>TXT_KEY_CIV_NOVGOROD_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_NOVGOROD_PEDIA</Civilopedia>
 			<StartingYear>864AD</StartingYear>
-			<LoadingTime500>2</LoadingTime500>
+			<LoadingTime500>1</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_NOV</UP1>
 			<UP2>TXT_KEY_UP_NOV2</UP2>
@@ -7523,6 +8164,44 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_RUSSIA_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_RUSSIA_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NOVGOROD</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_KARELIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ROSTOV</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VOLOGDA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ESTONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_OSTERLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SMOLENSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_POLOTSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LIVONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_NORWAY</Type>
@@ -7531,7 +8210,7 @@
 			<Adjective>TXT_KEY_CIV_NORWAY_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_NORWAY_PEDIA</Civilopedia>
 			<StartingYear>872AD</StartingYear>
-			<LoadingTime500>2</LoadingTime500>
+			<LoadingTime500>1</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_NOR</UP1>
 			<UP2>TXT_KEY_UP_NOR2</UP2>
@@ -8329,6 +9008,68 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_VIKING_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_VIKING_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORWAY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VESTFOLD</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ICELAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THE_ISLES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_JAMTLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SCOTLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORTHUMBRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_IRELAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORMANDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SVEALAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORRLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SICILY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_APULIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CALABRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MALTA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_KIEV</Type>
@@ -8337,7 +9078,7 @@
 			<Adjective>TXT_KEY_CIV_KIEV_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_KIEV_PEDIA</Civilopedia>
 			<StartingYear>882AD</StartingYear>
-			<LoadingTime500>3</LoadingTime500>
+			<LoadingTime500>1</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_KIE</UP1>
 			<UP2>TXT_KEY_UP_KIE2</UP2>
@@ -9103,6 +9844,88 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_RUSSIA_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_RUSSIA_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_KIEV</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SLOBODA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PEREYASLAVL</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CHERNIGOV</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PODOLIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VOLHYNIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MINSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SMOLENSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ZAPORIZHIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOLDOVA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HALYCH</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BREST</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_POLOTSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NOVGOROD</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOSCOW</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MUROM</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SIMBIRSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CRIMEA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_DONETS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_KUBAN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_HUNGARY</Type>
@@ -9111,7 +9934,7 @@
 			<Adjective>TXT_KEY_CIV_HUNGARY_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_HUNGARY_PEDIA</Civilopedia>
 			<StartingYear>895AD</StartingYear>
-			<LoadingTime500>3</LoadingTime500>
+			<LoadingTime500>1</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_HUN</UP1>
 			<UP2>TXT_KEY_UP_HUN2</UP2>
@@ -9852,24 +10675,24 @@
 			<bPlayable>1</bPlayable>
 			<bAIPlayable>1</bAIPlayable>
 			<Cities>
-				<City>Visegrád</City>
-				<City>Kecskemét</City>
-				<City>Gyõr</City>
-				<City>Csongrád</City>
+				<City>Visegr&#225;d</City>
+				<City>Kecskem&#233;t</City>
+				<City>Gy&#245;r</City>
+				<City>Csongr&#225;d</City>
 				<City>Fogaras</City>
-				<City>Szigetvár</City>
-				<City>Makó</City>
-				<City>Bács</City>
-				<City>Zemplén</City>
-				<City>Kaposvár</City>
-				<City>Zalavár</City>
+				<City>Szigetv&#225;r</City>
+				<City>Mak&#243;</City>
+				<City>B&#225;cs</City>
+				<City>Zempl&#233;n</City>
+				<City>Kaposv&#225;r</City>
+				<City>Zalav&#225;r</City>
 				<City>Borsod</City>
-				<City>Somogyvár</City>
-				<City>Valkóvár</City>
-				<City>Csanád</City>
-				<City>Cegléd</City>
-				<City>Szatmár</City>
-				<City>Újvidék</City>
+				<City>Somogyv&#225;r</City>
+				<City>Valk&#243;v&#225;r</City>
+				<City>Csan&#225;d</City>
+				<City>Cegl&#233;d</City>
+				<City>Szatm&#225;r</City>
+				<City>&#218;jvid&#233;k</City>
 				<City>Zenta</City>
 				<City>Tihany</City>
 				<City>Torda</City>
@@ -9931,6 +10754,80 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_MAGYAR_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_MAGYAR_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HUNGARY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_UPPER_HUNGARY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PANNONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TRANSYLVANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SLAVONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BANAT</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BOSNIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_DALMATIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MORAVIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_AUSTRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CARINTHIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SERBIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_WALLACHIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOLDOVA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HALYCH</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BAVARIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BOHEMIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SILESIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_SPAIN</Type>
@@ -9939,7 +10836,7 @@
 			<Adjective>TXT_KEY_CIV_SPAIN_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_SPAIN_PEDIA</Civilopedia>
 			<StartingYear>910AD</StartingYear>
-			<LoadingTime500>3</LoadingTime500>
+			<LoadingTime500>1</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_SPN</UP1>
 			<UP2>TXT_KEY_UP_SPN2</UP2>
@@ -10418,7 +11315,7 @@
 					<DCNConditionConqNumOfProvincesOfTypeNum>0</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
 					<DCNConditionHasRespawned>0</DCNConditionHasRespawned>
-					<DCNName>TXT_KEY_DN_SPN23</DCNName>
+					<DCNName>TXT_KEY_DN_SPN25</DCNName> 
 				</DCNCondition>
 				<DCNCondition>
 					<DCNConditionCivic>NONE</DCNConditionCivic>
@@ -10436,7 +11333,7 @@
 					<DCNConditionConqNumOfProvincesOfTypeNum>0</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
 					<DCNConditionHasRespawned>0</DCNConditionHasRespawned>
-					<DCNName>TXT_KEY_DN_SPN23</DCNName>
+					<DCNName>TXT_KEY_DN_SPN25</DCNName> 
 				</DCNCondition>
 				<DCNCondition>
 					<DCNConditionCivic>NONE</DCNConditionCivic>
@@ -10788,6 +11685,108 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_SPAIN_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_SPAIN_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LEON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_GALICIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CASTILE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NAVARRE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ANDALUSIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VALENCIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LA_MANCHA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CANARIES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MADEIRA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LUSITANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CATALONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARAGON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BALEARS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_AQUITANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PROVENCE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TETOUAN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_FEZ</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ORAN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ALGIERS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SARDINIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CORSICA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_AZORES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SICILY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CALABRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_APULIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_DENMARK</Type>
@@ -10796,7 +11795,7 @@
 			<Adjective>TXT_KEY_CIV_DENMARK_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_DENMARK_PEDIA</Civilopedia>
 			<StartingYear>936AD</StartingYear>
-			<LoadingTime500>3</LoadingTime500>
+			<LoadingTime500>2</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_DEN</UP1>
 			<UP2>TXT_KEY_UP_DEN2</UP2>
@@ -11646,6 +12645,84 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_VIKING_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_VIKING_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_DENMARK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SKANELAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ESTONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_GOTLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HOLSTEIN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_GOTALAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SVEALAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORTHUMBRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MERCIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_EAST_ANGLIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LONDON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BRANDENBURG</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORWAY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VESTFOLD</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORMANDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SICILY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_APULIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CALABRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MALTA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_SCOTLAND</Type>
@@ -11654,7 +12731,7 @@
 			<Adjective>TXT_KEY_CIV_SCOTLAND_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_SCOTLAND_PEDIA</Civilopedia>
 			<StartingYear>960AD</StartingYear>
-			<LoadingTime500>4</LoadingTime500>
+			<LoadingTime500>2</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_SCO</UP1>
 			<UP2>TXT_KEY_UP_SCO2</UP2>
@@ -12218,7 +13295,7 @@
 					<DCNConditionMasterlOf>CIVILIZATION_ENGLAND</DCNConditionMasterlOf>
 					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
 					<DCNConditionGenericMasterl>1</DCNConditionGenericMasterl>
-					<DCNConditionAfterTurn>0</DCNConditionAfterTurn>
+					<DCNConditionAfterTurn>352</DCNConditionAfterTurn><!-- HHG: was 0 (Great Britain only from 1603, union of the crowns; turn 352 = first turn >= 1603) -->
 					<DCNConditionConqNumOfProvincesOfTypeType>0</DCNConditionConqNumOfProvincesOfTypeType>
 					<DCNConditionConqNumOfProvincesOfTypeNum>0</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
@@ -12236,7 +13313,7 @@
 					<DCNConditionMasterlOf>NONE</DCNConditionMasterlOf>
 					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
 					<DCNConditionGenericMasterl>0</DCNConditionGenericMasterl>
-					<DCNConditionAfterTurn>155</DCNConditionAfterTurn>
+					<DCNConditionAfterTurn>352</DCNConditionAfterTurn><!-- HHG: was 155 (1065; Great Britain only from 1603, before that Kingdom of Britain) -->
 					<DCNConditionConqNumOfProvincesOfTypeType>4</DCNConditionConqNumOfProvincesOfTypeType>
 					<DCNConditionConqNumOfProvincesOfTypeNum>5</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>20</DCNConditionConqASpecificProvince>
@@ -12403,6 +13480,32 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_SCOTTISH_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_SCOTTISH_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SCOTLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THE_ISLES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORTHUMBRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_IRELAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MERCIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_WALES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_POLAND</Type>
@@ -12411,7 +13514,7 @@
 			<Adjective>TXT_KEY_CIV_POLAND_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_POLAND_PEDIA</Civilopedia>
 			<StartingYear>966AD</StartingYear>
-			<LoadingTime500>4</LoadingTime500>
+			<LoadingTime500>2</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_POL</UP1>
 			<UP2>TXT_KEY_UP_POL2</UP2>
@@ -12766,6 +13869,42 @@
 					<DCNConditionHasRespawned>0</DCNConditionHasRespawned>
 					<DCNName>TXT_KEY_DN_POL05</DCNName>
 				</DCNCondition>
+				<DCNCondition><!-- HHG: Polish-Lithuanian Commonwealth while Lithuania is our vassal (added) -->
+					<DCNConditionCivic>NONE</DCNConditionCivic>
+					<DCNConditionOrCivic1>NONE</DCNConditionOrCivic1>
+					<DCNConditionOrCivic2>NONE</DCNConditionOrCivic2>
+					<DCNConditionReligion>NONE</DCNConditionReligion>
+					<DCNConditionNotReligion>NONE</DCNConditionNotReligion>
+					<DCNConditionVassalOf>NONE</DCNConditionVassalOf>
+					<DCNConditionGenericVassal>0</DCNConditionGenericVassal>
+					<DCNConditionMasterlOf>CIVILIZATION_LITHUANIA</DCNConditionMasterlOf>
+					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
+					<DCNConditionGenericMasterl>1</DCNConditionGenericMasterl>
+					<DCNConditionAfterTurn>0</DCNConditionAfterTurn>
+					<DCNConditionConqNumOfProvincesOfTypeType>0</DCNConditionConqNumOfProvincesOfTypeType>
+					<DCNConditionConqNumOfProvincesOfTypeNum>0</DCNConditionConqNumOfProvincesOfTypeNum>
+					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
+					<DCNConditionHasRespawned>0</DCNConditionHasRespawned>
+					<DCNName>TXT_KEY_DN_POL04</DCNName>
+				</DCNCondition>
+				<DCNCondition><!-- HHG: Commonwealth from 1569 (turn 335) when we hold all of the province Lithuania, i.e. Lithuania gone (added) -->
+					<DCNConditionCivic>NONE</DCNConditionCivic>
+					<DCNConditionOrCivic1>NONE</DCNConditionOrCivic1>
+					<DCNConditionOrCivic2>NONE</DCNConditionOrCivic2>
+					<DCNConditionReligion>NONE</DCNConditionReligion>
+					<DCNConditionNotReligion>NONE</DCNConditionNotReligion>
+					<DCNConditionVassalOf>NONE</DCNConditionVassalOf>
+					<DCNConditionGenericVassal>0</DCNConditionGenericVassal>
+					<DCNConditionMasterlOf>NONE</DCNConditionMasterlOf>
+					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
+					<DCNConditionGenericMasterl>0</DCNConditionGenericMasterl>
+					<DCNConditionAfterTurn>335</DCNConditionAfterTurn>
+					<DCNConditionConqNumOfProvincesOfTypeType>0</DCNConditionConqNumOfProvincesOfTypeType>
+					<DCNConditionConqNumOfProvincesOfTypeNum>0</DCNConditionConqNumOfProvincesOfTypeNum>
+					<DCNConditionConqASpecificProvince>56</DCNConditionConqASpecificProvince>
+					<DCNConditionHasRespawned>0</DCNConditionHasRespawned>
+					<DCNName>TXT_KEY_DN_POL04</DCNName>
+				</DCNCondition>
 				<DCNCondition>
 					<DCNConditionCivic>NONE</DCNConditionCivic>
 					<DCNConditionOrCivic1>NONE</DCNConditionOrCivic1>
@@ -12782,7 +13921,7 @@
 					<DCNConditionConqNumOfProvincesOfTypeNum>0</DCNConditionConqNumOfProvincesOfTypeNum>
 					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
 					<DCNConditionHasRespawned>0</DCNConditionHasRespawned>
-					<DCNName>TXT_KEY_DN_POL02</DCNName>
+					<DCNName>TXT_KEY_DN_POL01</DCNName><!-- HHG: was TXT_KEY_DN_POL02 (Commonwealth as default; now Kingdom of Poland, Commonwealth only with Lithuania) -->
 				</DCNCondition>
 				<DCNCondition>
 					<DCNConditionCivic>NONE</DCNConditionCivic>
@@ -12876,6 +14015,72 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_POLAND_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_POLAND_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_GREATER_POLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LESSER_POLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MASOVIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BREST</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HALYCH</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_POMERANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SILESIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SUDOVIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PRUSSIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LITHUANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_POLOTSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MINSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VOLHYNIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PODOLIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOLDOVA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_KIEV</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_GENOA</Type>
@@ -12884,7 +14089,7 @@
 			<Adjective>TXT_KEY_CIV_GENOA_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_GENOA_PEDIA</Civilopedia>
 			<StartingYear>1016AD</StartingYear>
-			<LoadingTime500>5</LoadingTime500>
+			<LoadingTime500>2</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_GEN</UP1>
 			<UP2>TXT_KEY_UP_GEN2</UP2>
@@ -13340,6 +14545,72 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_ITALY_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_ITALY_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LIGURIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CORSICA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SARDINIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SICILY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MALTA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LOMBARDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TUSCANY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_RHODES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CRIMEA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CONSTANTINOPLE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CRETE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CYPRUS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOREA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARMENIAKON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PAPHLAGONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THRAKESION</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_MOROCCO</Type>
@@ -13348,7 +14619,7 @@
 			<Adjective>TXT_KEY_CIV_MOROCCO_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_MOROCCO_PEDIA</Civilopedia>
 			<StartingYear>1040AD</StartingYear>
-			<LoadingTime500>6</LoadingTime500>
+			<LoadingTime500>2</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_MOR</UP1>
 			<UP2>TXT_KEY_UP_MOR2</UP2>
@@ -14118,6 +15389,52 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_ARABIA_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_ARABIA_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MARRAKESH</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOROCCO</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_FEZ</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TETOUAN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ORAN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ALGIERS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_IFRIQIYA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ANDALUSIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VALENCIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TRIPOLITANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SAHARA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_ENGLAND</Type>
@@ -14126,7 +15443,7 @@
 			<Adjective>TXT_KEY_CIV_ENGLAND_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_ENGLAND_PEDIA</Civilopedia>
 			<StartingYear>1066AD</StartingYear>
-			<LoadingTime500>6</LoadingTime500>
+			<LoadingTime500>2</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_ENG</UP1>
 			<UP2>TXT_KEY_UP_ENG2</UP2>
@@ -14952,6 +16269,76 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_ENGLAND_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_ENGLAND_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LONDON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_EAST_ANGLIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MERCIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_WESSEX</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORTHUMBRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_WALES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ILE_DE_FRANCE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BRETAGNE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_AQUITANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ORLEANS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CHAMPAGNE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_FLANDERS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORMANDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PICARDY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SCOTLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THE_ISLES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_IRELAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_PORTUGAL</Type>
@@ -14960,7 +16347,7 @@
 			<Adjective>TXT_KEY_CIV_PORTUGAL_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_PORTUGAL_PEDIA</Civilopedia>
 			<StartingYear>1139AD</StartingYear>
-			<LoadingTime500>8</LoadingTime500>
+			<LoadingTime500>2</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_POR</UP1>
 			<UP2>TXT_KEY_UP_POR2</UP2>
@@ -15766,6 +17153,44 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_PORTUGAL_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_PORTUGAL_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LUSITANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_AZORES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MADEIRA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CANARIES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ANDALUSIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOROCCO</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TETOUAN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LEON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_GALICIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_ARAGON</Type>
@@ -15774,7 +17199,7 @@
 			<Adjective>TXT_KEY_CIV_ARAGON_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_ARAGON_PEDIA</Civilopedia>
 			<StartingYear>1164AD</StartingYear>
-			<LoadingTime500>9</LoadingTime500>
+			<LoadingTime500>3</LoadingTime500>
 			<LoadingTime1200>0</LoadingTime1200>
 			<UP1>TXT_KEY_UP_ARG</UP1>
 			<UP2>TXT_KEY_UP_ARG2</UP2>
@@ -17161,6 +18586,72 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_SPAIN_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_SPAIN_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARAGON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CATALONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BALEARS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VALENCIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NAVARRE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ANDALUSIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LA_MANCHA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SARDINIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SICILY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_APULIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CALABRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MALTA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CASTILE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PROVENCE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CORSICA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THESSALY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_SWEDEN</Type>
@@ -17169,8 +18660,8 @@
 			<Adjective>TXT_KEY_CIV_SWEDEN_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_SWEDEN_PEDIA</Civilopedia>
 			<StartingYear>1210AD</StartingYear>
-			<LoadingTime500>11</LoadingTime500>
-			<LoadingTime1200>0</LoadingTime1200>
+			<LoadingTime500>3</LoadingTime500>
+			<LoadingTime1200>1</LoadingTime1200>
 			<UP1>TXT_KEY_UP_SWE</UP1>
 			<UP2>TXT_KEY_UP_SWE2</UP2>
 			<UHV1>TXT_KEY_UHV_SWE1</UHV1>
@@ -17893,9 +19384,9 @@
 			<bAIPlayable>1</bAIPlayable>
 			<Cities>
 				<City>Sigtuna</City>
-				<City>Västerås</City>
-				<City>Örebro</City>
-				<City>Linköping</City>
+				<City>V&#228;ster&#229;s</City>
+				<City>&#214;rebro</City>
+				<City>Link&#246;ping</City>
 				<City>Helsingfors</City>
 			</Cities>
 			<Buildings>
@@ -17957,6 +19448,64 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_VIKING_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_VIKING_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NORRLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SVEALAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_GOTALAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_GOTLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_JAMTLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_OSTERLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_KARELIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ESTONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SKANELAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VESTFOLD</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_POMERANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LIVONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PRUSSIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NOVGOROD</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_PRUSSIA</Type>
@@ -17965,7 +19514,7 @@
 			<Adjective>TXT_KEY_CIV_PRUSSIA_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_PRUSSIA_PEDIA</Civilopedia>
 			<StartingYear>1224AD</StartingYear>
-			<LoadingTime500>12</LoadingTime500>
+			<LoadingTime500>3</LoadingTime500>
 			<LoadingTime1200>1</LoadingTime1200>
 			<UP1>TXT_KEY_UP_PRU</UP1>
 			<UP2>TXT_KEY_UP_PRU2</UP2>
@@ -18893,6 +20442,40 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_GERMANY_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_GERMANY_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PRUSSIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_POMERANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LIVONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BRANDENBURG</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ESTONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_GOTLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LITHUANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SUDOVIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_LITHUANIA</Type>
@@ -18901,7 +20484,7 @@
 			<Adjective>TXT_KEY_CIV_LITHUANIA_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_LITHUANIA_PEDIA</Civilopedia>
 			<StartingYear>1236AD</StartingYear>
-			<LoadingTime500>12</LoadingTime500>
+			<LoadingTime500>3</LoadingTime500>
 			<LoadingTime1200>1</LoadingTime1200>
 			<UP1>TXT_KEY_UP_LIT</UP1>
 			<UP2>TXT_KEY_UP_LIT2</UP2>
@@ -19184,6 +20767,24 @@
 					<DCNConditionHasRespawned>0</DCNConditionHasRespawned>
 					<DCNName>TXT_KEY_DN_LIT20</DCNName>
 				</DCNCondition>
+				<DCNCondition><!-- HHG: Grand Duchy of Lithuania as vassal of Poland, the Lithuanian side of the Commonwealth (added) -->
+					<DCNConditionCivic>NONE</DCNConditionCivic>
+					<DCNConditionOrCivic1>NONE</DCNConditionOrCivic1>
+					<DCNConditionOrCivic2>NONE</DCNConditionOrCivic2>
+					<DCNConditionReligion>NONE</DCNConditionReligion>
+					<DCNConditionNotReligion>NONE</DCNConditionNotReligion>
+					<DCNConditionVassalOf>CIVILIZATION_POLAND</DCNConditionVassalOf>
+					<DCNConditionGenericVassal>1</DCNConditionGenericVassal>
+					<DCNConditionMasterlOf>NONE</DCNConditionMasterlOf>
+					<DCNConditionMasterlOf2>NONE</DCNConditionMasterlOf2>
+					<DCNConditionGenericMasterl>0</DCNConditionGenericMasterl>
+					<DCNConditionAfterTurn>0</DCNConditionAfterTurn>
+					<DCNConditionConqNumOfProvincesOfTypeType>0</DCNConditionConqNumOfProvincesOfTypeType>
+					<DCNConditionConqNumOfProvincesOfTypeNum>0</DCNConditionConqNumOfProvincesOfTypeNum>
+					<DCNConditionConqASpecificProvince>-1</DCNConditionConqASpecificProvince>
+					<DCNConditionHasRespawned>0</DCNConditionHasRespawned>
+					<DCNName>TXT_KEY_DN_LIT02</DCNName>
+				</DCNCondition>
 				<DCNCondition>
 					<DCNConditionCivic>NONE</DCNConditionCivic>
 					<DCNConditionOrCivic1>NONE</DCNConditionOrCivic1>
@@ -19368,6 +20969,84 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_POLAND_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_POLAND_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LITHUANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SUDOVIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MINSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_POLOTSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BREST</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PODOLIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VOLHYNIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_KIEV</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_GREATER_POLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LESSER_POLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MASOVIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HALYCH</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SLOBODA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PEREYASLAVL</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LIVONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ESTONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NOVGOROD</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SMOLENSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CHERNIGOV</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_AUSTRIA</Type>
@@ -19376,8 +21055,8 @@
 			<Adjective>TXT_KEY_CIV_AUSTRIA_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_AUSTRIA_PEDIA</Civilopedia>
 			<StartingYear>1282AD</StartingYear>
-			<LoadingTime500>15</LoadingTime500>
-			<LoadingTime1200>3</LoadingTime1200>
+			<LoadingTime500>3</LoadingTime500>
+			<LoadingTime1200>1</LoadingTime1200>
 			<UP1>TXT_KEY_UP_AUS</UP1>
 			<UP2>TXT_KEY_UP_AUS2</UP2>
 			<UHV1>TXT_KEY_UHV_AUS1</UHV1>
@@ -20105,6 +21784,76 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_GERMANY_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_GERMANY_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_AUSTRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CARINTHIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BOHEMIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MORAVIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BAVARIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SILESIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PANNONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_UPPER_HUNGARY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VERONA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HUNGARY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TRANSYLVANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SLAVONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_DALMATIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LESSER_POLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HALYCH</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HOLLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_FLANDERS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_OTTOMAN</Type>
@@ -20113,8 +21862,8 @@
 			<Adjective>TXT_KEY_CIV_OTTOMAN_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_OTTOMAN_PEDIA</Civilopedia>
 			<StartingYear>1356AD</StartingYear>
-			<LoadingTime500>20</LoadingTime500>
-			<LoadingTime1200>7</LoadingTime1200>
+			<LoadingTime500>3</LoadingTime500>
+			<LoadingTime1200>1</LoadingTime1200>
 			<UP1>TXT_KEY_UP_TUR</UP1>
 			<UP2>TXT_KEY_UP_TUR2</UP2>
 			<UHV1>TXT_KEY_UHV_TUR1</UHV1>
@@ -20568,6 +22317,164 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_OTTOMAN_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_OTTOMAN_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_OPSIKION</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THRAKESION</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PAPHLAGONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ANATOLIKON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CONSTANTINOPLE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THRACE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARMENIAKON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CHARSIANON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CILICIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_COLONEA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ANTIOCHIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SYRIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LEBANON</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_JERUSALEM</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_EGYPT</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARABIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MACEDONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THESSALONIKI</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOESIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CYPRUS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_RHODES</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_THESSALY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_EPIRUS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOREA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ARBERIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_WALLACHIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SERBIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BOSNIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BANAT</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SLAVONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PANNONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HUNGARY</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TRANSYLVANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOLDOVA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CRIMEA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CRETE</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CYRENAICA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_TRIPOLITANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_KUBAN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_MOSCOW</Type>
@@ -20576,8 +22483,8 @@
 			<Adjective>TXT_KEY_CIV_MOSCOW_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_MOSCOW_PEDIA</Civilopedia>
 			<StartingYear>1380AD</StartingYear>
-			<LoadingTime500>20</LoadingTime500>
-			<LoadingTime1200>8</LoadingTime1200>
+			<LoadingTime500>4</LoadingTime500>
+			<LoadingTime1200>1</LoadingTime1200>
 			<UP1>TXT_KEY_UP_MOS</UP1>
 			<UP2>TXT_KEY_UP_MOS2</UP2>
 			<UHV1>TXT_KEY_UHV_MOS1</UHV1>
@@ -21326,6 +23233,128 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_RUSSIA_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_RUSSIA_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOSCOW</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MUROM</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ROSTOV</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SMOLENSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NIZHNYNOVGOROD</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SIMBIRSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PEREYASLAVL</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CHERNIGOV</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_NOVGOROD</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VOLOGDA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_KIEV</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MINSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_POLOTSK</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_VOLHYNIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PODOLIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_DONETS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SLOBODA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ZAPORIZHIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_POTENTIAL</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_CRIMEA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_MOLDOVA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HALYCH</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_KUBAN</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_BREST</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LITHUANIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_LIVONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_ESTONIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_KARELIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_OSTERLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_PRUSSIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_SUDOVIA</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CONTESTED</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_DUTCH</Type>
@@ -21334,8 +23363,8 @@
 			<Adjective>TXT_KEY_CIV_DUTCH_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_DUTCH_PEDIA</Civilopedia>
 			<StartingYear>1581AD</StartingYear>
-			<LoadingTime500>40</LoadingTime500>
-			<LoadingTime1200>25</LoadingTime1200>
+			<LoadingTime500>5</LoadingTime500>
+			<LoadingTime1200>2</LoadingTime1200>
 			<UP1>TXT_KEY_UP_DUT</UP1>
 			<UP2>TXT_KEY_UP_DUT2</UP2>
 			<UHV1>TXT_KEY_UHV_DUT1</UHV1>
@@ -22056,6 +24085,16 @@
 			<DerivativeCiv>NONE</DerivativeCiv>
 			<CivilizationSelectionSound>AS3D_NETHERLANDS_SELECT</CivilizationSelectionSound>
 			<CivilizationActionSound>AS3D_NETHERLANDS_ORDER</CivilizationActionSound>
+			<ProvinceLevels>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_HOLLAND</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_CORE</ProvinceLevelType>
+				</ProvinceLevel>
+				<ProvinceLevel>
+					<ProvinceType>PROVINCE_FLANDERS</ProvinceType>
+					<ProvinceLevelType>PROVINCELEVEL_HISTORICAL</ProvinceLevelType>
+				</ProvinceLevel>
+			</ProvinceLevels>
 		</CivilizationInfo>
 		<CivilizationInfo>
 			<Type>CIVILIZATION_PAPAL</Type>

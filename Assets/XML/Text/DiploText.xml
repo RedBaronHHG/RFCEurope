@@ -5,155 +5,155 @@
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_GENERIC_1</Tag>
 		<English>Hello! I am [OUR_NAME], ruler of [OUR_CIV_SHORT]! I expect years of good relations between the [OUR_EMPIRE] and the [CT_EMPIRE]!</English>
-		<French>Hello! I am [OUR_NAME], ruler of [OUR_CIV_SHORT]! I expect years of good relations between the [OUR_EMPIRE] and the [CT_EMPIRE]!</French>
+		<French>Bonjour ! Je suis [OUR_NAME], souverain de [OUR_CIV_SHORT] ! J'esp&#232;re de longues ann&#233;es de bonnes relations entre nos deux empires !</French>
 		<German>Seid gegr&#252;&#223;t! Ich bin [OUR_NAME], Herrscher von [OUR_CIV_SHORT]! Ich erwarte viele Jahre gute Beziehungen zwischen [OUR_EMPIRE] und [CT_EMPIRE]!</German>
-		<Italian>Hello! I am [OUR_NAME], ruler of [OUR_CIV_SHORT]! I expect years of good relations between the [OUR_EMPIRE] and the [CT_EMPIRE]!</Italian>
-		<Spanish>Hello! I am [OUR_NAME], ruler of [OUR_CIV_SHORT]! I expect years of good relations between the [OUR_EMPIRE] and the [CT_EMPIRE]!</Spanish>
+		<Italian>Salve! Sono [OUR_NAME], sovrano di [OUR_CIV_SHORT]! Mi aspetto lunghi anni di buone relazioni tra i nostri imperi!</Italian>
+		<Spanish>&#161;Saludos! &#161;Soy [OUR_NAME], soberano de [OUR_CIV_SHORT]! &#161;Espero muchos a&#241;os de buenas relaciones entre nuestros dos imperios!</Spanish>
 		<Portuguese>Hello! I am [OUR_NAME], ruler of [OUR_CIV_SHORT]! I expect years of good relations between the [OUR_EMPIRE] and the [CT_EMPIRE]!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_GENERIC_2</Tag>
 		<English>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! Are you looking for peace or demand war?</English>
-		<French>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! Are you looking for peace or demand war?</French>
+		<French>Bienvenue en [OUR_CIV_SHORT], [CT_NAME]. Je suis [OUR_NAME] ! Cherchez-vous la paix ou r&#233;clamez-vous la guerre ?</French>
 		<German>Willkommen in [OUR_CIV_SHORT], [CT_NAME]. Ich bin [OUR_NAME]! Haltet ihr nach Frieden ausschau oder verlangt ihr Krieg?</German>
-		<Italian>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! Are you looking for peace or demand war?</Italian>
-		<Spanish>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! Are you looking for peace or demand war?</Spanish>
+		<Italian>Benvenuto a [OUR_CIV_SHORT], [CT_NAME]. Sono [OUR_NAME]! Cerchi la pace o pretendi la guerra?</Italian>
+		<Spanish>Bienvenido a [OUR_CIV_SHORT], [CT_NAME]. &#161;Soy [OUR_NAME]! &#191;Busc&#225;is la paz o exig&#237;s la guerra?</Spanish>
 		<Portuguese>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! Are you looking for peace or demand war?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_GENERIC_3</Tag>
 		<English>Welcome to this beautiful land, [CT_NAME]. Take a look around and see the might of the [OUR_EMPIRE]!</English>
-		<French>Welcome to this beautiful land, [CT_NAME]. Take a look around and see the might of the [OUR_EMPIRE]!</French>
+		<French>Bienvenue sur cette belle terre, [CT_NAME]. Regardez autour de vous et voyez la puissance de notre empire !</French>
 		<German>Willkommen in diesem wundersch&#246;nen Land, [CT_NAME]. Schaut euch um und erkennt die Macht von [OUR_EMPIRE]!</German>
-		<Italian>Welcome to this beautiful land, [CT_NAME]. Take a look around and see the might of the [OUR_EMPIRE]!</Italian>
-		<Spanish>Welcome to this beautiful land, [CT_NAME]. Take a look around and see the might of the [OUR_EMPIRE]!</Spanish>
+		<Italian>Benvenuto in questa bella terra, [CT_NAME]. Guardati intorno e ammira la potenza del nostro impero!</Italian>
+		<Spanish>Bienvenido a esta hermosa tierra, [CT_NAME]. &#161;Mirad a vuestro alrededor y contemplad el poder de nuestro imperio!</Spanish>
 		<Portuguese>Welcome to this beautiful land, [CT_NAME]. Take a look around and see the might of the [OUR_EMPIRE]!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_GENERIC_4</Tag>
 		<English>Hello, I am [OUR_NAME], ruler of the [OUR_EMPIRE]! I hope you come in peace... it would be so unfortunate if we had to destroy you!</English>
-		<French>Hello, I am [OUR_NAME], ruler of the [OUR_EMPIRE]! I hope you come in peace... it would be so unfortunate if we had to destroy you!</French>
+		<French>Bonjour, je suis [OUR_NAME], souverain de cet empire ! J'esp&#232;re que vous venez en paix... il serait si regrettable de devoir vous d&#233;truire !</French>
 		<German>Seid gegr&#252;&#223;t, ich bin [OUR_NAME], Herrscher von [OUR_EMPIRE]! Ich hoffe ihr kommt in Frieden... es w&#228;re bedauernswert wenn wir euch zerst&#246;ren m&#252;ssten!</German>
-		<Italian>Hello, I am [OUR_NAME], ruler of the [OUR_EMPIRE]! I hope you come in peace... it would be so unfortunate if we had to destroy you!</Italian>
-		<Spanish>Hello, I am [OUR_NAME], ruler of the [OUR_EMPIRE]! I hope you come in peace... it would be so unfortunate if we had to destroy you!</Spanish>
+		<Italian>Salve, sono [OUR_NAME], sovrano di questo impero! Spero che tu venga in pace... sarebbe un vero peccato doverti distruggere!</Italian>
+		<Spanish>&#161;Saludos, soy [OUR_NAME], soberano de este imperio! Espero que veng&#225;is en paz... &#161;ser&#237;a una l&#225;stima tener que destruiros!</Spanish>
 		<Portuguese>Hello, I am [OUR_NAME], ruler of the [OUR_EMPIRE]! I hope you come in peace... it would be so unfortunate if we had to destroy you!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_GENERIC_5</Tag>
 		<English>I am honored to meet you, [CT_NAME]. I am [OUR_NAME] of the [OUR_CIV_ADJ] people. We can be friends or enemies.</English>
-		<French>I am honored to meet you, [CT_NAME]. I am [OUR_NAME] of the [OUR_CIV_ADJ] people. We can be friends or enemies.</French>
+		<French>C'est un honneur de vous rencontrer, [CT_NAME]. Je suis [OUR_NAME]. Nous pouvons &#234;tre amis ou ennemis.</French>
 		<German>Ich f&#252;hle mich geehrt euch zu begegnen, [CT_NAME]. Ich bin [OUR_NAME] vom [OUR_CIV_ADJ] Volk. Wir k&#246;nnen Freund oder Feind sein.</German>
-		<Italian>I am honored to meet you, [CT_NAME]. I am [OUR_NAME] of the [OUR_CIV_ADJ] people. We can be friends or enemies.</Italian>
-		<Spanish>I am honored to meet you, [CT_NAME]. I am [OUR_NAME] of the [OUR_CIV_ADJ] people. We can be friends or enemies.</Spanish>
+		<Italian>&#200; un onore conoscerti, [CT_NAME]. Sono [OUR_NAME]. Possiamo essere amici o nemici.</Italian>
+		<Spanish>Es un honor conoceros, [CT_NAME]. Soy [OUR_NAME]. Podemos ser amigos o enemigos.</Spanish>
 		<Portuguese>I am honored to meet you, [CT_NAME]. I am [OUR_NAME] of the [OUR_CIV_ADJ] people. We can be friends or enemies.</Portuguese>
 	</TEXT>
 		<!-- Leader specific first contact DiploTexts -->
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_YAQUB_AL_MANSUR_1</Tag>
 		<English>Welcome to the desert. I am Abu Yusuf Yagub. We can be friends or enemies.</English>
-		<French>Welcome to the desert. I am Abu Yusuf Yagub. We can be friends or enemies.</French>
+		<French>Bienvenue dans le d&#233;sert. Je suis Abu Yusuf Yaqub. Nous pouvons &#234;tre amis ou ennemis.</French>
 		<German>Willkommen in der W&#252;ste. Ich bin Abu Yusuf Yagub. Wir k&#246;nnen Freund oder Feind sein.</German>
-		<Italian>Welcome to the desert. I am Abu Yusuf Yagub. We can be friends or enemies.</Italian>
-		<Spanish>Welcome to the desert. I am Abu Yusuf Yagub. We can be friends or enemies.</Spanish>
+		<Italian>Benvenuto nel deserto. Sono Abu Yusuf Yaqub. Possiamo essere amici o nemici.</Italian>
+		<Spanish>Bienvenido al desierto. Soy Abu Yusuf Yaqub. Podemos ser amigos o enemigos.</Spanish>
 		<Portuguese>Welcome to the desert. I am Abu Yusuf Yagub. We can be friends or enemies.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_MARIA_THERESA_1</Tag>
 		<English>While other nations go to war, we lucky Austria, we wed.</English>
-		<French>While other nations go to war, we lucky Austria, we wed.</French>
+		<French>Que d'autres fassent la guerre ; toi, heureuse Autriche, marie-toi.</French>
 		<German>Derweil andere Nationen Krieg f&#252;hren, heiraten wir &#214;sterreicher.</German>
-		<Italian>While other nations go to war, we lucky Austria, we wed.</Italian>
-		<Spanish>While other nations go to war, we lucky Austria, we wed.</Spanish>
+		<Italian>Le altre nazioni facciano la guerra; tu, felice Austria, sposati.</Italian>
+		<Spanish>Que otros hagan la guerra; t&#250;, feliz Austria, c&#225;sate.</Spanish>
 		<Portuguese>While other nations go to war, we lucky Austria, we wed.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_CHRISTIAN_IV_1</Tag>
 		<English>Welcome to my court. Grab a drink and look around. If we are friends, perhaps you will reign as long as I will.</English>
-		<French>Welcome to my court. Grab a drink and look around. If we are friends, perhaps you will reign as long as I will.</French>
+		<French>Bienvenue &#224; ma cour. Prenez un verre et regardez autour de vous. Si nous sommes amis, peut-&#234;tre r&#233;gnerez-vous aussi longtemps que moi.</French>
 		<German>Willkommen an meinem Hof. Schnappt euch ein Getr&#228;nk und schaut euch um. Wenn wir Freunde sind, werdet ihr vielleicht solange regieren wie ich.</German>
-		<Italian>Welcome to my court. Grab a drink and look around. If we are friends, perhaps you will reign as long as I will.</Italian>
-		<Spanish>Welcome to my court. Grab a drink and look around. If we are friends, perhaps you will reign as long as I will.</Spanish>
+		<Italian>Benvenuto alla mia corte. Prendi da bere e guardati intorno. Se saremo amici, forse regnerai a lungo quanto me.</Italian>
+		<Spanish>Bienvenido a mi corte. Tomad una copa y mirad a vuestro alrededor. Si somos amigos, quiz&#225; rein&#233;is tanto tiempo como yo.</Spanish>
 		<Portuguese>Welcome to my court. Grab a drink and look around. If we are friends, perhaps you will reign as long as I will.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_WILLIAM_1</Tag>
 		<English>Well met friend. What shall we conquer today?</English>
-		<French>Well met friend. What shall we conquer today?</French>
+		<French>Heureux de vous voir, mon ami. Que conqu&#233;rons-nous aujourd'hui ?</French>
 		<German>Seid gegr&#252;&#223;t mein Freund. Was sollen wir heute erobern?</German>
-		<Italian>Well met friend. What shall we conquer today?</Italian>
-		<Spanish>Well met friend. What shall we conquer today?</Spanish>
+		<Italian>Ben trovato, amico. Che cosa conquistiamo oggi?</Italian>
+		<Spanish>Bien hallado, amigo. &#191;Qu&#233; conquistamos hoy?</Spanish>
 		<Portuguese>Well met friend. What shall we conquer today?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_MAXIMILIAN_1</Tag>
 		<English>I am Maximilian. My titles would take all day. Let's have a good old joust instead.</English>
-		<French>I am Maximilian. My titles would take all day. Let's have a good old joust instead.</French>
+		<French>Je suis Maximilien. Mes titres prendraient toute la journ&#233;e. Faisons plut&#244;t une bonne vieille joute.</French>
 		<German>Ich bin Maximilian. Das Aufz&#228;hlen meiner Titel w&#252;rde den ganzen Tag dauern, lasst uns stattdessen eine Tjost abhalten.</German>
-		<Italian>I am Maximilian. My titles would take all day. Let's have a good old joust instead.</Italian>
-		<Spanish>I am Maximilian. My titles would take all day. Let's have a good old joust instead.</Spanish>
+		<Italian>Sono Massimiliano. I miei titoli richiederebbero un giorno intero. Facciamo piuttosto una bella giostra.</Italian>
+		<Spanish>Soy Maximiliano. Mis t&#237;tulos llevar&#237;an todo el d&#237;a. Mejor celebremos una buena justa.</Spanish>
 		<Portuguese>I am Maximilian. My titles would take all day. Let's have a good old joust instead.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_SIMEON_1</Tag>
 		<English>By the favour shown to me by heaven, I have led the Bulgarian nation to a height of glory. Tell me about yourself.</English>
-		<French>By the favour shown to me by heaven, I have led the Bulgarian nation to a height of glory. Tell me about yourself.</French>
+		<French>Par la faveur que le ciel m'a accord&#233;e, j'ai men&#233; la nation bulgare au sommet de la gloire. Parlez-moi de vous.</French>
 		<German>Durch die Gnade des Herrn f&#252;hrte ich die bulgarische Nation zur H&#246;he des Ruhmes. Erz&#228;hlt mir &#252;ber euch.</German>
-		<Italian>By the favour shown to me by heaven, I have led the Bulgarian nation to a height of glory. Tell me about yourself.</Italian>
-		<Spanish>By the favour shown to me by heaven, I have led the Bulgarian nation to a height of glory. Tell me about yourself.</Spanish>
+		<Italian>Per il favore concessomi dal cielo, ho condotto la nazione bulgara al culmine della gloria. Parlami di te.</Italian>
+		<Spanish>Por el favor que me ha concedido el cielo, he llevado a la naci&#243;n b&#250;lgara a la cima de la gloria. Habladme de vos.</Spanish>
 		<Portuguese>By the favour shown to me by heaven, I have led the Bulgarian nation to a height of glory. Tell me about yourself.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_PHILIP_THE_BOLD_1</Tag>
 		<English>Ah, fantastic, a new enemy to crush! Perhaps you have heard of me, Philip the Bold? No... well, you shall.</English>
-		<French>Ah, fantastic, a new enemy to crush! Perhaps you have heard of me, Philip the Bold? No... well, you shall.</French>
+		<French>Ah, formidable, un nouvel ennemi &#224; &#233;craser ! Vous avez peut-&#234;tre entendu parler de moi, Philippe le Hardi ? Non... eh bien, vous en entendrez parler.</French>
 		<German>Ah, fantastisch, ein neuer Feind zum Zerquetschen! Vielleicht habt ihr von mir geh&#246;rt, Philip der K&#252;hne? Nein... nun gut, das h&#228;ttet ihr wohl besser.</German>
-		<Italian>Ah, fantastic, a new enemy to crush! Perhaps you have heard of me, Philip the Bold? No... well, you shall.</Italian>
-		<Spanish>Ah, fantastic, a new enemy to crush! Perhaps you have heard of me, Philip the Bold? No... well, you shall.</Spanish>
+		<Italian>Ah, fantastico, un nuovo nemico da schiacciare! Forse hai sentito parlare di me, Filippo l'Ardito? No... beh, ne sentirai parlare.</Italian>
+		<Spanish>&#161;Ah, fant&#225;stico, un nuevo enemigo al que aplastar! &#191;Quiz&#225; hab&#233;is o&#237;do hablar de m&#237;, Felipe el Atrevido? &#191;No...? Pues ya lo har&#233;is.</Spanish>
 		<Portuguese>Ah, fantastic, a new enemy to crush! Perhaps you have heard of me, Philip the Bold? No... well, you shall.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_ABD_AR_RAHMAN_1</Tag>
 		<English>I have now reigned above fifty years in victory or peace; beloved by my subjects, dreaded by my enemies, and respected by my allies. O man! place not thy confidence in this present world!</English>
-		<French>I have now reigned above fifty years in victory or peace; beloved by my subjects, dreaded by my enemies, and respected by my allies. O man! place not thy confidence in this present world!</French>
+		<French>J'ai r&#233;gn&#233; plus de cinquante ans dans la victoire ou la paix, aim&#233; de mes sujets, redout&#233; de mes ennemis et respect&#233; de mes alli&#233;s. &#212; homme ! Ne place pas ta confiance en ce monde pr&#233;sent !</French>
 		<German>Ich habe nun &#252;ber 50 Jahre in Sieg oder Frieden regiert; geliebt von meinem Volk, gef&#252;rchtet von meinen Feinden und von meinen Verb&#252;ndeten respektiert. Oh Mann, setzt nicht euer Vertrauen auf diese Welt.</German>
-		<Italian>I have now reigned above fifty years in victory or peace; beloved by my subjects, dreaded by my enemies, and respected by my allies. O man! place not thy confidence in this present world!</Italian>
-		<Spanish>I have now reigned above fifty years in victory or peace; beloved by my subjects, dreaded by my enemies, and respected by my allies. O man! place not thy confidence in this present world!</Spanish>
+		<Italian>Ho regnato pi&#249; di cinquant'anni nella vittoria o nella pace, amato dai sudditi, temuto dai nemici e rispettato dagli alleati. O uomo! Non riporre la tua fiducia in questo mondo!</Italian>
+		<Spanish>He reinado m&#225;s de cincuenta a&#241;os en la victoria o en la paz, amado por mis s&#250;bditos, temido por mis enemigos y respetado por mis aliados. &#161;Oh, hombre! &#161;No pongas tu confianza en este mundo presente!</Spanish>
 		<Portuguese>I have now reigned above fifty years in victory or peace; beloved by my subjects, dreaded by my enemies, and respected by my allies. O man! place not thy confidence in this present world!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_BOCCANEGRA_1</Tag>
 		<English>I am Simone Boccanegra, first Doge of Genoa. You don't sing by any chance, do you?</English>
-		<French>I am Simone Boccanegra, first Doge of Genoa. You don't sing by any chance, do you?</French>
+		<French>Je suis Simone Boccanegra, premier doge de G&#234;nes. Vous ne chantez pas, par hasard ?</French>
 		<German>Ich bin Simone Boccanegra, erster Doge von Genua. Ihr k&#246;nnt nicht zuf&#228;llig singen?</German>
-		<Italian>I am Simone Boccanegra, first Doge of Genoa. You don't sing by any chance, do you?</Italian>
-		<Spanish>I am Simone Boccanegra, first Doge of Genoa. You don't sing by any chance, do you?</Spanish>
+		<Italian>Sono Simone Boccanegra, primo doge di Genova. Tu non canti, per caso?</Italian>
+		<Spanish>Soy Simone Boccanegra, primer dux de G&#233;nova. &#191;No cantar&#233;is, por casualidad?</Spanish>
 		<Portuguese>I am Simone Boccanegra, first Doge of Genoa. You don't sing by any chance, do you?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_ENRICO_DANDOLO_1</Tag>
 		<English>I can see what you're up to, you know.</English>
-		<French>I can see what you're up to, you know.</French>
+		<French>Je vois tr&#232;s bien ce que vous manigancez, vous savez.</French>
 		<German>Wisst ihr, ich wei&#223; worauf ihr hinaus wollt.</German>
-		<Italian>I can see what you're up to, you know.</Italian>
-		<Spanish>I can see what you're up to, you know.</Spanish>
+		<Italian>Vedo benissimo cosa stai tramando, sai.</Italian>
+		<Spanish>Veo perfectamente lo que tram&#225;is, &#191;sab&#233;is?</Spanish>
 		<Portuguese>I can see what you're up to, you know.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_BOHDAN_1</Tag>
 		<English>Greetings, pan! I, [OUR_NAME], Ataman of the Zaporozhian army! What are you looking for on the green steppes of Ukraine?</English>
-		<French>Greetings, pan! I, [OUR_NAME], Ataman of the Zaporozhian army! What are you looking for on the green steppes of Ukraine?</French>
-		<German>Greetings, pan! I, [OUR_NAME], Ataman of the Zaporozhian army! What are you looking for on the green steppes of Ukraine?</German>
-		<Italian>Greetings, pan! I, [OUR_NAME], Ataman of the Zaporozhian army! What are you looking for on the green steppes of Ukraine?</Italian>
-		<Spanish>Greetings, pan! I, [OUR_NAME], Ataman of the Zaporozhian army! What are you looking for on the green steppes of Ukraine?</Spanish>
+		<French>Salut, pan ! Moi, [OUR_NAME], ataman de l'arm&#233;e zaporogue ! Que cherchez-vous dans les vertes steppes d'Ukraine ?</French>
+		<German>Seid gegr&#252;&#223;t, Pan! Ich bin [OUR_NAME], Ataman des Saporoger Heeres! Was sucht Ihr in den gr&#252;nen Steppen der Ukraine?</German>
+		<Italian>Salute, pan! Io, [OUR_NAME], atamano dell'esercito zaporogo! Che cosa cerchi nelle verdi steppe d'Ucraina?</Italian>
+		<Spanish>&#161;Salud, pan! &#161;Yo, [OUR_NAME], atam&#225;n del ej&#233;rcito zaporogo! &#191;Qu&#233; busc&#225;is en las verdes estepas de Ucrania?</Spanish>
 		<Portuguese>Greetings, pan! I, [OUR_NAME], Ataman of the Zaporozhian army! What are you looking for on the green steppes of Ukraine?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_THE_POPE_1</Tag>
 		<English>In nomine Patris, et Filii, et Spiritus Sancti. Welcome, my child.</English>
-		<French>In nomine Patris, et Filii, et Spiritus Sancti. Welcome, my child.</French>
+		<French>In nomine Patris, et Filii, et Spiritus Sancti. Bienvenue, mon enfant.</French>
 		<German>In nomine Patris, et Filii, et Spiritus Sancti. Willkommen, mein Kind.</German>
-		<Italian>In nomine Patris, et Filii, et Spiritus Sancti. Welcome, my child.</Italian>
-		<Spanish>In nomine Patris, et Filii, et Spiritus Sancti. Welcome, my child.</Spanish>
+		<Italian>In nomine Patris, et Filii, et Spiritus Sancti. Benvenuto, figlio mio.</Italian>
+		<Spanish>In nomine Patris, et Filii, et Spiritus Sancti. Bienvenido, hijo m&#237;o.</Spanish>
 		<Portuguese>In nomine Patris, et Filii, et Spiritus Sancti. Welcome, my child.</Portuguese>
 	</TEXT>
 		<!-- New DiploText by AbsintheRed -->
@@ -161,19 +161,19 @@
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_PHILIP_II_1</Tag>
 		<English>Welcome to my dominions, [CT_NAME]. My empire is vast, as is my knowlege. Would you agree to peaceful terms, or shall I bring forth my armies against you, in the name of God?</English>
-		<French>Welcome to my dominions, [CT_NAME]. My empire is vast, as is my knowlege. Would you agree to peaceful terms, or shall I bring forth my armies against you, in the name of God?</French>
+		<French>Bienvenue dans mes domaines, [CT_NAME]. Mon empire est vaste, tout comme mon savoir. Accepterez-vous des conditions de paix, ou dois-je lancer mes arm&#233;es contre vous au nom de Dieu ?</French>
 		<German>Willkommen in meinem Machtgebiet, [CT_NAME]. Mein Reich ist gewaltig, wie auch mein Wissen. Wollt ihr einem friedlichen Abkommen zustimmen oder soll ich meine Heere im Namen des Herrn gegen euch aufstellen?</German>
-		<Italian>Welcome to my dominions, [CT_NAME]. My empire is vast, as is my knowlege. Would you agree to peaceful terms, or shall I bring forth my armies against you, in the name of God?</Italian>
-		<Spanish>Welcome to my dominions, [CT_NAME]. My empire is vast, as is my knowlege. Would you agree to peaceful terms, or shall I bring forth my armies against you, in the name of God?</Spanish>
+		<Italian>Benvenuto nei miei domini, [CT_NAME]. Il mio impero &#232; vasto, come il mio sapere. Accetterai condizioni di pace, o dovr&#242; scagliare i miei eserciti contro di te in nome di Dio?</Italian>
+		<Spanish>Bienvenido a mis dominios, [CT_NAME]. Mi imperio es vasto, como mi saber. &#191;Aceptar&#233;is condiciones de paz, o debo lanzar mis ej&#233;rcitos contra vos en nombre de Dios?</Spanish>
 		<Portuguese>Welcome to my dominions, [CT_NAME]. My empire is vast, as is my knowlege. Would you agree to peaceful terms, or shall I bring forth my armies against you, in the name of God?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_PHILIP_II_2</Tag>
 		<English>It is impiety, and almost blasphemy to presume to know the will of God. It comes from the sin of pride. Even kings, [CT_NAME], must submit to being used by God's will without knowing what it is. They must never seek to use it.</English>
-		<French>It is impiety, and almost blasphemy to presume to know the will of God. It comes from the sin of pride. Even kings, [CT_NAME], must submit to being used by God's will without knowing what it is. They must never seek to use it.</French>
+		<French>C'est une impi&#233;t&#233;, presque un blasph&#232;me, de pr&#233;tendre conna&#238;tre la volont&#233; de Dieu. Cela vient du p&#233;ch&#233; d'orgueil. M&#234;me les rois, [CT_NAME], doivent accepter d'&#234;tre les instruments de Dieu sans savoir ce qu'il veut. Ils ne doivent jamais chercher &#224; s'en servir.</French>
 		<German>Es ist gottlos und fast Gottesl&#228;sterung sich anzuma&#223;en den Willen Gottes zu kennen. Das kommt von der S&#252;nde des Hochmutes. Selbst K&#246;nige, [CT_NAME], m&#252;ssen sich Gottes Willen f&#252;gen ohne zu wissen was das ist. Sie d&#252;rfen niemals danach streben ihn zu missbrauchen.</German>
-		<Italian>It is impiety, and almost blasphemy to presume to know the will of God. It comes from the sin of pride. Even kings, [CT_NAME], must submit to being used by God's will without knowing what it is. They must never seek to use it.</Italian>
-		<Spanish>It is impiety, and almost blasphemy to presume to know the will of God. It comes from the sin of pride. Even kings, [CT_NAME], must submit to being used by God's will without knowing what it is. They must never seek to use it.</Spanish>
+		<Italian>&#200; empiet&#224;, quasi una bestemmia, presumere di conoscere la volont&#224; di Dio. Nasce dal peccato di superbia. Anche i re, [CT_NAME], devono accettare di essere usati dalla volont&#224; di Dio senza conoscerla. Non devono mai cercare di servirsene.</Italian>
+		<Spanish>Es impiedad, y casi blasfemia, presumir de conocer la voluntad de Dios. Nace del pecado de soberbia. Incluso los reyes, [CT_NAME], deben someterse a ser usados por la voluntad de Dios sin saber cu&#225;l es. Nunca deben pretender usarla.</Spanish>
 		<Portuguese>It is impiety, and almost blasphemy to presume to know the will of God. It comes from the sin of pride. Even kings, [CT_NAME], must submit to being used by God's will without knowing what it is. They must never seek to use it.</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -189,155 +189,155 @@
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_PHILIP_II_4</Tag>
 		<English>O how small a portion of earth will hold us when we are dead, who ambitiously seek after the whole world while we are living.</English>
-		<French>O how small a portion of earth will hold us when we are dead, who ambitiously seek after the whole world while we are living.</French>
-		<German>O how small a portion of earth will hold us when we are dead, who ambitiously seek after the whole world while we are living.</German>
-		<Italian>O how small a portion of earth will hold us when we are dead, who ambitiously seek after the whole world while we are living.</Italian>
-		<Spanish>O how small a portion of earth will hold us when we are dead, who ambitiously seek after the whole world while we are living.</Spanish>
+		<French>Qu'il est petit, le coin de terre qui nous gardera morts, nous qui convoitons le monde entier de notre vivant.</French>
+		<German>Wie klein ist doch das St&#252;ck Erde, das uns im Tode aufnimmt, die wir im Leben voller Ehrgeiz nach der ganzen Welt trachten!</German>
+		<Italian>Quanto &#232; piccola la terra che ci accoglier&#224; da morti, noi che da vivi bramiamo il mondo intero.</Italian>
+		<Spanish>&#161;Qu&#233; poca tierra nos acoger&#225; cuando muramos, a nosotros que en vida ambicionamos el mundo entero!</Spanish>
 		<Portuguese>O how small a portion of earth will hold us when we are dead, who ambitiously seek after the whole world while we are living.</Portuguese>
 	</TEXT>
 		<!-- Actually this is a quote from Philip II, macedon king, father of Alexander. Currently unused, but I leave it here for now, it's a good quote :) (AbsintheRed) -->
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_PHILIP_II_1</Tag>
 		<English>Speak of the devil and the devil appears... begone, [CT_NAME]!</English>
-		<French>Speak of the devil and the devil appears... begone, [CT_NAME]!</French>
+		<French>Quand on parle du loup... allez-vous-en, [CT_NAME] !</French>
 		<German>Wenn man vom Teufel spricht, da erscheint er ... Hinfort [CT_NAME]!</German>
-		<Italian>Speak of the devil and the devil appears... begone, [CT_NAME]!</Italian>
-		<Spanish>Speak of the devil and the devil appears... begone, [CT_NAME]!</Spanish>
+		<Italian>Parli del diavolo e spuntano le corna... vattene, [CT_NAME]!</Italian>
+		<Spanish>Hablando del rey de Roma... &#161;marchaos, [CT_NAME]!</Spanish>
 		<Portuguese>Speak of the devil and the devil appears... begone, [CT_NAME]!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_PHILIP_II_1</Tag>
 		<English>Peace? Not impossible, but right now very improbable, [CT_NAME]. You still need to be taught a lesson!</English>
-		<French>Peace? Not impossible, but right now very improbable, [CT_NAME]. You still need to be taught a lesson!</French>
+		<French>La paix ? Pas impossible, mais pour l'instant tr&#232;s improbable, [CT_NAME]. Vous avez encore besoin d'une le&#231;on !</French>
 		<German>Frieden? Nicht unm&#246;glich, aber sehr unwahrscheinlich, [CT_NAME]. Ich werde euch eine Lektion erteilen!</German>
-		<Italian>Peace? Not impossible, but right now very improbable, [CT_NAME]. You still need to be taught a lesson!</Italian>
-		<Spanish>Peace? Not impossible, but right now very improbable, [CT_NAME]. You still need to be taught a lesson!</Spanish>
+		<Italian>La pace? Non impossibile, ma al momento molto improbabile, [CT_NAME]. Devi ancora ricevere una lezione!</Italian>
+		<Spanish>&#191;La paz? No es imposible, pero ahora mismo muy improbable, [CT_NAME]. &#161;Todav&#237;a necesit&#225;is una lecci&#243;n!</Spanish>
 		<Portuguese>Peace? Not impossible, but right now very improbable, [CT_NAME]. You still need to be taught a lesson!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_PHILIP_II_1</Tag>
 		<English>Good, good, [CT_NAME], I am glad you have come. Let us discuss our visions of glorious imperialism and colonization of the world!</English>
-		<French>Good, good, [CT_NAME], I am glad you have come. Let us discuss our visions of glorious imperialism and colonization of the world!</French>
+		<French>Bien, bien, [CT_NAME], je suis heureux que vous soyez venu. Parlons de nos visions d'un glorieux imp&#233;rialisme et de la colonisation du monde !</French>
 		<German>Gut, gut, [CT_NAME], I bin froh, dass ihr gekommen seid. Lasst uns &#252;ber unsere Vision eines glorreichen Imperiums und der Kolonisation der Welt nachdenken!</German>
-		<Italian>Good, good, [CT_NAME], I am glad you have come. Let us discuss our visions of glorious imperialism and colonization of the world!</Italian>
-		<Spanish>Good, good, [CT_NAME], I am glad you have come. Let us discuss our visions of glorious imperialism and colonization of the world!</Spanish>
+		<Italian>Bene, bene, [CT_NAME], sono lieto che tu sia venuto. Parliamo delle nostre visioni di un glorioso imperialismo e della colonizzazione del mondo!</Italian>
+		<Spanish>Bien, bien, [CT_NAME], me alegra que hay&#225;is venido. &#161;Hablemos de nuestras visiones de un glorioso imperialismo y de la colonizaci&#243;n del mundo!</Spanish>
 		<Portuguese>Good, good, [CT_NAME], I am glad you have come. Let us discuss our visions of glorious imperialism and colonization of the world!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_PHILIP_II_1</Tag>
 		<English>Time is money, [CT_NAME], and you're apparently wasting my time.</English>
-		<French>Time is money, [CT_NAME], and you're apparently wasting my time.</French>
+		<French>Le temps, c'est de l'argent, [CT_NAME], et vous me faites visiblement perdre le mien.</French>
 		<German>Zeit ist Geld, [CT_NAME], und ihr verschwendet gerade meine Zeit.</German>
-		<Italian>Time is money, [CT_NAME], and you're apparently wasting my time.</Italian>
-		<Spanish>Time is money, [CT_NAME], and you're apparently wasting my time.</Spanish>
+		<Italian>Il tempo &#232; denaro, [CT_NAME], e a quanto pare mi stai facendo perdere il mio.</Italian>
+		<Spanish>El tiempo es oro, [CT_NAME], y por lo visto me est&#225;is haciendo perder el m&#237;o.</Spanish>
 		<Portuguese>Time is money, [CT_NAME], and you're apparently wasting my time.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_PHILIP_II_1</Tag>
 		<English>The humble realm of [OUR_CIV_SHORT] have but one small request. I am quite sure you can handle it.</English>
-		<French>The humble realm of [OUR_CIV_SHORT] have but one small request. I am quite sure you can handle it.</French>
+		<French>L'humble royaume de [OUR_CIV_SHORT] n'a qu'une petite demande. Je suis s&#251;r que vous pouvez y r&#233;pondre.</French>
 		<German>Das &#228;rmliche Reich von [OUR_CIV_SHORT] hat nur ein kleines Anliegen. Ich bin sicher, ihr seid so g&#252;tig.</German>
-		<Italian>The humble realm of [OUR_CIV_SHORT] have but one small request. I am quite sure you can handle it.</Italian>
-		<Spanish>The humble realm of [OUR_CIV_SHORT] have but one small request. I am quite sure you can handle it.</Spanish>
+		<Italian>L'umile regno di [OUR_CIV_SHORT] ha solo una piccola richiesta. Sono certo che puoi soddisfarla.</Italian>
+		<Spanish>El humilde reino de [OUR_CIV_SHORT] solo tiene una peque&#241;a petici&#243;n. Estoy seguro de que podr&#233;is atenderla.</Spanish>
 		<Portuguese>The humble realm of [OUR_CIV_SHORT] have but one small request. I am quite sure you can handle it.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_PHILIP_II_1</Tag>
 		<English>In times of need, kindness can be very valuable.</English>
-		<French>In times of need, kindness can be very valuable.</French>
+		<French>Dans le besoin, la bont&#233; peut avoir beaucoup de valeur.</French>
 		<German>In Zeiten des Nots kann G&#252;te sehr wertvoll sein.</German>
-		<Italian>In times of need, kindness can be very valuable.</Italian>
-		<Spanish>In times of need, kindness can be very valuable.</Spanish>
+		<Italian>Nel momento del bisogno, la gentilezza pu&#242; valere molto.</Italian>
+		<Spanish>En tiempos de necesidad, la bondad puede valer mucho.</Spanish>
 		<Portuguese>In times of need, kindness can be very valuable.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_PHILIP_II_1</Tag>
 		<English>[CT_NAME], it has been brought to my attention that you have something the [OUR_EMPIRE] needs. I am sure you are willing to help us here, or else I will send my armada - and mark my words, it will not fail this time!</English>
-		<French>[CT_NAME], it has been brought to my attention that you have something the [OUR_EMPIRE] needs. I am sure you are willing to help us here, or else I will send my armada - and mark my words, it will not fail this time!</French>
+		<French>[CT_NAME], on m'a signal&#233; que vous poss&#233;dez une chose dont notre empire a besoin. Je suis s&#251;r que vous voudrez bien nous aider, sinon j'enverrai mon armada - et croyez-moi, cette fois elle n'&#233;chouera pas !</French>
 		<German>[CT_NAME], es wurde mir zugetragen ihr habt etwas von Wert f&#252;r [OUR_EMPIRE]. Ich bin sicher, ihr seid geneigt uns zu helfen, oder anderfalls werde ich meine Armada schicken. H&#246;rt auf meine Worte, ich werde dieses Mal nicht versagen.</German>
-		<Italian>[CT_NAME], it has been brought to my attention that you have something the [OUR_EMPIRE] needs. I am sure you are willing to help us here, or else I will send my armada - and mark my words, it will not fail this time!</Italian>
-		<Spanish>[CT_NAME], it has been brought to my attention that you have something the [OUR_EMPIRE] needs. I am sure you are willing to help us here, or else I will send my armada - and mark my words, it will not fail this time!</Spanish>
+		<Italian>[CT_NAME], mi &#232; stato riferito che possiedi qualcosa di cui il nostro impero ha bisogno. Sono certo che vorrai aiutarci, altrimenti mander&#242; la mia armada - e credimi, stavolta non fallir&#224;!</Italian>
+		<Spanish>[CT_NAME], me han informado de que pose&#233;is algo que nuestro imperio necesita. Estoy seguro de que querr&#233;is ayudarnos; si no, enviar&#233; mi armada... &#161;y os aseguro que esta vez no fracasar&#225;!</Spanish>
 		<Portuguese>[CT_NAME], it has been brought to my attention that you have something the [OUR_EMPIRE] needs. I am sure you are willing to help us here, or else I will send my armada - and mark my words, it will not fail this time!</Portuguese>
 	</TEXT>
 		<!-- French 2nd leader - Joan of Arc -->
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_JOAN_1</Tag>
 		<English>One life is all we have and we live it as we believe in living it. But to sacrifice what you are and to live without belief, that is a fate more terrible than dying.</English>
-		<French>One life is all we have and we live it as we believe in living it. But to sacrifice what you are and to live without belief, that is a fate more terrible than dying.</French>
+		<French>Nous n'avons qu'une vie et nous la vivons selon ce que nous croyons. Mais sacrifier ce que l'on est et vivre sans croire, c'est un sort plus terrible que la mort.</French>
 		<German>Alles was wir haben ist ein Leben und wir leben es so wie wir glauben es leben zu m&#252;ssen. Zu Opfern was man ist und ohne Glauben zu leben, dieses Schicksal ist schlimmer als zu Sterben.</German>
-		<Italian>One life is all we have and we live it as we believe in living it. But to sacrifice what you are and to live without belief, that is a fate more terrible than dying.</Italian>
-		<Spanish>One life is all we have and we live it as we believe in living it. But to sacrifice what you are and to live without belief, that is a fate more terrible than dying.</Spanish>
+		<Italian>Abbiamo una sola vita e la viviamo come crediamo di doverla vivere. Ma sacrificare ci&#242; che si &#232; e vivere senza fede &#232; un destino pi&#249; terribile della morte.</Italian>
+		<Spanish>Solo tenemos una vida y la vivimos seg&#250;n lo que creemos. Pero sacrificar lo que uno es y vivir sin fe es un destino m&#225;s terrible que morir.</Spanish>
 		<Portuguese>One life is all we have and we live it as we believe in living it. But to sacrifice what you are and to live without belief, that is a fate more terrible than dying.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_JOAN_2</Tag>
 		<English>Bonjour, [CT_NAME]. I am [OUR_NAME], the Messenger of God. Choose your words carefully, for it is said that people are hanged sometimes for speaking the truth.</English>
-		<French>Bonjour, [CT_NAME]. I am [OUR_NAME], the Messenger of God. Choose your words carefully, for it is said that people are hanged sometimes for speaking the truth.</French>
+		<French>Bonjour, [CT_NAME]. Je suis [OUR_NAME], la messag&#232;re de Dieu. Choisissez bien vos mots, car on dit que l'on pend parfois les gens pour avoir dit la v&#233;rit&#233;.</French>
 		<German>Bonjour, [CT_NAME]. Ich bin [OUR_NAME], der Bote Gottes. W&#228;hlt eure Worte sorgsam, man erz&#228;hlt, dass Leute schon geh&#228;ngt wurden nur weil sie die Wahrheit sagten.</German>
-		<Italian>Bonjour, [CT_NAME]. I am [OUR_NAME], the Messenger of God. Choose your words carefully, for it is said that people are hanged sometimes for speaking the truth.</Italian>
+		<Italian>Bonjour, [CT_NAME]. Sono [OUR_NAME], la messaggera di Dio. Scegli bene le parole, perch&#233; si dice che a volte si impicca la gente per aver detto la verit&#224;.</Italian>
 		<Spanish>Bonjour, [CT_NAME]. Soy [OUR_NAME], mensajera de Dios. Escoged vuestras palabras con cuidado, pues se dice que a veces se ahorca a la gente por decir la verdad.</Spanish>
 		<Portuguese>Bonjour, [CT_NAME]. I am [OUR_NAME], the Messenger of God. Choose your words carefully, for it is said that people are hanged sometimes for speaking the truth.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_JOAN_1</Tag>
 		<English>I'm talking to the Lord right now. Don't interrupt me!</English>
-		<French>I'm talking to the Lord right now. Don't interrupt me!</French>
+		<French>Je parle au Seigneur en ce moment. Ne m'interrompez pas !</French>
 		<German>Ich spreche gerade mit dem Herrn. Unterbrecht mich nicht!</German>
-		<Italian>I'm talking to the Lord right now. Don't interrupt me!</Italian>
+		<Italian>Sto parlando con il Signore in questo momento. Non interrompermi!</Italian>
 		<Spanish>Estoy hablando ahora mismo con el Seor. No me interrumpis!</Spanish>
 		<Portuguese>I'm talking to the Lord right now. Don't interrupt me!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_JOAN_1</Tag>
 		<English>You'll have to burn me at the stake first.</English>
-		<French>You'll have to burn me at the stake first.</French>
+		<French>Il faudra d'abord me br&#251;ler sur le b&#251;cher.</French>
 		<German>Ihr m&#252;sst mich zuerst auf dem Scheiterhaufen verbrennen.</German>
-		<Italian>You'll have to burn me at the stake first.</Italian>
+		<Italian>Dovrai prima bruciarmi sul rogo.</Italian>
 		<Spanish>Primero tendris que quemarme en la estaca.</Spanish>
 		<Portuguese>You'll have to burn me at the stake first.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_JOAN_1</Tag>
 		<English>[CT_NAME], I had a vision that you'd arrive here! Come and make yourself comfortable.</English>
-		<French>[CT_NAME], I had a vision that you'd arrive here! Come and make yourself comfortable.</French>
+		<French>[CT_NAME], j'ai eu une vision de votre arriv&#233;e ! Venez et mettez-vous &#224; l'aise.</French>
 		<German>[CT_NAME], ich hatte die Vision dass ihr ankommen werdet! Kommt und macht es euch bequem.</German>
-		<Italian>[CT_NAME], I had a vision that you'd arrive here! Come and make yourself comfortable.</Italian>
+		<Italian>[CT_NAME], ho avuto una visione del tuo arrivo! Vieni e mettiti comodo.</Italian>
 		<Spanish>[CT_NAME], tuve una visin de que vos llegarais! Venid y tomad asiento.</Spanish>
 		<Portuguese>[CT_NAME], I had a vision that you'd arrive here! Come and make yourself comfortable.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_JOAN_1</Tag>
 		<English>Come out, [CT_NAME], so I can send you to hell!</English>
-		<French>Come out, [CT_NAME], so I can send you to hell!</French>
+		<French>Sortez, [CT_NAME], que je vous envoie en enfer !</French>
 		<German>Kommt heraus, [CT_NAME], damit ich euch zur H&#246;lle schicken kann!</German>
-		<Italian>Come out, [CT_NAME], so I can send you to hell!</Italian>
+		<Italian>Fatti avanti, [CT_NAME], cos&#236; ti mando all'inferno!</Italian>
 		<Spanish>Salid, [CT_NAME], para que os pueda mandar al infierno!</Spanish>
 		<Portuguese>Come out, [CT_NAME], so I can send you to hell!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_JOAN_1</Tag>
 		<English>God told me that you should hand this over. That is all.</English>
-		<French>God told me that you should hand this over. That is all.</French>
+		<French>Dieu m'a dit que vous deviez me remettre ceci. C'est tout.</French>
 		<German>Gott enth&#252;llte mir dass ihr das &#252;bergeben sollt. Das ist alles.</German>
-		<Italian>God told me that you should hand this over. That is all.</Italian>
+		<Italian>Dio mi ha detto che dovresti consegnarmi questo. Tutto qui.</Italian>
 		<Spanish>Dios me ha dicho que debis entregarnoslo. Eso es todo.</Spanish>
 		<Portuguese>God told me that you should hand this over. That is all.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_JOAN_1</Tag>
 		<English>I know nothing about the love or hatred that God has for you, [CT_NAME], but I do know that you will all die if you don't hand this over to [OUR_CIV_SHORT].</English>
-		<French>I know nothing about the love or hatred that God has for you, [CT_NAME], but I do know that you will all die if you don't hand this over to [OUR_CIV_SHORT].</French>
+		<French>Je ne sais rien de l'amour ou de la haine que Dieu vous porte, [CT_NAME], mais je sais que vous mourrez tous si vous ne remettez pas ceci &#224; [OUR_CIV_SHORT].</French>
 		<German>Ich wei&#223; nichts &#252;ber die Liebe oder den Hass den Gott f&#252;r euch hat, [CT_NAME], aber ich wei&#223; dass ihr sterben werdet falls ihr das nicht an [OUR_CIV_SHORT] aush&#228;ndigt.</German>
-		<Italian>I know nothing about the love or hatred that God has for you, [CT_NAME], but I do know that you will all die if you don't hand this over to [OUR_CIV_SHORT].</Italian>
+		<Italian>Non so nulla dell'amore o dell'odio che Dio ha per te, [CT_NAME], ma so che morirete tutti se non consegnerai questo a [OUR_CIV_SHORT].</Italian>
 		<Spanish>No se nada sobre el amor ni el odio que Dios os tiene, [CT_NAME], pero s se que todos vosotros moriris si no entregais esto a [OUR_CIV_SHORT].</Spanish>
 		<Portuguese>I know nothing about the love or hatred that God has for you, [CT_NAME], but I do know that you will all die if you don't hand this over to [OUR_CIV_SHORT].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_JOAN_1</Tag>
 		<English>I had a vision of the [CT_EMPIRE] going up in flames. Care to assure me that I was just crazy?</English>
-		<French>I had a vision of the [CT_EMPIRE] going up in flames. Care to assure me that I was just crazy?</French>
+		<French>J'ai eu une vision de votre empire en flammes. Voulez-vous me rassurer en me disant que j'&#233;tais simplement folle ?</French>
 		<German>Ich hatte die Vision, dass [CT_EMPIRE] in Flammen aufgehen wird. Macht es euch etwas aus mich zu vergewissern dass ich nur verr&#252;ckt bin?</German>
-		<Italian>I had a vision of the [CT_EMPIRE] going up in flames. Care to assure me that I was just crazy?</Italian>
+		<Italian>Ho avuto una visione del tuo impero in fiamme. Vuoi rassicurarmi che ero solo pazza?</Italian>
 		<Spanish>Tuve una visin del [CT_EMPIRE] prendindose en llamas. Os importara asegurarme de que slo era una locura ma?</Spanish>
 		<Portuguese>I had a vision of the [CT_EMPIRE] going up in flames. Care to assure me that I was just crazy?</Portuguese>
 	</TEXT>
@@ -345,300 +345,300 @@
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_CASIMIR_1</Tag>
 		<English>Greetings from [OUR_NAME] the Great, king of [OUR_CIV_SHORT]! I expect years of good relations between the [OUR_EMPIRE] and the [CT_EMPIRE]!</English>
-		<French>Greetings from [OUR_NAME] the Great, king of [OUR_CIV_SHORT]! I expect years of good relations between the [OUR_EMPIRE] and the [CT_EMPIRE]!</French>
+		<French>Salutations de [OUR_NAME] le Grand, roi de [OUR_CIV_SHORT] ! J'esp&#232;re de longues ann&#233;es de bonnes relations entre nos deux royaumes !</French>
 		<German>Gr&#252;&#223;e von [OUR_NAME] dem Gro&#223;en, K&#246;nig von [OUR_CIV_SHORT]! Ich erwarte Jahre guter Beziehungen zwischen [OUR_EMPIRE] und [CT_EMPIRE]!</German>
-		<Italian>Greetings from [OUR_NAME] the Great, king of [OUR_CIV_SHORT]! I expect years of good relations between the [OUR_EMPIRE] and the [CT_EMPIRE]!</Italian>
-		<Spanish>Greetings from [OUR_NAME] the Great, king of [OUR_CIV_SHORT]! I expect years of good relations between the [OUR_EMPIRE] and the [CT_EMPIRE]!</Spanish>
+		<Italian>Saluti da [OUR_NAME] il Grande, re di [OUR_CIV_SHORT]! Mi aspetto lunghi anni di buone relazioni tra i nostri regni!</Italian>
+		<Spanish>&#161;Saludos de [OUR_NAME] el Grande, rey de [OUR_CIV_SHORT]! &#161;Espero muchos a&#241;os de buenas relaciones entre nuestros reinos!</Spanish>
 		<Portuguese>Greetings from [OUR_NAME] the Great, king of [OUR_CIV_SHORT]! I expect years of good relations between the [OUR_EMPIRE] and the [CT_EMPIRE]!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_CASIMIR_2</Tag>
 		<English>I am [OUR_NAME]. Will you help me make [OUR_CIV_SHORT] great?</English>
-		<French>I am [OUR_NAME]. Will you help me make [OUR_CIV_SHORT] great?</French>
+		<French>Je suis [OUR_NAME]. M'aiderez-vous &#224; rendre [OUR_CIV_SHORT] grande ?</French>
 		<German>Ich bin [OUR_NAME]. Werdet ihr mir helfen [OUR_CIV_SHORT] zu Gr&#246;&#223;e zu verhelfen?</German>
-		<Italian>I am [OUR_NAME]. Will you help me make [OUR_CIV_SHORT] great?</Italian>
-		<Spanish>I am [OUR_NAME]. Will you help me make [OUR_CIV_SHORT] great?</Spanish>
+		<Italian>Sono [OUR_NAME]. Mi aiuterai a rendere grande [OUR_CIV_SHORT]?</Italian>
+		<Spanish>Soy [OUR_NAME]. &#191;Me ayudar&#233;is a engrandecer [OUR_CIV_SHORT]?</Spanish>
 		<Portuguese>I am [OUR_NAME]. Will you help me make [OUR_CIV_SHORT] great?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_CASIMIR_1</Tag>
 		<English>Go away if you don't want me to get my sword!</English>
-		<French>Go away if you don't want me to get my sword!</French>
+		<French>Partez si vous ne voulez pas que je sorte mon &#233;p&#233;e !</French>
 		<German>Verschindet sofern ihr nicht wollt dass ich mein Schwert hole!</German>
-		<Italian>Go away if you don't want me to get my sword!</Italian>
-		<Spanish>Go away if you don't want me to get my sword!</Spanish>
+		<Italian>Vattene se non vuoi che prenda la spada!</Italian>
+		<Spanish>&#161;Marchaos si no quer&#233;is que saque mi espada!</Spanish>
 		<Portuguese>Go away if you don't want me to get my sword!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_CASIMIR_1</Tag>
 		<English>You do not deserve peace with [OUR_NAME] the Great!</English>
-		<French>You do not deserve peace with [OUR_NAME] the Great!</French>
+		<French>Vous ne m&#233;ritez pas la paix avec [OUR_NAME] le Grand !</French>
 		<German>Ihr verdient keinen Frieden mit [OUR_NAME] dem Gro&#223;en!</German>
-		<Italian>You do not deserve peace with [OUR_NAME] the Great!</Italian>
-		<Spanish>You do not deserve peace with [OUR_NAME] the Great!</Spanish>
+		<Italian>Non meriti la pace con [OUR_NAME] il Grande!</Italian>
+		<Spanish>&#161;No merec&#233;is la paz con [OUR_NAME] el Grande!</Spanish>
 		<Portuguese>You do not deserve peace with [OUR_NAME] the Great!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_CASIMIR_1</Tag>
 		<English>Greetings, [CT_NAME]! I am so happy to see you here! Have you already seen the new castle I built?</English>
-		<French>Greetings, [CT_NAME]! I am so happy to see you here! Have you already seen the new castle I built?</French>
+		<French>Salutations, [CT_NAME] ! Je suis si heureux de vous voir ici ! Avez-vous d&#233;j&#224; vu le nouveau ch&#226;teau que j'ai construit ?</French>
 		<German>Gr&#252;&#223;e, [CT_NAME]! Ich freue mich euch hier zu treffen! Habt ihr schon die neue Burg gesehen die ich errichten lies?</German>
-		<Italian>Greetings, [CT_NAME]! I am so happy to see you here! Have you already seen the new castle I built?</Italian>
-		<Spanish>Greetings, [CT_NAME]! I am so happy to see you here! Have you already seen the new castle I built?</Spanish>
+		<Italian>Saluti, [CT_NAME]! Sono cos&#236; felice di vederti qui! Hai gi&#224; visto il nuovo castello che ho costruito?</Italian>
+		<Spanish>&#161;Saludos, [CT_NAME]! &#161;Qu&#233; alegr&#237;a veros aqu&#237;! &#191;Hab&#233;is visto ya el nuevo castillo que he construido?</Spanish>
 		<Portuguese>Greetings, [CT_NAME]! I am so happy to see you here! Have you already seen the new castle I built?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_CASIMIR_1</Tag>
 		<English>Say what you have to say and try to give me a reason to listen to you!</English>
-		<French>Say what you have to say and try to give me a reason to listen to you!</French>
+		<French>Dites ce que vous avez &#224; dire et t&#226;chez de me donner une raison de vous &#233;couter !</French>
 		<German>Sagt was ihr zu sagen habt und gebt mir einen Grund euch zuzuh&#246;ren!</German>
-		<Italian>Say what you have to say and try to give me a reason to listen to you!</Italian>
-		<Spanish>Say what you have to say and try to give me a reason to listen to you!</Spanish>
+		<Italian>Di' quello che hai da dire e cerca di darmi un motivo per ascoltarti!</Italian>
+		<Spanish>&#161;Decid lo que teng&#225;is que decir e intentad darme un motivo para escucharos!</Spanish>
 		<Portuguese>Say what you have to say and try to give me a reason to listen to you!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_CASIMIR_1</Tag>
 		<English>Any chance [OUR_CIV_SHORT] can get help from [CT_NAME]?</English>
-		<French>Any chance [OUR_CIV_SHORT] can get help from [CT_NAME]?</French>
+		<French>Y a-t-il une chance que [OUR_CIV_SHORT] re&#231;oive de l'aide de [CT_NAME] ?</French>
 		<German>Gibt es eine M&#246;glichkeit dass [OUR_CIV_SHORT] von [CT_NAME] Unterst&#252;tzung erh&#228;lt?</German>
-		<Italian>Any chance [OUR_CIV_SHORT] can get help from [CT_NAME]?</Italian>
-		<Spanish>Any chance [OUR_CIV_SHORT] can get help from [CT_NAME]?</Spanish>
+		<Italian>C'&#232; qualche possibilit&#224; che [OUR_CIV_SHORT] riceva aiuto da [CT_NAME]?</Italian>
+		<Spanish>&#191;Hay alguna posibilidad de que [OUR_CIV_SHORT] reciba ayuda de [CT_NAME]?</Spanish>
 		<Portuguese>Any chance [OUR_CIV_SHORT] can get help from [CT_NAME]?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_CASIMIR_1</Tag>
 		<English>Help [OUR_CIV_SHORT] today, so it won't destroy you tomorrow!</English>
-		<French>Help [OUR_CIV_SHORT] today, so it won't destroy you tomorrow!</French>
+		<French>Aidez [OUR_CIV_SHORT] aujourd'hui, pour qu'elle ne vous d&#233;truise pas demain !</French>
 		<German>Helft [OUR_CIV_SHORT] heute und ihr werdet morgen nicht zerst&#246;rt!</German>
-		<Italian>Help [OUR_CIV_SHORT] today, so it won't destroy you tomorrow!</Italian>
-		<Spanish>Help [OUR_CIV_SHORT] today, so it won't destroy you tomorrow!</Spanish>
+		<Italian>Aiuta [OUR_CIV_SHORT] oggi, perch&#233; non ti distrugga domani!</Italian>
+		<Spanish>&#161;Ayudad hoy a [OUR_CIV_SHORT] para que no os destruya ma&#241;ana!</Spanish>
 		<Portuguese>Help [OUR_CIV_SHORT] today, so it won't destroy you tomorrow!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_CASIMIR_1</Tag>
 		<English>Give us this or prepare for war with the [OUR_EMPIRE]!</English>
-		<French>Give us this or prepare for war with the [OUR_EMPIRE]!</French>
+		<French>Donnez-nous ceci ou pr&#233;parez-vous &#224; la guerre contre notre royaume !</French>
 		<German>Gebt uns dieses oder bereitet euch auf Krieg mit [OUR_EMPIRE] vor!</German>
-		<Italian>Give us this or prepare for war with the [OUR_EMPIRE]!</Italian>
-		<Spanish>Give us this or prepare for war with the [OUR_EMPIRE]!</Spanish>
+		<Italian>Dacci questo o preparati alla guerra contro il nostro regno!</Italian>
+		<Spanish>&#161;Dadnos esto o preparaos para la guerra contra nuestro reino!</Spanish>
 		<Portuguese>Give us this or prepare for war with the [OUR_EMPIRE]!</Portuguese>
 	</TEXT>
 		<!-- Polish 2nd leader - Jan III Sobieski -->
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_SOBIESKI_1</Tag>
 		<English>Greetings! I am [OUR_NAME] of the [OUR_EMPIRE]. Remember: they don't call me the "Lion of Lechistan" for no reason!</English>
-		<French>Greetings! I am [OUR_NAME] of the [OUR_EMPIRE]. Remember: they don't call me the "Lion of Lechistan" for no reason!</French>
+		<French>Salutations ! Je suis [OUR_NAME]. Souvenez-vous : ce n'est pas pour rien qu'on m'appelle le &#171; Lion de L&#233;chie &#187; !</French>
 		<German>Gegr&#252;&#223;t! Ich bin [OUR_NAME] von [OUR_EMPIRE]. Vergesst nicht: Man nennt mich nicht umsonst den "L&#246;wen von Lechistan"!</German>
-		<Italian>Greetings! I am [OUR_NAME] of the [OUR_EMPIRE]. Remember: they don't call me the "Lion of Lechistan" for no reason!</Italian>
-		<Spanish>Greetings! I am [OUR_NAME] of the [OUR_EMPIRE]. Remember: they don't call me the "Lion of Lechistan" for no reason!</Spanish>
+		<Italian>Saluti! Sono [OUR_NAME]. Ricorda: non per niente mi chiamano il "Leone di Lechia"!</Italian>
+		<Spanish>&#161;Saludos! Soy [OUR_NAME]. Recordad: &#161;no en vano me llaman el "Le&#243;n de Lequia"!</Spanish>
 		<Portuguese>Greetings! I am [OUR_NAME] of the [OUR_EMPIRE]. Remember: they don't call me the "Lion of Lechistan" for no reason!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_SOBIESKI_2</Tag>
 		<English>I am [OUR_NAME], King of Poland and Grand Duke of Lithuania by the grace of God. You may kiss my hand.</English>
-		<French>I am [OUR_NAME], King of Poland and Grand Duke of Lithuania by the grace of God. You may kiss my hand.</French>
+		<French>Je suis [OUR_NAME], roi de Pologne et grand-duc de Lituanie par la gr&#226;ce de Dieu. Vous pouvez me baiser la main.</French>
 		<German>Ich bin John III. Sobieski, durch die Gnade Gottes K&#246;nig von Polen, Gro&#223;f&#252;rst von Litauen. Ihr d&#252;rft meine Hand k&#252;ssen.</German>
-		<Italian>I am [OUR_NAME], King of Poland and Grand Duke of Lithuania by the grace of God. You may kiss my hand.</Italian>
-		<Spanish>I am [OUR_NAME], King of Poland and Grand Duke of Lithuania by the grace of God. You may kiss my hand.</Spanish>
+		<Italian>Sono [OUR_NAME], re di Polonia e granduca di Lituania per grazia di Dio. Puoi baciarmi la mano.</Italian>
+		<Spanish>Soy [OUR_NAME], rey de Polonia y gran duque de Lituania por la gracia de Dios. Pod&#233;is besarme la mano.</Spanish>
 		<Portuguese>I am [OUR_NAME], King of Poland and Grand Duke of Lithuania by the grace of God. You may kiss my hand.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_SOBIESKI_1</Tag>
 		<English>I do not wish to talk. You may send me a letter if you really want to.</English>
-		<French>I do not wish to talk, but you may send me a letter.</French>
+		<French>Je ne souhaite pas parler. Vous pouvez m'envoyer une lettre si vous y tenez vraiment.</French>
 		<German>Ich m&#246;chte nicht reden, aber sendet mir doch einen Brief.</German>
-		<Italian>I do not wish to talk, but you may send me a letter.</Italian>
-		<Spanish>I do not wish to talk, but you may send me a letter.</Spanish>
+		<Italian>Non desidero parlare. Puoi mandarmi una lettera, se ci tieni davvero.</Italian>
+		<Spanish>No deseo hablar. Pod&#233;is enviarme una carta si de verdad quer&#233;is.</Spanish>
 		<Portuguese>I do not wish to talk. You may send me a letter if you really want to.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_SOBIESKI_1</Tag>
 		<English>It is not possible to stop my hussars if they have already started charging.</English>
-		<French>It is not possible to stop my hussars if they have already started charging.</French>
+		<French>On n'arr&#234;te pas mes hussards une fois la charge lanc&#233;e.</French>
 		<German>Es ist nicht m&#246;glich meine Husaren zu stoppen sobald sie losgest&#252;rmt sind.</German>
-		<Italian>It is not possible to stop my hussars if they have already started charging.</Italian>
-		<Spanish>It is not possible to stop my hussars if they have already started charging.</Spanish>
+		<Italian>Non si possono fermare i miei ussari una volta partita la carica.</Italian>
+		<Spanish>No hay quien pare a mis h&#250;sares una vez lanzada la carga.</Spanish>
 		<Portuguese>It is not possible to stop my hussars if they have already started charging.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_SOBIESKI_1</Tag>
 		<English>[CT_NAME], my dear friend! What do you think about founding the Holy League?</English>
-		<French>[CT_NAME], my dear friend! What do you think about founding the Holy League?</French>
+		<French>[CT_NAME], mon cher ami ! Que diriez-vous de fonder la Sainte Ligue ?</French>
 		<German>[CT_NAME], mein lieber Freund! Was haltet ihr davon die Heilige Liga zu gr&#252;nden?</German>
-		<Italian>[CT_NAME], my dear friend! What do you think about founding the Holy League?</Italian>
-		<Spanish>[CT_NAME], my dear friend! What do you think about founding the Holy League?</Spanish>
+		<Italian>[CT_NAME], mio caro amico! Che ne dici di fondare la Lega Santa?</Italian>
+		<Spanish>&#161;[CT_NAME], mi querido amigo! &#191;Qu&#233; os parece fundar la Liga Santa?</Spanish>
 		<Portuguese>[CT_NAME], my dear friend! What do you think about founding the Holy League?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_SOBIESKI_1</Tag>
 		<English>Have you ever heard the roar of a hundred charging knights? My hussars, be ready!</English>
-		<French>Have you ever heard the roar of a hundred charging knights? My hussars, be ready!</French>
+		<French>Avez-vous d&#233;j&#224; entendu le grondement de cent chevaliers &#224; la charge ? Mes hussards, tenez-vous pr&#234;ts !</French>
 		<German>Habt ihr das Dr&#246;hnen hunderter angreifender Ritter geh&#246;rt? Husaren seid bereit!</German>
-		<Italian>Have you ever heard the roar of a hundred charging knights? My hussars, be ready!</Italian>
-		<Spanish>Have you ever heard the roar of a hundred charging knights? My hussars, be ready!</Spanish>
+		<Italian>Hai mai sentito il rombo di cento cavalieri alla carica? Ussari miei, preparatevi!</Italian>
+		<Spanish>&#191;Hab&#233;is o&#237;do alguna vez el estruendo de cien caballeros a la carga? &#161;H&#250;sares m&#237;os, preparaos!</Spanish>
 		<Portuguese>Have you ever heard the roar of a hundred charging knights? My hussars, be ready!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_SOBIESKI_1</Tag>
 		<English>This will be the test of our friendship, [CT_NAME].</English>
-		<French>This will be the test of our friendship, [CT_NAME].</French>
+		<French>Ce sera l'&#233;preuve de notre amiti&#233;, [CT_NAME].</French>
 		<German>Das ist eine Pr&#252;fung unserer Freundschaft, [CT_NAME].</German>
-		<Italian>This will be the test of our friendship, [CT_NAME].</Italian>
-		<Spanish>This will be the test of our friendship, [CT_NAME].</Spanish>
+		<Italian>Questa sar&#224; la prova della nostra amicizia, [CT_NAME].</Italian>
+		<Spanish>Esta ser&#225; la prueba de nuestra amistad, [CT_NAME].</Spanish>
 		<Portuguese>This will be the test of our friendship, [CT_NAME].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_SOBIESKI_1</Tag>
 		<English>We need to help each other, [CT_NAME].</English>
-		<French>We need to help each other, [CT_NAME].</French>
+		<French>Nous devons nous entraider, [CT_NAME].</French>
 		<German>Wir sollten und gegenseitig helfen, [CT_NAME].</German>
-		<Italian>We need to help each other, [CT_NAME].</Italian>
-		<Spanish>We need to help each other, [CT_NAME].</Spanish>
+		<Italian>Dobbiamo aiutarci a vicenda, [CT_NAME].</Italian>
+		<Spanish>Debemos ayudarnos mutuamente, [CT_NAME].</Spanish>
 		<Portuguese>We need to help each other, [CT_NAME].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_SOBIESKI_1</Tag>
 		<English>Do you really want me to start another crusade? My beloved Marysienka won't be happy.</English>
-		<French>Do you really want me to start another crusade? My beloved Marysienka won't be happy.</French>
+		<French>Voulez-vous vraiment que je lance une nouvelle croisade ? Ma ch&#232;re Marysienka ne serait pas contente.</French>
 		<German>Wollt ihr wirklich dass ich einen weiteren Kreuzzug starte? Meine geliebte Marysienka wird nicht gl&#252;cklich sein.</German>
-		<Italian>Do you really want me to start another crusade? My beloved Marysienka won't be happy.</Italian>
-		<Spanish>Do you really want me to start another crusade? My beloved Marysienka won't be happy.</Spanish>
+		<Italian>Vuoi davvero che inizi un'altra crociata? La mia amata Marysienka non sarebbe contenta.</Italian>
+		<Spanish>&#191;De verdad quer&#233;is que empiece otra cruzada? Mi amada Marysienka no estar&#237;a contenta.</Spanish>
 		<Portuguese>Do you really want me to start another crusade? My beloved Marysienka won't be happy.</Portuguese>
 	</TEXT>
 		<!-- Kievan 1st leader - Yaroslav the Wise -->
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_YAROSLAV_1</Tag>
 		<English>To quote my patron saint: Nothing in this inconstant life can weaken my resolve to serve God.</English>
-		<French>To quote my patron saint: Nothing in this inconstant life can weaken my resolve to serve God.</French>
+		<French>Pour citer mon saint patron : rien en cette vie inconstante ne peut affaiblir ma r&#233;solution de servir Dieu.</French>
 		<German>Um meinen heiligen Patron zu zitieren: Nichts in diesem unbest&#228;ndigen Leben kann meinen Entschluss, Gott zu dienen, abschw&#228;chen.</German>
-		<Italian>To quote my patron saint: Nothing in this inconstant life can weaken my resolve to serve God.</Italian>
-		<Spanish>To quote my patron saint: Nothing in this inconstant life can weaken my resolve to serve God.</Spanish>
+		<Italian>Per citare il mio santo patrono: nulla in questa vita incostante pu&#242; indebolire la mia decisione di servire Dio.</Italian>
+		<Spanish>Por citar a mi santo patr&#243;n: nada en esta vida inconstante puede debilitar mi resoluci&#243;n de servir a Dios.</Spanish>
 		<Portuguese>To quote my patron saint: Nothing in this inconstant life can weaken my resolve to serve God.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_YAROSLAV_2</Tag>
 		<English>Hello, I am [OUR_NAME], ruler of the [OUR_EMPIRE]! Take a look around you and see the might of my empire!</English>
-		<French>Hello, I am [OUR_NAME], ruler of the [OUR_EMPIRE]! Take a look around you and see the might of my empire!</French>
+		<French>Bonjour, je suis [OUR_NAME], souverain de cet empire ! Regardez autour de vous et voyez sa puissance !</French>
 		<German>Seid gegr&#252;&#223;t, ich bin [OUR_NAME], Herrscher von [OUR_EMPIRE]! Schaut euch um und erkennt die Macht meines Reiches!</German>
-		<Italian>Hello, I am [OUR_NAME], ruler of the [OUR_EMPIRE]! Take a look around you and see the might of my empire!</Italian>
-		<Spanish>Hello, I am [OUR_NAME], ruler of the [OUR_EMPIRE]! Take a look around you and see the might of my empire!</Spanish>
+		<Italian>Salve, sono [OUR_NAME], sovrano di questo impero! Guardati intorno e ammira la sua potenza!</Italian>
+		<Spanish>&#161;Saludos, soy [OUR_NAME], soberano de este imperio! &#161;Mirad a vuestro alrededor y contemplad su poder!</Spanish>
 		<Portuguese>Hello, I am [OUR_NAME], ruler of the [OUR_EMPIRE]! Take a look around you and see the might of my empire!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_YAROSLAV_1</Tag>
 		<English>I do not speak to those who are disloyal to me! Go away I said!</English>
-		<French>I do not speak to those who are disloyal to me! Go away I said!</French>
+		<French>Je ne parle pas &#224; ceux qui me sont d&#233;loyaux ! Partez, ai-je dit !</French>
 		<German>Ich spreche nicht mit denjenigen, die mir gegen&#252;ber treulos sind. Geht weg, hab ich gesagt! </German>
-		<Italian>I do not speak to those who are disloyal to me! Go away I said!</Italian>
-		<Spanish>I do not speak to those who are disloyal to me! Go away I said!</Spanish>
+		<Italian>Non parlo con chi mi &#232; sleale! Vattene, ho detto!</Italian>
+		<Spanish>&#161;No hablo con quienes me son desleales! &#161;Marchaos, he dicho!</Spanish>
 		<Portuguese>I do not speak to those who are disloyal to me! Go away I said!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_YAROSLAV_1</Tag>
 		<English>So, you want peace? No, you'll have to beat me first! Good luck, [CT_NAME]!</English>
-		<French>So, you want peace? No, you'll have to beat me first! Good luck, [CT_NAME]!</French>
+		<French>Alors, vous voulez la paix ? Non, il faudra d'abord me battre ! Bonne chance, [CT_NAME] !</French>
 		<German>Ihr wollt also Frieden? Nein, ihr m&#252;sst mich erst besiegen! Viel Gl&#252;ck, [CT_NAME]!</German>
-		<Italian>So, you want peace? No, you'll have to beat me first! Good luck, [CT_NAME]!</Italian>
-		<Spanish>So, you want peace? No, you'll have to beat me first! Good luck, [CT_NAME]!</Spanish>
+		<Italian>Allora vuoi la pace? No, prima dovrai battermi! Buona fortuna, [CT_NAME]!</Italian>
+		<Spanish>&#191;As&#237; que quer&#233;is la paz? &#161;No, primero tendr&#233;is que derrotarme! &#161;Buena suerte, [CT_NAME]!</Spanish>
 		<Portuguese>So, you want peace? No, you'll have to beat me first! Good luck, [CT_NAME]!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_YAROSLAV_1</Tag>
 		<English>Oh, hello, [CT_NAME]! Welcome again to my glorious lands! Do you have any daughters my sons can marry?</English>
-		<French>Oh, hello, [CT_NAME]! Welcome again to my glorious lands! Do you have any daughters my sons can marry?</French>
+		<French>Oh, bonjour, [CT_NAME] ! Bienvenue &#224; nouveau sur mes glorieuses terres ! Avez-vous des filles que mes fils pourraient &#233;pouser ?</French>
 		<German>Oh, seid gegr&#252;&#223;t [CT_NAME]! Willkommen in meinem glorreichen Land! Habt ihr irgendwelche T&#246;chter die meine S&#246;hne heiraten k&#246;nnten?</German>
-		<Italian>Oh, hello, [CT_NAME]! Welcome again to my glorious lands! Do you have any daughters my sons can marry?</Italian>
-		<Spanish>Oh, hello, [CT_NAME]! Welcome again to my glorious lands! Do you have any daughters my sons can marry?</Spanish>
+		<Italian>Oh, salve, [CT_NAME]! Bentornato nelle mie gloriose terre! Hai delle figlie che i miei figli possano sposare?</Italian>
+		<Spanish>&#161;Oh, hola, [CT_NAME]! &#161;Bienvenido de nuevo a mis gloriosas tierras! &#191;Ten&#233;is hijas con las que puedan casarse mis hijos?</Spanish>
 		<Portuguese>Oh, hello, [CT_NAME]! Welcome again to my glorious lands! Do you have any daughters my sons can marry?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_YAROSLAV_1</Tag>
 		<English>Speak faster, [CT_NAME], I have no time for the likes of you. My laws won't write themselves, you know!</English>
-		<French>Speak faster, [CT_NAME], I have no time for the likes of you. My laws won't write themselves, you know!</French>
+		<French>Parlez plus vite, [CT_NAME], je n'ai pas de temps pour les gens de votre esp&#232;ce. Mes lois ne vont pas s'&#233;crire toutes seules !</French>
 		<German>Sprecht schneller,[CT_NAME]. Ich habe keine Zeit f&#252;r euresgleichen. Meine Gesetze schreiben sich nicht von selbst, wisst ihr. </German>
-		<Italian>Speak faster, [CT_NAME], I have no time for the likes of you. My laws won't write themselves, you know!</Italian>
-		<Spanish>Speak faster, [CT_NAME], I have no time for the likes of you. My laws won't write themselves, you know!</Spanish>
+		<Italian>Parla in fretta, [CT_NAME], non ho tempo per quelli come te. Le mie leggi non si scrivono da sole!</Italian>
+		<Spanish>Hablad m&#225;s r&#225;pido, [CT_NAME], no tengo tiempo para los de vuestra cala&#241;a. &#161;Mis leyes no se escriben solas!</Spanish>
 		<Portuguese>Speak faster, [CT_NAME], I have no time for the likes of you. My laws won't write themselves, you know!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_YAROSLAV_1</Tag>
 		<English>As a patron of learning, I'd like some help from you to educate my society. Do we have a deal?</English>
-		<French>As a patron of learning, I'd like some help from you to educate my society. Do we have a deal?</French>
+		<French>En protecteur du savoir, j'aimerais votre aide pour instruire mon peuple. March&#233; conclu ?</French>
 		<German>Als F&#246;rderer des Wissen w&#252;rde ich gerne diese Hilfe von euch in Anspruch nehmen um mein Volk auszubilden. Schlagt ihr ein?</German>
-		<Italian>As a patron of learning, I'd like some help from you to educate my society. Do we have a deal?</Italian>
-		<Spanish>As a patron of learning, I'd like some help from you to educate my society. Do we have a deal?</Spanish>
+		<Italian>Come protettore del sapere, vorrei il tuo aiuto per istruire il mio popolo. Affare fatto?</Italian>
+		<Spanish>Como protector del saber, querr&#237;a vuestra ayuda para instruir a mi pueblo. &#191;Trato hecho?</Spanish>
 		<Portuguese>As a patron of learning, I'd like some help from you to educate my society. Do we have a deal?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_YAROSLAV_1</Tag>
 		<English>If you don't want to make me mad I suggest you give me this. You don't want to spoil our relations, do you?</English>
-		<French>If you don't want to make me mad I suggest you give me this. You don't want to spoil our relations, do you?</French>
+		<French>Si vous ne voulez pas me f&#226;cher, je vous sugg&#232;re de me donner ceci. Vous ne voulez pas g&#226;cher nos relations, n'est-ce pas ?</French>
 		<German>Wenn ihr mich nicht &#228;rgern wollt, dann schlage ich vor ihr gebt mir dies. Ihr wollt unsere Beziehungen doch nicht verderben, oder?</German>
-		<Italian>If you don't want to make me mad I suggest you give me this. You don't want to spoil our relations, do you?</Italian>
-		<Spanish>If you don't want to make me mad I suggest you give me this. You don't want to spoil our relations, do you?</Spanish>
+		<Italian>Se non vuoi farmi arrabbiare, ti suggerisco di darmi questo. Non vorrai rovinare i nostri rapporti, vero?</Italian>
+		<Spanish>Si no quer&#233;is enfadarme, os sugiero que me deis esto. No querr&#233;is estropear nuestras relaciones, &#191;verdad?</Spanish>
 		<Portuguese>If you don't want to make me mad I suggest you give me this. You don't want to spoil our relations, do you?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_YAROSLAV_1</Tag>
 		<English>I suggest you give us this if you don't want to spend the rest of your life imprisoned like my brother...</English>
-		<French>I suggest you give us this if you don't want to spend the rest of your life imprisoned like my brother...</French>
+		<French>Je vous sugg&#232;re de nous donner ceci si vous ne voulez pas finir vos jours en prison comme mon fr&#232;re...</French>
 		<German>Ich schlage vor ihr gebt uns dies, wenn ihr nicht den Rest eures Leben eingekerkert sein wollt wie mein Bruder...</German>
-		<Italian>I suggest you give us this if you don't want to spend the rest of your life imprisoned like my brother...</Italian>
-		<Spanish>I suggest you give us this if you don't want to spend the rest of your life imprisoned like my brother...</Spanish>
+		<Italian>Ti suggerisco di darci questo se non vuoi passare il resto della vita in prigione come mio fratello...</Italian>
+		<Spanish>Os sugiero que nos deis esto si no quer&#233;is pasar el resto de vuestra vida preso como mi hermano...</Spanish>
 		<Portuguese>I suggest you give us this if you don't want to spend the rest of your life imprisoned like my brother...</Portuguese>
 	</TEXT>
 		<!-- Moscow 1st leader - Ivan IV -->
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_IVAN_IV_1</Tag>
 		<English>I am honored to meet you, [CT_NAME]. I am the great [OUR_NAME] of the [OUR_CIV_ADJ] people, inhabitants of [OUR_CIV_SHORT].</English>
-		<French>I am honored to meet you, [CT_NAME]. I am the great [OUR_NAME] of the [OUR_CIV_ADJ] people, inhabitants of [OUR_CIV_SHORT].</French>
+		<French>C'est un honneur de vous rencontrer, [CT_NAME]. Je suis le grand [OUR_NAME], souverain de [OUR_CIV_SHORT].</French>
 		<German>Ich bin geehrt euch zu treffen, [CT_NAME]. Ich bin der gro&#223;e [OUR_NAME] vom [OUR_CIV_ADJ] Volk, Bewohner von [OUR_CIV_SHORT].</German>
-		<Italian>I am honored to meet you, [CT_NAME]. I am the great [OUR_NAME] of the [OUR_CIV_ADJ] people, inhabitants of [OUR_CIV_SHORT].</Italian>
-		<Spanish>I am honored to meet you, [CT_NAME]. I am the great [OUR_NAME] of the [OUR_CIV_ADJ] people, inhabitants of [OUR_CIV_SHORT].</Spanish>
+		<Italian>&#200; un onore conoscerti, [CT_NAME]. Sono il grande [OUR_NAME], sovrano di [OUR_CIV_SHORT].</Italian>
+		<Spanish>Es un honor conoceros, [CT_NAME]. Soy el gran [OUR_NAME], soberano de [OUR_CIV_SHORT].</Spanish>
 		<Portuguese>I am honored to meet you, [CT_NAME]. I am the great [OUR_NAME] of the [OUR_CIV_ADJ] people, inhabitants of [OUR_CIV_SHORT].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_IVAN_IV_2</Tag>
 		<English>Hello, [CT_NAME]. I am [OUR_NAME], czar of [OUR_CIV_SHORT]. Do you want to discover why they call me the Terrible?</English>
-		<French>Hello, [CT_NAME]. I am [OUR_NAME], czar of [OUR_CIV_SHORT]. Do you want to discover why they call me the Terrible?</French>
+		<French>Bonjour, [CT_NAME]. Je suis [OUR_NAME], tsar de [OUR_CIV_SHORT]. Voulez-vous d&#233;couvrir pourquoi on m'appelle le Terrible ?</French>
 		<German>Seid gegr&#252;t, [CT_NAME]. Ich bin [OUR_NAME], Zar von [OUR_CIV_SHORT]. Willst Du wissen warum ich "der Schreckliche" genannt werde?</German>
-		<Italian>Hello, [CT_NAME]. I am [OUR_NAME], czar of [OUR_CIV_SHORT]. Do you want to discover why they call me the Terrible?</Italian>
+		<Italian>Salve, [CT_NAME]. Sono [OUR_NAME], zar di [OUR_CIV_SHORT]. Vuoi scoprire perch&#233; mi chiamano il Terribile?</Italian>
 		<Spanish>Hola, [CT_NAME]. Soy [OUR_NAME], el zar de [OUR_CIV_SHORT]. Queres saber por qu me llaman &#34;El Terrible.&#34;?</Spanish>
 		<Portuguese>Hello, [CT_NAME]. I am [OUR_NAME], czar of [OUR_CIV_SHORT]. Do you want to discover why they call me the Terrible?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_IVAN_IV_3</Tag>
 		<English>Two Romes have fallen but the third exists, and there will not be a fourth.</English>
-		<French>Two Romes have fallen but the third exists, and there will not be a fourth.</French>
+		<French>Deux Romes sont tomb&#233;es, mais la troisi&#232;me demeure, et il n'y en aura pas de quatri&#232;me.</French>
 		<German>Zwei Roms sind gefallen aber ein Drittes existiert, und es wird kein Viertes geben.</German>
-		<Italian>Two Romes have fallen but the third exists, and there will not be a fourth.</Italian>
-		<Spanish>Two Romes have fallen but the third exists, and there will not be a fourth.</Spanish>
+		<Italian>Due Rome sono cadute, ma la terza esiste, e non ce ne sar&#224; una quarta.</Italian>
+		<Spanish>Dos Romas han ca&#237;do, pero la tercera existe, y no habr&#225; una cuarta.</Spanish>
 		<Portuguese>Two Romes have fallen but the third exists, and there will not be a fourth.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_IVAN_IV_1</Tag>
 		<English>No! I absolutely refuse to speak with you!</English>
-		<French>No! I absolutely refuse to speak with you!</French>
+		<French>Non ! Je refuse absolument de vous parler !</French>
 		<German>Nein! Ich lehne es strikt ab mit euch zu sprechen!</German>
-		<Italian>No! I absolutely refuse to speak with you!</Italian>
-		<Spanish>No! I absolutely refuse to speak with you!</Spanish>
+		<Italian>No! Mi rifiuto assolutamente di parlarti!</Italian>
+		<Spanish>&#161;No! &#161;Me niego rotundamente a hablar con vos!</Spanish>
 		<Portuguese>No! I absolutely refuse to speak with you!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_IVAN_IV_2</Tag>
 		<English>You stinky dog! Go away!</English>
-		<French>You stinky dog! Go away!</French>
+		<French>Sale chien ! Allez-vous-en !</French>
 		<German>Ihr seid ein r&#228;udiger Hund! Verschwindet!</German>
-		<Italian>You stinky dog! Go away!</Italian>
+		<Italian>Cane puzzolente! Vattene!</Italian>
 		<Spanish>Perro apestoso! Largaos!</Spanish>
 		<Portuguese>You stinky dog! Go away!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_IVAN_IV_1</Tag>
 		<English>This war won't end until you and your entire army will be sitting in my court... impaled on poles!</English>
-		<French>This war won't end until you and your entire army will be sitting in my court... impaled on poles!</French>
+		<French>Cette guerre ne finira pas avant que vous et toute votre arm&#233;e si&#233;giez &#224; ma cour... empal&#233;s sur des pieux !</French>
 		<German>Dieser Krieg wird nicht enden bevor ihr und euer gesamtes Heer in meinem Hof sitzen werdet... aufgespie&#223;t auf Pf&#228;hlen!</German>
-		<Italian>This war won't end until you and your entire army will be sitting in my court... impaled on poles!</Italian>
+		<Italian>Questa guerra non finir&#224; finch&#233; tu e tutto il tuo esercito non sarete seduti alla mia corte... impalati!</Italian>
 		<Spanish>Esta guerra no terminar hasta que vos y todo vuestro ejrcito estn sentados en mi corte... empalados en mis estacas!</Spanish>
 		<Portuguese>This war won't end until you and your entire army will be sitting in my court... impaled on poles!</Portuguese>
 	</TEXT>
@@ -654,9 +654,9 @@
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_IVAN_IV_1</Tag>
 		<English>Oh, [CT_NAME]! Wait a second... I'll finish torturing this basurman and I'll be with you!</English>
-		<French>Oh, [CT_NAME]! Wait a second... I'll finish torturing this basurman and I'll be with you!</French>
+		<French>Oh, [CT_NAME] ! Un instant... je finis de torturer ce m&#233;cr&#233;ant et je suis &#224; vous !</French>
 		<German>Oh, [CT_NAME]! Wartet einen Moment... Ich beende noch die Folter dieses Muselmannes dann k&#252;mmere ich mich um euch!</German>
-		<Italian>Oh, [CT_NAME]! Wait a second... I'll finish torturing this basurman and I'll be with you!</Italian>
+		<Italian>Oh, [CT_NAME]! Un attimo... finisco di torturare questo miscredente e sono da te!</Italian>
 		<Spanish>Oh, [CT_NAME]! Esperad un segundo... dejadme terminar de torturar a este basurman y luego os atiendo.</Spanish>
 		<Portuguese>Oh, [CT_NAME]! Wait a second... I'll finish torturing this basurman and I'll be with you!</Portuguese>
 	</TEXT>
@@ -672,9 +672,9 @@
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_IVAN_IV_1</Tag>
 		<English>Right on time, [CT_NAME]! I have prepared a pole just for you!</English>
-		<French>Right on time, [CT_NAME]! I have prepared a pole just for you!</French>
+		<French>Juste &#224; temps, [CT_NAME] ! J'ai pr&#233;par&#233; un pieu rien que pour vous !</French>
 		<German>Zur rechten Zeit, [CT_NAME]! Ich habe extra f&#252;r euch einen Pfahl aufgestellt!</German>
-		<Italian>Right on time, [CT_NAME]! I have prepared a pole just for you!</Italian>
+		<Italian>Giusto in tempo, [CT_NAME]! Ho preparato un palo apposta per te!</Italian>
 		<Spanish>Os doy la bienvenida, [CT_NAME], He preparado una estaca solo para vos!</Spanish>
 		<Portuguese>Right on time, [CT_NAME]! I have prepared a pole just for you!</Portuguese>
 	</TEXT>
@@ -690,9 +690,9 @@
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_IVAN_IV_2</Tag>
 		<English>[OUR_CIV_SHORT] could use this, you know?</English>
-		<French>[OUR_CIV_SHORT] could use this, you know?</French>
+		<French>[OUR_CIV_SHORT] pourrait bien en faire usage, vous savez ?</French>
 		<German>[OUR_CIV_SHORT] kann das gebrauchen.</German>
-		<Italian>[OUR_CIV_SHORT] could use this, you know?</Italian>
+		<Italian>A [OUR_CIV_SHORT] farebbe comodo questo, sai?</Italian>
 		<Spanish>[OUR_CIV_SHORT] poda utilizar esto, sabis?</Spanish>
 		<Portuguese>[OUR_CIV_SHORT] could use this, you know?</Portuguese>
 	</TEXT>
@@ -708,27 +708,27 @@
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_IVAN_IV_2</Tag>
 		<English>Peace is the biggest struggle. Time to pay up, [CT_NAME].</English>
-		<French>Peace is the biggest struggle. Time to pay up, [CT_NAME].</French>
+		<French>La paix est le plus grand des combats. Il est temps de payer, [CT_NAME].</French>
 		<German>Friede ist die gr&#246;&#223;te Anstrengung. Zeit zum Zahlen, [CT_NAME].</German>
-		<Italian>Peace is the biggest struggle. Time to pay up, [CT_NAME].</Italian>
-		<Spanish>Peace is the biggest struggle. Time to pay up, [CT_NAME].</Spanish>
+		<Italian>La pace &#232; la lotta pi&#249; grande. &#200; ora di pagare, [CT_NAME].</Italian>
+		<Spanish>La paz es la mayor de las luchas. Es hora de pagar, [CT_NAME].</Spanish>
 		<Portuguese>Peace is the biggest struggle. Time to pay up, [CT_NAME].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_IVAN_IV_1</Tag>
 		<English>Give me this or be impaled!</English>
-		<French>Give me this or be impaled!</French>
+		<French>Donnez-moi ceci ou soyez empal&#233; !</French>
 		<German>Gebt mir das oder werdet gepf&#228;hlt!</German>
-		<Italian>Give me this or be impaled!</Italian>
+		<Italian>Dammi questo o sarai impalato!</Italian>
 		<Spanish>Dadme sto o seris empalado!</Spanish>
 		<Portuguese>Give me this or be impaled!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_IVAN_IV_2</Tag>
 		<English>Pay your debts, dog!</English>
-		<French>Pay your debts, dog!</French>
+		<French>Payez vos dettes, chien !</French>
 		<German>Zahlt eure Schulden, Hund!</German>
-		<Italian>Pay your debts, dog!</Italian>
+		<Italian>Paga i tuoi debiti, cane!</Italian>
 		<Spanish>Pagad vuestras deudas, perro!</Spanish>
 		<Portuguese>Pay your debts, dog!</Portuguese>
 	</TEXT>
@@ -736,209 +736,209 @@
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_GUSTAV_ADOLF_1</Tag>
 		<English>Greetings from the great king of [OUR_CIV_SHORT], [OUR_NAME]! Are you looking for peace and an alliance with us or demand war?</English>
-		<French>Greetings from the great king of [OUR_CIV_SHORT], [OUR_NAME]! Are you looking for peace and an alliance with us or demand war?</French>
+		<French>Salutations du grand roi de [OUR_CIV_SHORT], [OUR_NAME] ! Cherchez-vous la paix et une alliance avec nous, ou r&#233;clamez-vous la guerre ?</French>
 		<German>Gr&#252;&#223;e vom gro&#223;en K&#246;nig von [OUR_CIV_SHORT], [OUR_NAME]! Sucht ihr Frieden und wollt euch mit uns verb&#252;nden oder fordert ihr Krieg?</German>
-		<Italian>Greetings from the great king of [OUR_CIV_SHORT], [OUR_NAME]! Are you looking for peace and an alliance with us or demand war?</Italian>
-		<Spanish>Greetings from the great king of [OUR_CIV_SHORT], [OUR_NAME]! Are you looking for peace and an alliance with us or demand war?</Spanish>
+		<Italian>Saluti dal grande re di [OUR_CIV_SHORT], [OUR_NAME]! Cerchi la pace e un'alleanza con noi o pretendi la guerra?</Italian>
+		<Spanish>&#161;Saludos del gran rey de [OUR_CIV_SHORT], [OUR_NAME]! &#191;Busc&#225;is la paz y una alianza con nosotros, o exig&#237;s la guerra?</Spanish>
 		<Portuguese>Greetings from the great king of [OUR_CIV_SHORT], [OUR_NAME]! Are you looking for peace and an alliance with us or demand war?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_GUSTAV_ADOLF_2</Tag>
 		<English>The Lord God is my armor!</English>
-		<French>The Lord God is my armor!</French>
+		<French>Le Seigneur Dieu est mon armure !</French>
 		<German>Gott ist mein Schild!</German>
-		<Italian>The Lord God is my armor!</Italian>
-		<Spanish>The Lord God is my armor!</Spanish>
+		<Italian>Il Signore Dio &#232; la mia armatura!</Italian>
+		<Spanish>&#161;El Se&#241;or Dios es mi armadura!</Spanish>
 		<Portuguese>The Lord God is my armor!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_GUSTAV_ADOLF_1</Tag>
 		<English>I don't speak to traitors!</English>
-		<French>I don't speak to traitors!</French>
+		<French>Je ne parle pas aux tra&#238;tres !</French>
 		<German>Ich rede nicht mit Verr&#228;tern!</German>
-		<Italian>I don't speak to traitors!</Italian>
-		<Spanish>I don't speak to traitors!</Spanish>
+		<Italian>Non parlo con i traditori!</Italian>
+		<Spanish>&#161;No hablo con traidores!</Spanish>
 		<Portuguese>I don't speak to traitors!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_GUSTAV_ADOLF_1</Tag>
 		<English>Peace, [CT_NAME]?! I'm not done with you yet!</English>
-		<French>Peace, [CT_NAME]?! I'm not done with you yet!</French>
+		<French>La paix, [CT_NAME] ?! Je n'en ai pas encore fini avec vous !</French>
 		<German>Friede, [CT_NAME]?! Ich bin mit euch noch nicht fertig!</German>
-		<Italian>Peace, [CT_NAME]?! I'm not done with you yet!</Italian>
-		<Spanish>Peace, [CT_NAME]?! I'm not done with you yet!</Spanish>
+		<Italian>La pace, [CT_NAME]?! Non ho ancora finito con te!</Italian>
+		<Spanish>&#161;&#191;La paz, [CT_NAME]?! &#161;Todav&#237;a no he terminado con vos!</Spanish>
 		<Portuguese>Peace, [CT_NAME]?! I'm not done with you yet!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_GUSTAV_ADOLF_1</Tag>
 		<English>Welcome again! I will show you how the restoration of my castle is going.</English>
-		<French>Welcome again! I will show you how the restoration of my castle is going.</French>
+		<French>Soyez &#224; nouveau le bienvenu ! Je vais vous montrer o&#249; en est la restauration de mon ch&#226;teau.</French>
 		<German>Nochmals willkommen! Ich zeige euch Fortschritt des Wiederaufbaus meiner Burg.</German>
-		<Italian>Welcome again! I will show you how the restoration of my castle is going.</Italian>
-		<Spanish>Welcome again! I will show you how the restoration of my castle is going.</Spanish>
+		<Italian>Bentornato! Ti mostrer&#242; a che punto &#232; il restauro del mio castello.</Italian>
+		<Spanish>&#161;Bienvenido de nuevo! Os ense&#241;ar&#233; c&#243;mo va la restauraci&#243;n de mi castillo.</Spanish>
 		<Portuguese>Welcome again! I will show you how the restoration of my castle is going.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_GUSTAV_ADOLF_1</Tag>
 		<English>Well, if it isn't [CT_NAME]... What is that you want from the great [OUR_NAME]?</English>
-		<French>Well, if it isn't [CT_NAME]... What is that you want from the great [OUR_NAME]?</French>
+		<French>Tiens, si ce n'est pas [CT_NAME]... Que voulez-vous du grand [OUR_NAME] ?</French>
 		<German>Nun falls es das nicht ist [CT_NAME]... Was m&#246;chtet ihr vom gro&#223;en [OUR_NAME]?</German>
-		<Italian>Well, if it isn't [CT_NAME]... What is that you want from the great [OUR_NAME]?</Italian>
-		<Spanish>Well, if it isn't [CT_NAME]... What is that you want from the great [OUR_NAME]?</Spanish>
+		<Italian>Guarda chi si vede, [CT_NAME]... Che cosa vuoi dal grande [OUR_NAME]?</Italian>
+		<Spanish>Vaya, si es [CT_NAME]... &#191;Qu&#233; quer&#233;is del gran [OUR_NAME]?</Spanish>
 		<Portuguese>Well, if it isn't [CT_NAME]... What is that you want from the great [OUR_NAME]?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_GUSTAV_ADOLF_1</Tag>
 		<English>Help [OUR_CIV_SHORT], [CT_NAME], and we will be grateful!</English>
-		<French>Help [OUR_CIV_SHORT], [CT_NAME], and we will be grateful!</French>
+		<French>Aidez [OUR_CIV_SHORT], [CT_NAME], et nous vous en serons reconnaissants !</French>
 		<German>Helft [OUR_CIV_SHORT], [CT_NAME], und wir werden dankbar sein!</German>
-		<Italian>Help [OUR_CIV_SHORT], [CT_NAME], and we will be grateful!</Italian>
-		<Spanish>Help [OUR_CIV_SHORT], [CT_NAME], and we will be grateful!</Spanish>
+		<Italian>Aiuta [OUR_CIV_SHORT], [CT_NAME], e te ne saremo grati!</Italian>
+		<Spanish>&#161;Ayudad a [OUR_CIV_SHORT], [CT_NAME], y os lo agradeceremos!</Spanish>
 		<Portuguese>Help [OUR_CIV_SHORT], [CT_NAME], and we will be grateful!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_GUSTAV_ADOLF_1</Tag>
 		<English>So, any chance you will share the following with your allies, the [OUR_CIV_ADJ:1]?</English>
-		<French>So, any chance you will share the following with your allies, the [OUR_CIV_ADJ:1]?</French>
+		<French>Alors, partageriez-vous ceci avec vos alli&#233;s ?</French>
 		<German>Gibt es eine M&#246;glichkeit dass ihr folgendes mit eurem Verb&#252;ndeten, den [OUR_CIV_ADJ:1], teilt?</German>
-		<Italian>So, any chance you will share the following with your allies, the [OUR_CIV_ADJ:1]?</Italian>
-		<Spanish>So, any chance you will share the following with your allies, the [OUR_CIV_ADJ:1]?</Spanish>
+		<Italian>Allora, condivideresti questo con i tuoi alleati?</Italian>
+		<Spanish>Entonces, &#191;compartir&#237;ais esto con vuestros aliados?</Spanish>
 		<Portuguese>So, any chance you will share the following with your allies, the [OUR_CIV_ADJ:1]?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_GUSTAV_ADOLF_1</Tag>
 		<English>[OUR_NAME] demands this! Do not test his patience!</English>
-		<French>[OUR_NAME] demands this! Do not test his patience!</French>
+		<French>[OUR_NAME] l'exige ! Ne mettez pas sa patience &#224; l'&#233;preuve !</French>
 		<German>[OUR_NAME] fordert dies! Stellt seine Geduld nicht auf die Probe!</German>
-		<Italian>[OUR_NAME] demands this! Do not test his patience!</Italian>
-		<Spanish>[OUR_NAME] demands this! Do not test his patience!</Spanish>
+		<Italian>[OUR_NAME] lo esige! Non mettere alla prova la sua pazienza!</Italian>
+		<Spanish>&#161;[OUR_NAME] lo exige! &#161;No pong&#225;is a prueba su paciencia!</Spanish>
 		<Portuguese>[OUR_NAME] demands this! Do not test his patience!</Portuguese>
 	</TEXT>
 		<!-- Hungarian 1st leader - Istv&#225;n I -->
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_STEPHEN_1</Tag>
 		<English>I am [OUR_NAME] of [OUR_CIV_SHORT]! Welcome to my kingdom, [CT_NAME]. It is through divine will that I am here before you; to what do YOU owe your presence before me?</English>
-		<French>I am [OUR_NAME] of [OUR_CIV_SHORT]! Welcome to my kingdom, [CT_NAME]. It is through divine will that I am here before you; to what do YOU owe your presence before me?</French>
+		<French>Je suis [OUR_NAME] de [OUR_CIV_SHORT] ! Bienvenue dans mon royaume, [CT_NAME]. C'est par la volont&#233; divine que je me tiens devant vous ; &#224; quoi devez-VOUS votre pr&#233;sence devant moi ?</French>
 		<German>Ich bin [OUR_NAME] von [OUR_CIV_SHORT]! Willkommen in meinem K&#246;nigreich, [CT_NAME]. Es ist der g&#246;ttliche Wille dass ich vor Euch hier bin; wem verdankt IHR eure Anwesenheit vor mir?</German>
-		<Italian>I am [OUR_NAME] of [OUR_CIV_SHORT]! Welcome to my kingdom, [CT_NAME]. It is through divine will that I am here before you; to what do YOU owe your presence before me?</Italian>
-		<Spanish>I am [OUR_NAME] of [OUR_CIV_SHORT]! Welcome to my kingdom, [CT_NAME]. It is through divine will that I am here before you; to what do YOU owe your presence before me?</Spanish>
+		<Italian>Sono [OUR_NAME] di [OUR_CIV_SHORT]! Benvenuto nel mio regno, [CT_NAME]. &#200; per volont&#224; divina che sono qui davanti a te; a che cosa devi TU la tua presenza davanti a me?</Italian>
+		<Spanish>&#161;Soy [OUR_NAME] de [OUR_CIV_SHORT]! Bienvenido a mi reino, [CT_NAME]. Es por voluntad divina que me hallo ante vos; &#191;a qu&#233; deb&#233;is VOS vuestra presencia ante m&#237;?</Spanish>
 		<Portuguese>I am [OUR_NAME] of [OUR_CIV_SHORT]! Welcome to my kingdom, [CT_NAME]. It is through divine will that I am here before you; to what do YOU owe your presence before me?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_STEPHEN_2</Tag>
 		<English>If you associate with wise men, you will become wise; if you deal with fools, you will become one of them. So, [CT_NAME], are you that wise that you come in peace?</English>
-		<French>If you associate with wise men, you will become wise; if you deal with fools, you will become one of them. So, [CT_NAME], are you that wise that you come in peace?</French>
+		<French>Qui fr&#233;quente les sages devient sage ; qui traite avec les sots devient l'un d'eux. Alors, [CT_NAME], &#234;tes-vous assez sage pour venir en paix ?</French>
 		<German>Wenn man sich mit den Weisen abgibt, so wird man selbst auch weise; wenn man sich mit Dummk&#246;pfen besch&#228;ftigt, wird man einer von ihnen. Also, [CT_NAME], seid Ihr so weise, dass Ihr in Frieden kommt?</German>
 		<Italian>Se tu frequenti uomini saggi, anche tu lo diventerai; se hai a che fare con gli stupidi, diventerai uno di loro; Quindi, [CT_NAME], sei tu uno di quei saggi che vengono qui in pace?</Italian>
-		<Spanish>If you associate with wise men, you will become wise; if you deal with fools, you will become one of them. So, [CT_NAME], are you that wise that you come in peace?</Spanish>
+		<Spanish>Quien anda con sabios se vuelve sabio; quien trata con necios acaba siendo uno de ellos. As&#237; que, [CT_NAME], &#191;sois tan sabio como para venir en paz?</Spanish>
 		<Portuguese>If you associate with wise men, you will become wise; if you deal with fools, you will become one of them. So, [CT_NAME], are you that wise that you come in peace?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_STEPHEN_3</Tag>
 		<English>Be strong lest prosperity lifts you up too much or adversity cast you down. Be humble in this life that God may raise you up in the next.</English>
-		<French>Be strong lest prosperity lifts you up too much or adversity cast you down. Be humble in this life that God may raise you up in the next.</French>
-		<German>Be strong lest prosperity lifts you up too much or adversity cast you down. Be humble in this life that God may raise you up in the next.</German>
-		<Italian>Be strong lest prosperity lifts you up too much or adversity cast you down. Be humble in this life that God may raise you up in the next.</Italian>
-		<Spanish>Be strong lest prosperity lifts you up too much or adversity cast you down. Be humble in this life that God may raise you up in the next.</Spanish>
+		<French>Sois fort, de peur que la prosp&#233;rit&#233; ne t'&#233;l&#232;ve trop ou que l'adversit&#233; ne t'abatte. Sois humble en cette vie, afin que Dieu t'&#233;l&#232;ve dans l'autre.</French>
+		<German>Seid stark, damit Euch das Gl&#252;ck nicht zu sehr erhebt und das Ungl&#252;ck nicht niederwirft. Seid dem&#252;tig in diesem Leben, damit Gott Euch im n&#228;chsten erh&#246;he.</German>
+		<Italian>Sii forte, perch&#233; la prosperit&#224; non ti innalzi troppo n&#233; l'avversit&#224; ti abbatta. Sii umile in questa vita, perch&#233; Dio ti innalzi nell'altra.</Italian>
+		<Spanish>S&#233; fuerte, para que la prosperidad no te encumbre demasiado ni la adversidad te abata. S&#233; humilde en esta vida, para que Dios te ensalce en la otra.</Spanish>
 		<Portuguese>Be strong lest prosperity lifts you up too much or adversity cast you down. Be humble in this life that God may raise you up in the next.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_STEPHEN_1</Tag>
 		<English>Insubordination is a pestilence in the kingdom. I have nothing to say to you.</English>
-		<French>Insubordination is a pestilence in the kingdom. I have nothing to say to you.</French>
+		<French>L'insubordination est une peste dans le royaume. Je n'ai rien &#224; vous dire.</French>
 		<German>Ungehorsamkeit ist wahrlich eine Pest im gesamten K&#246;nigreich. Ich habe Euch nichts zu sagen.</German>
 		<Italian>L'insubordinazione &#232; come una pestilenza per il regno. Io non ho niente da dirti.</Italian>
-		<Spanish>Insubordination is a pestilence in the kingdom. I have nothing to say to you.</Spanish>
+		<Spanish>La insubordinaci&#243;n es una peste en el reino. No tengo nada que deciros.</Spanish>
 		<Portuguese>Insubordination is a pestilence in the kingdom. I have nothing to say to you.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_STEPHEN_2</Tag>
 		<English>Don't come back until you've converted, you pagan son of a badger!</English>
-		<French>Don't come back until you've converted, you pagan son of a badger!</French>
-		<German>Don't come back until you've converted, you pagan son of a badger!</German>
-		<Italian>Don't come back until you've converted, you pagan son of a badger!</Italian>
-		<Spanish>Don't come back until you've converted, you pagan son of a badger!</Spanish>
+		<French>Ne revenez pas avant de vous &#234;tre converti, fils de blaireau pa&#239;en !</French>
+		<German>Kommt erst wieder, wenn Ihr bekehrt seid, Ihr heidnischer Dachssohn!</German>
+		<Italian>Non tornare finch&#233; non ti sarai convertito, pagano figlio di un tasso!</Italian>
+		<Spanish>&#161;No volv&#225;is hasta haberos convertido, pagano hijo de un tej&#243;n!</Spanish>
 		<Portuguese>Don't come back until you've converted, you pagan son of a badger!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_STEPHEN_1</Tag>
 		<English>A patient king reigns, but an impatient king is a tyrant. We can not have peace with tyrants.</English>
-		<French>A patient king reigns, but an impatient king is a tyrant. We can not have peace with tyrants.</French>
+		<French>Un roi patient r&#232;gne, un roi impatient est un tyran. Nous ne pouvons pas faire la paix avec les tyrans.</French>
 		<German>Geduldige K&#246;nige herrschen, ungeduldige jedoch tyrannisieren. Mit Tyrannen k&#246;nnen wir keinen Frieden schlie&#223;en!</German>
 		<Italian>I re pazienti regnano, gli impazienti tiranneggiano. Coi tiranni noi non facciamo pace!</Italian>
-		<Spanish>A patient king reigns, but an impatient king is a tyrant. We can not have peace with tyrants.</Spanish>
+		<Spanish>Un rey paciente reina, pero un rey impaciente es un tirano. No podemos hacer la paz con tiranos.</Spanish>
 		<Portuguese>A patient king reigns, but an impatient king is a tyrant. We can not have peace with tyrants.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_STEPHEN_2</Tag>
 		<English>Talk to the Holy Right, [CT_NAME]!</English>
-		<French>Talk to the Holy Right, [CT_NAME]!</French>
-		<German>Talk to the Holy Right, [CT_NAME]!</German>
-		<Italian>Talk to the Holy Right, [CT_NAME]!</Italian>
-		<Spanish>Talk to the Holy Right, [CT_NAME]!</Spanish>
+		<French>Parlez-en &#224; la Sainte Dextre, [CT_NAME] !</French>
+		<German>Sprecht mit der Heiligen Rechten, [CT_NAME]!</German>
+		<Italian>Parlane con la Santa Destra, [CT_NAME]!</Italian>
+		<Spanish>&#161;Habladlo con la Santa Diestra, [CT_NAME]!</Spanish>
 		<Portuguese>Talk to the Holy Right, [CT_NAME]!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_STEPHEN_1</Tag>
 		<English>Welcome back to my palace, [CT_NAME]! I thank God that I can receive an honorable ruler like you in my kingdom.</English>
-		<French>Welcome back to my palace, [CT_NAME]! I thank God that I can receive an honorable ruler like you in my kingdom.</French>
-		<German>Welcome back to my palace, [CT_NAME]! I thank God that I can receive an honorable ruler like you in my kingdom.</German>
-		<Italian>Welcome back to my palace, [CT_NAME]! I thank God that I can receive an honorable ruler like you in my kingdom.</Italian>
-		<Spanish>Welcome back to my palace, [CT_NAME]! I thank God that I can receive an honorable ruler like you in my kingdom.</Spanish>
+		<French>Bienvenue &#224; nouveau dans mon palais, [CT_NAME] ! Je remercie Dieu de pouvoir recevoir un souverain aussi honorable dans mon royaume.</French>
+		<German>Willkommen zur&#252;ck in meinem Palast, [CT_NAME]! Ich danke Gott, dass ich einen so ehrenwerten Herrscher wie Euch in meinem K&#246;nigreich empfangen darf.</German>
+		<Italian>Bentornato nel mio palazzo, [CT_NAME]! Ringrazio Dio di poter ricevere un sovrano cos&#236; onorevole nel mio regno.</Italian>
+		<Spanish>&#161;Bienvenido de nuevo a mi palacio, [CT_NAME]! Doy gracias a Dios por poder recibir en mi reino a un soberano tan honorable.</Spanish>
 		<Portuguese>Welcome back to my palace, [CT_NAME]! I thank God that I can receive an honorable ruler like you in my kingdom.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_STEPHEN_2</Tag>
 		<English>God with you, my friend [CT_NAME]!</English>
-		<French>God with you, my friend [CT_NAME]!</French>
+		<French>Dieu soit avec vous, mon ami [CT_NAME] !</French>
 		<German>Gott mit Euch, mein Freund [CT_NAME]!</German>
 		<Italian>Dio sia con te e benedica la nostra amicizia, [CT_NAME]!</Italian>
-		<Spanish>God with you, my friend [CT_NAME]!</Spanish>
+		<Spanish>&#161;Dios sea con vos, mi amigo [CT_NAME]!</Spanish>
 		<Portuguese>God with you, my friend [CT_NAME]!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_STEPHEN_1</Tag>
 		<English>Go! Go with God, but go, [CT_NAME]!</English>
-		<French>Go! Go with God, but go, [CT_NAME]!</French>
+		<French>Allez ! Allez avec Dieu, mais allez-vous-en, [CT_NAME] !</French>
 		<German>Geht! Geht mit Gott, aber geht, [CT_NAME]!</German>
 		<Italian>Vai via! Vai con Dio, ma vai via, [CT_NAME]!</Italian>
-		<Spanish>Go! Go with God, but go, [CT_NAME]!</Spanish>
+		<Spanish>&#161;Id! &#161;Id con Dios, pero marchaos, [CT_NAME]!</Spanish>
 		<Portuguese>Go! Go with God, but go, [CT_NAME]!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_STEPHEN_2</Tag>
 		<English>Oh, it's you, [CT_NAME]. Did you postpone your weekly chat with the devil to talk to me?</English>
-		<French>Oh, it's you, [CT_NAME]. Did you postpone your weekly chat with the devil to talk to me?</French>
-		<German>Oh, it's you, [CT_NAME]. Did you postpone your weekly chat with the devil to talk to me?</German>
-		<Italian>Oh, it's you, [CT_NAME]. Did you postpone your weekly chat with the devil to talk to me?</Italian>
-		<Spanish>Oh, it's you, [CT_NAME]. Did you postpone your weekly chat with the devil to talk to me?</Spanish>
+		<French>Oh, c'est vous, [CT_NAME]. Vous avez report&#233; votre causerie hebdomadaire avec le diable pour me parler ?</French>
+		<German>Ach, Ihr seid es, [CT_NAME]. Habt Ihr Euer w&#246;chentliches Plauderst&#252;ndchen mit dem Teufel verschoben, um mit mir zu reden?</German>
+		<Italian>Oh, sei tu, [CT_NAME]. Hai rimandato la tua chiacchierata settimanale con il diavolo per parlare con me?</Italian>
+		<Spanish>Oh, sois vos, [CT_NAME]. &#191;Hab&#233;is aplazado vuestra charla semanal con el diablo para hablar conmigo?</Spanish>
 		<Portuguese>Oh, it's you, [CT_NAME]. Did you postpone your weekly chat with the devil to talk to me?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_STEPHEN_1</Tag>
 		<English>Even pagans like you can help the [OUR_EMPIRE] in times of need, [CT_NAME].</English>
-		<French>Even pagans like you can help the [OUR_EMPIRE] in times of need, [CT_NAME].</French>
-		<German>Even pagans like you can help the [OUR_EMPIRE] in times of need, [CT_NAME].</German>
-		<Italian>Even pagans like you can help the [OUR_EMPIRE] in times of need, [CT_NAME].</Italian>
-		<Spanish>Even pagans like you can help the [OUR_EMPIRE] in times of need, [CT_NAME].</Spanish>
+		<French>M&#234;me des pa&#239;ens comme vous peuvent aider notre royaume dans le besoin, [CT_NAME].</French>
+		<German>Selbst Heiden wie Ihr k&#246;nnen unserem Reich in der Not helfen, [CT_NAME].</German>
+		<Italian>Anche pagani come te possono aiutare il nostro regno nel bisogno, [CT_NAME].</Italian>
+		<Spanish>Incluso paganos como vos pueden ayudar a nuestro reino en tiempos de necesidad, [CT_NAME].</Spanish>
 		<Portuguese>Even pagans like you can help the [OUR_EMPIRE] in times of need, [CT_NAME].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_STEPHEN_1</Tag>
 		<English>I have the divine right to demand this, [CT_NAME]. If you don't pay up, God has a steamy pile of heavenly wrath in store for you.</English>
-		<French>I have the divine right to demand this, [CT_NAME]. If you don't pay up, God has a steamy pile of heavenly wrath in store for you.</French>
-		<German>I have the divine right to demand this, [CT_NAME]. If you don't pay up, God has a steamy pile of heavenly wrath in store for you.</German>
-		<Italian>I have the divine right to demand this, [CT_NAME]. If you don't pay up, God has a steamy pile of heavenly wrath in store for you.</Italian>
-		<Spanish>I have the divine right to demand this, [CT_NAME]. If you don't pay up, God has a steamy pile of heavenly wrath in store for you.</Spanish>
+		<French>J'ai le droit divin d'exiger ceci, [CT_NAME]. Si vous ne payez pas, Dieu vous r&#233;serve une bonne fourn&#233;e de col&#232;re c&#233;leste.</French>
+		<German>Ich habe das g&#246;ttliche Recht, dies zu verlangen, [CT_NAME]. Zahlt Ihr nicht, h&#228;lt Gott einen dampfenden Haufen himmlischen Kots f&#252;r Euch bereit.</German>
+		<Italian>Ho il diritto divino di esigere questo, [CT_NAME]. Se non paghi, Dio ti riserva una fumante dose d'ira celeste.</Italian>
+		<Spanish>Tengo el derecho divino de exigir esto, [CT_NAME]. Si no pag&#225;is, Dios os reserva una humeante raci&#243;n de ira celestial.</Spanish>
 		<Portuguese>I have the divine right to demand this, [CT_NAME]. If you don't pay up, God has a steamy pile of heavenly wrath in store for you.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_STEPHEN_1</Tag>
 		<English>Begad, give us what we want or you will know the wrath of God!</English>
-		<French>Begad, give us what we want or you will know the wrath of God!</French>
+		<French>Morbleu, donnez-nous ce que nous voulons ou vous conna&#238;trez la col&#232;re de Dieu !</French>
 		<German>Bei Gott, gebt uns, was wir fordern oder Ihr werdet den Zorn Gottes sp&#252;ren!</German>
 		<Italian>Dacci ci&#242; che chiediamo o conoscerai l'ira divina!</Italian>
-		<Spanish>Begad, give us what we want or you will know the wrath of God!</Spanish>
+		<Spanish>&#161;Pardiez, dadnos lo que queremos o conocer&#233;is la ira de Dios!</Spanish>
 		<Portuguese>Begad, give us what we want or you will know the wrath of God!</Portuguese>
 	</TEXT>
 		<!-- Hungarian 3rd leader - M&#225;ty&#225;s -->
@@ -953,500 +953,500 @@
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_MATTHIAS_2</Tag>
-		<English>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! I hope to many years of peace and cooperation between the [OUR_CIV_ADJ] and [CT_CIV_ADJ] empires!</English>
-		<French>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! I hope to many years of peace and cooperation between the [OUR_CIV_ADJ] and [CT_CIV_ADJ] empires!</French>
-		<German>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! I hope to many years of peace and cooperation between the [OUR_CIV_ADJ] and [CT_CIV_ADJ] empires!</German>
-		<Italian>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! I hope to many years of peace and cooperation between the [OUR_CIV_ADJ] and [CT_CIV_ADJ] empires!</Italian>
-		<Spanish>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! I hope to many years of peace and cooperation between the [OUR_CIV_ADJ] and [CT_CIV_ADJ] empires!</Spanish>
-		<Portuguese>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! I hope to many years of peace and cooperation between the [OUR_CIV_ADJ] and [CT_CIV_ADJ] empires!</Portuguese>
+		<English>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! Here's to many years of peace and cooperation between the [OUR_CIV_ADJ] and [CT_CIV_ADJ] empires!</English>
+		<French>Bienvenue en [OUR_CIV_SHORT], [CT_NAME]. Je suis [OUR_NAME] ! &#192; de longues ann&#233;es de paix et de coop&#233;ration entre nos empires !</French>
+		<German>Willkommen in [OUR_CIV_SHORT], [CT_NAME]. Ich bin [OUR_NAME]! Auf viele Jahre des Friedens und der Zusammenarbeit zwischen unseren beiden Reichen!</German>
+		<Italian>Benvenuto a [OUR_CIV_SHORT], [CT_NAME]. Sono [OUR_NAME]! A molti anni di pace e cooperazione tra i nostri imperi!</Italian>
+		<Spanish>Bienvenido a [OUR_CIV_SHORT], [CT_NAME]. &#161;Soy [OUR_NAME]! &#161;Por muchos a&#241;os de paz y cooperaci&#243;n entre nuestros imperios!</Spanish>
+		<Portuguese>Welcome to [OUR_CIV_SHORT], [CT_NAME]. I am [OUR_NAME]! Here's to many years of peace and cooperation between the [OUR_CIV_ADJ] and [CT_CIV_ADJ] empires!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_MATTHIAS_3</Tag>
 		<English>Welcome traveller. I am [OUR_NAME]. Do you have any books to contribute to my library?</English>
-		<French>Welcome traveller. I am [OUR_NAME]. Do you have any books to contribute to my library?</French>
+		<French>Bienvenue, voyageur. Je suis [OUR_NAME]. Avez-vous des livres &#224; offrir &#224; ma biblioth&#232;que ?</French>
 		<German>Willkommen Reisender. Ich bin [OUR_NAME]. Habt ihr irgendwelche B&#252;cher f&#252;r meine Bibliothek?</German>
-		<Italian>Welcome traveller. I am [OUR_NAME]. Do you have any books to contribute to my library?</Italian>
-		<Spanish>Welcome traveller. I am [OUR_NAME]. Do you have any books to contribute to my library?</Spanish>
+		<Italian>Benvenuto, viaggiatore. Sono [OUR_NAME]. Hai dei libri da donare alla mia biblioteca?</Italian>
+		<Spanish>Bienvenido, viajero. Soy [OUR_NAME]. &#191;Ten&#233;is libros que aportar a mi biblioteca?</Spanish>
 		<Portuguese>Welcome traveller. I am [OUR_NAME]. Do you have any books to contribute to my library?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_MATTHIAS_1</Tag>
 		<English>I won't change a single word with you, [CT_NAME]!</English>
-		<French>I won't change a single word with you, [CT_NAME]!</French>
+		<French>Je n'&#233;changerai pas un seul mot avec vous, [CT_NAME] !</French>
 		<German>Ich werde kein einziges Wort mit euch wechseln, [CT_Name]!</German>
 		<Italian>Non abbiamo nulla da dirci, [CT_NAME].</Italian>
-		<Spanish>I won't change a single word with you, [CT_NAME]!</Spanish>
+		<Spanish>&#161;No cruzar&#233; ni una palabra con vos, [CT_NAME]!</Spanish>
 		<Portuguese>I won't change a single word with you, [CT_NAME]!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_MATTHIAS_2</Tag>
 		<English>We have absolutely nothing to discuss, so go away before I lock you in some cell!</English>
-		<French>We have absolutely nothing to discuss, so go away before I lock you in some cell!</French>
-		<German>We have absolutely nothing to discuss, so go away before I lock you in some cell!</German>
-		<Italian>We have absolutely nothing to discuss, so go away before I lock you in some cell!</Italian>
-		<Spanish>We have absolutely nothing to discuss, so go away before I lock you in some cell!</Spanish>
+		<French>Nous n'avons absolument rien &#224; nous dire, alors partez avant que je vous enferme dans un cachot !</French>
+		<German>Wir haben uns rein gar nichts zu sagen, also geht, bevor ich Euch in irgendeine Zelle sperre!</German>
+		<Italian>Non abbiamo assolutamente nulla da dirci, quindi vattene prima che ti rinchiuda in una cella!</Italian>
+		<Spanish>&#161;No tenemos absolutamente nada que hablar, as&#237; que marchaos antes de que os encierre en una celda!</Spanish>
 		<Portuguese>We have absolutely nothing to discuss, so go away before I lock you in some cell!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_MATTHIAS_1</Tag>
 		<English>No peace in this time between us!</English>
-		<French>No peace in this time between us!</French>
+		<French>Pas de paix entre nous pour l'instant !</French>
 		<German>Es ist kein Frieden zwischen uns m&#246;glich in diesen Zeiten!</German>
 		<Italian>Niente pace nel nostro tempo!</Italian>
-		<Spanish>No peace in this time between us!</Spanish>
+		<Spanish>&#161;No habr&#225; paz entre nosotros por ahora!</Spanish>
 		<Portuguese>No peace in this time between us!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_MATTHIAS_2</Tag>
 		<English>No way! We shall fight to the end!</English>
-		<French>No way! We shall fight to the end!</French>
-		<German>No way! We shall fight to the end!</German>
-		<Italian>No way! We shall fight to the end!</Italian>
-		<Spanish>No way! We shall fight to the end!</Spanish>
+		<French>Hors de question ! Nous combattrons jusqu'au bout !</French>
+		<German>Niemals! Wir k&#228;mpfen bis zum Ende!</German>
+		<Italian>Neanche per sogno! Combatteremo fino alla fine!</Italian>
+		<Spanish>&#161;De ninguna manera! &#161;Lucharemos hasta el final!</Spanish>
 		<Portuguese>No way! We shall fight to the end!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_MATTHIAS_1</Tag>
-		<English>Oh, szervusz, [CT_NAME]! Come, lets sit in the library and discuss the arts!</English>
-		<French>Oh, szervusz, [CT_NAME]! Come, lets sit in the library and discuss the arts!</French>
-		<German>Oh, szervusz, [CT_NAME]! Come, lets sit in the library and discuss the arts!</German>
-		<Italian>Oh, szervusz, [CT_NAME]! Come, lets sit in the library and discuss the arts!</Italian>
-		<Spanish>Oh, szervusz, [CT_NAME]! Come, lets sit in the library and discuss the arts!</Spanish>
-		<Portuguese>Oh, szervusz, [CT_NAME]! Come, lets sit in the library and discuss the arts!</Portuguese>
+		<English>Oh, szervusz, [CT_NAME]! Come, let's sit in the library and discuss the arts!</English>
+		<French>Oh, szervusz, [CT_NAME] ! Venez, asseyons-nous dans la biblioth&#232;que et parlons des arts !</French>
+		<German>Oh, szervusz, [CT_NAME]! Kommt, setzen wir uns in die Bibliothek und reden &#252;ber die K&#252;nste!</German>
+		<Italian>Oh, szervusz, [CT_NAME]! Vieni, sediamoci in biblioteca e parliamo d'arte!</Italian>
+		<Spanish>&#161;Oh, szervusz, [CT_NAME]! &#161;Venid, sent&#233;monos en la biblioteca y hablemos de las artes!</Spanish>
+		<Portuguese>Oh, szervusz, [CT_NAME]! Come, let's sit in the library and discuss the arts!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_MATTHIAS_2</Tag>
 		<English>God with you, my friend [CT_NAME]!</English>
-		<French>God with you, my friend [CT_NAME]!</French>
+		<French>Dieu soit avec vous, mon ami [CT_NAME] !</French>
 		<German>Gott mit Euch, mein Freund [CT_NAME]!</German>
 		<Italian>Dio sia con te e benedica la nostra amicizia, [CT_NAME]!</Italian>
-		<Spanish>God with you, my friend [CT_NAME]!</Spanish>
+		<Spanish>&#161;Dios sea con vos, mi amigo [CT_NAME]!</Spanish>
 		<Portuguese>God with you, my friend [CT_NAME]!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_MATTHIAS_1</Tag>
 		<English>You dare to bother me, [CT_NAME]?</English>
-		<French>You dare to bother me, [CT_NAME]?</French>
+		<French>Vous osez me d&#233;ranger, [CT_NAME] ?</French>
 		<German>Ihr wagt es mich zu bel&#228;stigen, [CT_NAME]?</German>
 		<Italian>Tu osi disturbare me, [CT_NAME]?</Italian>
-		<Spanish>You dare to bother me, [CT_NAME]?</Spanish>
+		<Spanish>&#191;Os&#225;is molestarme, [CT_NAME]?</Spanish>
 		<Portuguese>You dare to bother me, [CT_NAME]?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_MATTHIAS_2</Tag>
 		<English>What, you again?!</English>
-		<French>What, you again?!</French>
-		<German>What, you again?!</German>
-		<Italian>What, you again?!</Italian>
-		<Spanish>What, you again?!</Spanish>
+		<French>Quoi, encore vous ?!</French>
+		<German>Was, Ihr schon wieder?!</German>
+		<Italian>Cosa, ancora tu?!</Italian>
+		<Spanish>&#161;&#191;Qu&#233;, otra vez vos?!</Spanish>
 		<Portuguese>What, you again?!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_MATTHIAS_1</Tag>
 		<English>I could use some good cheer, my friend [CT_NAME]. Such a gift would surely lift my spirits!</English>
-		<French>I could use some good cheer, my friend [CT_NAME]. Such a gift would surely lift my spirits!</French>
+		<French>J'aurais bien besoin d'un peu de r&#233;confort, mon ami [CT_NAME]. Un tel cadeau me remonterait s&#251;rement le moral !</French>
 		<German>Ich k&#246;nnte ein wenig Hilfe gebrauchen, mein Freund [CT_NAME]. So ein Geschenk w&#252;rde meine Stimmung erhellen!</German>
-		<Italian>I could use some good cheer, my friend [CT_NAME]. Such a gift would surely lift my spirits!</Italian>
-		<Spanish>I could use some good cheer, my friend [CT_NAME]. Such a gift would surely lift my spirits!</Spanish>
+		<Italian>Avrei bisogno di un po' di conforto, amico mio [CT_NAME]. Un simile dono mi tirerebbe su il morale!</Italian>
+		<Spanish>Me vendr&#237;a bien un poco de &#225;nimo, mi amigo [CT_NAME]. &#161;Un regalo as&#237; me levantar&#237;a la moral!</Spanish>
 		<Portuguese>I could use some good cheer, my friend [CT_NAME]. Such a gift would surely lift my spirits!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_MATTHIAS_2</Tag>
-		<English>I would really appreciate if you donated to [OUR_CIV_SHORT]. Any chance for that at all?</English>
-		<French>I would really appreciate if you donated to [OUR_CIV_SHORT]. Any chance for that at all?</French>
-		<German>I would really appreciate if you donated to [OUR_CIV_SHORT]. Any chance for that at all?</German>
-		<Italian>I would really appreciate if you donated to [OUR_CIV_SHORT]. Any chance for that at all?</Italian>
-		<Spanish>I would really appreciate if you donated to [OUR_CIV_SHORT]. Any chance for that at all?</Spanish>
-		<Portuguese>I would really appreciate if you donated to [OUR_CIV_SHORT]. Any chance for that at all?</Portuguese>
+		<English>I would really appreciate it if you donated to [OUR_CIV_SHORT]. Any chance for that at all?</English>
+		<French>J'appr&#233;cierais vraiment un don pour [OUR_CIV_SHORT]. Y a-t-il une chance ?</French>
+		<German>Ich w&#228;re Euch sehr dankbar, wenn Ihr etwas an [OUR_CIV_SHORT] spenden w&#252;rdet. Besteht daf&#252;r irgendeine Aussicht?</German>
+		<Italian>Apprezzerei davvero una donazione a [OUR_CIV_SHORT]. C'&#232; qualche possibilit&#224;?</Italian>
+		<Spanish>Agradecer&#237;a de verdad una donaci&#243;n a [OUR_CIV_SHORT]. &#191;Hay alguna posibilidad?</Spanish>
+		<Portuguese>I would really appreciate it if you donated to [OUR_CIV_SHORT]. Any chance for that at all?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_MATTHIAS_1</Tag>
 		<English>Friendship between peoples is built on the share of resources; don't you think so, [CT_NAME]?</English>
-		<French>Friendship between peoples is built on the share of resources; don't you think so, [CT_NAME]?</French>
+		<French>L'amiti&#233; entre les peuples se construit sur le partage des ressources ; ne pensez-vous pas, [CT_NAME] ?</French>
 		<German>Bei Freundschaft zwischen Menschen geht es um das Teilen von Ressourcen, findet ihr nicht [CT_NAME]?</German>
 		<Italian>L'amicizia tra due popoli si fonda sulla condivione delle risorse; non credi, [CT_NAME]?</Italian>
-		<Spanish>Friendship between peoples is built on the share of resources; don't you think so, [CT_NAME]?</Spanish>
+		<Spanish>La amistad entre los pueblos se construye compartiendo los recursos, &#191;no cre&#233;is, [CT_NAME]?</Spanish>
 		<Portuguese>Friendship between peoples is built on the share of resources; don't you think so, [CT_NAME]?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_MATTHIAS_2</Tag>
 		<English>You should try to keep me in humour, [CT_NAME].</English>
-		<French>You should try to keep me in humour, [CT_NAME].</French>
+		<French>Vous devriez essayer de me garder de bonne humeur, [CT_NAME].</French>
 		<German>Ihr solltet mich bei Laune halten, [CT_NAME].</German>
 		<Italian>Prova a farmi felice, [CT_NAME].</Italian>
-		<Spanish>You should try to keep me in humour, [CT_NAME].</Spanish>
+		<Spanish>Deber&#237;ais intentar mantenerme de buen humor, [CT_NAME].</Spanish>
 		<Portuguese>You should try to keep me in humour, [CT_NAME].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_MATTHIAS_3</Tag>
 		<English>If you are a true friend you'll give me this!</English>
-		<French>If you are a true friend you'll give me this!</French>
-		<German>If you are a true friend you'll give me this!</German>
-		<Italian>If you are a true friend you'll give me this!</Italian>
-		<Spanish>If you are a true friend you'll give me this!</Spanish>
+		<French>Si vous &#234;tes un v&#233;ritable ami, vous me donnerez ceci !</French>
+		<German>Wenn Ihr ein wahrer Freund seid, gebt Ihr mir das!</German>
+		<Italian>Se sei un vero amico, mi darai questo!</Italian>
+		<Spanish>&#161;Si sois un verdadero amigo, me dar&#233;is esto!</Spanish>
 		<Portuguese>If you are a true friend you'll give me this!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_MATTHIAS_1</Tag>
 		<English>Give me this, and my armies will go spill the blood of some other heathen on the ground.</English>
-		<French>Give me this, and my armies will go spill the blood of some other heathen on the ground.</French>
-		<German>Give me this, and my armies will go spill the blood of some other heathen on the ground.</German>
-		<Italian>Give me this, and my armies will go spill the blood of some other heathen on the ground.</Italian>
-		<Spanish>Give me this, and my armies will go spill the blood of some other heathen on the ground.</Spanish>
+		<French>Donnez-moi ceci, et mes arm&#233;es iront verser le sang d'un autre pa&#239;en.</French>
+		<German>Gebt mir das, und meine Heere vergie&#223;en das Blut irgendeines anderen Heiden.</German>
+		<Italian>Dammi questo e i miei eserciti andranno a versare il sangue di qualche altro pagano.</Italian>
+		<Spanish>Dadme esto y mis ej&#233;rcitos ir&#225;n a derramar la sangre de alg&#250;n otro pagano.</Spanish>
 		<Portuguese>Give me this, and my armies will go spill the blood of some other heathen on the ground.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_MATTHIAS_2</Tag>
 		<English>If you won't give me this I'll use my army to get it, so what do you prefer?</English>
-		<French>If you won't give me this I'll use my army to get it, so what do you prefer?</French>
-		<German>If you won't give me this I'll use my army to get it, so what do you prefer?</German>
-		<Italian>If you won't give me this I'll use my army to get it, so what do you prefer?</Italian>
-		<Spanish>If you won't give me this I'll use my army to get it, so what do you prefer?</Spanish>
+		<French>Si vous ne me donnez pas ceci, je le prendrai avec mon arm&#233;e ; que pr&#233;f&#233;rez-vous ?</French>
+		<German>Gebt Ihr es mir nicht, hole ich es mir mit meinem Heer. Was ist Euch lieber?</German>
+		<Italian>Se non mi darai questo, lo prender&#242; con il mio esercito; cosa preferisci?</Italian>
+		<Spanish>Si no me dais esto, lo tomar&#233; con mi ej&#233;rcito; &#191;qu&#233; prefer&#237;s?</Spanish>
 		<Portuguese>If you won't give me this I'll use my army to get it, so what do you prefer?</Portuguese>
 	</TEXT>
 		<!-- German 1st leader - Barbarossa -->
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_BARBAROSSA_1</Tag>
 		<English>Hello, I am [OUR_NAME], [OUR_CIV_ADJ] Emperor! You, [CT_NAME], are pleased to be in my presence!</English>
-		<French>Hello, I am [OUR_NAME], [OUR_CIV_ADJ] Emperor! You, [CT_NAME], are pleased to be in my presence!</French>
-		<German>Hello, I am [OUR_NAME], [OUR_CIV_ADJ] Emperor! You, [CT_NAME], are pleased to be in my presence!</German>
-		<Italian>Hello, I am [OUR_NAME], [OUR_CIV_ADJ] Emperor! You, [CT_NAME], are pleased to be in my presence!</Italian>
-		<Spanish>Hello, I am [OUR_NAME], [OUR_CIV_ADJ] Emperor! You, [CT_NAME], are pleased to be in my presence!</Spanish>
+		<French>Bonjour, je suis [OUR_NAME], empereur ! Vous, [CT_NAME], avez le plaisir d'&#234;tre en ma pr&#233;sence !</French>
+		<German>Seid gegr&#252;&#223;t, ich bin [OUR_NAME], der Kaiser! Ihr, [CT_NAME], d&#252;rft Euch gl&#252;cklich sch&#228;tzen, vor mir zu stehen!</German>
+		<Italian>Salve, sono [OUR_NAME], imperatore! Tu, [CT_NAME], hai il piacere di essere al mio cospetto!</Italian>
+		<Spanish>&#161;Saludos, soy [OUR_NAME], emperador! &#161;Vos, [CT_NAME], ten&#233;is el placer de estar en mi presencia!</Spanish>
 		<Portuguese>Hello, I am [OUR_NAME], [OUR_CIV_ADJ] Emperor! You, [CT_NAME], are pleased to be in my presence!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_BARBAROSSA_2</Tag>
 		<English>By my beard, your lands look easily conquered!</English>
-		<French>By my beard, your lands look easily conquered!</French>
+		<French>Par ma barbe, vos terres semblent faciles &#224; conqu&#233;rir !</French>
 		<German>Bei meinem Bart, eure L&#228;nderein sehen einfach zu erobern aus!</German>
-		<Italian>By my beard, your lands look easily conquered!</Italian>
-		<Spanish>By my beard, your lands look easily conquered!</Spanish>
+		<Italian>Per la mia barba, le tue terre sembrano facili da conquistare!</Italian>
+		<Spanish>&#161;Por mis barbas, vuestras tierras parecen f&#225;ciles de conquistar!</Spanish>
 		<Portuguese>By my beard, your lands look easily conquered!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_BARBAROSSA_1</Tag>
 		<English>We speak only when I say so!</English>
-		<French>We speak only when I say so!</French>
-		<German>We speak only when I say so!</German>
-		<Italian>We speak only when I say so!</Italian>
-		<Spanish>We speak only when I say so!</Spanish>
+		<French>Nous ne parlons que lorsque je le d&#233;cide !</French>
+		<German>Wir sprechen nur, wenn ich es sage!</German>
+		<Italian>Parliamo solo quando lo dico io!</Italian>
+		<Spanish>&#161;Solo hablamos cuando yo lo digo!</Spanish>
 		<Portuguese>We speak only when I say so!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_BARBAROSSA_1</Tag>
 		<English>Your army cannot stop mine! You know I will win eventually! I'll make it into your capital even if it'll be inside a barrel!</English>
-		<French>Your army cannot stop mine! You know I will win eventually! I'll make it into your capital even if it'll be inside a barrel!</French>
-		<German>Your army cannot stop mine! You know I will win eventually! I'll make it into your capital even if it'll be inside a barrel!</German>
-		<Italian>Your army cannot stop mine! You know I will win eventually! I'll make it into your capital even if it'll be inside a barrel!</Italian>
-		<Spanish>Your army cannot stop mine! You know I will win eventually! I'll make it into your capital even if it'll be inside a barrel!</Spanish>
+		<French>Votre arm&#233;e ne peut arr&#234;ter la mienne ! Vous savez que je finirai par gagner ! J'entrerai dans votre capitale, m&#234;me s'il faut que ce soit dans un tonneau !</French>
+		<German>Euer Heer kann meines nicht aufhalten! Ihr wisst, dass ich am Ende siegen werde! Ich komme in Eure Hauptstadt, und wenn es in einem Fass sein muss!</German>
+		<Italian>Il tuo esercito non pu&#242; fermare il mio! Sai che alla fine vincer&#242;! Entrer&#242; nella tua capitale, anche se dovr&#242; farlo dentro una botte!</Italian>
+		<Spanish>&#161;Vuestro ej&#233;rcito no puede detener al m&#237;o! &#161;Sab&#233;is que acabar&#233; ganando! &#161;Entrar&#233; en vuestra capital aunque sea dentro de un barril!</Spanish>
 		<Portuguese>Your army cannot stop mine! You know I will win eventually! I'll make it into your capital even if it'll be inside a barrel!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_BARBAROSSA_1</Tag>
 		<English>[CT_NAME], come in! It is nice to have other great rulers in the world to talk to!</English>
-		<French>[CT_NAME], come in! It is nice to have other great rulers in the world to talk to!</French>
-		<German>[CT_NAME], come in! It is nice to have other great rulers in the world to talk to!</German>
-		<Italian>[CT_NAME], come in! It is nice to have other great rulers in the world to talk to!</Italian>
-		<Spanish>[CT_NAME], come in! It is nice to have other great rulers in the world to talk to!</Spanish>
+		<French>[CT_NAME], entrez ! C'est agr&#233;able d'avoir d'autres grands souverains avec qui parler !</French>
+		<German>[CT_NAME], tretet ein! Wie sch&#246;n, dass es noch andere gro&#223;e Herrscher auf der Welt gibt, mit denen man reden kann!</German>
+		<Italian>[CT_NAME], entra! &#200; bello avere altri grandi sovrani al mondo con cui parlare!</Italian>
+		<Spanish>&#161;[CT_NAME], pasad! &#161;Es agradable tener otros grandes soberanos en el mundo con quienes hablar!</Spanish>
 		<Portuguese>[CT_NAME], come in! It is nice to have other great rulers in the world to talk to!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_BARBAROSSA_1</Tag>
 		<English>Make it quick, I have no time to waste on the likes of you!</English>
-		<French>Make it quick, I have no time to waste on the likes of you!</French>
-		<German>Make it quick, I have no time to waste on the likes of you!</German>
-		<Italian>Make it quick, I have no time to waste on the likes of you!</Italian>
-		<Spanish>Make it quick, I have no time to waste on the likes of you!</Spanish>
+		<French>Faites vite, je n'ai pas de temps &#224; perdre avec les gens de votre esp&#232;ce !</French>
+		<German>Fasst Euch kurz, ich habe keine Zeit f&#252;r Leute wie Euch!</German>
+		<Italian>Fa' in fretta, non ho tempo da perdere con quelli come te!</Italian>
+		<Spanish>&#161;Sed breve, no tengo tiempo que perder con los de vuestra cala&#241;a!</Spanish>
 		<Portuguese>Make it quick, I have no time to waste on the likes of you!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_BARBAROSSA_1</Tag>
 		<English>I really need your aid, [CT_NAME]. You know you can trust me!</English>
-		<French>I really need your aid, [CT_NAME]. You know you can trust me!</French>
-		<German>I really need your aid, [CT_NAME]. You know you can trust me!</German>
-		<Italian>I really need your aid, [CT_NAME]. You know you can trust me!</Italian>
-		<Spanish>I really need your aid, [CT_NAME]. You know you can trust me!</Spanish>
+		<French>J'ai vraiment besoin de votre aide, [CT_NAME]. Vous savez que vous pouvez me faire confiance !</French>
+		<German>Ich brauche dringend Eure Hilfe, [CT_NAME]. Ihr wisst, dass Ihr mir vertrauen k&#246;nnt!</German>
+		<Italian>Ho davvero bisogno del tuo aiuto, [CT_NAME]. Sai che puoi fidarti di me!</Italian>
+		<Spanish>Necesito de verdad vuestra ayuda, [CT_NAME]. &#161;Sab&#233;is que pod&#233;is confiar en m&#237;!</Spanish>
 		<Portuguese>I really need your aid, [CT_NAME]. You know you can trust me!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_BARBAROSSA_1</Tag>
-		<English>Lets put it like this: if you won't give us this don't count on me joining your crusades!</English>
-		<French>Lets put it like this: if you won't give us this don't count on me joining your crusades!</French>
-		<German>Lets put it like this: if you won't give us this don't count on me joining your crusades!</German>
-		<Italian>Lets put it like this: if you won't give us this don't count on me joining your crusades!</Italian>
-		<Spanish>Lets put it like this: if you won't give us this don't count on me joining your crusades!</Spanish>
-		<Portuguese>Lets put it like this: if you won't give us this don't count on me joining your crusades!</Portuguese>
+		<English>Let's put it like this: if you won't give us this don't count on me joining your crusades!</English>
+		<French>Disons-le ainsi : si vous ne nous donnez pas ceci, ne comptez pas sur moi pour rejoindre vos croisades !</French>
+		<German>Sagen wir es so: Gebt Ihr uns das nicht, rechnet nicht damit, dass ich mich Euren Kreuzz&#252;gen anschlie&#223;e!</German>
+		<Italian>Mettiamola cos&#236;: se non ci darai questo, non contare su di me per le tue crociate!</Italian>
+		<Spanish>Dig&#225;moslo as&#237;: si no nos dais esto, &#161;no cont&#233;is conmigo para vuestras cruzadas!</Spanish>
+		<Portuguese>Let's put it like this: if you won't give us this don't count on me joining your crusades!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_BARBAROSSA_1</Tag>
 		<English>The [OUR_EMPIRE] demands the following! I suggest you give it to us unless you like eating donkey droppings!</English>
-		<French>The [OUR_EMPIRE] demands the following! I suggest you give it to us unless you like eating donkey droppings!</French>
-		<German>The [OUR_EMPIRE] demands the following! I suggest you give it to us unless you like eating donkey droppings!</German>
-		<Italian>The [OUR_EMPIRE] demands the following! I suggest you give it to us unless you like eating donkey droppings!</Italian>
-		<Spanish>The [OUR_EMPIRE] demands the following! I suggest you give it to us unless you like eating donkey droppings!</Spanish>
+		<French>Notre empire exige ceci ! Je vous sugg&#232;re de nous le donner, &#224; moins que vous n'aimiez manger du crottin d'&#226;ne !</French>
+		<German>Unser Reich fordert Folgendes! Ich rate Euch, es uns zu geben, es sei denn, Ihr esst gern Eselsmist!</German>
+		<Italian>Il nostro impero esige questo! Ti suggerisco di darcelo, a meno che non ti piaccia mangiare sterco d'asino!</Italian>
+		<Spanish>&#161;Nuestro imperio exige esto! Os sugiero que nos lo deis, a menos que os guste comer esti&#233;rcol de burro.</Spanish>
 		<Portuguese>The [OUR_EMPIRE] demands the following! I suggest you give it to us unless you like eating donkey droppings!</Portuguese>
 	</TEXT>
 		<!-- Arabia 1st leader - Abu Bakr -->
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_ABU_BAKR_1</Tag>
-		<English>Peace be onto you, [CT_NAME]. I am the righteous [OUR_NAME] of the [OUR_EMPIRE]. May there be peace betwen us for as long as we worship the same deity!</English>
-		<French>Peace be onto you, [CT_NAME]. I am the righteous [OUR_NAME] of the [OUR_EMPIRE]. May there be peace betwen us for as long as we worship the same deity!</French>
-		<German>Peace be onto you, [CT_NAME]. I am the righteous [OUR_NAME] of the [OUR_EMPIRE]. May there be peace betwen us for as long as we worship the same deity!</German>
-		<Italian>Peace be onto you, [CT_NAME]. I am the righteous [OUR_NAME] of the [OUR_EMPIRE]. May there be peace betwen us for as long as we worship the same deity!</Italian>
-		<Spanish>Peace be onto you, [CT_NAME]. I am the righteous [OUR_NAME] of the [OUR_EMPIRE]. May there be peace betwen us for as long as we worship the same deity!</Spanish>
-		<Portuguese>Peace be onto you, [CT_NAME]. I am the righteous [OUR_NAME] of the [OUR_EMPIRE]. May there be peace betwen us for as long as we worship the same deity!</Portuguese>
+		<English>Peace be unto you, [CT_NAME]. I am the righteous [OUR_NAME] of the [OUR_EMPIRE]. May there be peace between us for as long as we worship the same deity!</English>
+		<French>Que la paix soit sur vous, [CT_NAME]. Je suis [OUR_NAME] le Juste. Que la paix r&#232;gne entre nous tant que nous adorons la m&#234;me divinit&#233; !</French>
+		<German>Friede sei mit Euch, [CT_NAME]. Ich bin der rechtschaffene [OUR_NAME]. M&#246;ge Friede zwischen uns herrschen, solange wir denselben Gott verehren!</German>
+		<Italian>La pace sia con te, [CT_NAME]. Sono [OUR_NAME] il Giusto. Che ci sia pace tra noi finch&#233; adoreremo la stessa divinit&#224;!</Italian>
+		<Spanish>La paz sea con vos, [CT_NAME]. Soy [OUR_NAME] el Justo. &#161;Que haya paz entre nosotros mientras adoremos a la misma divinidad!</Spanish>
+		<Portuguese>Peace be unto you, [CT_NAME]. I am the righteous [OUR_NAME] of the [OUR_EMPIRE]. May there be peace between us for as long as we worship the same deity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_ABU_BAKR_2</Tag>
 		<English>What you will need to understand, [CT_NAME], is that anyone who fights on behalf of Allah, when he dies, the first drop of blood that comes out, all of his sins will be forgiven.</English>
-		<French>What you will need to understand, [CT_NAME], is that anyone who fights on behalf of Allah, when he dies, the first drop of blood that comes out, all of his sins will be forgiven.</French>
-		<German>What you will need to understand, [CT_NAME], is that anyone who fights on behalf of Allah, when he dies, the first drop of blood that comes out, all of his sins will be forgiven.</German>
-		<Italian>What you will need to understand, [CT_NAME], is that anyone who fights on behalf of Allah, when he dies, the first drop of blood that comes out, all of his sins will be forgiven.</Italian>
-		<Spanish>What you will need to understand, [CT_NAME], is that anyone who fights on behalf of Allah, when he dies, the first drop of blood that comes out, all of his sins will be forgiven.</Spanish>
+		<French>Ce qu'il vous faut comprendre, [CT_NAME], c'est que celui qui combat pour Allah, lorsqu'il meurt, voit tous ses p&#233;ch&#233;s pardonn&#233;s d&#232;s la premi&#232;re goutte de sang vers&#233;e.</French>
+		<German>Eines m&#252;sst Ihr verstehen, [CT_NAME]: Wer f&#252;r Allah k&#228;mpft und stirbt, dem werden mit dem ersten Tropfen Blut, der flie&#223;t, alle seine S&#252;nden vergeben.</German>
+		<Italian>Quello che devi capire, [CT_NAME], &#232; che chi combatte per Allah, quando muore, vede perdonati tutti i suoi peccati alla prima goccia di sangue versata.</Italian>
+		<Spanish>Lo que deb&#233;is entender, [CT_NAME], es que a quien lucha por Al&#225;, al morir, se le perdonan todos sus pecados con la primera gota de sangre derramada.</Spanish>
 		<Portuguese>What you will need to understand, [CT_NAME], is that anyone who fights on behalf of Allah, when he dies, the first drop of blood that comes out, all of his sins will be forgiven.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_ABU_BAKR_3</Tag>
 		<English>Assalamu alaikum. Allah will help him who moves in the way of Allah.</English>
-		<French>Assalamu alaikum. Allah will help him who moves in the way of Allah.</French>
+		<French>Assalamou alaykoum. Allah aidera celui qui suit la voie d'Allah.</French>
 		<German>Assalamu alaikum. Allah wird dem helfen, der seinen Weg im Namen Allahs geht.</German>
-		<Italian>Assalamu alaikum. Allah will help him who moves in the way of Allah.</Italian>
-		<Spanish>Assalamu alaikum. Allah will help him who moves in the way of Allah.</Spanish>
+		<Italian>Assalamu alaikum. Allah aiuter&#224; chi segue la via di Allah.</Italian>
+		<Spanish>Assalamu alaikum. Al&#225; ayudar&#225; a quien siga el camino de Al&#225;.</Spanish>
 		<Portuguese>Assalamu alaikum. Allah will help him who moves in the way of Allah.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_ABU_BAKR_1</Tag>
 		<English>Silence! Or must I have your tongue cut out?</English>
-		<French>Silence! Or must I have your tongue cut out?</French>
+		<French>Silence ! Ou faut-il que je vous fasse couper la langue ?</French>
 		<German>Schweigt! Oder muss ich euch die Zunge rausschneiden?</German>
-		<Italian>Silence! Or must I have your tongue cut out?</Italian>
-		<Spanish>Silence! Or must I have your tongue cut out?</Spanish>
+		<Italian>Silenzio! O devo farti tagliare la lingua?</Italian>
+		<Spanish>&#161;Silencio! &#191;O tengo que haceros cortar la lengua?</Spanish>
 		<Portuguese>Silence! Or must I have your tongue cut out?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_ABU_BAKR_2</Tag>
 		<English>Silence! I kill you!</English>
-		<French>Silence! I kill you!</French>
-		<German>Silence! I kill you!</German>
-		<Italian>Silence! I kill you!</Italian>
-		<Spanish>Silence! I kill you!</Spanish>
+		<French>Silence ! Je vous tue !</French>
+		<German>Ruhe! Ich t&#246;te dich!</German>
+		<Italian>Silenzio! Ti uccido!</Italian>
+		<Spanish>&#161;Silencio! &#161;Os mato!</Spanish>
 		<Portuguese>Silence! I kill you!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_ABU_BAKR_1</Tag>
 		<English>There will be no peace until you convert from your wicked ways.</English>
-		<French>There will be no peace until you convert from your wicked ways.</French>
+		<French>Il n'y aura pas de paix tant que vous ne vous serez pas d&#233;tourn&#233; de vos voies impies.</French>
 		<German>Es wird keinen Frieden geben solange ihr diesen finsteren Weg geht.</German>
-		<Italian>There will be no peace until you convert from your wicked ways.</Italian>
-		<Spanish>There will be no peace until you convert from your wicked ways.</Spanish>
+		<Italian>Non ci sar&#224; pace finch&#233; non abbandonerai le tue vie empie.</Italian>
+		<Spanish>No habr&#225; paz hasta que abandon&#233;is vuestros caminos imp&#237;os.</Spanish>
 		<Portuguese>There will be no peace until you convert from your wicked ways.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_ABU_BAKR_1</Tag>
 		<English>You are my favorite infidel in the whole wide world, [CT_NAME]!</English>
-		<French>You are my favorite infidel in the whole wide world, [CT_NAME]!</French>
+		<French>Vous &#234;tes mon infid&#232;le pr&#233;f&#233;r&#233; au monde, [CT_NAME] !</French>
 		<German>Ihr seid mein liebster Ungl&#228;ubiger auf der ganzen Welt, [CT_NAME]!</German>
-		<Italian>You are my favorite infidel in the whole wide world, [CT_NAME]!</Italian>
-		<Spanish>You are my favorite infidel in the whole wide world, [CT_NAME]!</Spanish>
+		<Italian>Sei il mio infedele preferito al mondo, [CT_NAME]!</Italian>
+		<Spanish>&#161;Sois mi infiel favorito del mundo entero, [CT_NAME]!</Spanish>
 		<Portuguese>You are my favorite infidel in the whole wide world, [CT_NAME]!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_ABU_BAKR_1</Tag>
 		<English>What is it now, you swine-eating drunkard?</English>
-		<French>What is it now, you swine-eating drunkard?</French>
+		<French>Qu'y a-t-il encore, ivrogne mangeur de porc ?</French>
 		<German>Was wollt ihr nun, ihr schweinefressender Trunkenbold?</German>
-		<Italian>What is it now, you swine-eating drunkard?</Italian>
-		<Spanish>What is it now, you swine-eating drunkard?</Spanish>
+		<Italian>Che c'&#232; adesso, ubriacone mangiatore di maiale?</Italian>
+		<Spanish>&#191;Qu&#233; pasa ahora, borracho comedor de cerdo?</Spanish>
 		<Portuguese>What is it now, you swine-eating drunkard?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_ABU_BAKR_1</Tag>
 		<English>Allah is watching you, [CT_NAME]. He would approve if you did this good deed.</English>
-		<French>Allah is watching you, [CT_NAME]. He would approve if you did this good deed.</French>
+		<French>Allah vous regarde, [CT_NAME]. Il approuverait que vous fassiez cette bonne action.</French>
 		<German>Allah sieht euch, [CT_NAME]. Er wird es guthei&#223;en, wenn ihr dies tut.</German>
-		<Italian>Allah is watching you, [CT_NAME]. He would approve if you did this good deed.</Italian>
-		<Spanish>Allah is watching you, [CT_NAME]. He would approve if you did this good deed.</Spanish>
+		<Italian>Allah ti osserva, [CT_NAME]. Approverebbe se compissi questa buona azione.</Italian>
+		<Spanish>Al&#225; os observa, [CT_NAME]. Aprobar&#237;a que hicierais esta buena obra.</Spanish>
 		<Portuguese>Allah is watching you, [CT_NAME]. He would approve if you did this good deed.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_ABU_BAKR_2</Tag>
-		<English>Allah is watching you, [CT_NAME]. He would really like if you did this good deed, you know.</English>
-		<French>Allah is watching you, [CT_NAME]. He would really like if you did this good deed, you know.</French>
-		<German>Allah is watching you, [CT_NAME]. He would really like if you did this good deed, you know.</German>
-		<Italian>Allah is watching you, [CT_NAME]. He would really like if you did this good deed, you know.</Italian>
-		<Spanish>Allah is watching you, [CT_NAME]. He would really like if you did this good deed, you know.</Spanish>
-		<Portuguese>Allah is watching you, [CT_NAME]. He would really like if you did this good deed, you know.</Portuguese>
+		<English>Allah is watching you, [CT_NAME]. He would really like it if you did this good deed, you know.</English>
+		<French>Allah vous regarde, [CT_NAME]. Il aimerait vraiment que vous fassiez cette bonne action, vous savez.</French>
+		<German>Allah sieht Euch zu, [CT_NAME]. Er s&#228;he es zu gerne, wenn Ihr diese gute Tat vollbringt.</German>
+		<Italian>Allah ti osserva, [CT_NAME]. Gli piacerebbe davvero che compissi questa buona azione, sai.</Italian>
+		<Spanish>Al&#225; os observa, [CT_NAME]. De verdad le gustar&#237;a que hicierais esta buena obra, &#191;sab&#233;is?</Spanish>
+		<Portuguese>Allah is watching you, [CT_NAME]. He would really like it if you did this good deed, you know.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_ABU_BAKR_1</Tag>
 		<English>If you give this to me, [CT_NAME], there might be 72 virgins waiting to greet you in the afterlife!</English>
-		<French>If you give this to me, [CT_NAME], there might be 72 virgins waiting to greet you in the afterlife!</French>
+		<French>Si vous me donnez ceci, [CT_NAME], 72 vierges vous attendront peut-&#234;tre dans l'au-del&#224; !</French>
 		<German>Wenn ihr dies tut, [CT_NAME], k&#246;nnten 72 Jungfrauen im Jenseits auf euch warten!</German>
-		<Italian>If you give this to me, [CT_NAME], there might be 72 virgins waiting to greet you in the afterlife!</Italian>
-		<Spanish>If you give this to me, [CT_NAME], there might be 72 virgins waiting to greet you in the afterlife!</Spanish>
+		<Italian>Se mi darai questo, [CT_NAME], forse 72 vergini ti accoglieranno nell'aldil&#224;!</Italian>
+		<Spanish>&#161;Si me dais esto, [CT_NAME], quiz&#225; os esperen 72 v&#237;rgenes en el m&#225;s all&#225;!</Spanish>
 		<Portuguese>If you give this to me, [CT_NAME], there might be 72 virgins waiting to greet you in the afterlife!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_ABU_BAKR_1</Tag>
 		<English>Mighty [OUR_CIV_SHORT] will crush your kingdom of evil if you don't obey her commands!</English>
-		<French>Mighty [OUR_CIV_SHORT] will crush your kingdom of evil if you don't obey her commands!</French>
+		<French>La puissante [OUR_CIV_SHORT] &#233;crasera votre royaume du mal si vous n'ob&#233;issez pas &#224; ses ordres !</French>
 		<German>Das m&#228;chtige [OUR_CIV_SHORT] wird euer K&#246;nigkeich des B&#246;sen vernichten, wenn ihr nicht meinem Befehl gehorcht!</German>
-		<Italian>Mighty [OUR_CIV_SHORT] will crush your kingdom of evil if you don't obey her commands!</Italian>
-		<Spanish>Mighty [OUR_CIV_SHORT] will crush your kingdom of evil if you don't obey her commands!</Spanish>
+		<Italian>La potente [OUR_CIV_SHORT] schiaccer&#224; il tuo regno del male se non obbedirai ai suoi ordini!</Italian>
+		<Spanish>&#161;La poderosa [OUR_CIV_SHORT] aplastar&#225; vuestro reino del mal si no obedec&#233;is sus &#243;rdenes!</Spanish>
 		<Portuguese>Mighty [OUR_CIV_SHORT] will crush your kingdom of evil if you don't obey her commands!</Portuguese>
 	</TEXT>
 		<!-- Portuguese 1st leader - Afonso Henriques -->
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_AFONSO_1</Tag>
 		<English>Welcome to the [OUR_EMPIRE], [CT_NAME]. I am the king, [OUR_NAME]. Would you like to become a friend of our kingdom? If you don't want to, then... it's been nice knowing you.</English>
-		<French>Welcome to the [OUR_EMPIRE], [CT_NAME]. I am the king, [OUR_NAME]. Would you like to become a friend of our kingdom? If you don't want to, then... it's been nice knowing you.</French>
-		<German>Welcome to the [OUR_EMPIRE], [CT_NAME]. I am the king, [OUR_NAME]. Would you like to become a friend of our kingdom? If you don't want to, then... it's been nice knowing you.</German>
-		<Italian>Welcome to the [OUR_EMPIRE], [CT_NAME]. I am the king, [OUR_NAME]. Would you like to become a friend of our kingdom? If you don't want to, then... it's been nice knowing you.</Italian>
-		<Spanish>Welcome to the [OUR_EMPIRE], [CT_NAME]. I am the king, [OUR_NAME]. Would you like to become a friend of our kingdom? If you don't want to, then... it's been nice knowing you.</Spanish>
+		<French>Bienvenue dans notre royaume, [CT_NAME]. Je suis le roi, [OUR_NAME]. Voulez-vous devenir un ami de notre royaume ? Sinon... ce fut un plaisir de vous conna&#238;tre.</French>
+		<German>Willkommen in unserem Reich, [CT_NAME]. Ich bin der K&#246;nig, [OUR_NAME]. Wollt Ihr ein Freund unseres K&#246;nigreichs werden? Wenn nicht, dann ... war es sch&#246;n, Euch gekannt zu haben.</German>
+		<Italian>Benvenuto nel nostro regno, [CT_NAME]. Sono il re, [OUR_NAME]. Vuoi diventare amico del nostro regno? Se no... &#232; stato un piacere conoscerti.</Italian>
+		<Spanish>Bienvenido a nuestro reino, [CT_NAME]. Soy el rey, [OUR_NAME]. &#191;Quer&#233;is ser amigo de nuestro reino? Si no... ha sido un placer conoceros.</Spanish>
 		<Portuguese>Welcome to the [OUR_EMPIRE], [CT_NAME]. I am the king, [OUR_NAME]. Would you like to become a friend of our kingdom? If you don't want to, then... it's been nice knowing you.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_AFONSO_2</Tag>
 		<English>Welcome to the independent [OUR_CIV_ADJ] lands! I am the king, [OUR_NAME]. Will [CT_CIV_SHORT] recognize [OUR_CIV_SHORT]'s independence or do I need to convince you with my armies?</English>
-		<French>Welcome to the independent [OUR_CIV_ADJ] lands! I am the king, [OUR_NAME]. Will [CT_CIV_SHORT] recognize [OUR_CIV_SHORT]'s independence or do I need to convince you with my armies?</French>
-		<German>Welcome to the independent [OUR_CIV_ADJ] lands! I am the king, [OUR_NAME]. Will [CT_CIV_SHORT] recognize [OUR_CIV_SHORT]'s independence or do I need to convince you with my armies?</German>
-		<Italian>Welcome to the independent [OUR_CIV_ADJ] lands! I am the king, [OUR_NAME]. Will [CT_CIV_SHORT] recognize [OUR_CIV_SHORT]'s independence or do I need to convince you with my armies?</Italian>
-		<Spanish>Welcome to the independent [OUR_CIV_ADJ] lands! I am the king, [OUR_NAME]. Will [CT_CIV_SHORT] recognize [OUR_CIV_SHORT]'s independence or do I need to convince you with my armies?</Spanish>
+		<French>Bienvenue sur les terres ind&#233;pendantes de [OUR_CIV_SHORT] ! Je suis le roi, [OUR_NAME]. Reconna&#238;trez-vous l'ind&#233;pendance de [OUR_CIV_SHORT], ou dois-je vous convaincre avec mes arm&#233;es ?</French>
+		<German>Willkommen in den unabh&#228;ngigen Landen von [OUR_CIV_SHORT]! Ich bin der K&#246;nig, [OUR_NAME]. Erkennt Ihr die Unabh&#228;ngigkeit von [OUR_CIV_SHORT] an, oder muss ich Euch mit meinen Heeren &#252;berzeugen?</German>
+		<Italian>Benvenuto nelle terre indipendenti di [OUR_CIV_SHORT]! Sono il re, [OUR_NAME]. Riconoscerai l'indipendenza di [OUR_CIV_SHORT] o dovr&#242; convincerti con i miei eserciti?</Italian>
+		<Spanish>&#161;Bienvenido a las tierras independientes de [OUR_CIV_SHORT]! Soy el rey, [OUR_NAME]. &#191;Reconocer&#233;is la independencia de [OUR_CIV_SHORT] o tendr&#233; que convenceros con mis ej&#233;rcitos?</Spanish>
 		<Portuguese>Welcome to the independent [OUR_CIV_ADJ] lands! I am the king, [OUR_NAME]. Will [CT_CIV_SHORT] recognize [OUR_CIV_SHORT]'s independence or do I need to convince you with my armies?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_AFONSO_3</Tag>
 		<English>Welcome, [CT_NAME] of the [CT_EMPIRE]. Excuse my distance but birds of prey do not flock together.</English>
-		<French>Welcome, [CT_NAME] of the [CT_EMPIRE]. Excuse my distance but birds of prey do not flock together.</French>
-		<German>Welcome, [CT_NAME] of the [CT_EMPIRE]. Excuse my distance but birds of prey do not flock together.</German>
-		<Italian>Welcome, [CT_NAME] of the [CT_EMPIRE]. Excuse my distance but birds of prey do not flock together.</Italian>
-		<Spanish>Welcome, [CT_NAME] of the [CT_EMPIRE]. Excuse my distance but birds of prey do not flock together.</Spanish>
+		<French>Bienvenue, [CT_NAME]. Pardonnez ma r&#233;serve, mais les oiseaux de proie ne vont pas en bande.</French>
+		<German>Seid willkommen, [CT_NAME]. Verzeiht meine Zur&#252;ckhaltung, doch Raubv&#246;gel fliegen nicht im Schwarm.</German>
+		<Italian>Benvenuto, [CT_NAME]. Perdona il mio distacco, ma i rapaci non volano in stormo.</Italian>
+		<Spanish>Bienvenido, [CT_NAME]. Disculpad mi distancia, pero las aves de presa no vuelan en bandada.</Spanish>
 		<Portuguese>Welcome, [CT_NAME] of the [CT_EMPIRE]. Excuse my distance but birds of prey do not flock together.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_AFONSO_4</Tag>
 		<English>[OUR_CIV_SHORT] shall be free, for God is on my side. Whose side are you on?</English>
-		<French>[OUR_CIV_SHORT] shall be free, for God is on my side. Whose side are you on?</French>
+		<French>[OUR_CIV_SHORT] sera libre, car Dieu est de mon c&#244;t&#233;. De quel c&#244;t&#233; &#234;tes-vous ?</French>
 		<German>[OUR_CIV_SHORT] soll frei sein, Gott ist auf meiner Seite. Auf wessen Seite seid ihr?</German>
-		<Italian>[OUR_CIV_SHORT] shall be free, for God is on my side. Whose side are you on?</Italian>
-		<Spanish>[OUR_CIV_SHORT] shall be free, for God is on my side. Whose side are you on?</Spanish>
+		<Italian>[OUR_CIV_SHORT] sar&#224; libero, perch&#233; Dio &#232; dalla mia parte. Da che parte stai tu?</Italian>
+		<Spanish>[OUR_CIV_SHORT] ser&#225; libre, pues Dios est&#225; de mi lado. &#191;De qu&#233; lado est&#225;is vos?</Spanish>
 		<Portuguese>[OUR_CIV_SHORT] shall be free, for God is on my side. Whose side are you on?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_AFONSO_1</Tag>
 		<English>I thought we banished all your people from [OUR_CIV_SHORT]. What are you doing here?</English>
-		<French>I thought we banished all your people from [OUR_CIV_SHORT]. What are you doing here?</French>
-		<German>I thought we banished all your people from [OUR_CIV_SHORT]. What are you doing here?</German>
-		<Italian>I thought we banished all your people from [OUR_CIV_SHORT]. What are you doing here?</Italian>
-		<Spanish>I thought we banished all your people from [OUR_CIV_SHORT]. What are you doing here?</Spanish>
+		<French>Je croyais que nous avions chass&#233; tout votre peuple de [OUR_CIV_SHORT]. Que faites-vous ici ?</French>
+		<German>Ich dachte, wir h&#228;tten Euer ganzes Volk aus [OUR_CIV_SHORT] verbannt. Was tut Ihr hier?</German>
+		<Italian>Credevo che avessimo cacciato tutta la tua gente da [OUR_CIV_SHORT]. Che cosa ci fai qui?</Italian>
+		<Spanish>Cre&#237;a que hab&#237;amos expulsado a todo vuestro pueblo de [OUR_CIV_SHORT]. &#191;Qu&#233; hac&#233;is aqu&#237;?</Spanish>
 		<Portuguese>I thought we banished all your people from [OUR_CIV_SHORT]. What are you doing here?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_AFONSO_2</Tag>
 		<English>You are an enemy of [OUR_CIV_SHORT] and I will not talk to you!</English>
-		<French>You are an enemy of [OUR_CIV_SHORT] and I will not talk to you!</French>
-		<German>You are an enemy of [OUR_CIV_SHORT] and I will not talk to you!</German>
-		<Italian>You are an enemy of [OUR_CIV_SHORT] and I will not talk to you!</Italian>
-		<Spanish>You are an enemy of [OUR_CIV_SHORT] and I will not talk to you!</Spanish>
+		<French>Vous &#234;tes un ennemi de [OUR_CIV_SHORT] et je ne vous parlerai pas !</French>
+		<German>Ihr seid ein Feind von [OUR_CIV_SHORT], und mit Euch rede ich nicht!</German>
+		<Italian>Sei un nemico di [OUR_CIV_SHORT] e non ti parler&#242;!</Italian>
+		<Spanish>&#161;Sois enemigo de [OUR_CIV_SHORT] y no hablar&#233; con vos!</Spanish>
 		<Portuguese>You are an enemy of [OUR_CIV_SHORT] and I will not talk to you!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_AFONSO_1</Tag>
-		<English>There will be no peace between us until you recognize [OUR_CIV_SHORT]'s sovereignity over her territory!</English>
-		<French>There will be no peace between us until you recognize [OUR_CIV_SHORT]'s sovereignity over her territory!</French>
-		<German>There will be no peace between us until you recognize [OUR_CIV_SHORT]'s sovereignity over her territory!</German>
-		<Italian>There will be no peace between us until you recognize [OUR_CIV_SHORT]'s sovereignity over her territory!</Italian>
-		<Spanish>There will be no peace between us until you recognize [OUR_CIV_SHORT]'s sovereignity over her territory!</Spanish>
-		<Portuguese>There will be no peace between us until you recognize [OUR_CIV_SHORT]'s sovereignity over her territory!</Portuguese>
+		<English>There will be no peace between us until you recognize [OUR_CIV_SHORT]'s sovereignty over her territory!</English>
+		<French>Il n'y aura pas de paix entre nous tant que vous ne reconna&#238;trez pas la souverainet&#233; de [OUR_CIV_SHORT] sur son territoire !</French>
+		<German>Zwischen uns gibt es keinen Frieden, bis Ihr die Herrschaft von [OUR_CIV_SHORT] &#252;ber unser Gebiet anerkennt!</German>
+		<Italian>Non ci sar&#224; pace tra noi finch&#233; non riconoscerai la sovranit&#224; di [OUR_CIV_SHORT] sul suo territorio!</Italian>
+		<Spanish>&#161;No habr&#225; paz entre nosotros hasta que reconozc&#225;is la soberan&#237;a de [OUR_CIV_SHORT] sobre su territorio!</Spanish>
+		<Portuguese>There will be no peace between us until you recognize [OUR_CIV_SHORT]'s sovereignty over her territory!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_AFONSO_2</Tag>
 		<English>Take that peace treaty of yours and shove it!</English>
-		<French>Take that peace treaty of yours and shove it!</French>
-		<German>Take that peace treaty of yours and shove it!</German>
-		<Italian>Take that peace treaty of yours and shove it!</Italian>
-		<Spanish>Take that peace treaty of yours and shove it!</Spanish>
+		<French>Votre trait&#233; de paix, vous pouvez vous le garder !</French>
+		<German>Nehmt Euren Friedensvertrag und steckt ihn Euch sonst wohin!</German>
+		<Italian>Il tuo trattato di pace puoi tenertelo!</Italian>
+		<Spanish>&#161;Vuestro tratado de paz os lo pod&#233;is guardar!</Spanish>
 		<Portuguese>Take that peace treaty of yours and shove it!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_AFONSO_1</Tag>
 		<English>Hey, if it isn't [CT_NAME], my greatest friend in the world! You want to hold my sword? Careful, it's heavy!</English>
-		<French>Hey, if it isn't [CT_NAME], my greatest friend in the world! You want to hold my sword? Careful, it's heavy!</French>
-		<German>Hey, if it isn't [CT_NAME], my greatest friend in the world! You want to hold my sword? Careful, it's heavy!</German>
-		<Italian>Hey, if it isn't [CT_NAME], my greatest friend in the world! You want to hold my sword? Careful, it's heavy!</Italian>
-		<Spanish>Hey, if it isn't [CT_NAME], my greatest friend in the world! You want to hold my sword? Careful, it's heavy!</Spanish>
+		<French>Tiens, si ce n'est pas [CT_NAME], mon meilleur ami au monde ! Vous voulez tenir mon &#233;p&#233;e ? Attention, elle est lourde !</French>
+		<German>Sieh an, wenn das nicht [CT_NAME] ist, mein bester Freund auf der ganzen Welt! Wollt Ihr mein Schwert halten? Vorsicht, es ist schwer!</German>
+		<Italian>Ehi, ma &#232; [CT_NAME], il mio migliore amico al mondo! Vuoi tenere la mia spada? Attento, &#232; pesante!</Italian>
+		<Spanish>&#161;Vaya, si es [CT_NAME], mi mejor amigo del mundo! &#191;Quer&#233;is sostener mi espada? &#161;Cuidado, pesa!</Spanish>
 		<Portuguese>Hey, if it isn't [CT_NAME], my greatest friend in the world! You want to hold my sword? Careful, it's heavy!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_AFONSO_2</Tag>
 		<English>Here comes my best friend, [CT_NAME]! What brings you today to [OUR_CIV_SHORT]?</English>
-		<French>Here comes my best friend, [CT_NAME]! What brings you today to [OUR_CIV_SHORT]?</French>
-		<German>Here comes my best friend, [CT_NAME]! What brings you today to [OUR_CIV_SHORT]?</German>
-		<Italian>Here comes my best friend, [CT_NAME]! What brings you today to [OUR_CIV_SHORT]?</Italian>
-		<Spanish>Here comes my best friend, [CT_NAME]! What brings you today to [OUR_CIV_SHORT]?</Spanish>
+		<French>Voici mon meilleur ami, [CT_NAME] ! Qu'est-ce qui vous am&#232;ne aujourd'hui &#224; [OUR_CIV_SHORT] ?</French>
+		<German>Da kommt ja mein bester Freund, [CT_NAME]! Was f&#252;hrt Euch heute nach [OUR_CIV_SHORT]?</German>
+		<Italian>Ecco il mio migliore amico, [CT_NAME]! Che cosa ti porta oggi a [OUR_CIV_SHORT]?</Italian>
+		<Spanish>&#161;Aqu&#237; llega mi mejor amigo, [CT_NAME]! &#191;Qu&#233; os trae hoy a [OUR_CIV_SHORT]?</Spanish>
 		<Portuguese>Here comes my best friend, [CT_NAME]! What brings you today to [OUR_CIV_SHORT]?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_AFONSO_1</Tag>
 		<English>You know, I almost feel sorry for [CT_CIV_SHORT], having of all people you as their leader. What is it you want to talk about?</English>
-		<French>You know, I almost feel sorry for [CT_CIV_SHORT], having of all people you as their leader. What is it you want to talk about?</French>
-		<German>You know, I almost feel sorry for [CT_CIV_SHORT], having of all people you as their leader. What is it you want to talk about?</German>
-		<Italian>You know, I almost feel sorry for [CT_CIV_SHORT], having of all people you as their leader. What is it you want to talk about?</Italian>
-		<Spanish>You know, I almost feel sorry for [CT_CIV_SHORT], having of all people you as their leader. What is it you want to talk about?</Spanish>
+		<French>Vous savez, je plaindrais presque [CT_CIV_SHORT] de vous avoir, vous entre tous, pour souverain. De quoi voulez-vous parler ?</French>
+		<German>Euer Volk tut mir fast leid, dass es ausgerechnet Euch als Herrscher hat. Wor&#252;ber wollt Ihr sprechen?</German>
+		<Italian>Sai, quasi mi dispiace per [CT_CIV_SHORT], che ha proprio te come sovrano. Di che cosa vuoi parlare?</Italian>
+		<Spanish>&#191;Sab&#233;is? Casi me da pena [CT_CIV_SHORT] por teneros precisamente a vos como soberano. &#191;De qu&#233; quer&#233;is hablar?</Spanish>
 		<Portuguese>You know, I almost feel sorry for [CT_CIV_SHORT], having of all people you as their leader. What is it you want to talk about?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_AFONSO_1</Tag>
 		<English>Would you like to take part in this deal with [OUR_EMPIRE]? It's not like you have much choice anyway.</English>
-		<French>Would you like to take part in this deal with [OUR_EMPIRE]? It's not like you have much choice anyway.</French>
-		<German>Would you like to take part in this deal with [OUR_EMPIRE]? It's not like you have much choice anyway.</German>
-		<Italian>Would you like to take part in this deal with [OUR_EMPIRE]? It's not like you have much choice anyway.</Italian>
-		<Spanish>Would you like to take part in this deal with [OUR_EMPIRE]? It's not like you have much choice anyway.</Spanish>
+		<French>Voulez-vous prendre part &#224; cet arrangement avec notre royaume ? Ce n'est pas comme si vous aviez vraiment le choix.</French>
+		<German>Wollt Ihr diesen Handel mit uns eingehen? Eine andere Wahl habt Ihr ohnehin nicht.</German>
+		<Italian>Vuoi partecipare a questo accordo con il nostro regno? Non &#232; che tu abbia molta scelta, comunque.</Italian>
+		<Spanish>&#191;Quer&#233;is participar en este trato con nuestro reino? Tampoco es que teng&#225;is mucha elecci&#243;n.</Spanish>
 		<Portuguese>Would you like to take part in this deal with [OUR_EMPIRE]? It's not like you have much choice anyway.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_AFONSO_2</Tag>
 		<English>Any chance you share your wealth with [OUR_CIV_SHORT]?</English>
-		<French>Any chance you share your wealth with [OUR_CIV_SHORT]?</French>
-		<German>Any chance you share your wealth with [OUR_CIV_SHORT]?</German>
-		<Italian>Any chance you share your wealth with [OUR_CIV_SHORT]?</Italian>
-		<Spanish>Any chance you share your wealth with [OUR_CIV_SHORT]?</Spanish>
+		<French>Y a-t-il une chance que vous partagiez votre richesse avec [OUR_CIV_SHORT] ?</French>
+		<German>W&#252;rdet Ihr Euren Reichtum vielleicht mit [OUR_CIV_SHORT] teilen?</German>
+		<Italian>C'&#232; qualche possibilit&#224; che tu divida la tua ricchezza con [OUR_CIV_SHORT]?</Italian>
+		<Spanish>&#191;Hay alguna posibilidad de que compart&#225;is vuestra riqueza con [OUR_CIV_SHORT]?</Spanish>
 		<Portuguese>Any chance you share your wealth with [OUR_CIV_SHORT]?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_AFONSO_1</Tag>
 		<English>We demand your assistance, [CT_NAME]! [OUR_CIV_SHORT]'s future depends on you!</English>
-		<French>We demand your assistance, [CT_NAME]! [OUR_CIV_SHORT]'s future depends on you!</French>
-		<German>We demand your assistance, [CT_NAME]! [OUR_CIV_SHORT]'s future depends on you!</German>
-		<Italian>We demand your assistance, [CT_NAME]! [OUR_CIV_SHORT]'s future depends on you!</Italian>
-		<Spanish>We demand your assistance, [CT_NAME]! [OUR_CIV_SHORT]'s future depends on you!</Spanish>
+		<French>Nous exigeons votre aide, [CT_NAME] ! L'avenir de [OUR_CIV_SHORT] d&#233;pend de vous !</French>
+		<German>Wir verlangen Eure Hilfe, [CT_NAME]! Die Zukunft von [OUR_CIV_SHORT] h&#228;ngt von Euch ab!</German>
+		<Italian>Esigiamo il tuo aiuto, [CT_NAME]! Il futuro di [OUR_CIV_SHORT] dipende da te!</Italian>
+		<Spanish>&#161;Exigimos vuestra ayuda, [CT_NAME]! &#161;El futuro de [OUR_CIV_SHORT] depende de vos!</Spanish>
 		<Portuguese>We demand your assistance, [CT_NAME]! [OUR_CIV_SHORT]'s future depends on you!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_AFONSO_2</Tag>
 		<English>If you don't give me this, you're asking me to engage you in personal combat. Believe me, that is not a good idea.</English>
-		<French>If you don't give me this, you're asking me to engage you in personal combat. Believe me, that is not a good idea.</French>
-		<German>If you don't give me this, you're asking me to engage you in personal combat. Believe me, that is not a good idea.</German>
-		<Italian>If you don't give me this, you're asking me to engage you in personal combat. Believe me, that is not a good idea.</Italian>
-		<Spanish>If you don't give me this, you're asking me to engage you in personal combat. Believe me, that is not a good idea.</Spanish>
+		<French>Si vous ne me donnez pas ceci, vous me demandez un combat singulier. Croyez-moi, ce n'est pas une bonne id&#233;e.</French>
+		<German>Gebt Ihr mir das nicht, fordert Ihr mich zum Zweikampf heraus. Glaubt mir, das ist keine gute Idee.</German>
+		<Italian>Se non mi darai questo, mi stai chiedendo un duello. Credimi, non &#232; una buona idea.</Italian>
+		<Spanish>Si no me dais esto, me est&#225;is pidiendo un combate singular. Creedme, no es buena idea.</Spanish>
 		<Portuguese>If you don't give me this, you're asking me to engage you in personal combat. Believe me, that is not a good idea.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_AFONSO_1</Tag>
 		<English>Hand this over, or I'll have to call ten men over here to bring me my sword!</English>
-		<French>Hand this over, or I'll have to call ten men over here to bring me my sword!</French>
-		<German>Hand this over, or I'll have to call ten men over here to bring me my sword!</German>
-		<Italian>Hand this over, or I'll have to call ten men over here to bring me my sword!</Italian>
-		<Spanish>Hand this over, or I'll have to call ten men over here to bring me my sword!</Spanish>
+		<French>Remettez-moi ceci, ou je devrai appeler dix hommes pour m'apporter mon &#233;p&#233;e !</French>
+		<German>R&#252;ckt das heraus, oder ich muss zehn Mann rufen, die mir mein Schwert bringen!</German>
+		<Italian>Consegnami questo, o dovr&#242; chiamare dieci uomini perch&#233; mi portino la spada!</Italian>
+		<Spanish>&#161;Entregadme esto o tendr&#233; que llamar a diez hombres para que me traigan mi espada!</Spanish>
 		<Portuguese>Hand this over, or I'll have to call ten men over here to bring me my sword!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_AFONSO_2</Tag>
 		<English>Recognizing me as king of the [OUR_EMPIRE] is not enough! I demand the following in tribute!</English>
-		<French>Recognizing me as king of the [OUR_EMPIRE] is not enough! I demand the following in tribute!</French>
-		<German>Recognizing me as king of the [OUR_EMPIRE] is not enough! I demand the following in tribute!</German>
-		<Italian>Recognizing me as king of the [OUR_EMPIRE] is not enough! I demand the following in tribute!</Italian>
-		<Spanish>Recognizing me as king of the [OUR_EMPIRE] is not enough! I demand the following in tribute!</Spanish>
+		<French>Me reconna&#238;tre comme roi ne suffit pas ! J'exige ceci en tribut !</French>
+		<German>Mich als K&#246;nig von [OUR_CIV_SHORT] anzuerkennen, gen&#252;gt nicht! Ich verlange folgenden Tribut!</German>
+		<Italian>Riconoscermi come re non basta! Esigo questo come tributo!</Italian>
+		<Spanish>&#161;Reconocerme como rey no basta! &#161;Exijo esto como tributo!</Spanish>
 		<Portuguese>Recognizing me as king of the [OUR_EMPIRE] is not enough! I demand the following in tribute!</Portuguese>
 	</TEXT>
 		<!-- Norse 1st leader - Harald Hardrada -->
@@ -1462,91 +1462,91 @@
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_HARALD_HARDRADA_2</Tag>
 		<English>Greetings from the [OUR_CIV_ADJ:1] of the ancient north! Shall we live in peace or do you wish to challenge us?</English>
-		<French>Greetings from the [OUR_CIV_ADJ:1] of the ancient north! Shall we live in peace or do you wish to challenge us?</French>
-		<German>Greetings from the [OUR_CIV_ADJ:1] of the ancient north! Shall we live in peace or do you wish to challenge us?</German>
-		<Italian>Greetings from the [OUR_CIV_ADJ:1] of the ancient north! Shall we live in peace or do you wish to challenge us?</Italian>
-		<Spanish>Greetings from the [OUR_CIV_ADJ:1] of the ancient north! Shall we live in peace or do you wish to challenge us?</Spanish>
+		<French>Salutations des hommes du vieux Nord ! Vivrons-nous en paix, ou voulez-vous nous d&#233;fier ?</French>
+		<German>Gr&#252;&#223;e aus dem alten Norden! Sollen wir in Frieden leben, oder wollt Ihr uns herausfordern?</German>
+		<Italian>Saluti dagli uomini dell'antico Nord! Vivremo in pace o vuoi sfidarci?</Italian>
+		<Spanish>&#161;Saludos de los hombres del antiguo Norte! &#191;Viviremos en paz o quer&#233;is desafiarnos?</Spanish>
 		<Portuguese>Greetings from the [OUR_CIV_ADJ:1] of the ancient north! Shall we live in peace or do you wish to challenge us?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_HARALD_HARDRADA_3</Tag>
 		<English>Hail, [CT_NAME]! Do you follow the real warrior's way?</English>
-		<French>Hail, [CT_NAME]! Do you follow the real warrior's way?</French>
-		<German>Hail, [CT_NAME]! Do you follow the real warrior's way?</German>
-		<Italian>Hail, [CT_NAME]! Do you follow the real warrior's way?</Italian>
-		<Spanish>Hail, [CT_NAME]! Do you follow the real warrior's way?</Spanish>
+		<French>Salut, [CT_NAME] ! Suivez-vous la vraie voie du guerrier ?</French>
+		<German>Heil Euch, [CT_NAME]! Folgt Ihr dem Weg des wahren Kriegers?</German>
+		<Italian>Salve, [CT_NAME]! Segui la vera via del guerriero?</Italian>
+		<Spanish>&#161;Salve, [CT_NAME]! &#191;Segu&#237;s el verdadero camino del guerrero?</Spanish>
 		<Portuguese>Hail, [CT_NAME]! Do you follow the real warrior's way?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_HARALD_HARDRADA_1</Tag>
 		<English>I don't wish to talk to you. To me you are just like those bandits I have slaughtered!</English>
-		<French>I don't wish to talk to you. To me you are just like those bandits I have slaughtered!</French>
-		<German>I don't wish to talk to you. To me you are just like those bandits I have slaughtered!</German>
-		<Italian>I don't wish to talk to you. To me you are just like those bandits I have slaughtered!</Italian>
-		<Spanish>I don't wish to talk to you. To me you are just like those bandits I have slaughtered!</Spanish>
+		<French>Je ne veux pas vous parler. Pour moi, vous &#234;tes comme ces brigands que j'ai massacr&#233;s !</French>
+		<German>Ich will nicht mit Euch reden. F&#252;r mich seid Ihr nicht besser als die R&#228;uber, die ich niedergemetzelt habe!</German>
+		<Italian>Non voglio parlarti. Per me sei come quei banditi che ho massacrato!</Italian>
+		<Spanish>No quiero hablar con vos. &#161;Para m&#237; sois como esos bandidos que he masacrado!</Spanish>
 		<Portuguese>I don't wish to talk to you. To me you are just like those bandits I have slaughtered!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_NO_PEACE_LEADER_HARALD_HARDRADA_1</Tag>
-		<English>There will be no peace between us! I've been planning on occupying your land a long time ago, and now I finally have the chance to do it! Don't spoil it for me!</English>
-		<French>There will be no peace between us! I've been planning on occupying your land a long time ago, and now I finally have the chance to do it! Don't spoil it for me!</French>
-		<German>There will be no peace between us! I've been planning on occupying your land a long time ago, and now I finally have the chance to do it! Don't spoil it for me!</German>
-		<Italian>There will be no peace between us! I've been planning on occupying your land a long time ago, and now I finally have the chance to do it! Don't spoil it for me!</Italian>
-		<Spanish>There will be no peace between us! I've been planning on occupying your land a long time ago, and now I finally have the chance to do it! Don't spoil it for me!</Spanish>
-		<Portuguese>There will be no peace between us! I've been planning on occupying your land a long time ago, and now I finally have the chance to do it! Don't spoil it for me!</Portuguese>
+		<English>There will be no peace between us! I've been planning to occupy your land for a long time, and now I finally have the chance to do it! Don't spoil it for me!</English>
+		<French>Il n'y aura pas de paix entre nous ! Je pr&#233;pare depuis longtemps l'occupation de vos terres, et j'en ai enfin l'occasion ! Ne g&#226;chez pas tout !</French>
+		<German>Zwischen uns wird es keinen Frieden geben! Schon lange plane ich, Euer Land zu besetzen, und endlich habe ich die Gelegenheit dazu! Verderbt mir das nicht!</German>
+		<Italian>Non ci sar&#224; pace tra noi! Da tempo progetto di occupare la tua terra e finalmente ne ho l'occasione! Non rovinarmela!</Italian>
+		<Spanish>&#161;No habr&#225; paz entre nosotros! Llevo mucho tiempo planeando ocupar vuestra tierra y por fin tengo la ocasi&#243;n. &#161;No me la estrope&#233;is!</Spanish>
+		<Portuguese>There will be no peace between us! I've been planning to occupy your land for a long time, and now I finally have the chance to do it! Don't spoil it for me!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_HARALD_HARDRADA_1</Tag>
 		<English>Hello, [CT_NAME]! Who's bothering you this time? I'll make them pay!</English>
-		<French>Hello, [CT_NAME]! Who's bothering you this time? I'll make them pay!</French>
-		<German>Hello, [CT_NAME]! Who's bothering you this time? I'll make them pay!</German>
-		<Italian>Hello, [CT_NAME]! Who's bothering you this time? I'll make them pay!</Italian>
-		<Spanish>Hello, [CT_NAME]! Who's bothering you this time? I'll make them pay!</Spanish>
+		<French>Bonjour, [CT_NAME] ! Qui vous ennuie cette fois ? Je le lui ferai payer !</French>
+		<German>Seid gegr&#252;&#223;t, [CT_NAME]! Wer bel&#228;stigt Euch diesmal? Ich lasse ihn daf&#252;r bezahlen!</German>
+		<Italian>Salve, [CT_NAME]! Chi ti d&#224; fastidio stavolta? Gliela far&#242; pagare!</Italian>
+		<Spanish>&#161;Hola, [CT_NAME]! &#191;Qui&#233;n os molesta esta vez? &#161;Se lo har&#233; pagar!</Spanish>
 		<Portuguese>Hello, [CT_NAME]! Who's bothering you this time? I'll make them pay!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_HARALD_HARDRADA_1</Tag>
 		<English>Your crown is tempting, [CT_NAME], don't tempt me to take it by force.</English>
-		<French>Your crown is tempting, [CT_NAME], don't tempt me to take it by force.</French>
-		<German>Your crown is tempting, [CT_NAME], don't tempt me to take it by force.</German>
-		<Italian>Your crown is tempting, [CT_NAME], don't tempt me to take it by force.</Italian>
-		<Spanish>Your crown is tempting, [CT_NAME], don't tempt me to take it by force.</Spanish>
+		<French>Votre couronne est tentante, [CT_NAME], ne me poussez pas &#224; la prendre de force.</French>
+		<German>Eure Krone ist verlockend, [CT_NAME]. Bringt mich nicht in Versuchung, sie mir mit Gewalt zu nehmen.</German>
+		<Italian>La tua corona &#232; allettante, [CT_NAME], non tentarmi a prenderla con la forza.</Italian>
+		<Spanish>Vuestra corona es tentadora, [CT_NAME]; no me tent&#233;is a tomarla por la fuerza.</Spanish>
 		<Portuguese>Your crown is tempting, [CT_NAME], don't tempt me to take it by force.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_HARALD_HARDRADA_2</Tag>
 		<English>Speak, heathen fool!</English>
-		<French>Speak, heathen fool!</French>
-		<German>Speak, heathen fool!</German>
-		<Italian>Speak, heathen fool!</Italian>
-		<Spanish>Speak, heathen fool!</Spanish>
+		<French>Parle, pa&#239;en insens&#233; !</French>
+		<German>Sprecht, Ihr heidnischer Narr!</German>
+		<Italian>Parla, sciocco pagano!</Italian>
+		<Spanish>&#161;Habla, pagano necio!</Spanish>
 		<Portuguese>Speak, heathen fool!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_HARALD_HARDRADA_1</Tag>
 		<English>I hate to disturb you, but I really need this!</English>
-		<French>I hate to disturb you, but I really need this!</French>
-		<German>I hate to disturb you, but I really need this!</German>
-		<Italian>I hate to disturb you, but I really need this!</Italian>
-		<Spanish>I hate to disturb you, but I really need this!</Spanish>
+		<French>Je d&#233;teste vous d&#233;ranger, mais j'ai vraiment besoin de ceci !</French>
+		<German>Ich st&#246;re ungern, aber das brauche ich wirklich!</German>
+		<Italian>Mi dispiace disturbarti, ma ho davvero bisogno di questo!</Italian>
+		<Spanish>Siento molestaros, &#161;pero de verdad necesito esto!</Spanish>
 		<Portuguese>I hate to disturb you, but I really need this!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_HARALD_HARDRADA_1</Tag>
 		<English>The [OUR_CIV_ADJ:1] are strong and don't need anything from you... except for maybe this...</English>
-		<French>The [OUR_CIV_ADJ:1] are strong and don't need anything from you... except for maybe this...</French>
-		<German>The [OUR_CIV_ADJ:1] are strong and don't need anything from you... except for maybe this...</German>
-		<Italian>The [OUR_CIV_ADJ:1] are strong and don't need anything from you... except for maybe this...</Italian>
-		<Spanish>The [OUR_CIV_ADJ:1] are strong and don't need anything from you... except for maybe this...</Spanish>
+		<French>Nous sommes forts et n'avons besoin de rien de vous... sauf peut-&#234;tre de ceci...</French>
+		<German>Wir sind stark und brauchen nichts von Euch ... au&#223;er vielleicht das hier ...</German>
+		<Italian>Siamo forti e non abbiamo bisogno di nulla da te... tranne forse questo...</Italian>
+		<Spanish>Somos fuertes y no necesitamos nada de vos... salvo quiz&#225; esto...</Spanish>
 		<Portuguese>The [OUR_CIV_ADJ:1] are strong and don't need anything from you... except for maybe this...</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_HARALD_HARDRADA_1</Tag>
 		<English>Give me this or we will go berserk on your country, [CT_NAME]!</English>
-		<French>Give me this or we will go berserk on your country, [CT_NAME]!</French>
-		<German>Give me this or we will go berserk on your country, [CT_NAME]!</German>
-		<Italian>Give me this or we will go berserk on your country, [CT_NAME]!</Italian>
-		<Spanish>Give me this or we will go berserk on your country, [CT_NAME]!</Spanish>
+		<French>Donnez-moi ceci ou nous entrerons en fureur berserk dans votre pays, [CT_NAME] !</French>
+		<German>Gebt mir das, oder wir fallen wie Berserker &#252;ber Euer Land her, [CT_NAME]!</German>
+		<Italian>Dammi questo o ci scateneremo come berserker sul tuo paese, [CT_NAME]!</Italian>
+		<Spanish>&#161;Dadme esto o caeremos como berserkers sobre vuestro pa&#237;s, [CT_NAME]!</Spanish>
 		<Portuguese>Give me this or we will go berserk on your country, [CT_NAME]!</Portuguese>
 	</TEXT>
 </Civ4GameText>

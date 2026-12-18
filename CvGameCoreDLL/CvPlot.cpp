@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 // plot.cpp
 
 #include "CvGameCoreDLL.h"
@@ -7284,10 +7285,11 @@ void CvPlot::setCulture(PlayerTypes eIndex, int iNewValue, bool bUpdate, bool bU
         //};
         if ((eIndex > -1) && (eIndex < NUM_ALL_PLAYERS_B))
         {
-          int iProvinceType = GET_PLAYER(eIndex).getProvinceType(iProvince);
-          if ((iProvinceType > -1) && (iProvinceType < iNumProvinceTypes))
-          {
-            iChange = (iChange * iModCultureTop[iProvinceType]) / iModCultureBottom[iProvinceType];
+          int iProvinceLevel = GET_PLAYER(eIndex).getProvinceLevel(iProvince);
+          if ((iProvinceLevel > -1) && (iProvinceLevel < GC.getNumProvinceLevelInfos()))
+          { // HHG: culture factor of the level from CIV4ProvinceLevelInfos.xml (was set from Init.py)
+            CvProvinceLevelInfo &kLevel = GC.getProvinceLevelInfo(iProvinceLevel);
+            iChange = (iChange * kLevel.getCultureNumerator()) / kLevel.getCultureDenominator();
             iNewValue = getCulture(eIndex) + iChange;
           };
         };
@@ -7316,16 +7318,19 @@ void CvPlot::setCulture(PlayerTypes eIndex, int iNewValue, bool bUpdate, bool bU
     {
       if (withinSpawnDate && iNewValue > getCulture(eIndex))
       {
-        if ((eIndex >= NUM_MAJOR_PLAYERS) || (!MiroBelongToCore(eIndex, getX_INLINE(), getX_INLINE())))
+        if ((eIndex >= NUM_MAJOR_PLAYERS) || (!MiroBelongToCore(eIndex, getX_INLINE(), getY_INLINE()) /* HHG: was x, x */))
         {
           int iI;
           bool inBirthAndCore = false;
           int iGameTurn = GC.getGameINLINE().getGameTurn();
           for (iI = 0; iI < NUM_MAJOR_PLAYERS; iI++)
           {
-            if ((iGameTurn >= GET_PLAYER((PlayerTypes)iI).getLastBirthTurn() - getTurns(1)) &&
+            // HHG: only births after the game's start turn - while a scenario loads every birth turn is still 0, which
+            // made every civ "being born" and refused the start culture in all core rectangles
+            if ((GET_PLAYER((PlayerTypes)iI).getLastBirthTurn() > GC.getGameINLINE().getStartTurn()) &&
+                (iGameTurn >= GET_PLAYER((PlayerTypes)iI).getLastBirthTurn() - getTurns(1)) &&
                 (iGameTurn < GET_PLAYER((PlayerTypes)iI).getLastBirthTurn() + getTurns(2)) &&
-                (MiroBelongToCore(iI, getX_INLINE(), getX_INLINE())))
+                (MiroBelongToCore(iI, getX_INLINE(), getY_INLINE()) /* HHG: was x, x */))
             {
               return;
             }
@@ -11247,8 +11252,13 @@ int CvPlot::getProvince()
 
 // province ID as int (based on dataloader)
 int CvPlot::getProvinceID() const
-{
-  return m_iProvinceID;
+{ // HHG: from the province map (Maps/CIV4MapInfos.xml); was a copy set from Python (Setup.py), -1 = none
+  if (provinceMap == NULL)
+  {
+    return -1;
+  }
+  int iProvince = provinceMap[getY_INLINE() * EARTH_X + getX_INLINE()];
+  return (iProvince < MAX_NUM_PROVINCES) ? iProvince : -1;
 }
 
 void CvPlot::setProvinceID(int iNewValue)

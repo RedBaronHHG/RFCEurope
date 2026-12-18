@@ -14,8 +14,20 @@ class CvCivicsScreen:
     "Civics Screen"
 
     def __init__(self):
-        self.W_SCREEN = 1024
-        self.H_SCREEN = 680
+        self.setLayout(1024, 680)  # HHG: real size set from the resolution in interfaceScreen
+
+        self.iActivePlayer = -1
+
+        self.Categories = []
+        self.PlayerCivics = []
+        self.SelectedCivics = []
+        self.DisplayedCivics = []
+
+    # HHG - start: the screen grows with the resolution (was fixed 1024 x 680, text box 237 x 158) up to 1280 x 800;
+    # the six panels share the space (2 columns x 3 rows), the text box gets all of it beside icon and civic list
+    def setLayout(self, iXResolution, iYResolution):
+        self.W_SCREEN = max(1024, min(iXResolution, 1280))
+        self.H_SCREEN = max(680, min(iYResolution - 40, 800))
 
         self.W_TOP_PANEL = self.W_SCREEN
         self.H_TOP_PANEL = 55
@@ -41,17 +53,23 @@ class CvCivicsScreen:
         self.MARGIN = 10
 
         self.nCategories = 5
-        self.nCategoryCivics = 6
+        self.nCategoryCivics = 5  # HHG: civics per category (was 6: one empty line)
         self.nColumns = 2
+        self.nRows = 3  # HHG
 
         self.X_CIVIC_CATEGORY = self.MARGIN
         self.Y_CIVIC_CATEGORY = self.Y_TOP_PANEL + self.H_TOP_PANEL + self.MARGIN
         self.W_CIVIC_CATEGORY = (
             (self.W_SCREEN - self.X_CIVIC_CATEGORY) / self.nColumns
         ) - self.MARGIN
-        self.H_CIVIC_CATEGORY = (self.nCategoryCivics * self.LINE) + self.MARGIN
+        # HHG: rows fill the height between the top and bottom bar (was nCategoryCivics * LINE + MARGIN)
+        self.H_CIVIC_CATEGORY = max(
+            (self.nCategoryCivics * self.LINE) + self.MARGIN,
+            ((self.Y_BOTTOM_PANEL - self.Y_CIVIC_CATEGORY) / self.nRows) - self.MARGIN,
+        )
 
-        self.W_CIVIC_TEXT = self.W_CIVIC_CATEGORY - 260
+        # HHG: icon column 80 + civic list 210 (was 180: long German names overlapped the text), the rest is the text box
+        self.W_CIVIC_TEXT = self.W_CIVIC_CATEGORY - 290
         self.H_CIVIC_TEXT = self.H_CIVIC_CATEGORY - (self.MARGIN * 2)
 
         self.X_TURNS = 25
@@ -72,12 +90,7 @@ class CvCivicsScreen:
         self.X_EXIT = self.W_BOTTOM_PANEL - 25
         self.Y_EXIT = self.Y_BOTTOM_PANEL + 20
 
-        self.iActivePlayer = -1
-
-        self.Categories = []
-        self.PlayerCivics = []
-        self.SelectedCivics = []
-        self.DisplayedCivics = []
+    # HHG - end
 
     def getScreen(self):
         return CyGInterfaceScreen("CivicsScreen", CvScreenEnums.CIVICS_SCREEN)
@@ -95,9 +108,10 @@ class CvCivicsScreen:
             self.Categories.append(iCategory)
 
         screen.setRenderInterfaceOnly(True)
+        self.setLayout(screen.getXResolution(), screen.getYResolution())  # HHG
         screen.setDimensions(
             (screen.getXResolution() / 2) - (self.W_SCREEN / 2),
-            screen.centerY(0),
+            max(0, (screen.getYResolution() - self.H_SCREEN) / 2),  # HHG: was centerY(0) (assumes 768 high)
             self.W_SCREEN,
             self.H_SCREEN,
         )
@@ -141,7 +155,7 @@ class CvCivicsScreen:
         screen.setLabel(
             "CivicsTitle",
             "Background",
-            u"<font=4b>CIVICS</font>",
+            u"<font=4b>" + text("TXT_KEY_CIVICS_SCREEN_TITLE").upper() + u"</font>",  # HHG: text key (was an English literal)
             CvUtil.FONT_CENTER_JUSTIFY,
             self.X_TITLE,
             self.Y_TITLE,
@@ -154,7 +168,7 @@ class CvCivicsScreen:
         screen.setText(
             "RevolutionButton",
             "Background",
-            u"<font=4>REVOLUTION</font>",
+            u"<font=4>" + text("TXT_KEY_CONCEPT_REVOLUTION").upper() + u"</font>",  # HHG: text key (was an English literal)
             CvUtil.FONT_RIGHT_JUSTIFY,
             self.X_REVOLUTION,
             self.Y_REVOLUTION,
@@ -167,7 +181,7 @@ class CvCivicsScreen:
         screen.setText(
             "CancelButton",
             "Background",
-            u"<font=4>CANCEL</font>",
+            u"<font=4>" + text("TXT_KEY_SCREEN_CANCEL").upper() + u"</font>",  # HHG: text key (was an English literal)
             CvUtil.FONT_RIGHT_JUSTIFY,
             self.X_CANCEL,
             self.Y_CANCEL,
@@ -180,7 +194,7 @@ class CvCivicsScreen:
         screen.setText(
             "ExitButton",
             "Background",
-            u"<font=4>EXIT</font>",
+            u"<font=4>" + text("TXT_KEY_PEDIA_SCREEN_EXIT").upper() + u"</font>",  # HHG: text key (was an English literal)
             CvUtil.FONT_RIGHT_JUSTIFY,
             self.X_EXIT,
             self.Y_EXIT,
@@ -275,12 +289,15 @@ class CvCivicsScreen:
         if gc.getCivicInfo(iCivic).getUpkeep() != -1 and not player.isNoCivicUpkeep(
             gc.getCivicInfo(iCivic).getCivicOptionType()
         ):
-            sUpkeep = gc.getUpkeepInfo(gc.getCivicInfo(iCivic).getUpkeep()).getDescription()
-            sUpkeep = sUpkeep.replace("Medium", "Med")
-            sUpkeep = sUpkeep.replace(" Upkeep", "")
+            # HHG: short label from a text key (was the upkeep name shortened by English-only replacements)
+            sUpkeepType = gc.getUpkeepInfo(gc.getCivicInfo(iCivic).getUpkeep()).getType()  # UPKEEP_LOW etc.
+            sUpkeep = text("TXT_KEY_CIVIC_UPKEEP_SHORT_" + sUpkeepType[len("UPKEEP_"):])
             sText = u"%c%s" % (gc.getCommerceInfo(CommerceTypes.COMMERCE_GOLD).getChar(), sUpkeep)
         else:
-            sText = u"%cNone" % gc.getCommerceInfo(CommerceTypes.COMMERCE_GOLD).getChar()
+            sText = u"%c%s" % (
+                gc.getCommerceInfo(CommerceTypes.COMMERCE_GOLD).getChar(),
+                text("TXT_KEY_CIVIC_UPKEEP_SHORT_NONE"),  # HHG: was the literal "None"
+            )
 
         screen.addMultilineText(
             sName,
@@ -302,7 +319,9 @@ class CvCivicsScreen:
             + gc.getCivicOptionInfo(gc.getCivicInfo(iCivic).getCivicOptionType()).getDescription()
         )
         sText += (
-            u"<font=2>" + CyGameTextMgr().parseCivicInfo(iCivic, False, True, True) + "</font>"
+            u"<font=2>"
+            + self.dropCivicPairLines(CyGameTextMgr().parseCivicInfo(iCivic, False, True, True))
+            + "</font>"
         )
         screen.addMultilineText(
             sName,
@@ -316,6 +335,37 @@ class CvCivicsScreen:
             -1,
             CvUtil.FONT_LEFT_JUSTIFY,
         )
+
+    # HHG - start: the civics screen leaves out the "Stable with <civic>" / "Unstable with <civic>" help lines; hovering a
+    # civic already colours the other civics green/red. Civilopedia and the civic tooltip keep the full text. Other
+    # stability lines (city limits) stay.
+    def dropCivicPairLines(self, szHelp):
+        lPrefixes = [
+            text("TXT_KEY_CIVIC_SCREEN_PAIR_STABLE") + u" ",
+            text("TXT_KEY_CIVIC_SCREEN_PAIR_UNSTABLE") + u" ",
+        ]
+        lKept = []
+        for szLine in szHelp.split(u"\n"):
+            bDrop = False
+            for szPrefix in lPrefixes:
+                iPos = szLine.find(szPrefix)
+                if iPos >= 0:
+                    # only when the prefix starts the line (nothing but the bullet symbol and spaces before it)
+                    bLetterBefore = False
+                    for c in szLine[:iPos]:
+                        if c.isalpha():
+                            bLetterBefore = True
+                            break
+                    if not bLetterBefore:
+                        bDrop = True
+                        break
+            if not bDrop:
+                lKept.append(szLine)
+        while lKept and not lKept[-1].strip():
+            lKept.pop()
+        return u"\n".join(lKept)
+
+    # HHG - end
 
     def selectCivic(self, iCivic):
         """"""
@@ -423,12 +473,17 @@ class CvCivicsScreen:
         szText = text(
             "TXT_KEY_CIVIC_SCREEN_UPKEEP", player.getCivicUpkeep(self.DisplayedCivics, True)
         )
+        # HHG: without a possible revolution the REVOLUTION button is hidden and the left text is the long "cannot
+        # change" notice, so the upkeep moves into the button's place (was always at X_MAINTENANCE: overlapped in German)
+        iX = self.X_MAINTENANCE
+        if not player.canRevolution(0):
+            iX = self.X_REVOLUTION
         screen.setLabel(
             "UpkeepText",
             "Background",
             u"<font=3>" + szText + u"</font>",
             CvUtil.FONT_RIGHT_JUSTIFY,
-            self.X_MAINTENANCE,
+            iX,
             self.Y_MAINTENANCE,
             0,
             FontTypes.GAME_FONT,

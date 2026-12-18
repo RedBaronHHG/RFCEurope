@@ -174,10 +174,10 @@ def announce_invaders(iGameTurn, iPlayer):
         # Seljuks
         if iGameTurn == year(1064) - turns(7):
             if iPlayer == Civ.BYZANTIUM:
-                show(("TXT_KEY_EVENT_BARBARIAN_INVASION_START"))
+                show(text("TXT_KEY_EVENT_BARBARIAN_INVASION_START"))  # HHG: the key was shown as raw text (text() missing)
         elif iGameTurn == year(1094) + 1:
             if iPlayer == Civ.BYZANTIUM:
-                sText = "Seljuk"
+                sText = text("TXT_KEY_INVASION_NAME_SELJUK")  # HHG: was "Seljuk" (English literal)
                 show(text("TXT_KEY_EVENT_BARBARIAN_INVASION_END", sText))
         # Mongols
         elif iGameTurn == year(1236) - turns(7):
@@ -195,7 +195,7 @@ def announce_invaders(iGameTurn, iPlayer):
                 Civ.POLAND,
                 Civ.BULGARIA,
             ]:
-                sText = "Tatar"
+                sText = text("TXT_KEY_INVASION_NAME_TATAR")  # HHG: was "Tatar" (English literal)
                 show(text("TXT_KEY_EVENT_BARBARIAN_INVASION_END", sText))
         # Timurids
         elif iGameTurn == year(1380) - turns(7):
@@ -203,5 +203,5 @@ def announce_invaders(iGameTurn, iPlayer):
                 show(text("TXT_KEY_EVENT_TIMURID_INVASION_START"))
         elif iGameTurn == year(1431) + turns(1):
             if iPlayer in [Civ.ARABIA, Civ.OTTOMAN, Civ.BYZANTIUM]:
-                sText = "Timurid"
+                sText = text("TXT_KEY_INVASION_NAME_TIMURID")  # HHG: was "Timurid" (English literal)
                 show(text("TXT_KEY_EVENT_BARBARIAN_INVASION_END", sText))

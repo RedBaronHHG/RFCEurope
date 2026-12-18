@@ -230,7 +230,11 @@ void CyInfoPythonInterface3()
       .def("getVictoryMinThreshold", &CvProjectInfo::getVictoryMinThreshold, "int (int i)")
       .def("getVictoryDelayPercent", &CvProjectInfo::getVictoryDelayPercent, "int ()")
       .def("getSuccessRate", &CvProjectInfo::getSuccessRate, "int ()")
-      .def("getProjectsNeeded", &CvProjectInfo::getProjectsNeeded, "int (int i)");
+      .def("getProjectsNeeded", &CvProjectInfo::getProjectsNeeded, "int (int i)")
+      // HHG: RFCE project data for the Civilopedia (3Miro's "will expose to Python")
+      .def("getFreeBonus", &CvProjectInfo::getFreeBonus, "int (BonusTypes eBonus)")
+      .def("getPrereqProject", &CvProjectInfo::getPrereqProject, "int (ProjectTypes eProject)")
+      .def("getPrereqBonus", &CvProjectInfo::getPrereqBonus, "int ()");
 
   python::class_<CvReligionInfo, python::bases<CvInfoBase> >("CvReligionInfo")
       .def("getChar", &CvReligionInfo::getChar, "int ()")
@@ -731,4 +735,17 @@ void CyInfoPythonInterface3()
       .def("getSoundtrack", &CvMainMenuInfo::getSoundtrack, "string ()")
       .def("getLoading", &CvMainMenuInfo::getLoading, "string ()")
       .def("getLoadingSlideshow", &CvMainMenuInfo::getLoadingSlideshow, "string ()");
+
+  // HHG 2026-12-14: province levels (Provinces/CIV4ProvinceLevelInfos.xml)
+  python::class_<CvProvinceLevelInfo, python::bases<CvInfoBase> >("CvProvinceLevelInfo")
+      .def("getColor", &CvProvinceLevelInfo::getColor, "string ()")
+      .def("getCultureNumerator", &CvProvinceLevelInfo::getCultureNumerator, "int ()")
+      .def("getCultureDenominator", &CvProvinceLevelInfo::getCultureDenominator, "int ()")
+      .def("getFoundingStability", &CvProvinceLevelInfo::getFoundingStability, "int ()")
+      .def("getCityStability", &CvProvinceLevelInfo::getCityStability, "int ()")
+      .def("getForeignCityStability", &CvProvinceLevelInfo::getForeignCityStability, "int ()")
+      .def("getCityLostStability", &CvProvinceLevelInfo::getCityLostStability, "int ()")
+      .def("getCityLostSwing", &CvProvinceLevelInfo::getCityLostSwing, "int ()")
+      .def("getCityConqueredStability", &CvProvinceLevelInfo::getCityConqueredStability, "int ()")
+      .def("getCityConqueredSwing", &CvProvinceLevelInfo::getCityConqueredSwing, "int ()");
 }

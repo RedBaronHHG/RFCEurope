@@ -218,12 +218,12 @@ class CvMercenaryManager:
             screen.attachLabel(
                 szUniqueInternalName + "Text",
                 szUniqueInternalName + "text3",
-                "     Province: " + sProvName,
+                "     " + text("TXT_KEY_MERC_SCREEN_PROVINCE", sProvName),  # HHG: text keys (were English literals)
             )
             screen.attachLabel(
                 szUniqueInternalName + "Text",
                 szUniqueInternalName + "text4",
-                "     Hire Cost: " + strHCost + "     Maint. Cost: " + strMCost,
+                "     " + text("TXT_KEY_MERC_SCREEN_HIRE_COST", strHCost) + "     " + text("TXT_KEY_MERC_SCREEN_MAINTENANCE", strMCost),
             )
             # screen.attachLabel( szUniqueInternalName+"Text", szUniqueInternalName  + "text5", "     Promotions: " + str(len(lMerc[1])-1))
 
@@ -375,12 +375,12 @@ class CvMercenaryManager:
                 screen.attachLabel(
                     szUniqueInternalName + "Text",
                     szUniqueInternalName + "text3",
-                    "     Level: " + str(pUnit.getLevel()) + "     XP: " + strXP,
+                    "     " + text("TXT_KEY_MERC_SCREEN_LEVEL_XP", str(pUnit.getLevel()), strXP),
                 )
                 screen.attachLabel(
                     szUniqueInternalName + "Text",
                     szUniqueInternalName + "text4",
-                    "     Maintenance Cost: " + strCost,
+                    "     " + text("TXT_KEY_MERC_SCREEN_MAINTENANCE", strCost),
                 )
 
                 screen.attachPanel(
@@ -607,7 +607,7 @@ class CvMercenaryManager:
         if bAlreadyHired == 0:
             screen.appendListBoxString(
                 MERCENARY_INFORMATION_DETAILS_LIST_ID,
-                "  Hire Cost: " + strHCost,
+                "  " + text("TXT_KEY_MERC_SCREEN_HIRE_COST", strHCost),
                 WidgetTypes.WIDGET_GENERAL,
                 -1,
                 -1,
@@ -616,7 +616,7 @@ class CvMercenaryManager:
         if bAlreadyHired == 1:
             screen.appendListBoxString(
                 MERCENARY_INFORMATION_DETAILS_LIST_ID,
-                "  Level: " + strLevel + "     XP: " + strXP,
+                "  " + text("TXT_KEY_MERC_SCREEN_LEVEL_XP", strLevel, strXP),
                 WidgetTypes.WIDGET_GENERAL,
                 -1,
                 -1,
@@ -624,7 +624,7 @@ class CvMercenaryManager:
             )
         screen.appendListBoxString(
             MERCENARY_INFORMATION_DETAILS_LIST_ID,
-            "  Maintenance Cost: " + strMCost,
+            "  " + text("TXT_KEY_MERC_SCREEN_MAINTENANCE", strMCost),
             WidgetTypes.WIDGET_GENERAL,
             -1,
             -1,
@@ -688,7 +688,7 @@ class CvMercenaryManager:
                 szProvinces = (
                     szProvinces
                     + "\n"
-                    + u"<color=255,0,0>Can't hire them:</color>"
+                    + u"<color=255,0,0>%s</color>" % text("TXT_KEY_MERC_CANNOT_HIRE")  # HHG: was a literal
                     + " "
                     + text("TXT_KEY_MERC_NOT_ENOUGH_MONEY")
                 )
@@ -704,7 +704,7 @@ class CvMercenaryManager:
                 szProvinces = (
                     szProvinces
                     + "\n"
-                    + u"<color=255,0,0>Can't hire them:</color>"
+                    + u"<color=255,0,0>%s</color>" % text("TXT_KEY_MERC_CANNOT_HIRE")  # HHG: was a literal
                     + " "
                     + text("TXT_KEY_MERC_LACK_CULTURE")
                 )
@@ -723,7 +723,7 @@ class CvMercenaryManager:
                 szProvinces = (
                     szProvinces
                     + "\n"
-                    + u"<color=255,0,0>Can't hire them:</color>"
+                    + u"<color=255,0,0>%s</color>" % text("TXT_KEY_MERC_CANNOT_HIRE")  # HHG: was a literal
                     + " "
                     + text("TXT_KEY_MERC_NO_PORT")
                 )
@@ -733,7 +733,7 @@ class CvMercenaryManager:
                 szProvinces = (
                     szProvinces
                     + "\n"
-                    + u"<color=255,0,0>Can't hire them:</color>"
+                    + u"<color=255,0,0>%s</color>" % text("TXT_KEY_MERC_CANNOT_HIRE")  # HHG: was a literal
                     + " "
                     + text("TXT_KEY_MERC_WRONG_RELIGION")
                 )

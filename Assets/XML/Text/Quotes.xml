@@ -3,30 +3,30 @@
 <Civ4GameText xmlns="http://www.firaxis.com">
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_ALCHEMY_QUOTE</Tag>
-		<English>"The glorious sun stays in its course and plays the alchemist. Turning with splendour of his precious eye the meagre earth to glittering gold." - William Shakespeare</English>
-		<French>"The glorious sun stays in its course and plays the alchemist. Turning with splendour of his precious eye the meagre earth to glittering gold." - William Shakespeare</French>
-		<German>"The glorious sun stays in its course and plays the alchemist. Turning with splendour of his precious eye the meagre earth to glittering gold." - William Shakespeare</German>
-		<Italian>"The glorious sun stays in its course and plays the alchemist. Turning with splendour of his precious eye the meagre earth to glittering gold." - William Shakespeare</Italian>
-		<Spanish>"The glorious sun stays in its course and plays the alchemist. Turning with splendour of his precious eye the meagre earth to glittering gold." - William Shakespeare</Spanish>
-		<Portuguese>"The glorious sun stays in its course and plays the alchemist. Turning with splendour of his precious eye the meagre earth to glittering gold." - William Shakespeare</Portuguese>
+		<English>"To solemnize this day the glorious sun stays in his course and plays the alchemist." - William Shakespeare</English>
+		<French>&#171; Pour c&#233;l&#233;brer ce jour, le glorieux soleil s'arr&#234;te dans sa course et joue l'alchimiste. &#187; - William Shakespeare</French>
+		<German>"Um ihn zu feiern, wird die hehre Sonne verweilen und den Alchymisten spielen." - William Shakespeare</German>
+		<Italian>"Per celebrare questo giorno il sole glorioso arresta il suo corso e fa l'alchimista." - William Shakespeare</Italian>
+		<Spanish>"Para celebrar este d&#237;a, el glorioso sol detiene su curso y hace de alquimista." - William Shakespeare</Spanish>
+		<Portuguese>"To solemnize this day the glorious sun stays in his course and plays the alchemist." - William Shakespeare</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_ARABIC_KNOWLEDGE_QUOTE</Tag>
-		<English>"We reveal this Book unto thee as an exposition of all things, and a guidance and a mercy to those of you who submit to Allah" - Muhammad, Sura 16.90</English>
-		<French>"We reveal this Book unto thee as an exposition of all things, and a guidance and a mercy to those of you who submit to Allah" - Muhammad, Sura 16.90</French>
-		<German>"We reveal this Book unto thee as an exposition of all things, and a guidance and a mercy to those of you who submit to Allah" - Muhammad, Sura 16.90</German>
-		<Italian>"We reveal this Book unto thee as an exposition of all things, and a guidance and a mercy to those of you who submit to Allah" - Muhammad, Sura 16.90</Italian>
-		<Spanish>"We reveal this Book unto thee as an exposition of all things, and a guidance and a mercy to those of you who submit to Allah" - Muhammad, Sura 16.90</Spanish>
-		<Portuguese>"We reveal this Book unto thee as an exposition of all things, and a guidance and a mercy to those of you who submit to Allah" - Muhammad, Sura 16.90</Portuguese>
+		<English>"We reveal this Book unto thee as an exposition of all things, and a guidance and a mercy to those of you who submit to Allah" - Qur'an, Sura 16:89</English>
+		<French>&#171; Nous avons fait descendre sur toi le Livre, comme un expos&#233; de toute chose, un guide et une mis&#233;ricorde pour ceux qui se soumettent &#224; Allah &#187; - Coran, sourate 16:89</French>
+		<German>"Und Wir haben dir das Buch offenbart als klare Darlegung von allem und als Rechtleitung, Barmherzigkeit und frohe Botschaft f&#252;r die (Allah) Ergebenen." - Koran, Sure 16,89</German>
+		<Italian>"Abbiamo fatto scendere su di te il Libro, come spiegazione di ogni cosa, guida e misericordia per quelli di voi che si sottomettono ad Allah" - Corano, sura 16:89</Italian>
+		<Spanish>"Te hemos revelado el Libro como explicaci&#243;n de todas las cosas, gu&#237;a y misericordia para quienes se someten a Al&#225;" - Cor&#225;n, sura 16:89</Spanish>
+		<Portuguese>"We reveal this Book unto thee as an exposition of all things, and a guidance and a mercy to those of you who submit to Allah" - Qur'an, Sura 16:89</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_ARABIC_MEDICINE_QUOTE</Tag>
-		<English>"There is no disease that Allah has created, except that He also has created its treatment." - Sunan Abi Dawood</English>
-		<French>"There is no disease that Allah has created, except that He also has created its treatment." - Sunan Abi Dawood</French>
-		<German>"There is no disease that Allah has created, except that He also has created its treatment." - Sunan Abi Dawood</German>
+		<English>"There is no disease that Allah has created, except that He also has created its treatment." - Sunan Abi Dawud</English>
+		<French>&#171; Allah n'a cr&#233;&#233; aucune maladie sans cr&#233;er aussi son rem&#232;de. &#187; - Sunan Abi Dawud</French>
+		<German>"Es gibt keine Krankheit, die Allah erschaffen hat, ohne dass Er auch ihre Heilung erschaffen h&#228;tte." - Sunan Abi Dawud</German>
 		<Italian>"Non c'&#232; malattia che Allah abbia creato, senza averne prima creata una cura." - Sunan Abu Dawud</Italian>
-		<Spanish>"There is no disease that Allah has created, except that He also has created its treatment." - Sunan Abi Dawood</Spanish>
-		<Portuguese>"There is no disease that Allah has created, except that He also has created its treatment." - Sunan Abi Dawood</Portuguese>
+		<Spanish>"Al&#225; no ha creado ninguna enfermedad sin haber creado tambi&#233;n su remedio." - Sunan Abi Dawud</Spanish>
+		<Portuguese>"There is no disease that Allah has created, except that He also has created its treatment." - Sunan Abi Dawud</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_ARCHITECTURE_QUOTE</Tag>
@@ -39,20 +39,20 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_ARISTOCRACY_QUOTE</Tag>
-		<English>"There is nothing which wounds the heart of a noble man more than the thought of his honour being assailed." - Moliere</English>
-		<French>"There is nothing which wounds the heart of a noble man more than the thought of his honour being assailed." - Moliere</French>
-		<German>"There is nothing which wounds the heart of a noble man more than the thought of his honour being assailed." - Moliere</German>
+		<English>"There is nothing which wounds the heart of a noble man more than the thought of his honour being assailed." - Moli&#232;re</English>
+		<French>&#171; Rien ne blesse davantage le coeur d'un homme noble que la pens&#233;e qu'on attaque son honneur. &#187; - Moli&#232;re</French>
+		<German>"Nichts verletzt das Herz eines edlen Mannes mehr als der Gedanke, seine Ehre k&#246;nnte angegriffen werden." - Moli&#232;re</German>
 		<Italian>"Non c'&#232; niente che ferisce di pi&#249; il cuore di un uomo nobile del solo pensiero che il suo onore possa essere colpito." -Moliere</Italian>
-		<Spanish>"There is nothing which wounds the heart of a noble man more than the thought of his honour being assailed." - Moliere</Spanish>
-		<Portuguese>"There is nothing which wounds the heart of a noble man more than the thought of his honour being assailed." - Moliere</Portuguese>
+		<Spanish>"Nada hiere m&#225;s el coraz&#243;n de un hombre noble que pensar que se ataca su honor." - Moli&#232;re</Spanish>
+		<Portuguese>"There is nothing which wounds the heart of a noble man more than the thought of his honour being assailed." - Moli&#232;re</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_ASTROLABE_QUOTE</Tag>
 		<English>"All things are in the Universe, and the Universe in all things; we in it and it in us; in this way everything in perfect unity." - Giordano Bruno</English>
-		<French>"All things are in the Universe, and the Universe in all things; we in it and it in us; in this way everything in perfect unity." - Giordano Bruno</French>
-		<German>"All things are in the Universe, and the Universe in all things; we in it and it in us; in this way everything in perfect unity." - Giordano Bruno</German>
+		<French>&#171; Toutes choses sont dans l'Univers, et l'Univers est en toutes choses ; nous en lui et lui en nous ; ainsi tout est en parfaite unit&#233;. &#187; - Giordano Bruno</French>
+		<German>"Alle Dinge sind im Universum, und das Universum ist in allen Dingen: wir in ihm und es in uns; so f&#252;gt sich alles zu vollkommener Einheit." - Giordano Bruno</German>
 		<Italian>"Tutte le cose sono nell'Universo, e l'Universo &#232; in tutte le cose; noi in lui e lui in noi; in questo modo ogni cosa &#232; in perfetta simbiosi" - Giordano Bruno</Italian>
-		<Spanish>"All things are in the Universe, and the Universe in all things; we in it and it in us; in this way everything in perfect unity." - Giordano Bruno</Spanish>
+		<Spanish>"Todas las cosas est&#225;n en el Universo, y el Universo en todas las cosas; nosotros en &#233;l y &#233;l en nosotros; as&#237; todo est&#225; en perfecta unidad." - Giordano Bruno</Spanish>
 		<Portuguese>"All things are in the Universe, and the Universe in all things; we in it and it in us; in this way everything in perfect unity." - Giordano Bruno</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -76,10 +76,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_BIOLOGY_QUOTE</Tag>
 		<English>"In all things of Nature, there is something of the marvellous." - Aristotle</English>
-		<French>"In all things of Nature, there is something of the marvellous." - Aristotle</French>
-		<German>"In all things of Nature, there is something of the marvellous." - Aristotle</German>
+		<French>&#171; Dans toutes les choses de la nature, il y a quelque chose de merveilleux. &#187; - Aristote</French>
+		<German>"In allen Dingen der Natur steckt etwas Wunderbares." - Aristoteles</German>
 		<Italian>"In tutte le cose della Natura, c'&#232; qualcosa di meraviglioso." - Aristotele</Italian>
-		<Spanish>"In all things of Nature, there is something of the marvellous." - Aristotle</Spanish>
+		<Spanish>"En todas las cosas de la naturaleza hay algo de maravilloso." - Arist&#243;teles</Spanish>
 		<Portuguese>"In all things of Nature, there is something of the marvellous." - Aristotle</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -112,55 +112,55 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_CHAIN_MAIL_QUOTE</Tag>
 		<English>"The glories of our blood and state are shadows not substantial things. There is no armour against fate. Death lays his icy hand on kings." - James Shirley</English>
-		<French>"The glories of our blood and state are shadows not substantial things. There is no armour against fate. Death lays his icy hand on kings." - James Shirley</French>
-		<German>"The glories of our blood and state are shadows not substantial things. There is no armour against fate. Death lays his icy hand on kings." - James Shirley</German>
-		<Italian>"The glories of our blood and state are shadows not substantial things. There is no armour against fate. Death lays his icy hand on kings." - James Shirley</Italian>
-		<Spanish>"The glories of our blood and state are shadows not substantial things. There is no armour against fate. Death lays his icy hand on kings." - James Shirley</Spanish>
+		<French>&#171; Les gloires de notre sang et de notre rang sont des ombres, non des choses r&#233;elles. Il n'est point d'armure contre le destin. La Mort pose sa main glac&#233;e sur les rois. &#187; - James Shirley</French>
+		<German>"Der Ruhm von Blut und Stand ist Schatten, nicht Substanz. Kein Harnisch sch&#252;tzt vor dem Geschick. Der Tod legt seine eis'ge Hand auf K&#246;nige." - James Shirley</German>
+		<Italian>"Le glorie del nostro sangue e del nostro rango sono ombre, non cose reali. Non c'&#232; armatura contro il destino. La Morte posa la sua mano gelida sui re." - James Shirley</Italian>
+		<Spanish>"Las glorias de nuestra sangre y rango son sombras, no cosas reales. No hay armadura contra el destino. La Muerte pone su mano helada sobre los reyes." - James Shirley</Spanish>
 		<Portuguese>"The glories of our blood and state are shadows not substantial things. There is no armour against fate. Death lays his icy hand on kings." - James Shirley</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_CHEMISTRY_QUOTE</Tag>
-		<English>"We must trust to nothing but facts. These are presented to us by Nature and cannot deceive. We ought in every instance to submit our reasoning to the test of experiment and observation." - Antoine Lavoissier</English>
-		<French>"We must trust to nothing but facts. These are presented to us by Nature and cannot deceive. We ought in every instance to submit our reasoning to the test of experiment and observation." - Antoine Lavoissier</French>
-		<German>"We must trust to nothing but facts. These are presented to us by Nature and cannot deceive. We ought in every instance to submit our reasoning to the test of experiment and observation." - Antoine Lavoissier</German>
-		<Italian>"We must trust to nothing but facts. These are presented to us by Nature and cannot deceive. We ought in every instance to submit our reasoning to the test of experiment and observation." - Antoine Lavoissier</Italian>
-		<Spanish>"We must trust to nothing but facts. These are presented to us by Nature and cannot deceive. We ought in every instance to submit our reasoning to the test of experiment and observation." - Antoine Lavoissier</Spanish>
-		<Portuguese>"We must trust to nothing but facts. These are presented to us by Nature and cannot deceive. We ought in every instance to submit our reasoning to the test of experiment and observation." - Antoine Lavoissier</Portuguese>
+		<English>"We must trust to nothing but facts. These are presented to us by Nature and cannot deceive. We ought in every instance to submit our reasoning to the test of experiment and observation." - Antoine Lavoisier</English>
+		<French>&#171; Nous ne devons nous fier qu'aux faits : ils nous sont pr&#233;sent&#233;s par la nature et ne peuvent nous tromper. Nous devons en toute occasion soumettre notre raisonnement &#224; l'&#233;preuve de l'exp&#233;rience et de l'observation. &#187; - Antoine Lavoisier</French>
+		<German>"Wir d&#252;rfen nur den Tatsachen vertrauen. Sie werden uns von der Natur dargeboten und k&#246;nnen nicht t&#228;uschen. In jedem Fall m&#252;ssen wir unser Denken der Pr&#252;fung durch Experiment und Beobachtung unterwerfen." - Antoine Lavoisier</German>
+		<Italian>"Dobbiamo fidarci solo dei fatti. Ce li presenta la natura e non possono ingannare. Dobbiamo sempre sottoporre il nostro ragionamento alla prova dell'esperimento e dell'osservazione." - Antoine Lavoisier</Italian>
+		<Spanish>"Solo debemos fiarnos de los hechos. Nos los presenta la naturaleza y no pueden enga&#241;arnos. En cada caso debemos someter nuestro razonamiento a la prueba del experimento y la observaci&#243;n." - Antoine Lavoisier</Spanish>
+		<Portuguese>"We must trust to nothing but facts. These are presented to us by Nature and cannot deceive. We ought in every instance to submit our reasoning to the test of experiment and observation." - Antoine Lavoisier</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_CHIVALRY_QUOTE</Tag>
-		<English>"He was a verrey purfit, gentil knight." - Geoffrey Chaucer</English>
-		<French>"He was a verrey purfit, gentil knight." - Geoffrey Chaucer</French>
-		<German>"He was a verrey purfit, gentil knight." - Geoffrey Chaucer</German>
+		<English>"He was a verray, parfit gentil knyght." - Geoffrey Chaucer</English>
+		<French>&#171; C'&#233;tait un vrai, un parfait et noble chevalier. &#187; - Geoffrey Chaucer</French>
+		<German>"Er war ein wahrer, vollkommener, edler Ritter." - Geoffrey Chaucer</German>
 		<Italian>"Era un cavaliere perfetto, esemplare." - Geoffrey Chaucer</Italian>
-		<Spanish>"He was a verrey purfit, gentil knight." - Geoffrey Chaucer</Spanish>
-		<Portuguese>"He was a verrey purfit, gentil knight." - Geoffrey Chaucer</Portuguese>
+		<Spanish>"Era un verdadero, perfecto y gentil caballero." - Geoffrey Chaucer</Spanish>
+		<Portuguese>"He was a verray, parfit gentil knyght." - Geoffrey Chaucer</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_CIVIL_ENGINEERING_QUOTE</Tag>
 		<English>"Building well has three conditions; firmness, commodity and delight." - Vitruvius</English>
-		<French>"Building well has three conditions; firmness, commodity and delight." - Vitruvius</French>
-		<German>"Building well has three conditions; firmness, commodity and delight." - Vitruvius</German>
+		<French>&#171; Bien b&#226;tir repose sur trois conditions : la solidit&#233;, la commodit&#233; et la beaut&#233;. &#187; - Vitruve</French>
+		<German>"Gutes Bauen hat drei Bedingungen: Festigkeit, Zweckm&#228;&#223;igkeit und Sch&#246;nheit." - Vitruv</German>
 		<Italian>"Per costruire bene ci vogliono tre cose; stabilit&#224;, comodit&#224; e diletto." - Vitruvio</Italian>
-		<Spanish>"Building well has three conditions; firmness, commodity and delight." - Vitruvius</Spanish>
+		<Spanish>"Construir bien exige tres condiciones: firmeza, utilidad y belleza." - Vitruvio</Spanish>
 		<Portuguese>"Building well has three conditions; firmness, commodity and delight." - Vitruvius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_CIVIL_SERVICE_QUOTE</Tag>
 		<English>"For forms of government let fools contest, whatever's best administered is best." - Alexander Pope</English>
-		<French>"For forms of government let fools contest, whatever's best administered is best." - Alexander Pope</French>
-		<German>"For forms of government let fools contest, whatever's best administered is best." - Alexander Pope</German>
+		<French>&#171; Que les sots se disputent sur les formes de gouvernement : le mieux administr&#233; est le meilleur. &#187; - Alexander Pope</French>
+		<German>"Um Staatsformen m&#246;gen Narren streiten; am besten ist, was am besten verwaltet wird." - Alexander Pope</German>
 		<Italian>"Lascia che gli stolti litighino per le forme di governo, la migliore &#232; quella meglio amministrata." - Alexander Pope</Italian>
-		<Spanish>"For forms of government let fools contest, whatever's best administered is best." - Alexander Pope</Spanish>
+		<Spanish>"Que los necios discutan sobre las formas de gobierno: el mejor administrado es el mejor." - Alexander Pope</Spanish>
 		<Portuguese>"For forms of government let fools contest, whatever's best administered is best." - Alexander Pope</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_CLASSICAL_KNOWLEDGE_QUOTE</Tag>
 		<English>"True knowledge exists in knowing that you know nothing." - Socrates</English>
-		<French>"True knowledge exists in knowing that you know nothing." - Socrates</French>
-		<German>"True knowledge exists in knowing that you know nothing." - Socrates</German>
+		<French>&#171; La vraie connaissance consiste &#224; savoir que l'on ne sait rien. &#187; - Socrate</French>
+		<German>"Das wahre Wissen besteht darin, zu wissen, dass man nichts wei&#223;." - Sokrates</German>
 		<Italian>"La vera sapienza sta nel sapere di non sapere." - Socrate</Italian>
-		<Spanish>"True knowledge exists in knowing that you know nothing." - Socrates</Spanish>
+		<Spanish>"El verdadero saber consiste en saber que no sabes nada." - S&#243;crates</Spanish>
 		<Portuguese>"True knowledge exists in knowing that you know nothing." - Socrates</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -175,20 +175,20 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_CODE_OF_LAWS_QUOTE</Tag>
 		<English>"Justice is a contract of expediency, entered upon to prevent men harming or being harmed." - Epicurus</English>
-		<French>"Justice is a contract of expediency, entered upon to prevent men harming or being harmed." - Epicurus</French>
-		<German>"Justice is a contract of expediency, entered upon to prevent men harming or being harmed." - Epicurus</German>
+		<French>&#171; La justice est un pacte d'utilit&#233;, conclu pour que les hommes ne se nuisent pas et ne subissent pas de tort. &#187; - &#201;picure</French>
+		<German>"Die Gerechtigkeit ist ein Vertrag &#252;ber das N&#252;tzliche, geschlossen, damit man einander weder schadet noch gesch&#228;digt wird." - Epikur</German>
 		<Italian>"La giustizia &#232; un contratto di convenienza, creato per impedire agli uomini di nuocere o di essere lesi." - Epicuro</Italian>
-		<Spanish>"Justice is a contract of expediency, entered upon to prevent men harming or being harmed." - Epicurus</Spanish>
+		<Spanish>"La justicia es un pacto de conveniencia para que los hombres no se da&#241;en ni sean da&#241;ados." - Epicuro</Spanish>
 		<Portuguese>"Justice is a contract of expediency, entered upon to prevent men harming or being harmed." - Epicurus</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_COMBINED_ARMS_QUOTE</Tag>
-		<English>"Such as do build up their faith upon the holy text of pike and gun...and decide all controversies by infalliable artillery." - Samuel Butler</English>
-		<French>"Such as do build up their faith upon the holy text of pike and gun...and decide all controversies by infalliable artillery." - Samuel Butler</French>
-		<German>"Such as do build up their faith upon the holy text of pike and gun...and decide all controversies by infalliable artillery." - Samuel Butler</German>
-		<Italian>"Such as do build up their faith upon the holy text of pike and gun...and decide all controversies by infalliable artillery." - Samuel Butler</Italian>
-		<Spanish>"Such as do build up their faith upon the holy text of pike and gun...and decide all controversies by infalliable artillery." - Samuel Butler</Spanish>
-		<Portuguese>"Such as do build up their faith upon the holy text of pike and gun...and decide all controversies by infalliable artillery." - Samuel Butler</Portuguese>
+		<English>"Such as do build up their faith upon the holy text of pike and gun...and decide all controversies by infallible artillery." - Samuel Butler</English>
+		<French>&#171; De ceux qui b&#226;tissent leur foi sur le texte sacr&#233; de la pique et du fusil... et tranchent toutes les controverses par l'infaillible artillerie. &#187; - Samuel Butler</French>
+		<German>"Leute, die ihren Glauben auf den heiligen Text von Pike und Flinte bauen ... und jeden Streit durch unfehlbare Artillerie entscheiden." - Samuel Butler</German>
+		<Italian>"Di quelli che fondano la loro fede sul sacro testo della picca e dello schioppo... e risolvono ogni controversia con l'infallibile artiglieria." - Samuel Butler</Italian>
+		<Spanish>"De los que fundan su fe en el texto sagrado de la pica y el arcabuz... y resuelven toda controversia con la infalible artiller&#237;a." - Samuel Butler</Spanish>
+		<Portuguese>"Such as do build up their faith upon the holy text of pike and gun...and decide all controversies by infallible artillery." - Samuel Butler</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_CONSTITUTION_QUOTE</Tag>
@@ -201,12 +201,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_DIVINE_RIGHT_QUOTE</Tag>
-		<English>"Kings arose before any estates or ranks of men, before any parliaments were holden, or laws made and by then all land was distributed which was at first wholely theirs. So it is that kings are the makers of law, not laws the makers of kings." - James I</English>
-		<French>"Kings arose before any estates or ranks of men, before any parliaments were holden, or laws made and by then all land was distributed which was at first wholely theirs. So it is that kings are the makers of law, not laws the makers of kings." - James I</French>
-		<German>"Kings arose before any estates or ranks of men, before any parliaments were holden, or laws made and by then all land was distributed which was at first wholely theirs. So it is that kings are the makers of law, not laws the makers of kings." - James I</German>
+		<English>"Kings arose before any estates or ranks of men, before any parliaments were holden, or laws made and by then all land was distributed which was at first wholly theirs. So it is that kings are the makers of law, not laws the makers of kings." - James I</English>
+		<French>&#171; Les rois existaient avant tout &#233;tat ou rang des hommes, avant que ne se tiennent des parlements ou que ne se fassent des lois, et c'est par eux que toute la terre, d'abord enti&#232;rement &#224; eux, fut distribu&#233;e. Ainsi les rois font les lois, et non les lois les rois. &#187; - Jacques Ier</French>
+		<German>"Die K&#246;nige gab es, ehe es St&#228;nde und R&#228;nge gab, ehe Parlamente tagten und Gesetze erlassen wurden; damals wurde alles Land verteilt, das zuerst ganz ihnen geh&#246;rte. Darum machen die K&#246;nige die Gesetze und nicht die Gesetze die K&#246;nige." - Jakob I.</German>
 		<Italian>"I Re c'erano prima di ogni Stato o classe sociale, prima che qualunque parlamento esistesse, o che qualunque legge fosse fatta e dopo essi distribuirono tutta la loro terra. Quindi sono i re a dettare legge, e questa non pu&#242; imporsi su di essi. " - Giacomo I</Italian>
-		<Spanish>"Kings arose before any estates or ranks of men, before any parliaments were holden, or laws made and by then all land was distributed which was at first wholely theirs. So it is that kings are the makers of law, not laws the makers of kings." - James I</Spanish>
-		<Portuguese>"Kings arose before any estates or ranks of men, before any parliaments were holden, or laws made and by then all land was distributed which was at first wholely theirs. So it is that kings are the makers of law, not laws the makers of kings." - James I</Portuguese>
+		<Spanish>"Los reyes existieron antes que cualquier estamento o rango de hombres, antes de que se celebraran parlamentos o se hicieran leyes, y por ellos se reparti&#243; toda la tierra, que al principio era enteramente suya. As&#237;, los reyes hacen las leyes, y no las leyes a los reyes." - Jacobo I</Spanish>
+		<Portuguese>"Kings arose before any estates or ranks of men, before any parliaments were holden, or laws made and by then all land was distributed which was at first wholly theirs. So it is that kings are the makers of law, not laws the makers of kings." - James I</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_DRAMA_QUOTE</Tag>
@@ -220,10 +220,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_ECONOMICS_QUOTE</Tag>
 		<English>"The more opportunities there are in a Society for some persons to live upon the toil of others, the less those others may enjoy the fruits of their work themselves." - Anders Chydenius</English>
-		<French>"The more opportunities there are in a Society for some persons to live upon the toil of others, the less those others may enjoy the fruits of their work themselves." - Anders Chydenius</French>
-		<German>"The more opportunities there are in a Society for some persons to live upon the toil of others, the less those others may enjoy the fruits of their work themselves." - Anders Chydenius</German>
+		<French>&#171; Plus une soci&#233;t&#233; offre &#224; certains l'occasion de vivre du labeur des autres, moins ces autres peuvent jouir eux-m&#234;mes des fruits de leur travail. &#187; - Anders Chydenius</French>
+		<German>"Je mehr Gelegenheit manche in einer Gesellschaft haben, von der M&#252;he anderer zu leben, desto weniger k&#246;nnen diese anderen selbst die Fr&#252;chte ihrer Arbeit genie&#223;en." - Anders Chydenius</German>
 		<Italian>"Pi&#249; opportunit&#224; ci sono nella Societ&#224; per alcune persone di vivere sul lavoro degli altri, meno questi altri apprezzeranno i frutti del loro lavoro." - Anders Chydenius</Italian>
-		<Spanish>"The more opportunities there are in a Society for some persons to live upon the toil of others, the less those others may enjoy the fruits of their work themselves." - Anders Chydenius</Spanish>
+		<Spanish>"Cuantas m&#225;s oportunidades hay en una sociedad para que algunos vivan del trabajo de otros, menos pueden esos otros disfrutar ellos mismos de los frutos de su trabajo." - Anders Chydenius</Spanish>
 		<Portuguese>"The more opportunities there are in a Society for some persons to live upon the toil of others, the less those others may enjoy the fruits of their work themselves." - Anders Chydenius</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -247,37 +247,37 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_EXPLOSIVES_QUOTE</Tag>
 		<English>"A desperate disease requires a dangerous remedy." - Guy Fawkes</English>
-		<French>"A desperate disease requires a dangerous remedy." - Guy Fawkes</French>
-		<German>"A desperate disease requires a dangerous remedy." - Guy Fawkes</German>
-		<Italian>"A desperate disease requires a dangerous remedy." - Guy Fawkes</Italian>
-		<Spanish>"A desperate disease requires a dangerous remedy." - Guy Fawkes</Spanish>
+		<French>&#171; &#192; mal d&#233;sesp&#233;r&#233;, rem&#232;de dangereux. &#187; - Guy Fawkes</French>
+		<German>"Eine verzweifelte Krankheit verlangt ein gef&#228;hrliches Heilmittel." - Guy Fawkes</German>
+		<Italian>"A mali disperati, rimedi pericolosi." - Guy Fawkes</Italian>
+		<Spanish>"A grandes males, peligrosos remedios." - Guy Fawkes</Spanish>
 		<Portuguese>"A desperate disease requires a dangerous remedy." - Guy Fawkes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_FARRIERS_QUOTE</Tag>
 		<English>"For want of a nail the shoe is lost. For want of a shoe the horse is lost. For want of a horse the rider is lost." - George Herbert</English>
-		<French>"For want of a nail the shoe is lost. For want of a shoe the horse is lost. For want of a horse the rider is lost." - George Herbert</French>
-		<German>"For want of a nail the shoe is lost. For want of a shoe the horse is lost. For want of a horse the rider is lost." - George Herbert</German>
-		<Italian>"For want of a nail the shoe is lost. For want of a shoe the horse is lost. For want of a horse the rider is lost." - George Herbert</Italian>
-		<Spanish>"For want of a nail the shoe is lost. For want of a shoe the horse is lost. For want of a horse the rider is lost." - George Herbert</Spanish>
+		<French>&#171; Faute d'un clou, le fer est perdu. Faute d'un fer, le cheval est perdu. Faute d'un cheval, le cavalier est perdu. &#187; - George Herbert</French>
+		<German>"Weil ein Nagel fehlte, ging das Eisen verloren. Weil ein Eisen fehlte, ging das Pferd verloren. Weil ein Pferd fehlte, ging der Reiter verloren." - George Herbert</German>
+		<Italian>"Per mancanza di un chiodo si perde il ferro. Per mancanza di un ferro si perde il cavallo. Per mancanza di un cavallo si perde il cavaliere." - George Herbert</Italian>
+		<Spanish>"Por falta de un clavo se pierde la herradura. Por falta de una herradura se pierde el caballo. Por falta de un caballo se pierde el jinete." - George Herbert</Spanish>
 		<Portuguese>"For want of a nail the shoe is lost. For want of a shoe the horse is lost. For want of a horse the rider is lost." - George Herbert</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_FEUDALISM_QUOTE</Tag>
 		<English>"I will to my lord be true, and love all which he loves and shun all which he shuns."- Anglo-Saxon Oath of Fealty</English>
-		<French>"I will to my lord be true, and love all which he loves and shun all which he shuns."- Anglo-Saxon Oath of Fealty</French>
-		<German>"I will to my lord be true, and love all which he loves and shun all which he shuns."- Anglo-Saxon Oath of Fealty</German>
-		<Italian>"I will to my lord be true, and love all which he loves and shun all which he shuns."- Anglo-Saxon Oath of Fealty</Italian>
-		<Spanish>"I will to my lord be true, and love all which he loves and shun all which he shuns."- Anglo-Saxon Oath of Fealty</Spanish>
+		<French>&#171; Je serai fid&#232;le &#224; mon seigneur, j'aimerai tout ce qu'il aime et fuirai tout ce qu'il fuit. &#187; - serment de fid&#233;lit&#233; anglo-saxon</French>
+		<German>"Ich will meinem Herrn treu sein, alles lieben, was er liebt, und alles meiden, was er meidet." - Angels&#228;chsischer Treueid</German>
+		<Italian>"Sar&#242; fedele al mio signore, amer&#242; tutto ci&#242; che egli ama e fuggir&#242; tutto ci&#242; che egli fugge." - giuramento di fedelt&#224; anglosassone</Italian>
+		<Spanish>"Ser&#233; fiel a mi se&#241;or, amar&#233; todo lo que &#233;l ama y rehuir&#233; todo lo que &#233;l reh&#250;ye." - juramento de fidelidad anglosaj&#243;n</Spanish>
 		<Portuguese>"I will to my lord be true, and love all which he loves and shun all which he shuns."- Anglo-Saxon Oath of Fealty</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_FLINTLOCK_QUOTE</Tag>
 		<English>"Wise anger is like fire from a flint: there is great ado to get it out; and when it does come, it is out again immediately." - Matthew Henry</English>
-		<French>"Wise anger is like fire from a flint: there is great ado to get it out; and when it does come, it is out again immediately." - Matthew Henry</French>
-		<German>"Wise anger is like fire from a flint: there is great ado to get it out; and when it does come, it is out again immediately." - Matthew Henry</German>
-		<Italian>"Wise anger is like fire from a flint: there is great ado to get it out; and when it does come, it is out again immediately." - Matthew Henry</Italian>
-		<Spanish>"Wise anger is like fire from a flint: there is great ado to get it out; and when it does come, it is out again immediately." - Matthew Henry</Spanish>
+		<French>&#171; La sage col&#232;re est comme le feu d'un silex : on a grand-peine &#224; l'en faire jaillir, et quand il jaillit, il s'&#233;teint aussit&#244;t. &#187; - Matthew Henry</French>
+		<German>"Weiser Zorn ist wie Feuer aus einem Feuerstein: Es kostet gro&#223;e M&#252;he, es herauszuschlagen, und kaum ist es da, ist es auch schon wieder erloschen." - Matthew Henry</German>
+		<Italian>"L'ira saggia &#232; come il fuoco della selce: si fa gran fatica a farlo uscire, e quando esce, si spegne subito." - Matthew Henry</Italian>
+		<Spanish>"La ira sabia es como el fuego del pedernal: cuesta mucho sacarlo, y cuando sale, se apaga enseguida." - Matthew Henry</Spanish>
 		<Portuguese>"Wise anger is like fire from a flint: there is great ado to get it out; and when it does come, it is out again immediately." - Matthew Henry</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -291,12 +291,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_GOTHIC_ARCHITECTURE_QUOTE</Tag>
-		<English>"I would call architecture frozen music." - Friedrich Schiller</English>
-		<French>"I would call architecture frozen music." - Friedrich Schiller</French>
-		<German>"I would call architecture frozen music." - Friedrich Schiller</German>
-		<Italian>"I would call architecture frozen music." - Friedrich Schiller</Italian>
-		<Spanish>"I would call architecture frozen music." - Friedrich Schiller</Spanish>
-		<Portuguese>"I would call architecture frozen music." - Friedrich Schiller</Portuguese>
+		<English>"I call architecture frozen music." - Johann Wolfgang von Goethe</English>
+		<French>&#171; J'appelle l'architecture une musique fig&#233;e. &#187; - Johann Wolfgang von Goethe</French>
+		<German>"Die Baukunst ist eine erstarrte Musik." - Johann Wolfgang von Goethe</German>
+		<Italian>"Chiamo l'architettura musica pietrificata." - Johann Wolfgang von Goethe</Italian>
+		<Spanish>"Llamo a la arquitectura m&#250;sica congelada." - Johann Wolfgang von Goethe</Spanish>
+		<Portuguese>"I call architecture frozen music." - Johann Wolfgang von Goethe</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_GUILDS_QUOTE</Tag>
@@ -309,30 +309,30 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_GUNPOWDER_QUOTE</Tag>
-		<English>"Put your trust in God. And keep your powder dry". - Oliver Cromwell</English>
-		<French>"Put your trust in God. And keep your powder dry". - Oliver Cromwell</French>
-		<German>"Put your trust in God. And keep your powder dry". - Oliver Cromwell</German>
-		<Italian>"Put your trust in God. And keep your powder dry". - Oliver Cromwell</Italian>
-		<Spanish>"Put your trust in God. And keep your powder dry". - Oliver Cromwell</Spanish>
-		<Portuguese>"Put your trust in God. And keep your powder dry". - Oliver Cromwell</Portuguese>
+		<English>"Put your trust in God. And keep your powder dry." - Oliver Cromwell</English>
+		<French>&#171; Ayez confiance en Dieu, et gardez votre poudre au sec. &#187; - Oliver Cromwell</French>
+		<German>"Vertraut auf Gott und haltet euer Pulver trocken!" - Oliver Cromwell</German>
+		<Italian>"Confidate in Dio, e tenete asciutta la polvere." - Oliver Cromwell</Italian>
+		<Spanish>"Confiad en Dios, y mantened seca la p&#243;lvora." - Oliver Cromwell</Spanish>
+		<Portuguese>"Put your trust in God. And keep your powder dry." - Oliver Cromwell</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_HERBAL MEDICINE_QUOTE</Tag>
 		<English>"The Art of Medicine is to amuse the patient while Nature cures the disease." - Voltaire</English>
-		<French>"The Art of Medicine is to amuse the patient while Nature cures the disease." - Voltaire</French>
-		<German>"The Art of Medicine is to amuse the patient while Nature cures the disease." - Voltaire</German>
-		<Italian>"The Art of Medicine is to amuse the patient while Nature cures the disease." - Voltaire</Italian>
-		<Spanish>"The Art of Medicine is to amuse the patient while Nature cures the disease." - Voltaire</Spanish>
+		<French>&#171; L'art de la m&#233;decine consiste &#224; amuser le malade pendant que la nature gu&#233;rit la maladie. &#187; - Voltaire</French>
+		<German>"Die Kunst der Medizin besteht darin, den Kranken zu unterhalten, w&#228;hrend die Natur die Krankheit heilt." - Voltaire</German>
+		<Italian>"L'arte della medicina consiste nel divertire il malato mentre la natura cura la malattia." - Voltaire</Italian>
+		<Spanish>"El arte de la medicina consiste en entretener al enfermo mientras la naturaleza cura la enfermedad." - Voltaire</Spanish>
 		<Portuguese>"The Art of Medicine is to amuse the patient while Nature cures the disease." - Voltaire</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_INDUSTRIAL_REVOLUTION_QUOTE</Tag>
-		<English>"There are only two ways of getting on in the world; By one's industry or by the stupidity of others." - Jean de La Bruyere</English>
-		<French>"There are only two ways of getting on in the world; By one's industry or by the stupidity of others." - Jean de La Bruyere</French>
-		<German>"There are only two ways of getting on in the world; By one's industry or by the stupidity of others." - Jean de La Bruyere</German>
-		<Italian>"There are only two ways of getting on in the world; By one's industry or by the stupidity of others." - Jean de La Bruyere</Italian>
-		<Spanish>"There are only two ways of getting on in the world; By one's industry or by the stupidity of others." - Jean de La Bruyere</Spanish>
-		<Portuguese>"There are only two ways of getting on in the world; By one's industry or by the stupidity of others." - Jean de La Bruyere</Portuguese>
+		<English>"There are only two ways of getting on in the world; By one's industry or by the stupidity of others." - Jean de La Bruy&#232;re</English>
+		<French>&#171; Il n'y a au monde que deux mani&#232;res de s'&#233;lever, ou par sa propre industrie, ou par l'imb&#233;cillit&#233; des autres. &#187; - Jean de La Bruy&#232;re</French>
+		<German>"Es gibt nur zwei Wege, in der Welt voranzukommen: durch eigenen Gewerbeflei&#223; oder durch die Dummheit der anderen." - Jean de La Bruy&#232;re</German>
+		<Italian>"Al mondo ci sono solo due modi per farsi strada: con la propria operosit&#224; o con la stupidit&#224; altrui." - Jean de La Bruy&#232;re</Italian>
+		<Spanish>"Solo hay dos maneras de abrirse camino en el mundo: con el propio esfuerzo o con la estupidez ajena." - Jean de La Bruy&#232;re</Spanish>
+		<Portuguese>"There are only two ways of getting on in the world; By one's industry or by the stupidity of others." - Jean de La Bruy&#232;re</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_LATEEN_SAILS_QUOTE</Tag>
@@ -364,38 +364,38 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_MACHINE_TOOLS_QUOTE</Tag>
 		<English>"Man is a tool-using animal. Without tools he is nothing. With tools he is all." - Thomas Carlyle</English>
-		<French>"Man is a tool-using animal. Without tools he is nothing. With tools he is all." - Thomas Carlyle</French>
-		<German>"Man is a tool-using animal. Without tools he is nothing. With tools he is all." - Thomas Carlyle</German>
-		<Italian>"Man is a tool-using animal. Without tools he is nothing. With tools he is all." - Thomas Carlyle</Italian>
-		<Spanish>"Man is a tool-using animal. Without tools he is nothing. With tools he is all." - Thomas Carlyle</Spanish>
+		<French>&#171; L'homme est un animal qui se sert d'outils. Sans outils il n'est rien ; avec des outils il est tout. &#187; - Thomas Carlyle</French>
+		<German>"Der Mensch ist ein Werkzeuge gebrauchendes Tier. Ohne Werkzeuge ist er nichts, mit Werkzeugen ist er alles." - Thomas Carlyle</German>
+		<Italian>"L'uomo &#232; un animale che usa gli attrezzi. Senza attrezzi non &#232; nulla. Con gli attrezzi &#232; tutto." - Thomas Carlyle</Italian>
+		<Spanish>"El hombre es un animal que usa herramientas. Sin herramientas no es nada. Con herramientas lo es todo." - Thomas Carlyle</Spanish>
 		<Portuguese>"Man is a tool-using animal. Without tools he is nothing. With tools he is all." - Thomas Carlyle</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_MACHINERY_QUOTE</Tag>
-		<English>"It is questionable if all the mechanical inventions yet made have lightened the days toil of any human being." - J.S. Mill</English>
-		<French>"It is questionable if all the mechanical inventions yet made have lightened the days toil of any human being." - J.S. Mill</French>
-		<German>"It is questionable if all the mechanical inventions yet made have lightened the days toil of any human being." - J.S. Mill</German>
-		<Italian>"It is questionable if all the mechanical inventions yet made have lightened the days toil of any human being." - J.S. Mill</Italian>
-		<Spanish>"It is questionable if all the mechanical inventions yet made have lightened the days toil of any human being." - J.S. Mill</Spanish>
-		<Portuguese>"It is questionable if all the mechanical inventions yet made have lightened the days toil of any human being." - J.S. Mill</Portuguese>
+		<English>"It is questionable if all the mechanical inventions yet made have lightened the day's toil of any human being." - John Stuart Mill</English>
+		<French>&#171; On peut se demander si toutes les inventions m&#233;caniques faites jusqu'ici ont all&#233;g&#233; le labeur quotidien d'un seul &#234;tre humain. &#187; - John Stuart Mill</French>
+		<German>"Es ist fraglich, ob all die bisher gemachten mechanischen Erfindungen die t&#228;gliche M&#252;hsal auch nur eines Menschen erleichtert haben." - John Stuart Mill</German>
+		<Italian>"C'&#232; da chiedersi se tutte le invenzioni meccaniche fatte finora abbiano alleggerito la fatica quotidiana di un solo essere umano." - John Stuart Mill</Italian>
+		<Spanish>"Cabe preguntarse si todos los inventos mec&#225;nicos hechos hasta ahora han aliviado la fatiga diaria de un solo ser humano." - John Stuart Mill</Spanish>
+		<Portuguese>"It is questionable if all the mechanical inventions yet made have lightened the day's toil of any human being." - John Stuart Mill</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_MANORIALISM_QUOTE</Tag>
 		<English>"They have shelter and ease in their fine manors. While we have hardship and toil and the rain in the fields. And from us must come from our labour, the things that keep them in luxury." - Jean Froissart</English>
-		<French>"They have shelter and ease in their fine manors. While we have hardship and toil and the rain in the fields. And from us must come from our labour, the things that keep them in luxury." - Jean Froissart</French>
-		<German>"They have shelter and ease in their fine manors. While we have hardship and toil and the rain in the fields. And from us must come from our labour, the things that keep them in luxury." - Jean Froissart</German>
-		<Italian>"They have shelter and ease in their fine manors. While we have hardship and toil and the rain in the fields. And from us must come from our labour, the things that keep them in luxury." - Jean Froissart</Italian>
-		<Spanish>"They have shelter and ease in their fine manors. While we have hardship and toil and the rain in the fields. And from us must come from our labour, the things that keep them in luxury." - Jean Froissart</Spanish>
+		<French>&#171; Ils ont l'abri et le repos dans leurs beaux manoirs, et nous la peine, le labeur et la pluie dans les champs. Et c'est de nous, de notre travail, que vient ce qui les entretient dans le luxe. &#187; - Jean Froissart</French>
+		<German>"Sie haben Obdach und Bequemlichkeit in ihren sch&#246;nen Herrenh&#228;usern, wir aber M&#252;hsal und Plage und den Regen auf den Feldern. Und von uns, von unserer Arbeit, muss kommen, was sie im &#220;berfluss leben l&#228;sst." - Jean Froissart</German>
+		<Italian>"Loro hanno riparo e agio nei loro bei manieri, noi fatica, lavoro e pioggia nei campi. E da noi, dal nostro lavoro, deve venire ci&#242; che li mantiene nel lusso." - Jean Froissart</Italian>
+		<Spanish>"Ellos tienen abrigo y descanso en sus hermosas casas se&#241;oriales, y nosotros penas, trabajo y lluvia en los campos. Y de nosotros, de nuestro trabajo, ha de salir lo que los mantiene en el lujo." - Jean Froissart</Spanish>
 		<Portuguese>"They have shelter and ease in their fine manors. While we have hardship and toil and the rain in the fields. And from us must come from our labour, the things that keep them in luxury." - Jean Froissart</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_MAPMAKING_QUOTE</Tag>
-		<English>"Like sea discoverers to new worlds have gone, like maps to other worlds have shown. Let us possess one World, each hath one and one for all." - John Donne</English>
-		<French>"Like sea discoverers to new worlds have gone, like maps to other worlds have shown. Let us possess one World, each hath one and one for all." - John Donne</French>
-		<German>"Like sea discoverers to new worlds have gone, like maps to other worlds have shown. Let us possess one World, each hath one and one for all." - John Donne</German>
-		<Italian>"Like sea discoverers to new worlds have gone, like maps to other worlds have shown. Let us possess one World, each hath one and one for all." - John Donne</Italian>
-		<Spanish>"Like sea discoverers to new worlds have gone, like maps to other worlds have shown. Let us possess one World, each hath one and one for all." - John Donne</Spanish>
-		<Portuguese>"Like sea discoverers to new worlds have gone, like maps to other worlds have shown. Let us possess one World, each hath one and one for all." - John Donne</Portuguese>
+		<English>"Let sea-discoverers to new worlds have gone, let maps to other, worlds on worlds have shown, let us possess one world, each hath one, and is one." - John Donne</English>
+		<French>&#171; Que les d&#233;couvreurs des mers soient all&#233;s vers des mondes nouveaux, que les cartes aient montr&#233; &#224; d'autres mondes sur mondes : poss&#233;dons un seul monde, chacun en a un, et en est un. &#187; - John Donne</French>
+		<German>"M&#246;gen Seefahrer zu neuen Welten ziehen, m&#246;gen Karten anderen Welt um Welt gezeigt haben: Lass uns eine Welt besitzen; jeder hat eine und ist eine." - John Donne</German>
+		<Italian>"Lascia che gli scopritori dei mari siano andati verso nuovi mondi, che le mappe abbiano mostrato ad altri mondi su mondi: possediamo un solo mondo, ciascuno ne ha uno, ed &#232; uno." - John Donne</Italian>
+		<Spanish>"Que los descubridores de mares hayan ido a nuevos mundos, que los mapas hayan mostrado a otros mundos sobre mundos: poseamos un solo mundo; cada uno tiene uno, y es uno." - John Donne</Spanish>
+		<Portuguese>"Let sea-discoverers to new worlds have gone, let maps to other, worlds on worlds have shown, let us possess one world, each hath one, and is one." - John Donne</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_MEDICINE_QUOTE</Tag>
@@ -409,37 +409,37 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_MILITARY_TACTICS_QUOTE</Tag>
 		<English>"One minute decides the outcome of a battle, one hour the outcome of a campaign, and one day the fate of empires." - Alexander Suvorov</English>
-		<French>"One minute decides the outcome of a battle, one hour the outcome of a campaign, and one day the fate of empires." - Alexander Suvorov</French>
-		<German>"One minute decides the outcome of a battle, one hour the outcome of a campaign, and one day the fate of empires." - Alexander Suvorov</German>
-		<Italian>"One minute decides the outcome of a battle, one hour the outcome of a campaign, and one day the fate of empires." - Alexander Suvorov</Italian>
-		<Spanish>"One minute decides the outcome of a battle, one hour the outcome of a campaign, and one day the fate of empires." - Alexander Suvorov</Spanish>
+		<French>&#171; Une minute d&#233;cide de l'issue d'une bataille, une heure de l'issue d'une campagne, et un jour du destin des empires. &#187; - Alexandre Souvorov</French>
+		<German>"Eine Minute entscheidet &#252;ber den Ausgang einer Schlacht, eine Stunde &#252;ber den eines Feldzugs und ein Tag &#252;ber das Schicksal von Reichen." - Alexander Suworow</German>
+		<Italian>"Un minuto decide l'esito di una battaglia, un'ora l'esito di una campagna e un giorno il destino degli imperi." - Aleksandr Suvorov</Italian>
+		<Spanish>"Un minuto decide el resultado de una batalla, una hora el de una campa&#241;a y un d&#237;a el destino de los imperios." - Aleksandr Suv&#243;rov</Spanish>
 		<Portuguese>"One minute decides the outcome of a battle, one hour the outcome of a campaign, and one day the fate of empires." - Alexander Suvorov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_MILITARY_TRADITION_QUOTE</Tag>
 		<English>"Diplomacy without armies is like music without instruments." - Frederick the Great</English>
-		<French>"Diplomacy without armies is like music without instruments." - Frederick the Great</French>
-		<German>"Diplomacy without armies is like music without instruments." - Frederick the Great</German>
-		<Italian>"Diplomacy without armies is like music without instruments." - Frederick the Great</Italian>
-		<Spanish>"Diplomacy without armies is like music without instruments." - Frederick the Great</Spanish>
+		<French>&#171; La diplomatie sans les armes, c'est la musique sans les instruments. &#187; - Fr&#233;d&#233;ric le Grand</French>
+		<German>"Diplomatie ohne Waffen ist wie Musik ohne Instrumente." - Friedrich der Gro&#223;e</German>
+		<Italian>"La diplomazia senza eserciti &#232; come la musica senza strumenti." - Federico il Grande</Italian>
+		<Spanish>"La diplomacia sin ej&#233;rcitos es como la m&#250;sica sin instrumentos." - Federico el Grande</Spanish>
 		<Portuguese>"Diplomacy without armies is like music without instruments." - Frederick the Great</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_MONASTICISM_QUOTE</Tag>
-		<English>"Meditation is the life of the soul, action is the soul of meditation, so meditate that you mayst give God glory." - Francis Quarles</English>
-		<French>"Meditation is the life of the soul, action is the soul of meditation, so meditate that you mayst give God glory." - Francis Quarles</French>
-		<German>"Meditation is the life of the soul, action is the soul of meditation, so meditate that you mayst give God glory." - Francis Quarles</German>
-		<Italian>"Meditation is the life of the soul, action is the soul of meditation, so meditate that you mayst give God glory." - Francis Quarles</Italian>
-		<Spanish>"Meditation is the life of the soul, action is the soul of meditation, so meditate that you mayst give God glory." - Francis Quarles</Spanish>
-		<Portuguese>"Meditation is the life of the soul, action is the soul of meditation, so meditate that you mayst give God glory." - Francis Quarles</Portuguese>
+		<English>"Meditation is the life of the soul, action is the soul of meditation, so meditate that thou mayst give God glory." - Francis Quarles</English>
+		<French>&#171; La m&#233;ditation est la vie de l'&#226;me, l'action est l'&#226;me de la m&#233;ditation ; m&#233;dite donc de fa&#231;on &#224; rendre gloire &#224; Dieu. &#187; - Francis Quarles</French>
+		<German>"Betrachtung ist das Leben der Seele, Handeln die Seele der Betrachtung; so betrachte, dass du Gott die Ehre gibst." - Francis Quarles</German>
+		<Italian>"La meditazione &#232; la vita dell'anima, l'azione &#232; l'anima della meditazione; medita dunque in modo da dare gloria a Dio." - Francis Quarles</Italian>
+		<Spanish>"La meditaci&#243;n es la vida del alma, la acci&#243;n es el alma de la meditaci&#243;n; medita, pues, de modo que des gloria a Dios." - Francis Quarles</Spanish>
+		<Portuguese>"Meditation is the life of the soul, action is the soul of meditation, so meditate that thou mayst give God glory." - Francis Quarles</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_MONUMENT_BUILDING_QUOTE</Tag>
 		<English>"The monuments of wit survive the monuments of power." - Francis Bacon</English>
-		<French>"The monuments of wit survive the monuments of power." - Francis Bacon</French>
-		<German>"The monuments of wit survive the monuments of power." - Francis Bacon</German>
-		<Italian>"The monuments of wit survive the monuments of power." - Francis Bacon</Italian>
-		<Spanish>"The monuments of wit survive the monuments of power." - Francis Bacon</Spanish>
+		<French>&#171; Les monuments de l'esprit survivent aux monuments du pouvoir. &#187; - Francis Bacon</French>
+		<German>"Die Denkm&#228;ler des Geistes &#252;berdauern die Denkm&#228;ler der Macht." - Francis Bacon</German>
+		<Italian>"I monumenti dell'ingegno sopravvivono ai monumenti del potere." - Francis Bacon</Italian>
+		<Spanish>"Los monumentos del ingenio sobreviven a los monumentos del poder." - Francis Bacon</Spanish>
 		<Portuguese>"The monuments of wit survive the monuments of power." - Francis Bacon</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -454,46 +454,46 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_NATIONALISM_QUOTE</Tag>
 		<English>"Such is the human condition, that to wish greatness for one's country is to wish harm to another's." - Voltaire</English>
-		<French>"Such is the human condition, that to wish greatness for one's country is to wish harm to another's." - Voltaire</French>
-		<German>"Such is the human condition, that to wish greatness for one's country is to wish harm to another's." - Voltaire</German>
-		<Italian>"Such is the human condition, that to wish greatness for one's country is to wish harm to another's." - Voltaire</Italian>
-		<Spanish>"Such is the human condition, that to wish greatness for one's country is to wish harm to another's." - Voltaire</Spanish>
+		<French>&#171; Telle est donc la condition humaine, que souhaiter la grandeur de son pays, c'est souhaiter du mal &#224; ses voisins. &#187; - Voltaire</French>
+		<German>"So ist die Lage des Menschen: Die Gr&#246;&#223;e seines Vaterlandes w&#252;nschen hei&#223;t seinen Nachbarn B&#246;ses w&#252;nschen." - Voltaire</German>
+		<Italian>"Tale &#232; la condizione umana, che desiderare la grandezza del proprio paese significa desiderare il male di un altro." - Voltaire</Italian>
+		<Spanish>"Tal es la condici&#243;n humana, que desear la grandeza del propio pa&#237;s es desear el mal de otro." - Voltaire</Spanish>
 		<Portuguese>"Such is the human condition, that to wish greatness for one's country is to wish harm to another's." - Voltaire</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_NAVAL_ARCHITECTURE_QUOTE</Tag>
-		<English>"The royal navy hath ever been its greatest defence and ornament. It is its ancient and natural strength, the floating bulwarks of our island." - William Blackstone</English>
-		<French>"The royal navy hath ever been its greatest defence and ornament. It is its ancient and natural strength, the floating bulwarks of our island." - William Blackstone</French>
-		<German>"The royal navy hath ever been its greatest defence and ornament. It is its ancient and natural strength, the floating bulwarks of our island." - William Blackstone</German>
-		<Italian>"The royal navy hath ever been its greatest defence and ornament. It is its ancient and natural strength, the floating bulwarks of our island." - William Blackstone</Italian>
-		<Spanish>"The royal navy hath ever been its greatest defence and ornament. It is its ancient and natural strength, the floating bulwarks of our island." - William Blackstone</Spanish>
-		<Portuguese>"The royal navy hath ever been its greatest defence and ornament. It is its ancient and natural strength, the floating bulwarks of our island." - William Blackstone</Portuguese>
+		<English>"The royal navy of England hath ever been its greatest defence and ornament; it is its ancient and natural strength; the floating bulwark of the island." - William Blackstone</English>
+		<French>&#171; La marine royale d'Angleterre a toujours &#233;t&#233; sa plus grande d&#233;fense et son plus bel ornement ; c'est sa force ancienne et naturelle, le rempart flottant de l'&#238;le. &#187; - William Blackstone</French>
+		<German>"Die k&#246;nigliche Flotte Englands war stets seine gr&#246;&#223;te Verteidigung und Zierde; sie ist seine alte und nat&#252;rliche St&#228;rke, das schwimmende Bollwerk der Insel." - William Blackstone</German>
+		<Italian>"La marina reale d'Inghilterra &#232; sempre stata la sua pi&#249; grande difesa e il suo ornamento; &#232; la sua forza antica e naturale, il baluardo galleggiante dell'isola." - William Blackstone</Italian>
+		<Spanish>"La armada real de Inglaterra ha sido siempre su mayor defensa y ornamento; es su fuerza antigua y natural, el baluarte flotante de la isla." - William Blackstone</Spanish>
+		<Portuguese>"The royal navy of England hath ever been its greatest defence and ornament; it is its ancient and natural strength; the floating bulwark of the island." - William Blackstone</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_OPTICS_QUOTE</Tag>
 		<English>"We should distinguish the properties of particulars, and gather by induction what pertains to the eye when vision takes place; And what is found in the manner of sensation to be uniform, unchanging, manifest and not subject to doubt." - Ibn al-Haytham</English>
-		<French>"We should distinguish the properties of particulars, and gather by induction what pertains to the eye when vision takes place; And what is found in the manner of sensation to be uniform, unchanging, manifest and not subject to doubt." - Ibn al-Haytham</French>
-		<German>"We should distinguish the properties of particulars, and gather by induction what pertains to the eye when vision takes place; And what is found in the manner of sensation to be uniform, unchanging, manifest and not subject to doubt." - Ibn al-Haytham</German>
-		<Italian>"We should distinguish the properties of particulars, and gather by induction what pertains to the eye when vision takes place; And what is found in the manner of sensation to be uniform, unchanging, manifest and not subject to doubt." - Ibn al-Haytham</Italian>
-		<Spanish>"We should distinguish the properties of particulars, and gather by induction what pertains to the eye when vision takes place; And what is found in the manner of sensation to be uniform, unchanging, manifest and not subject to doubt." - Ibn al-Haytham</Spanish>
+		<French>&#171; Nous devons distinguer les propri&#233;t&#233;s des particuliers et r&#233;unir par induction ce qui appartient &#224; l'oeil quand la vision a lieu, et ce qui, dans la mani&#232;re de sentir, se r&#233;v&#232;le uniforme, immuable, manifeste et hors de doute. &#187; - Ibn al-Haytham</French>
+		<German>"Wir sollten die Eigenschaften der einzelnen Dinge unterscheiden und durch Induktion zusammentragen, was beim Sehen dem Auge zukommt, und was sich in der Art der Wahrnehmung als gleichf&#246;rmig, unver&#228;nderlich, offenkundig und zweifelsfrei erweist." - Ibn al-Haitham</German>
+		<Italian>"Dobbiamo distinguere le propriet&#224; dei particolari e raccogliere per induzione ci&#242; che riguarda l'occhio quando avviene la visione, e ci&#242; che nel modo di sentire risulta uniforme, immutabile, evidente e non soggetto a dubbio." - Ibn al-Haytham</Italian>
+		<Spanish>"Debemos distinguir las propiedades de los particulares y reunir por inducci&#243;n lo que corresponde al ojo cuando se produce la visi&#243;n, y lo que en el modo de sentir resulta uniforme, invariable, manifiesto y no sujeto a duda." - Ibn al-Haytham</Spanish>
 		<Portuguese>"We should distinguish the properties of particulars, and gather by induction what pertains to the eye when vision takes place; And what is found in the manner of sensation to be uniform, unchanging, manifest and not subject to doubt." - Ibn al-Haytham</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_PAPER_QUOTE</Tag>
 		<English>"You philosophers are lucky men. You write on paper. And paper is patient. But I am an Empress. And the people are not." - Catherine the Great</English>
-		<French>"You philosophers are lucky men. You write on paper. And paper is patient. But I am an Empress. And the people are not." - Catherine the Great</French>
+		<French>&#171; Vous autres philosophes, vous &#234;tes heureux : vous &#233;crivez sur le papier, et le papier est patient. Moi, je suis une imp&#233;ratrice, et le peuple ne l'est pas. &#187; - Catherine la Grande</French>
 		<German>"Ihr Philosophen habt Gl&#252;ck. Ihr schreibt auf Papier. Und Papier ist geduldig. Ich bin eine Kaiserin. Und das Volk ist es nicht." - Katharina die Gro&#223;e</German>
-		<Italian>"You philosophers are lucky men. You write on paper. And paper is patient. But I am an Empress. And the people are not." - Catherine the Great</Italian>
-		<Spanish>"You philosophers are lucky men. You write on paper. And paper is patient. But I am an Empress. And the people are not." - Catherine the Great</Spanish>
+		<Italian>"Voi filosofi siete fortunati. Scrivete sulla carta, e la carta &#232; paziente. Ma io sono un'imperatrice, e il popolo non lo &#232;." - Caterina la Grande</Italian>
+		<Spanish>"Vosotros, los fil&#243;sofos, sois afortunados. Escrib&#237;s sobre papel, y el papel es paciente. Pero yo soy emperatriz, y el pueblo no lo es." - Catalina la Grande</Spanish>
 		<Portuguese>"You philosophers are lucky men. You write on paper. And paper is patient. But I am an Empress. And the people are not." - Catherine the Great</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_PATRONAGE_QUOTE</Tag>
 		<English>"Patron (n.) One who countenances, supports or protects. Commonly a wretch who supports with insolence and is repaid with flattery." - Samuel Johnson</English>
-		<French>"Patron (n.) One who countenances, supports or protects. Commonly a wretch who supports with insolence and is repaid with flattery." - Samuel Johnson</French>
-		<German>"Patron (n.) One who countenances, supports or protects. Commonly a wretch who supports with insolence and is repaid with flattery." - Samuel Johnson</German>
-		<Italian>"Patron (n.) One who countenances, supports or protects. Commonly a wretch who supports with insolence and is repaid with flattery." - Samuel Johnson</Italian>
-		<Spanish>"Patron (n.) One who countenances, supports or protects. Commonly a wretch who supports with insolence and is repaid with flattery." - Samuel Johnson</Spanish>
+		<French>&#171; Protecteur (n.) : celui qui soutient, appuie ou prot&#232;ge. D'ordinaire un mis&#233;rable qui soutient avec insolence et qu'on paie en flatteries. &#187; - Samuel Johnson</French>
+		<German>"G&#246;nner (Subst.): Einer, der beg&#252;nstigt, unterst&#252;tzt oder besch&#252;tzt. Gew&#246;hnlich ein Elender, der mit Hochmut unterst&#252;tzt und mit Schmeichelei bezahlt wird." - Samuel Johnson</German>
+		<Italian>"Mecenate (s.): chi favorisce, sostiene o protegge. Di solito un miserabile che sostiene con insolenza ed &#232; ripagato con l'adulazione." - Samuel Johnson</Italian>
+		<Spanish>"Mecenas (s.): el que favorece, apoya o protege. Por lo com&#250;n, un miserable que apoya con insolencia y recibe a cambio adulaci&#243;n." - Samuel Johnson</Spanish>
 		<Portuguese>"Patron (n.) One who countenances, supports or protects. Commonly a wretch who supports with insolence and is repaid with flattery." - Samuel Johnson</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -526,46 +526,46 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_POLYGONAL_FORT_QUOTE</Tag>
 		<English>"The house of everyone is to him his castle and fortress...as well for his defence against injury and violence as for his repose." - Edward Coke</English>
-		<French>"The house of everyone is to him his castle and fortress...as well for his defence against injury and violence as for his repose." - Edward Coke</French>
+		<French>&#171; La maison de chacun est pour lui son ch&#226;teau et sa forteresse... tant pour sa d&#233;fense contre l'injure et la violence que pour son repos. &#187; - Edward Coke</French>
 		<German>"Mein Haus ist meine Burg." - Edward Coke</German>
-		<Italian>"The house of everyone is to him his castle and fortress...as well for his defence against injury and violence as for his repose." - Edward Coke</Italian>
-		<Spanish>"The house of everyone is to him his castle and fortress...as well for his defence against injury and violence as for his repose." - Edward Coke</Spanish>
+		<Italian>"La casa di ciascuno &#232; per lui il suo castello e la sua fortezza... tanto per difendersi da offese e violenze quanto per il suo riposo." - Edward Coke</Italian>
+		<Spanish>"La casa de cada uno es para &#233;l su castillo y su fortaleza... tanto para defenderse de la ofensa y la violencia como para su descanso." - Edward Coke</Spanish>
 		<Portuguese>"The house of everyone is to him his castle and fortress...as well for his defence against injury and violence as for his repose." - Edward Coke</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_PROFESSIONAL_ARMY_QUOTE</Tag>
 		<English>"Good order and discipline in an army are more to be depended upon than mere ferocity." - Nicolo Machiavelli</English>
-		<French>"Good order and discipline in an army are more to be depended upon than mere ferocity." - Nicolo Machiavelli</French>
+		<French>&#171; Le bon ordre et la discipline d'une arm&#233;e valent mieux que la simple f&#233;rocit&#233;. &#187; - Nicolas Machiavel</French>
 		<German>"Eine Armee h&#228;ngt mehr von Ordnung und Disziplin ab als von reiner Grausamkeit." - Nicolo Machiavelli</German>
-		<Italian>"Good order and discipline in an army are more to be depended upon than mere ferocity." - Nicolo Machiavelli</Italian>
-		<Spanish>"Good order and discipline in an army are more to be depended upon than mere ferocity." - Nicolo Machiavelli</Spanish>
+		<Italian>"Nelle guerre si pu&#242; fare pi&#249; fondamento sull'ordine e sulla disciplina che sulla ferocia." - Niccol&#242; Machiavelli</Italian>
+		<Spanish>"En un ej&#233;rcito, el buen orden y la disciplina son m&#225;s de fiar que la mera ferocidad." - Nicol&#225;s Maquiavelo</Spanish>
 		<Portuguese>"Good order and discipline in an army are more to be depended upon than mere ferocity." - Nicolo Machiavelli</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_PUBLIC_WORKS_QUOTE</Tag>
-		<English>"The city will gain beauty worthy of its name and to you it will be useful for its revenues and the eternal flame of its aggrandizement." - Leonardo Da Vinci</English>
-		<French>"The city will gain beauty worthy of its name and to you it will be useful for its revenues and the eternal flame of its aggrandizement." - Leonardo Da Vinci</French>
-		<German>"The city will gain beauty worthy of its name and to you it will be useful for its revenues and the eternal flame of its aggrandizement." - Leonardo Da Vinci</German>
-		<Italian>"The city will gain beauty worthy of its name and to you it will be useful for its revenues and the eternal flame of its aggrandizement." - Leonardo Da Vinci</Italian>
-		<Spanish>"The city will gain beauty worthy of its name and to you it will be useful for its revenues and the eternal flame of its aggrandizement." - Leonardo Da Vinci</Spanish>
-		<Portuguese>"The city will gain beauty worthy of its name and to you it will be useful for its revenues and the eternal flame of its aggrandizement." - Leonardo Da Vinci</Portuguese>
+		<English>"The city will gain beauty worthy of its name and to you it will be useful for its revenues and the eternal flame of its aggrandizement." - Leonardo da Vinci</English>
+		<French>&#171; La ville gagnera une beaut&#233; digne de son nom, et elle vous sera utile par ses revenus et la flamme &#233;ternelle de son agrandissement. &#187; - L&#233;onard de Vinci</French>
+		<German>"Die Stadt wird eine Sch&#246;nheit gewinnen, die ihres Namens w&#252;rdig ist, und Euch wird sie n&#252;tzen durch ihre Eink&#252;nfte und den ewigen Ruhm ihres Wachstums." - Leonardo da Vinci</German>
+		<Italian>"La citt&#224; acquister&#224; bellezza degna del suo nome e a te sar&#224; utile per le sue rendite e per la fiamma eterna del suo accrescimento." - Leonardo da Vinci</Italian>
+		<Spanish>"La ciudad ganar&#225; una belleza digna de su nombre, y a vos os ser&#225; &#250;til por sus rentas y por la llama eterna de su engrandecimiento." - Leonardo da Vinci</Spanish>
+		<Portuguese>"The city will gain beauty worthy of its name and to you it will be useful for its revenues and the eternal flame of its aggrandizement." - Leonardo da Vinci</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_RELIGIOUS_ART_QUOTE</Tag>
 		<English>"The true work of Art is but a shadow of the Divine Perfection." - Michelangelo</English>
-		<French>"The true work of Art is but a shadow of the Divine Perfection." - Michelangelo</French>
+		<French>&#171; La v&#233;ritable oeuvre d'art n'est que l'ombre de la perfection divine. &#187; - Michel-Ange</French>
 		<German>"Die wahre Arbeit der Kunst ist nur ein Schatten g&#246;ttlicher Perfektion." - Michelangelo</German>
-		<Italian>"The true work of Art is but a shadow of the Divine Perfection." - Michelangelo</Italian>
-		<Spanish>"The true work of Art is but a shadow of the Divine Perfection." - Michelangelo</Spanish>
+		<Italian>"La vera opera d'arte non &#232; che un'ombra della perfezione divina." - Michelangelo</Italian>
+		<Spanish>"La verdadera obra de arte no es m&#225;s que una sombra de la perfecci&#243;n divina." - Miguel &#193;ngel</Spanish>
 		<Portuguese>"The true work of Art is but a shadow of the Divine Perfection." - Michelangelo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_RENAISSANCE_ART_QUOTE</Tag>
 		<English>"I saw the angel in the marble and carved until I set him free." - Michelangelo</English>
-		<French>"I saw the angel in the marble and carved until I set him free." - Michelangelo</French>
+		<French>&#171; J'ai vu l'ange dans le marbre et j'ai sculpt&#233; jusqu'&#224; le lib&#233;rer. &#187; - Michel-Ange</French>
 		<German>"Ich sah den Engel im Marmorblock und h&#228;mmerte bis er befreit war." - Michelangelo</German>
-		<Italian>"I saw the angel in the marble and carved until I set him free." - Michelangelo</Italian>
-		<Spanish>"I saw the angel in the marble and carved until I set him free." - Michelangelo</Spanish>
+		<Italian>"Ho visto l'angelo nel marmo e ho scolpito finch&#233; non l'ho liberato." - Michelangelo</Italian>
+		<Spanish>"Vi el &#225;ngel en el m&#225;rmol y tall&#233; hasta liberarlo." - Miguel &#193;ngel</Spanish>
 		<Portuguese>"I saw the angel in the marble and carved until I set him free." - Michelangelo</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -580,10 +580,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_RIGHTS_OF_MAN_QUOTE</Tag>
 		<English>"Man is born free but everywhere he is in chains." - Jean Jacques Rousseau</English>
-		<French>"Man is born free but everywhere he is in chains." - Jean Jacques Rousseau</French>
+		<French>&#171; L'homme est n&#233; libre, et partout il est dans les fers. &#187; - Jean-Jacques Rousseau</French>
 		<German>"Der Mensch wird frei geboren, und &#252;berall ist er in Banden." - Jean Jacques Rousseau</German>
-		<Italian>"Man is born free but everywhere he is in chains." - Jean Jacques Rousseau</Italian>
-		<Spanish>"Man is born free but everywhere he is in chains." - Jean Jacques Rousseau</Spanish>
+		<Italian>"L'uomo &#232; nato libero, e ovunque &#232; in catene." - Jean-Jacques Rousseau</Italian>
+		<Spanish>"El hombre nace libre, pero en todas partes est&#225; encadenado." - Jean-Jacques Rousseau</Spanish>
 		<Portuguese>"Man is born free but everywhere he is in chains." - Jean Jacques Rousseau</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -598,28 +598,28 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_SHIPBUILDING_QUOTE</Tag>
 		<English>"Is this the face that launched a thousand ships?" - Christopher Marlowe</English>
-		<French>"Is this the face that launched a thousand ships?" - Christopher Marlowe</French>
-		<German>"Is this the face that launched a thousand ships?" - Christopher Marlowe</German>
-		<Italian>"Is this the face that launched a thousand ships?" - Christopher Marlowe</Italian>
-		<Spanish>"Is this the face that launched a thousand ships?" - Christopher Marlowe</Spanish>
+		<French>&#171; Est-ce l&#224; le visage qui lan&#231;a mille navires ? &#187; - Christopher Marlowe</French>
+		<German>"Ist dies das Antlitz, das tausend Schiffe auslaufen lie&#223;?" - Christopher Marlowe</German>
+		<Italian>"&#200; questo il volto che var&#242; mille navi?" - Christopher Marlowe</Italian>
+		<Spanish>"&#191;Es este el rostro que bot&#243; mil naves?" - Christopher Marlowe</Spanish>
 		<Portuguese>"Is this the face that launched a thousand ships?" - Christopher Marlowe</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_SIEGE_ENGINES_QUOTE</Tag>
-		<English>"And forty winters shall besiege thy brow, And dig deep trenches in the beauty's field. Against the wrackful siege of battering day. When rocks impregnable are not so stout." - William Shakespeare</English>
-		<French>"And forty winters shall besiege thy brow, And dig deep trenches in the beauty's field. Against the wrackful siege of battering day. When rocks impregnable are not so stout." - William Shakespeare</French>
-		<German>"And forty winters shall besiege thy brow, And dig deep trenches in the beauty's field. Against the wrackful siege of battering day. When rocks impregnable are not so stout." - William Shakespeare</German>
-		<Italian>"And forty winters shall besiege thy brow, And dig deep trenches in the beauty's field. Against the wrackful siege of battering day. When rocks impregnable are not so stout." - William Shakespeare</Italian>
-		<Spanish>"And forty winters shall besiege thy brow, And dig deep trenches in the beauty's field. Against the wrackful siege of battering day. When rocks impregnable are not so stout." - William Shakespeare</Spanish>
-		<Portuguese>"And forty winters shall besiege thy brow, And dig deep trenches in the beauty's field. Against the wrackful siege of battering day. When rocks impregnable are not so stout." - William Shakespeare</Portuguese>
+		<English>"When forty winters shall besiege thy brow, and dig deep trenches in thy beauty's field ... against the wrackful siege of battering days, when rocks impregnable are not so stout." - William Shakespeare</English>
+		<French>&#171; Quand quarante hivers assi&#233;geront ton front et creuseront de profondes tranch&#233;es dans le champ de ta beaut&#233;... contre le si&#232;ge destructeur des jours qui battent en br&#232;che, quand les rocs imprenables ne sont pas si robustes. &#187; - William Shakespeare</French>
+		<German>"Wenn vierzig Winter deine Stirn belagern und tiefe Gr&#228;ben ziehen in deiner Sch&#246;nheit Feld ... gegen die verheerende Belagerung der st&#252;rmenden Tage, wenn selbst uneinnehmbare Felsen nicht standhalten." - William Shakespeare</German>
+		<Italian>"Quando quaranta inverni assedieranno la tua fronte e scaveranno trincee profonde nel campo della tua bellezza... contro l'assedio rovinoso dei giorni che battono, quando le rocce inespugnabili non sono cos&#236; salde." - William Shakespeare</Italian>
+		<Spanish>"Cuando cuarenta inviernos asedien tu frente y caven hondas trincheras en el campo de tu belleza... contra el asedio destructor de los d&#237;as que golpean, cuando las rocas inexpugnables no son tan firmes." - William Shakespeare</Spanish>
+		<Portuguese>"When forty winters shall besiege thy brow, and dig deep trenches in thy beauty's field ... against the wrackful siege of battering days, when rocks impregnable are not so stout." - William Shakespeare</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_STEAM_ENGINES_QUOTE</Tag>
 		<English>"Wit's an unruly engine, wildly striking sometimes a friend, sometimes the engineer." - George Herbert</English>
-		<French>"Wit's an unruly engine, wildly striking sometimes a friend, sometimes the engineer." - George Herbert</French>
-		<German>"Wit's an unruly engine, wildly striking sometimes a friend, sometimes the engineer." - George Herbert</German>
-		<Italian>"Wit's an unruly engine, wildly striking sometimes a friend, sometimes the engineer." - George Herbert</Italian>
-		<Spanish>"Wit's an unruly engine, wildly striking sometimes a friend, sometimes the engineer." - George Herbert</Spanish>
+		<French>&#171; L'esprit est une machine indocile, qui frappe &#224; l'aveugle tant&#244;t un ami, tant&#244;t son m&#233;canicien. &#187; - George Herbert</French>
+		<German>"Der Witz ist eine unb&#228;ndige Maschine, die wild um sich schl&#228;gt: mal trifft sie einen Freund, mal ihren Maschinisten." - George Herbert</German>
+		<Italian>"Lo spirito &#232; una macchina indocile, che colpisce alla cieca ora un amico, ora il suo stesso macchinista." - George Herbert</Italian>
+		<Spanish>"El ingenio es una m&#225;quina ind&#243;cil que golpea a lo loco a veces a un amigo, a veces a su propio maquinista." - George Herbert</Spanish>
 		<Portuguese>"Wit's an unruly engine, wildly striking sometimes a friend, sometimes the engineer." - George Herbert</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -643,37 +643,37 @@
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_TRADING_COMPANIES_QUOTE</Tag>
 		<English>"Our wants are various, and nobody has been found able to acquire even the necessaries without the aid of other peoples. And there is scarcely any Nation that has not stood in the need of others." - Anders Chydenius</English>
-		<French>"Our wants are various, and nobody has been found able to acquire even the necessaries without the aid of other peoples. And there is scarcely any Nation that has not stood in the need of others." - Anders Chydenius</French>
-		<German>"Our wants are various, and nobody has been found able to acquire even the necessaries without the aid of other peoples. And there is scarcely any Nation that has not stood in the need of others." - Anders Chydenius</German>
-		<Italian>"Our wants are various, and nobody has been found able to acquire even the necessaries without the aid of other peoples. And there is scarcely any Nation that has not stood in the need of others." - Anders Chydenius</Italian>
-		<Spanish>"Our wants are various, and nobody has been found able to acquire even the necessaries without the aid of other peoples. And there is scarcely any Nation that has not stood in the need of others." - Anders Chydenius</Spanish>
+		<French>&#171; Nos besoins sont vari&#233;s, et personne n'a jamais pu acqu&#233;rir m&#234;me le n&#233;cessaire sans l'aide d'autres peuples. Et il n'est gu&#232;re de nation qui n'ait eu besoin des autres. &#187; - Anders Chydenius</French>
+		<German>"Unsere Bed&#252;rfnisse sind vielf&#228;ltig, und noch niemand hat auch nur das N&#246;tigste ohne die Hilfe anderer V&#246;lker erlangen k&#246;nnen. Es gibt kaum eine Nation, die nicht auf andere angewiesen gewesen w&#228;re." - Anders Chydenius</German>
+		<Italian>"I nostri bisogni sono vari, e nessuno &#232; mai riuscito a procurarsi nemmeno il necessario senza l'aiuto di altri popoli. E non c'&#232; quasi nazione che non abbia avuto bisogno delle altre." - Anders Chydenius</Italian>
+		<Spanish>"Nuestras necesidades son variadas, y nadie ha logrado conseguir ni siquiera lo necesario sin la ayuda de otros pueblos. Y apenas hay naci&#243;n que no haya necesitado de otras." - Anders Chydenius</Spanish>
 		<Portuguese>"Our wants are various, and nobody has been found able to acquire even the necessaries without the aid of other peoples. And there is scarcely any Nation that has not stood in the need of others." - Anders Chydenius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_VASSALAGE_QUOTE</Tag>
-		<English>"As the King lives, so shall his vassals." - Old Portugese proverb</English>
-		<French>"As the King lives, so shall his vassals." - Old Portugese proverb</French>
-		<German>"As the King lives, so shall his vassals." - Old Portugese proverb</German>
-		<Italian>"As the King lives, so shall his vassals." - Old Portugese proverb</Italian>
-		<Spanish>"As the King lives, so shall his vassals." - Old Portugese proverb</Spanish>
-		<Portuguese>"As the King lives, so shall his vassals." - Old Portugese proverb</Portuguese>
+		<English>"As the King lives, so shall his vassals." - Old Portuguese proverb</English>
+		<French>&#171; Tel roi, tels vassaux. &#187; - vieux proverbe portugais</French>
+		<German>"Wie der K&#246;nig lebt, so leben auch seine Vasallen." - Altes portugiesisches Sprichwort</German>
+		<Italian>"Come vive il re, cos&#236; vivranno i suoi vassalli." - antico proverbio portoghese</Italian>
+		<Spanish>"Como vive el rey, as&#237; vivir&#225;n sus vasallos." - antiguo proverbio portugu&#233;s</Spanish>
+		<Portuguese>"As the King lives, so shall his vassals." - Old Portuguese proverb</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_VAULTED_ARCHES_QUOTE</Tag>
-		<English>"Heavens gates are not so highly arched as prince's palaces, that they enter there must go upon their knees." - John Webster</English>
-		<French>"Heavens gates are not so highly arched as prince's palaces, that they enter there must go upon their knees." - John Webster</French>
-		<German>"Heavens gates are not so highly arched as prince's palaces, that they enter there must go upon their knees." - John Webster</German>
-		<Italian>"Heavens gates are not so highly arched as prince's palaces, that they enter there must go upon their knees." - John Webster</Italian>
-		<Spanish>"Heavens gates are not so highly arched as prince's palaces, that they enter there must go upon their knees." - John Webster</Spanish>
-		<Portuguese>"Heavens gates are not so highly arched as prince's palaces, that they enter there must go upon their knees." - John Webster</Portuguese>
+		<English>"Heaven's gates are not so highly arched as princes' palaces; they that enter there must go upon their knees." - John Webster</English>
+		<French>&#171; Les portes du ciel ne sont pas vo&#251;t&#233;es aussi haut que les palais des princes ; ceux qui y entrent doivent y aller &#224; genoux. &#187; - John Webster</French>
+		<German>"Die Tore des Himmels sind nicht so hoch gew&#246;lbt wie die Pal&#228;ste der F&#252;rsten; wer dort eintreten will, muss auf Knien gehen." - John Webster</German>
+		<Italian>"Le porte del cielo non hanno archi alti come i palazzi dei principi; chi vi entra deve andare in ginocchio." - John Webster</Italian>
+		<Spanish>"Las puertas del cielo no tienen arcos tan altos como los palacios de los pr&#237;ncipes; quienes entran en ellos deben ir de rodillas." - John Webster</Spanish>
+		<Portuguese>"Heaven's gates are not so highly arched as princes' palaces; they that enter there must go upon their knees." - John Webster</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EU_PRINTING_PRESS_QUOTE</Tag>
-		<English>"He who first shortened the labour of copyists by device of moveable type was disbanding hired armies and creating a whole democratic world through the art of the printing machine." - Thomas Carlyle</English>
-		<French>"He who first shortened the labour of copyists by device of moveable type was disbanding hired armies and creating a whole democratic world through the art of the printing machine." - Thomas Carlyle</French>
-		<German>"He who first shortened the labour of copyists by device of moveable type was disbanding hired armies and creating a whole democratic world through the art of the printing machine." - Thomas Carlyle</German>
-		<Italian>"He who first shortened the labour of copyists by device of moveable type was disbanding hired armies and creating a whole democratic world through the art of the printing machine." - Thomas Carlyle</Italian>
-		<Spanish>"He who first shortened the labour of copyists by device of moveable type was disbanding hired armies and creating a whole democratic world through the art of the printing machine." - Thomas Carlyle</Spanish>
-		<Portuguese>"He who first shortened the labour of copyists by device of moveable type was disbanding hired armies and creating a whole democratic world through the art of the printing machine." - Thomas Carlyle</Portuguese>
+		<English>"He who first shortened the labour of copyists by device of movable types was disbanding hired armies, and cashiering most kings and senators, and creating a whole new democratic world: he had invented the art of printing." - Thomas Carlyle</English>
+		<French>&#171; Celui qui le premier abr&#233;gea le travail des copistes gr&#226;ce aux caract&#232;res mobiles licenciait des arm&#233;es de mercenaires, cong&#233;diait la plupart des rois et des s&#233;nateurs et cr&#233;ait tout un monde nouveau et d&#233;mocratique : il avait invent&#233; l'art d'imprimer. &#187; - Thomas Carlyle</French>
+		<German>"Wer als Erster die M&#252;he der Abschreiber durch bewegliche Lettern verk&#252;rzte, der entlie&#223; S&#246;ldnerheere, setzte die meisten K&#246;nige und Senatoren ab und schuf eine ganz neue, demokratische Welt: Er hatte die Buchdruckerkunst erfunden." - Thomas Carlyle</German>
+		<Italian>"Chi per primo abbrevi&#242; la fatica dei copisti con i caratteri mobili congedava eserciti mercenari, licenziava la maggior parte dei re e dei senatori e creava un mondo nuovo e democratico: aveva inventato l'arte della stampa." - Thomas Carlyle</Italian>
+		<Spanish>"Quien primero abrevi&#243; el trabajo de los copistas con los tipos m&#243;viles estaba licenciando ej&#233;rcitos mercenarios, destituyendo a la mayor&#237;a de reyes y senadores y creando todo un mundo nuevo y democr&#225;tico: hab&#237;a inventado el arte de imprimir." - Thomas Carlyle</Spanish>
+		<Portuguese>"He who first shortened the labour of copyists by device of movable types was disbanding hired armies, and cashiering most kings and senators, and creating a whole new democratic world: he had invented the art of printing." - Thomas Carlyle</Portuguese>
 	</TEXT>
 </Civ4GameText>

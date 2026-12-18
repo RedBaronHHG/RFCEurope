@@ -156,7 +156,7 @@ def chooseAttackingPlayer():
     # finding max teams ever alive (countCivTeamsEverAlive() doesn't work as late human starting civ gets killed every turn)
     iMaxCivs = civilizations().majors().len()
     for i in civilizations().majors().ids():
-        j = civilizations().main().len() - i
+        j = Civ.POPE - i  # HHG: was civilizations().main().len() - i (= 28 = POPE in 500 AD, 26 in 1200 AD: Moscow/Dutch never attackers)
         if gc.getPlayer(j).isAlive():
             iMaxCivs = j
             break
@@ -191,8 +191,9 @@ def chooseAttackingPlayer():
                     if iAlreadyAttacked < iMin:
                         iMin = iAlreadyAttacked
                         iCiv = iLoopCiv
-        if iAlreadyAttacked != -100:
-            data.players[iCiv].attacking_threshold = iAlreadyAttacked + 1
+        if iCiv != -1:  # HHG: was iAlreadyAttacked != -100
+            # HHG: was = iAlreadyAttacked + 1 (the last civ checked, incl. its temporary vassal/war modifiers)
+            data.players[iCiv].attacking_threshold += 1
             return iCiv
         else:
             return -1
@@ -221,6 +222,8 @@ def checkGrid(iCiv):
             lTargetCivs[iLoopPlayer] = 1
 
     for plot in plots.all().not_owner(iCiv).not_owner(Civ.BARBARIAN).entities():
+        if plot.getOwner() < 0:
+            continue  # HHG: unowned plots counted for lTargetCivs[-1] = INDEPENDENT_4 (r1282 skipped them)
         if lTargetCivs[plot.getOwner()] > 0:
             iValue = get_data_from_upside_down_map(WARS_MAP, iCiv, plot)
             if plot.getOwner() in INDEPENDENT_CIVS:

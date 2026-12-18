@@ -5,7 +5,7 @@
 		<Tag>TXT_KEY_CITY_NAME_TILE_HELP</Tag>
 		<English>[COLOR_PLAYER_DARK_GRAY_TEXT]City name:[SPACE][COLOR_REVERT]</English>
 		<French>City name: </French>
-		<German>City name: </German>
+		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Stadtname:[SPACE][COLOR_REVERT]</German>
 		<Italian>City name: </Italian>
 		<Spanish>City name: </Spanish>
 		<Portuguese>City name: </Portuguese>
@@ -13,10 +13,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_COORDINATES_TILE_HELP</Tag>
 		<English>[COLOR_PLAYER_DARK_GRAY_TEXT]Coordinates:[SPACE][COLOR_REVERT]%d1_X_coordinate, %d2_Y_coordinate</English>
-		<French>Coordinates: </French>
-		<German>Coordinates: </German>
-		<Italian>Coordinates: </Italian>
-		<Spanish>Coordinates: </Spanish>
+		<French>[COLOR_PLAYER_DARK_GRAY_TEXT]Coordonn&#233;es :[SPACE][COLOR_REVERT]%d1_X_coordinate, %d2_Y_coordinate</French>
+		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Koordinaten:[SPACE][COLOR_REVERT]%d1_X_coordinate, %d2_Y_coordinate</German>
+		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Coordinate:[SPACE][COLOR_REVERT]%d1_X_coordinate, %d2_Y_coordinate</Italian>
+		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Coordenadas:[SPACE][COLOR_REVERT]%d1_X_coordinate, %d2_Y_coordinate</Spanish>
 		<Portuguese>Coordinates: </Portuguese>
 	</TEXT>
 	<TEXT>
@@ -31,350 +31,350 @@
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_1</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Balaton[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Balaton[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Balaton[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Balaton[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Balaton[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Balaton[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Plattensee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Balaton[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Balaton[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Balaton[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_2</Tag>
 		<English>[COLOR_WATER_TEXT]Dead Sea[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Dead Sea[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Dead Sea[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Dead Sea[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Dead Sea[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Mer Morte[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Totes Meer[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Mar Morto[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Mar Muerto[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Dead Sea[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_3</Tag>
 		<English>[COLOR_WATER_TEXT]Sea of Galilee[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Sea of Galilee[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Sea of Galilee[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Sea of Galilee[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Sea of Galilee[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac de Tib&#233;riade[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]See Genezareth[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago di Tiberiade[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Mar de Galilea[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Sea of Galilee[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_4</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Tuz[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Tuz[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Tuz[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Tuz[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Tuz[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Tuz[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Tuz-See[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Tuz[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Tuz[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Tuz[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_5</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Egirdir[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Egirdir[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Egirdir[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Egirdir[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Egirdir[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac d'Egirdir[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Egirdir-See[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago di Egirdir[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Egirdir[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Egirdir[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_6</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Beysehir[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Beysehir[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Beysehir[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Beysehir[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Beysehir[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac de Beysehir[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Beysehir-See[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago di Beysehir[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Beysehir[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Beysehir[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_7</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Garda[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Garda[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Garda[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Garda[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Garda[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac de Garde[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Gardasee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago di Garda[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago de Garda[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Garda[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_8</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Geneva[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Geneva[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Geneva[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Geneva[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Geneva[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac L&#233;man[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Genfer See[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Lemano[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Lem&#225;n[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Geneva[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_9</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Constance[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Constance[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Constance[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Constance[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Constance[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac de Constance[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Bodensee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago di Costanza[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago de Constanza[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Constance[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_10</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Scutari[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Scutari[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Scutari[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Scutari[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Scutari[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac de Scutari[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Skutarisee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago di Scutari[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Esc&#250;tari[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Scutari[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_11</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Ohrid[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Ohrid[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Ohrid[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Ohrid[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Ohrid[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac d'Ohrid[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Ohridsee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago di Ocrida[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Ohrid[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Ohrid[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_12</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Sniardwy[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Sniardwy[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Sniardwy[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Sniardwy[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Sniardwy[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Sniardwy[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Spirdingsee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Sniardwy[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Sniardwy[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Sniardwy[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_13</Tag>
 		<English>[COLOR_WATER_TEXT]Lake V&#228;ttern[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake V&#228;ttern[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake V&#228;ttern[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake V&#228;ttern[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake V&#228;ttern[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac V&#228;ttern[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]V&#228;ttersee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago V&#228;ttern[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago V&#228;ttern[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake V&#228;ttern[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_14</Tag>
 		<English>[COLOR_WATER_TEXT]Lake V&#228;nern[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake V&#228;nern[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake V&#228;nern[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake V&#228;nern[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake V&#228;nern[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac V&#228;nern[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]V&#228;nersee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago V&#228;nern[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago V&#228;nern[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake V&#228;nern[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_15</Tag>
 		<English>[COLOR_WATER_TEXT]Lake M&#228;laren[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake M&#228;laren[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake M&#228;laren[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake M&#228;laren[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake M&#228;laren[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac M&#228;lar[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]M&#228;larsee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago M&#228;laren[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago M&#228;laren[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake M&#228;laren[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_16</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Storsj&#246;n[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Storsj&#246;n[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Storsj&#246;n[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Storsj&#246;n[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Storsj&#246;n[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Storsj&#246;n[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Storsj&#246;n[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Storsj&#246;n[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Storsj&#246;n[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Storsj&#246;n[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_17</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Peipus[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Peipus[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Peipus[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Peipus[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Peipus[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Pe&#239;pous[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Peipussee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago dei Ciudi[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Peipus[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Peipus[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_18</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Ilmen[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Ilmen[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Ilmen[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Ilmen[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Ilmen[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Ilmen[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Ilmensee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Il'men'[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Ilmen[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Ilmen[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_19</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Ladoga[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Ladoga[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Ladoga[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Ladoga[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Ladoga[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Ladoga[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Ladogasee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Ladoga[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago L&#225;doga[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Ladoga[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_20</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Onega[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Onega[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Onega[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Onega[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Onega[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Onega[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Onegasee[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Onega[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Onega[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Onega[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_21</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Beloye[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Beloye[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Beloye[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Beloye[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Beloye[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Blanc[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Wei&#223;er See[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Bianco[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Blanco[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Beloye[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_22</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Saimaa[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Saimaa[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Saimaa[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Saimaa[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Saimaa[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Saimaa[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Saimaa[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Saimaa[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Saimaa[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Saimaa[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_23</Tag>
 		<English>[COLOR_WATER_TEXT]Lake P&#228;ij&#228;nne[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake P&#228;ij&#228;nne[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake P&#228;ij&#228;nne[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake P&#228;ij&#228;nne[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake P&#228;ij&#228;nne[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac P&#228;ij&#228;nne[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]P&#228;ij&#228;nne[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago P&#228;ij&#228;nne[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago P&#228;ij&#228;nne[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake P&#228;ij&#228;nne[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_24</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Vygozero[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Vygozero[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Vygozero[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Vygozero[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Vygozero[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Vygozero[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Wygosero[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Vygozero[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Vyg&#243;zero[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Vygozero[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_25</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Segozero[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Segozero[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Segozero[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Segozero[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Segozero[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Segozero[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Segosero[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Segozero[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Seg&#243;zero[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Segozero[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_26</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Kallavesi[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Kallavesi[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Kallavesi[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Kallavesi[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Kallavesi[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Kallavesi[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Kallavesi[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Kallavesi[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Kallavesi[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Kallavesi[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_27</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Keitele[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Keitele[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Keitele[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Keitele[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Keitele[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Keitele[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Keitele[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Keitele[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Keitele[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Keitele[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_28</Tag>
 		<English>[COLOR_WATER_TEXT]Lake Pielinen[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake Pielinen[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake Pielinen[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake Pielinen[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake Pielinen[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac Pielinen[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Pielinen[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago Pielinen[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago Pielinen[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake Pielinen[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_29</Tag>
 		<English>[COLOR_WATER_TEXT]Lake N&#228;sij&#228;rvi[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Lake N&#228;sij&#228;rvi[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Lake N&#228;sij&#228;rvi[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Lake N&#228;sij&#228;rvi[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Lake N&#228;sij&#228;rvi[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Lac N&#228;sij&#228;rvi[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]N&#228;sij&#228;rvi[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Lago N&#228;sij&#228;rvi[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Lago N&#228;sij&#228;rvi[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Lake N&#228;sij&#228;rvi[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_30</Tag>
 		<English>[COLOR_WATER_TEXT]Limfjorden[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Limfjorden[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Limfjorden[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Limfjorden[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Limfjorden[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Limfjord[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Limfjord[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Limfjord[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Limfjord[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Limfjorden[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_31</Tag>
 		<English>[COLOR_WATER_TEXT]Trondheimsfjorden[COLOR_REVERT]</English>
-		<French>[COLOR_WATER_TEXT]Trondheimsfjorden[COLOR_REVERT]</French>
-		<German>[COLOR_WATER_TEXT]Trondheimsfjorden[COLOR_REVERT]</German>
-		<Italian>[COLOR_WATER_TEXT]Trondheimsfjorden[COLOR_REVERT]</Italian>
-		<Spanish>[COLOR_WATER_TEXT]Trondheimsfjorden[COLOR_REVERT]</Spanish>
+		<French>[COLOR_WATER_TEXT]Fjord de Trondheim[COLOR_REVERT]</French>
+		<German>[COLOR_WATER_TEXT]Trondheimfjord[COLOR_REVERT]</German>
+		<Italian>[COLOR_WATER_TEXT]Fiordo di Trondheim[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_WATER_TEXT]Fiordo de Trondheim[COLOR_REVERT]</Spanish>
 		<Portuguese>[COLOR_WATER_TEXT]Trondheimsfjorden[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_STABILITY_HELP</Tag>
 		<English>[COLOR_PLAYER_DARK_GRAY_TEXT]Stability:[SPACE][COLOR_REVERT]</English>
-		<French>Stabilit&#233;: </French>
-		<German>Stabilit&#228;t: </German>
-		<Italian>Stabilit&#224;: </Italian>
-		<Spanish>Estabilidad: </Spanish>
+		<French>[COLOR_PLAYER_DARK_GRAY_TEXT]Stabilit&#233; :[SPACE][COLOR_REVERT]</French>
+		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Stabilit&#228;t:[SPACE][COLOR_REVERT]</German>
+		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Stabilit&#224;:[SPACE][COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Estabilidad:[SPACE][COLOR_REVERT]</Spanish>
 		<Portuguese>Estabilidade: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TYPE_0</Tag>
-		<English>[COLOR_HIGHLIGHT_FOREIGN]Foreign area[COLOR_REVERT]</English>
-		<French>Instable</French>
-		<German>Instabil</German>
-		<Italian>Instabile</Italian>
-		<Spanish>Inestable</Spanish>
-		<Portuguese>Inst&#225;vel</Portuguese>
+		<English>[COLOR_HIGHLIGHT_FOREIGN]Foreign province[COLOR_REVERT]</English>
+		<French>[COLOR_HIGHLIGHT_FOREIGN]Province &#233;trang&#232;re[COLOR_REVERT]</French>
+		<German>[COLOR_HIGHLIGHT_FOREIGN]Fremde Provinz[COLOR_REVERT]</German>
+		<Italian>[COLOR_HIGHLIGHT_FOREIGN]Provincia straniera[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_HIGHLIGHT_FOREIGN]Provincia extranjera[COLOR_REVERT]</Spanish>
+		<Portuguese>[COLOR_HIGHLIGHT_FOREIGN]Foreign province[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TYPE_1</Tag>
-		<English>[COLOR_HIGHLIGHT_BORDER]Contested area[COLOR_REVERT]</English>
-		<French>OK</French>
-		<German>OK</German>
-		<Italian>OK</Italian>
-		<Spanish>OK</Spanish>
-		<Portuguese>OK</Portuguese>
+		<English>[COLOR_HIGHLIGHT_BORDER]Contested province[COLOR_REVERT]</English>
+		<French>[COLOR_HIGHLIGHT_BORDER]Province contest&#233;e[COLOR_REVERT]</French>
+		<German>[COLOR_HIGHLIGHT_BORDER]Umstrittene Provinz[COLOR_REVERT]</German>
+		<Italian>[COLOR_HIGHLIGHT_BORDER]Provincia contesa[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_HIGHLIGHT_BORDER]Provincia disputada[COLOR_REVERT]</Spanish>
+		<Portuguese>[COLOR_HIGHLIGHT_BORDER]Contested province[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TYPE_2</Tag>
-		<English>[COLOR_HIGHLIGHT_POTENTIAL]Potentially stable area[COLOR_REVERT]</English>
-		<French>Solide</French>
-		<German>Solide</German>
-		<Italian>Solido</Italian>
-		<Spanish>S&#243;lida</Spanish>
-		<Portuguese>S&#243;lida</Portuguese>
+		<English>[COLOR_HIGHLIGHT_POTENTIAL]Potential province[COLOR_REVERT]</English>
+		<French>[COLOR_HIGHLIGHT_POTENTIAL]Province potentielle[COLOR_REVERT]</French>
+		<German>[COLOR_HIGHLIGHT_POTENTIAL]Potenzielle Provinz[COLOR_REVERT]</German>
+		<Italian>[COLOR_HIGHLIGHT_POTENTIAL]Provincia potenziale[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_HIGHLIGHT_POTENTIAL]Provincia potencial[COLOR_REVERT]</Spanish>
+		<Portuguese>[COLOR_HIGHLIGHT_POTENTIAL]Potential province[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TYPE_3</Tag>
-		<English>[COLOR_HIGHLIGHT_NATURAL]Historically stable area[COLOR_REVERT]</English>
-		<French>Solide</French>
-		<German>Solide</German>
-		<Italian>Solido</Italian>
-		<Spanish>S&#243;lida</Spanish>
-		<Portuguese>S&#243;lida</Portuguese>
+		<English>[COLOR_HIGHLIGHT_NATURAL]Historical province[COLOR_REVERT]</English>
+		<French>[COLOR_HIGHLIGHT_NATURAL]Province historique[COLOR_REVERT]</French>
+		<German>[COLOR_HIGHLIGHT_NATURAL]Historische Provinz[COLOR_REVERT]</German>
+		<Italian>[COLOR_HIGHLIGHT_NATURAL]Provincia storica[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_HIGHLIGHT_NATURAL]Provincia hist&#243;rica[COLOR_REVERT]</Spanish>
+		<Portuguese>[COLOR_HIGHLIGHT_NATURAL]Historical province[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TYPE_4</Tag>
-		<English>[COLOR_HIGHLIGHT_CORE]Core area[COLOR_REVERT]</English>
-		<French>Solide</French>
-		<German>Solide</German>
-		<Italian>Solido</Italian>
-		<Spanish>S&#243;lida</Spanish>
-		<Portuguese>S&#243;lida</Portuguese>
+		<English>[COLOR_HIGHLIGHT_CORE]Core province[COLOR_REVERT]</English>
+		<French>[COLOR_HIGHLIGHT_CORE]Province centrale[COLOR_REVERT]</French>
+		<German>[COLOR_HIGHLIGHT_CORE]Kernprovinz[COLOR_REVERT]</German>
+		<Italian>[COLOR_HIGHLIGHT_CORE]Provincia centrale[COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_HIGHLIGHT_CORE]Provincia central[COLOR_REVERT]</Spanish>
+		<Portuguese>[COLOR_HIGHLIGHT_CORE]Core province[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TILE_HELP</Tag>
 		<English>[COLOR_PLAYER_DARK_GRAY_TEXT]Province:[SPACE][COLOR_REVERT]</English>
-		<French>Province: </French>
-		<German>Provinz: </German>
-		<Italian>Provincia: </Italian>
-		<Spanish>Provincia: </Spanish>
+		<French>[COLOR_PLAYER_DARK_GRAY_TEXT]Province :[SPACE][COLOR_REVERT]</French>
+		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Provinz:[SPACE][COLOR_REVERT]</German>
+		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Provincia:[SPACE][COLOR_REVERT]</Italian>
+		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Provincia:[SPACE][COLOR_REVERT]</Spanish>
 		<Portuguese>Provincia: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_0</Tag>
 		<English>Galicia</English>
 		<French>Galice</French>
-		<German>Galicien</German>
+		<German>Galizien</German>
 		<Italian>Galizia</Italian>
 		<Spanish>Galicia</Spanish>
 		<Portuguese>Galicia</Portuguese>
@@ -393,24 +393,24 @@
 		<English>Navarre</English>
 		<French>Navarre</French>
 		<German>Navarra</German>
-		<Italian>Navarre</Italian>
-		<Spanish>Navarre</Spanish>
+		<Italian>Navarra</Italian>
+		<Spanish>Navarra</Spanish>
 		<Portuguese>Navarra</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_3</Tag>
 		<English>Leon</English>
-		<French>Leon</French>
-		<German>Leon</German>
-		<Italian>Leon</Italian>
-		<Spanish>Leon</Spanish>
+		<French>Le&#243;n</French>
+		<German>Le&#243;n</German>
+		<Italian>Le&#243;n</Italian>
+		<Spanish>Le&#243;n</Spanish>
 		<Portuguese>Le&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_4</Tag>
 		<English>Lusitania</English>
 		<French>Lusitanie</French>
-		<German>Lusitania</German>
+		<German>Lusitanien</German>
 		<Italian>Lusitania</Italian>
 		<Spanish>Lusitania</Spanish>
 		<Portuguese>Lusit&#226;nia</Portuguese>
@@ -418,9 +418,9 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_5</Tag>
 		<English>La Mancha</English>
-		<French>La Mancha</French>
+		<French>La Manche</French>
 		<German>La Mancha</German>
-		<Italian>La Mancha</Italian>
+		<Italian>La Mancia</Italian>
 		<Spanish>La Mancha</Spanish>
 		<Portuguese>Mancha</Portuguese>
 	</TEXT>
@@ -430,7 +430,7 @@
 		<French>Catalogne</French>
 		<German>Katalonien</German>
 		<Italian>Catalogna</Italian>
-		<Spanish>Cataluna</Spanish>
+		<Spanish>Catalu&#241;a</Spanish>
 		<Portuguese>Catalunha</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -439,14 +439,14 @@
 		<French>Aragon</French>
 		<German>Aragonien</German>
 		<Italian>Aragona</Italian>
-		<Spanish>Aragon</Spanish>
+		<Spanish>Arag&#243;n</Spanish>
 		<Portuguese>Arag&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_8</Tag>
 		<English>Valencia</English>
 		<French>Valence</French>
-		<German>Valencia</German>
+		<German>Valenzia</German>
 		<Italian>Valencia</Italian>
 		<Spanish>Valencia</Spanish>
 		<Portuguese>Val&#234;ncia</Portuguese>
@@ -457,7 +457,7 @@
 		<French>Andalousie</French>
 		<German>Andalusien</German>
 		<Italian>Andalusia</Italian>
-		<Spanish>Andalucia</Spanish>
+		<Spanish>Andaluc&#237;a</Spanish>
 		<Portuguese>Andaluzia</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -466,7 +466,7 @@
 		<French>Bretagne</French>
 		<German>Bretagne</German>
 		<Italian>Bretagna</Italian>
-		<Spanish>Bretana</Spanish>
+		<Spanish>Breta&#241;a</Spanish>
 		<Portuguese>Bretanha</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -475,7 +475,7 @@
 		<French>Normandie</French>
 		<German>Normandie</German>
 		<Italian>Normandia</Italian>
-		<Spanish>Normandia</Spanish>
+		<Spanish>Normand&#237;a</Spanish>
 		<Portuguese>Normandia</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -490,9 +490,9 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_13</Tag>
 		<English>Ile-de-France</English>
-		<French>Ile-de-France</French>
-		<German>Ile-de-France</German>
-		<Italian>Ile-de-France</Italian>
+		<French>&#206;le-de-France</French>
+		<German>&#206;le-de-France</German>
+		<Italian>&#206;le-de-France</Italian>
 		<Spanish>Isla de Francia</Spanish>
 		<Portuguese>Ilha de Fran&#231;a</Portuguese>
 	</TEXT>
@@ -511,16 +511,16 @@
 		<French>Bourgogne</French>
 		<German>Burgund</German>
 		<Italian>Borgogna</Italian>
-		<Spanish>Borgona</Spanish>
+		<Spanish>Borgo&#241;a</Spanish>
 		<Portuguese>Borgonha</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_16</Tag>
 		<English>Orleans</English>
-		<French>Orleans</French>
-		<German>Orleans</German>
-		<Italian>Orleans</Italian>
-		<Spanish>Orleans</Spanish>
+		<French>Orl&#233;anais</French>
+		<German>Orl&#233;ans</German>
+		<Italian>Orl&#233;anais</Italian>
+		<Spanish>Orlean&#233;s</Spanish>
 		<Portuguese>Orleans</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -529,7 +529,7 @@
 		<French>Champagne</French>
 		<German>Champagne</German>
 		<Italian>Champagne</Italian>
-		<Spanish>Champana</Spanish>
+		<Spanish>Champa&#241;a</Spanish>
 		<Portuguese>Champagne</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -538,16 +538,16 @@
 		<French>Flandre</French>
 		<German>Flandern</German>
 		<Italian>Fiandre</Italian>
-		<Spanish>Flamenca</Spanish>
+		<Spanish>Flandes</Spanish>
 		<Portuguese>Flandres</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_19</Tag>
 		<English>Holland</English>
-		<French>Holland</French>
+		<French>Hollande</French>
 		<German>Holland</German>
 		<Italian>Olanda</Italian>
-		<Spanish>Holland</Spanish>
+		<Spanish>Holanda</Spanish>
 		<Portuguese>Holanda</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -571,16 +571,16 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_22</Tag>
 		<English>Wales</English>
-		<French>Galles</French>
+		<French>Pays de Galles</French>
 		<German>Wales</German>
 		<Italian>Galles</Italian>
-		<Spanish>Galles</Spanish>
+		<Spanish>Gales</Spanish>
 		<Portuguese>Gales</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_23</Tag>
 		<English>Scotland</English>
-		<French>Ecosse</French>
+		<French>&#201;cosse</French>
 		<German>Schottland</German>
 		<Italian>Scozia</Italian>
 		<Spanish>Escocia</Spanish>
@@ -598,8 +598,8 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_25</Tag>
 		<English>Mercia</English>
-		<French>Mercia</French>
-		<German>Mercia</German>
+		<French>Mercie</French>
+		<German>Mercien</German>
 		<Italian>Mercia</Italian>
 		<Spanish>Mercia</Spanish>
 		<Portuguese>M&#233;rcia</Portuguese>
@@ -607,9 +607,9 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_26</Tag>
 		<English>East Anglia</English>
-		<French>Est_Anglie</French>
+		<French>Est-Anglie</French>
 		<German>Ostanglien</German>
-		<Italian>Anglia Orientale</Italian>
+		<Italian>Anglia orientale</Italian>
 		<Spanish>Anglia Oriental</Spanish>
 		<Portuguese>&#194;nglia Oriental</Portuguese>
 	</TEXT>
@@ -617,7 +617,7 @@
 		<Tag>TXT_KEY_PROVINCE_NAME_27</Tag>
 		<English>Northumbria</English>
 		<French>Northumbrie</French>
-		<German>Northumbria</German>
+		<German>Northumbrien</German>
 		<Italian>Northumbria</Italian>
 		<Spanish>Northumbria</Spanish>
 		<Portuguese>Nort&#250;mbria</Portuguese>
@@ -625,10 +625,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_28</Tag>
 		<English>The Isles</English>
-		<French>The Isles</French>
-		<German>The Isles</German>
-		<Italian>The Isles</Italian>
-		<Spanish>The Isles</Spanish>
+		<French>Les &#206;les</French>
+		<German>Die Inseln</German>
+		<Italian>Le Isole</Italian>
+		<Spanish>Las Islas</Spanish>
 		<Portuguese>As Ilhas</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -637,7 +637,7 @@
 		<French>Islande</French>
 		<German>Island</German>
 		<Italian>Islanda</Italian>
-		<Spanish>Eslandia</Spanish>
+		<Spanish>Islandia</Spanish>
 		<Portuguese>Islandia</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -661,7 +661,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_32</Tag>
 		<English>Norway</English>
-		<French>Norvege</French>
+		<French>Norv&#232;ge</French>
 		<German>Norwegen</German>
 		<Italian>Norvegia</Italian>
 		<Spanish>Noruega</Spanish>
@@ -715,10 +715,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_38</Tag>
 		<English>Skaneland</English>
-		<French>Skaneland</French>
-		<German>Skaneland</German>
-		<Italian>Skaneland</Italian>
-		<Spanish>Skaneland</Spanish>
+		<French>Scanie</French>
+		<German>Schonen</German>
+		<Italian>Scania</Italian>
+		<Spanish>Escania</Spanish>
 		<Portuguese>Skaneland</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -742,7 +742,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_41</Tag>
 		<English>Bavaria</English>
-		<French>Baviere</French>
+		<French>Bavi&#232;re</French>
 		<German>Bayern</German>
 		<Italian>Baviera</Italian>
 		<Spanish>Baviera</Spanish>
@@ -751,7 +751,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_42</Tag>
 		<English>Bohemia</English>
-		<French>Boheme</French>
+		<French>Boh&#234;me</French>
 		<German>B&#246;hmen</German>
 		<Italian>Boemia</Italian>
 		<Spanish>Bohemia</Spanish>
@@ -805,10 +805,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_48</Tag>
 		<English>Prussia</English>
-		<French>Prussia</French>
-		<German>Prussia</German>
+		<French>Prusse</French>
+		<German>Preu&#223;en</German>
 		<Italian>Prussia</Italian>
-		<Spanish>Prussia</Spanish>
+		<Spanish>Prusia</Spanish>
 		<Portuguese>Prussia</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -823,7 +823,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_50</Tag>
 		<English>Pomerania</English>
-		<French>Pomeranie</French>
+		<French>Pom&#233;ranie</French>
 		<German>Pommern</German>
 		<Italian>Pomerania</Italian>
 		<Spanish>Pomerania</Spanish>
@@ -831,17 +831,17 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_51</Tag>
-		<English>Galicia</English>
-		<French>Galicie</French>
-		<German>Galizien</German>
-		<Italian>Galizia</Italian>
-		<Spanish>Galitzia</Spanish>
-		<Portuguese>Galicia</Portuguese>
+		<English>Halych</English>
+		<French>Halych</French>
+		<German>Halitsch</German>
+		<Italian>Halych</Italian>
+		<Spanish>H&#225;lych</Spanish>
+		<Portuguese>Halych</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_52</Tag>
 		<English>Greater Poland</English>
-		<French>Grande Pologne</French>
+		<French>Grande-Pologne</French>
 		<German>Gro&#223;polen</German>
 		<Italian>Grande Polonia</Italian>
 		<Spanish>Gran Polonia</Spanish>
@@ -862,17 +862,17 @@
 		<French>Petite-Pologne</French>
 		<German>Kleinpolen</German>
 		<Italian>Piccola Polonia</Italian>
-		<Spanish>Menor Polonia</Spanish>
+		<Spanish>Peque&#241;a Polonia</Spanish>
 		<Portuguese>Pequena Pol&#244;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_55</Tag>
-		<English>Suvalkija</English>
+		<English>Sudovia</English>
 		<French>Sudovie</French>
-		<German>Suvalkija</German>
+		<German>Sudauen</German>
 		<Italian>Sudovia</Italian>
-		<Spanish>Suvalkija</Spanish>
-		<Portuguese>Suvalkija</Portuguese>
+		<Spanish>Sudovia</Spanish>
+		<Portuguese>Sudovia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_56</Tag>
@@ -960,7 +960,7 @@
 		<English>Salzburg</English>
 		<French>Salzbourg</French>
 		<German>Salzburg</German>
-		<Italian>Salishurghese</Italian>
+		<Italian>Salisburgo</Italian>
 		<Spanish>Salzburgo</Spanish>
 		<Portuguese>Salzburgo</Portuguese>
 	</TEXT>
@@ -979,7 +979,7 @@
 		<French>Hongrie</French>
 		<German>Ungarn</German>
 		<Italian>Ungheria</Italian>
-		<Spanish>Hungario</Spanish>
+		<Spanish>Hungr&#237;a</Spanish>
 		<Portuguese>Hungria</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -994,7 +994,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_67</Tag>
 		<English>Silesia</English>
-		<French>Silesie</French>
+		<French>Sil&#233;sie</French>
 		<German>Schlesien</German>
 		<Italian>Slesia</Italian>
 		<Spanish>Silesia</Spanish>
@@ -1012,10 +1012,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_69</Tag>
 		<English>Upper Hungary</English>
-		<French>Honrie Superieure</French>
+		<French>Haute-Hongrie</French>
 		<German>Oberungarn</German>
 		<Italian>Alta Ungheria</Italian>
-		<Spanish>Hungario Superior</Spanish>
+		<Spanish>Alta Hungr&#237;a</Spanish>
 		<Portuguese>Alta Hungria</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1024,15 +1024,15 @@
 		<French>Lombardie</French>
 		<German>Lombardei</German>
 		<Italian>Lombardia</Italian>
-		<Spanish>Lombardia</Spanish>
+		<Spanish>Lombard&#237;a</Spanish>
 		<Portuguese>Lombardia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_71</Tag>
 		<English>Verona</English>
-		<French>Verone</French>
+		<French>V&#233;rone</French>
 		<German>Verona</German>
-		<Italian>Veneto</Italian>
+		<Italian>Verona</Italian>
 		<Spanish>Verona</Spanish>
 		<Portuguese>Verona</Portuguese>
 	</TEXT>
@@ -1050,8 +1050,8 @@
 		<English>Latium</English>
 		<French>Latium</French>
 		<German>Latium</German>
-		<Italian>Latium</Italian>
-		<Spanish>Latium</Spanish>
+		<Italian>Lazio</Italian>
+		<Spanish>Lacio</Spanish>
 		<Portuguese>L&#225;cio</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1075,8 +1075,8 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_76</Tag>
 		<English>Liguria</English>
-		<French>Liguria</French>
-		<German>Liguria</German>
+		<French>Ligurie</French>
+		<German>Ligurien</German>
 		<Italian>Liguria</Italian>
 		<Spanish>Liguria</Spanish>
 		<Portuguese>Liguria</Portuguese>
@@ -1084,7 +1084,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_77</Tag>
 		<English>Arberia</English>
-		<French>Arberia</French>
+		<French>Arb&#233;rie</French>
 		<German>Arberia</German>
 		<Italian>Arberia</Italian>
 		<Spanish>Arberia</Spanish>
@@ -1104,15 +1104,15 @@
 		<English>Banat</English>
 		<French>Banat</French>
 		<German>Banat</German>
-		<Italian>Banat</Italian>
-		<Spanish>Banat</Spanish>
+		<Italian>Banato</Italian>
+		<Spanish>Banato</Spanish>
 		<Portuguese>Banat</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_80</Tag>
 		<English>Moesia</English>
-		<French>Mesiae</French>
-		<German>Moesia</German>
+		<French>M&#233;sie</French>
+		<German>M&#246;sien</German>
 		<Italian>Mesia</Italian>
 		<Spanish>Mesia</Spanish>
 		<Portuguese>M&#233;sia</Portuguese>
@@ -1122,7 +1122,7 @@
 		<English>Constantinople</English>
 		<French>Constantinople</French>
 		<German>Konstantinopel</German>
-		<Italian>Constantinopli</Italian>
+		<Italian>Costantinopoli</Italian>
 		<Spanish>Constantinopla</Spanish>
 		<Portuguese>Constantinopla</Portuguese>
 	</TEXT>
@@ -1147,7 +1147,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_84</Tag>
 		<English>Macedonia</English>
-		<French>Macedoine</French>
+		<French>Mac&#233;doine</French>
 		<German>Makedonien</German>
 		<Italian>Macedonia</Italian>
 		<Spanish>Macedonia</Spanish>
@@ -1183,7 +1183,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_87</Tag>
 		<English>Epirus</English>
-		<French>Epire</French>
+		<French>&#201;pire</French>
 		<German>Epirus</German>
 		<Italian>Epiro</Italian>
 		<Spanish>Epiro</Spanish>
@@ -1192,7 +1192,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_88</Tag>
 		<English>Morea</English>
-		<French>Morea</French>
+		<French>Mor&#233;e</French>
 		<German>Morea</German>
 		<Italian>Morea</Italian>
 		<Spanish>Morea</Spanish>
@@ -1203,17 +1203,17 @@
 		<English>Wallachia</English>
 		<French>Valachie</French>
 		<German>Walachei</German>
-		<Italian>Vallachia</Italian>
+		<Italian>Valacchia</Italian>
 		<Spanish>Valaquia</Spanish>
 		<Portuguese>Val&#225;quia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_90</Tag>
 		<English>Jerusalem</English>
-		<French>Jerusalem</French>
+		<French>J&#233;rusalem</French>
 		<German>Jerusalem</German>
 		<Italian>Gerusalemme</Italian>
-		<Spanish>Jerusalen</Spanish>
+		<Spanish>Jerusal&#233;n</Spanish>
 		<Portuguese>Jerusal&#233;m</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1237,10 +1237,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_93</Tag>
 		<English>Thrakesion</English>
-		<French>Thrakesion</French>
+		<French>Thrac&#233;siens</French>
 		<German>Thrakesion</German>
-		<Italian>Thrakesion</Italian>
-		<Spanish>Thrakesion</Spanish>
+		<Italian>Tracesi</Italian>
+		<Spanish>Tracesianos</Spanish>
 		<Portuguese>Thrakesion</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1257,17 +1257,17 @@
 		<English>Anatolikon</English>
 		<French>Anatoliques</French>
 		<German>Anatolikon</German>
-		<Italian>Anatolikon</Italian>
-		<Spanish>Anatolikon</Spanish>
+		<Italian>Anatolici</Italian>
+		<Spanish>Anat&#243;licos</Spanish>
 		<Portuguese>Anat&#243;lico</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_96</Tag>
 		<English>Armeniakon</English>
-		<French>Armeniaques</French>
+		<French>Arm&#233;niaques</French>
 		<German>Armeniakon</German>
-		<Italian>Armeniakon</Italian>
-		<Spanish>Armeniakon</Spanish>
+		<Italian>Armeniaci</Italian>
+		<Spanish>Armen&#237;acos</Spanish>
 		<Portuguese>Armeniakon</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1276,13 +1276,13 @@
 		<French>Charsianon</French>
 		<German>Charsianon</German>
 		<Italian>Charsianon</Italian>
-		<Spanish>Charsianon</Spanish>
+		<Spanish>Carsiano</Spanish>
 		<Portuguese>Charsianon</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_98</Tag>
 		<English>Colonea</English>
-		<French>Colonea</French>
+		<French>Colon&#233;e</French>
 		<German>Colonea</German>
 		<Italian>Colonea</Italian>
 		<Spanish>Colonea</Spanish>
@@ -1294,7 +1294,7 @@
 		<French>Antioche</French>
 		<German>Antiochia</German>
 		<Italian>Antiochia</Italian>
-		<Spanish>Antiochia</Spanish>
+		<Spanish>Antioqu&#237;a</Spanish>
 		<Portuguese>Antioquia</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1312,7 +1312,7 @@
 		<French>Liban</French>
 		<German>Libanon</German>
 		<Italian>Libano</Italian>
-		<Spanish>Libano</Spanish>
+		<Spanish>L&#237;bano</Spanish>
 		<Portuguese>L&#237;bano</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1320,14 +1320,14 @@
 		<English>Arabia</English>
 		<French>Arabie</French>
 		<German>Arabien</German>
-		<Italian>Araba</Italian>
+		<Italian>Arabia</Italian>
 		<Spanish>Arabia</Spanish>
 		<Portuguese>Ar&#225;bia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_103</Tag>
 		<English>Egypt</English>
-		<French>Egypte</French>
+		<French>&#201;gypte</French>
 		<German>&#196;gypten</German>
 		<Italian>Egitto</Italian>
 		<Spanish>Egipto</Spanish>
@@ -1336,7 +1336,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_104</Tag>
 		<English>Cyrenaica</English>
-		<French>Cyrenaique</French>
+		<French>Cyr&#233;na&#239;que</French>
 		<German>Kyrenaika</German>
 		<Italian>Cirenaica</Italian>
 		<Spanish>Cirenaica</Spanish>
@@ -1355,7 +1355,7 @@
 		<Tag>TXT_KEY_PROVINCE_NAME_106</Tag>
 		<English>Ifriqiya</English>
 		<French>Ifriqiya</French>
-		<German>Ifriqiya</German>
+		<German>Ifrikija</German>
 		<Italian>Ifriqiya</Italian>
 		<Spanish>Ifriqiya</Spanish>
 		<Portuguese>Ifriqiya</Portuguese>
@@ -1372,10 +1372,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_108</Tag>
 		<English>Tetouan</English>
-		<French>Tetouan</French>
-		<German>Tetouan</German>
-		<Italian>Tetouan</Italian>
-		<Spanish>Tetuan</Spanish>
+		<French>T&#233;touan</French>
+		<German>T&#233;touan</German>
+		<Italian>Tetuan</Italian>
+		<Spanish>Tetu&#225;n</Spanish>
 		<Portuguese>Tetu&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1384,7 +1384,7 @@
 		<French>Oran</French>
 		<German>Oran</German>
 		<Italian>Orano</Italian>
-		<Spanish>Oran</Spanish>
+		<Spanish>Or&#225;n</Spanish>
 		<Portuguese>Or&#227;</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1399,7 +1399,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_111</Tag>
 		<English>Crete</English>
-		<French>Crete</French>
+		<French>Cr&#232;te</French>
 		<German>Kreta</German>
 		<Italian>Creta</Italian>
 		<Spanish>Creta</Spanish>
@@ -1429,7 +1429,7 @@
 		<French>Corse</French>
 		<German>Korsika</German>
 		<Italian>Corsica</Italian>
-		<Spanish>Corsega</Spanish>
+		<Spanish>C&#243;rcega</Spanish>
 		<Portuguese>C&#243;rsega</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1438,13 +1438,13 @@
 		<French>Sardaigne</French>
 		<German>Sardinien</German>
 		<Italian>Sardegna</Italian>
-		<Spanish>Cerdena</Spanish>
+		<Spanish>Cerde&#241;a</Spanish>
 		<Portuguese>Sardenha</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_116</Tag>
 		<English>Balears</English>
-		<French>Baleares</French>
+		<French>Bal&#233;ares</French>
 		<German>Balearen</German>
 		<Italian>Baleari</Italian>
 		<Spanish>Baleares</Spanish>
@@ -1462,7 +1462,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_118</Tag>
 		<English>Azores</English>
-		<French>Acores</French>
+		<French>A&#231;ores</French>
 		<German>Azoren</German>
 		<Italian>Azzorre</Italian>
 		<Spanish>Azores</Spanish>
@@ -1489,7 +1489,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_121</Tag>
 		<English>Crimea</English>
-		<French>Crimee</French>
+		<French>Crim&#233;e</French>
 		<German>Krim</German>
 		<Italian>Crimea</Italian>
 		<Spanish>Crimea</Spanish>
@@ -1501,7 +1501,7 @@
 		<French>Novgorod</French>
 		<German>Nowgorod</German>
 		<Italian>Novgorod</Italian>
-		<Spanish>Novgorod</Spanish>
+		<Spanish>N&#243;vgorod</Spanish>
 		<Portuguese>Novgorod</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1510,16 +1510,16 @@
 		<French>Kouban</French>
 		<German>Kuban</German>
 		<Italian>Kuban</Italian>
-		<Spanish>Kuban</Spanish>
+		<Spanish>Kub&#225;n</Spanish>
 		<Portuguese>Kuban</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_124</Tag>
 		<English>Zaporizhia</English>
 		<French>Zaporijia</French>
-		<German>Saporischschaja</German>
-		<Italian>Zaporizzia</Italian>
-		<Spanish>Zaporizhia</Spanish>
+		<German>Saporischschja</German>
+		<Italian>Zaporizzja</Italian>
+		<Spanish>Zaporiyia</Spanish>
 		<Portuguese>Zaporizhia</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1537,7 +1537,7 @@
 		<French>Moscou</French>
 		<German>Moskau</German>
 		<Italian>Mosca</Italian>
-		<Spanish>Moscu</Spanish>
+		<Spanish>Mosc&#250;</Spanish>
 		<Portuguese>Moscou</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1546,7 +1546,7 @@
 		<French>Vologda</French>
 		<German>Wologda</German>
 		<Italian>Vologda</Italian>
-		<Spanish>Vologda</Spanish>
+		<Spanish>V&#243;logda</Spanish>
 		<Portuguese>Vologda</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1564,7 +1564,7 @@
 		<French>Polotsk</French>
 		<German>Polazk</German>
 		<Italian>Polack</Italian>
-		<Spanish>Polatsk</Spanish>
+		<Spanish>P&#243;latsk</Spanish>
 		<Portuguese>Polatsk</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1573,7 +1573,7 @@
 		<French>Mourom</French>
 		<German>Murom</German>
 		<Italian>Murom</Italian>
-		<Spanish>Murom</Spanish>
+		<Spanish>M&#250;rom</Spanish>
 		<Portuguese>Murom</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1582,16 +1582,16 @@
 		<French>Tchernihiv</French>
 		<German>Tschernigov</German>
 		<Italian>Chernihiv</Italian>
-		<Spanish>Chernigov</Spanish>
+		<Spanish>Chern&#237;gov</Spanish>
 		<Portuguese>Chernigov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_132</Tag>
 		<English>Pereyaslavl</English>
-		<French>Pereyaslavl</French>
+		<French>Pere&#239;aslav</French>
 		<German>Pereyaslawl</German>
-		<Italian>Pereyaslavl</Italian>
-		<Spanish>Pereyaslavl</Spanish>
+		<Italian>Perejaslav</Italian>
+		<Spanish>Perey&#225;slav</Spanish>
 		<Portuguese>Pereyaslavl</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1663,13 +1663,13 @@
 		<French>Nijni Novgorod</French>
 		<German>Nischni Nowgorod</German>
 		<Italian>Niznij Novgorod</Italian>
-		<Spanish>Nizhni Novgorod</Spanish>
+		<Spanish>Nizhni N&#243;vgorod</Spanish>
 		<Portuguese>N&#237;jni Novgorod</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_141</Tag>
 		<English>Karelia</English>
-		<French>Carelie</French>
+		<French>Car&#233;lie</French>
 		<German>Karelien</German>
 		<Italian>Carelia</Italian>
 		<Spanish>Carelia</Spanish>
@@ -1699,7 +1699,7 @@
 		<French>Thessalonique</French>
 		<German>Thessaloniki</German>
 		<Italian>Salonicco</Italian>
-		<Spanish>Salonica</Spanish>
+		<Spanish>Sal&#243;nica</Spanish>
 		<Portuguese>Tessalonica</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1714,9 +1714,9 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_146</Tag>
 		<English>Madeira</English>
-		<French>Madeira</French>
+		<French>Mad&#232;re</French>
 		<German>Madeira</German>
-		<Italian>Madeira</Italian>
+		<Italian>Madera</Italian>
 		<Spanish>Madeira</Spanish>
 		<Portuguese>Madeira</Portuguese>
 	</TEXT>
@@ -1732,9 +1732,9 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_148</Tag>
 		<English>Fez</English>
-		<French>Fez</French>
-		<German>Fez</German>
-		<Italian>Fez</Italian>
+		<French>F&#232;s</French>
+		<German>F&#232;s</German>
+		<Italian>F&#232;s</Italian>
 		<Spanish>Fez</Spanish>
 		<Portuguese>Fez</Portuguese>
 	</TEXT>
@@ -1744,7 +1744,34 @@
 		<French>Picardie</French>
 		<German>Picardie</German>
 		<Italian>Piccardia</Italian>
-		<Spanish>Picardia</Spanish>
+		<Spanish>Picard&#237;a</Spanish>
 		<Portuguese>Picardia</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_SPAWN_ZONE_CIV</Tag>
+		<English>[COLOR_PLAYER_DARK_GRAY_TEXT]Spawn zone:[SPACE][COLOR_REVERT]%s1 (%d2)</English>
+		<French>[COLOR_PLAYER_DARK_GRAY_TEXT]Berceau :[SPACE][COLOR_REVERT]%s1 (%d2)</French>
+		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Wiege:[SPACE][COLOR_REVERT]%s1 (%d2)</German>
+		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Culla:[SPACE][COLOR_REVERT]%s1 (%d2)</Italian>
+		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Cuna:[SPACE][COLOR_REVERT]%s1 (%d2)</Spanish>
+		<Portuguese>[COLOR_PLAYER_DARK_GRAY_TEXT]Spawn zone:[SPACE][COLOR_REVERT]%s1 (%d2)</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_SPAWN_ZONE_CIV_BORN</Tag>
+		<English>[COLOR_PLAYER_DARK_GRAY_TEXT]Spawn zone:[SPACE][COLOR_REVERT]%s1 (%d2, already born)</English>
+		<French>[COLOR_PLAYER_DARK_GRAY_TEXT]Berceau :[SPACE][COLOR_REVERT]%s1 (%d2, d&#233;j&#224; n&#233;e)</French>
+		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Wiege:[SPACE][COLOR_REVERT]%s1 (%d2, bereits entstanden)</German>
+		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Culla:[SPACE][COLOR_REVERT]%s1 (%d2, gi&#224; nata)</Italian>
+		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Cuna:[SPACE][COLOR_REVERT]%s1 (%d2, ya nacida)</Spanish>
+		<Portuguese>[COLOR_PLAYER_DARK_GRAY_TEXT]Spawn zone:[SPACE][COLOR_REVERT]%s1 (%d2, already born)</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_RESPAWN_ZONE_CIV</Tag>
+		<English>[COLOR_PLAYER_DARK_GRAY_TEXT]Respawn zone:[SPACE][COLOR_REVERT]%s1</English>
+		<French>[COLOR_PLAYER_DARK_GRAY_TEXT]Terre de renaissance :[SPACE][COLOR_REVERT]%s1</French>
+		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Land der Wiedergeburt:[SPACE][COLOR_REVERT]%s1</German>
+		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Terra di rinascita:[SPACE][COLOR_REVERT]%s1</Italian>
+		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Tierra de renacimiento:[SPACE][COLOR_REVERT]%s1</Spanish>
+		<Portuguese>[COLOR_PLAYER_DARK_GRAY_TEXT]Respawn zone:[SPACE][COLOR_REVERT]%s1</Portuguese>
 	</TEXT>
 </Civ4GameText>

@@ -24,12 +24,11 @@ from Core import (
     units,
 )
 from Events import handler, popup_handler
-from PyUtils import percentage, percentage_chance, rand, choice
-from ProvinceMapData import PROVINCES_MAP
+from PyUtils import percentage, percentage_chance, rand, choice, shuffle  # HHG: + shuffle
 from CityNameManager import lookup_name
 from RFCUtils import convertPlotCulture, getMaster, getUniqueUnit, isAVassal
 from StoredData import data
-import random
+# HHG: import random removed (all draws use the synced PyUtils helpers)
 
 from CoreTypes import City, Civ, Religion, Promotion, Technology, Unit, Province
 from LocationsData import CITIES
@@ -42,7 +41,7 @@ tDefensiveCrusadeMap = [
     [],  # Byzantium
     [
         Province.ILE_DE_FRANCE,
-        Province.AQUITAINE,
+        Province.AQUITANIA,
         Province.ORLEANS,
         Province.CHAMPAGNE,
         Province.BRETAGNE,
@@ -129,7 +128,7 @@ tDefensiveCrusadeMap = [
         Province.SILESIA,
         Province.POMERANIA,
         Province.MASOVIA,
-        Province.GALICJA,
+        Province.HALYCH,
         Province.BREST,
     ],  # Poland
     [
@@ -342,6 +341,7 @@ def deviateNewTargetPopup():
             iPlayer == Civ.POPE
             or pPlayer.getStateReligion() == Religion.CATHOLICISM
             or not pPlayer.isAlive()
+            or pPlayer.getNumCities() == 0  # HHG: no capital to target (only units left)
         ):
             data.players[iPlayer].deviate_targets = False
         else:
@@ -441,13 +441,15 @@ def checkTurn(iGameTurn):
     if iActiveCrusade > -1:
         iStartDate = data.crusade_status[iActiveCrusade]
         if iStartDate == iGameTurn:
+            # HHG: counters reset before the participation question (was at start + 1, which erased the order units
+            # that leave anyway when the human refuses)
+            for i in range(8):
+                setSelectedUnit(i, 0)
             doParticipation(iGameTurn)
 
         elif iStartDate + 1 == iGameTurn:
             computeVotingPower(iGameTurn)
             setCrusaders()
-            for i in range(8):
-                setSelectedUnit(i, 0)
             for iPlayer in civilizations().majors().ids():
                 # Absinthe: first we set all civs' unit counter to 0, then send the new round of units
                 data.players[iPlayer].num_crusader_units_sent = 0
@@ -524,7 +526,7 @@ def CrusadeInitVoteEvent(playerID, netUserData, popupReturn):
         )
         player(Civ.POPE).AI_changeMemoryCount(iHuman, MemoryTypes.MEMORY_REJECTED_DEMAND, 2)
         # Absinthe: some units from Chivalric Orders might leave you nevertheless
-        for pUnit in units.owner(iHuman).entities():
+        for pUnit in units.owner(iHuman).live_entities():  # HHG: live_entities - a killed ship also kills its cargo
             iUnitType = pUnit.getUnitType()
             if iUnitType in [
                 Unit.KNIGHT_OF_ST_JOHNS,
@@ -606,7 +608,7 @@ def chooseCandidates(iGameTurn):
             if bFound:
                 iNFavor = gc.getRelationTowards(Civ.POPE, i)
                 if iNFavor > iFavor:
-                    iNFavor = iFavor
+                    iFavor = iNFavor  # HHG: was iNFavor = iFavor (reference value never updated)
                     iFavorite = i
             else:
                 iFavor = gc.getRelationTowards(Civ.POPE, i)
@@ -651,7 +653,9 @@ def computeVotingPower(iGameTurn):
         data.players[human()].voting_power = 0
 
     # The Pope has more votes (Rome is small anyway)
-    data.players[Civ.POPE].voting_power *= 5 / 4
+    data.players[Civ.POPE].voting_power = (
+        data.players[Civ.POPE].voting_power * 5 / 4
+    )  # HHG: was *= 5 / 4 (= x1 in Python 2)
 
     iPower = 0
     for iPlayer in civilizations().majors().ids():
@@ -682,9 +686,9 @@ def sendUnits(iPlayer):
     iCrusadersSend = 0
     if iMaxToSend > 0:
         # Absinthe: a randomized list of all units of the civ
-        lUnits = [pPlayer.getUnit(i) for i in range(iNumUnits)]
-        random.shuffle(lUnits)
-        for pUnit in lUnits:
+        lUnits = list(units.owner(iPlayer))  # HHG: was getUnit(i) for i < getNumUnits() = array slots, not IDs; keys, see live_entities
+        shuffle(lUnits)  # HHG: synced random, was random.shuffle
+        for pUnit in units.of(lUnits).live_entities():
             # Absinthe: check only for combat units and ignore naval units
             if pUnit.baseCombatStr() > 0 and pUnit.getDomainType() != DomainTypes.DOMAIN_SEA:
                 # Absinthe: mercenaries and leaders (units with attached Great Generals) won't go
@@ -735,11 +739,11 @@ def sendUnits(iPlayer):
                         return
         # Absinthe: extra chance for some random units, if we didn't fill the quota
         for i in range(15):
-            iNumUnits = (
-                pPlayer.getNumUnits()
-            )  # we have to recalculate each time, as some units might have gone on the Crusade already
-            iRandUnit = rand(iNumUnits)
-            pUnit = pPlayer.getUnit(iRandUnit)
+            # we have to recalculate each time, as some units might have gone on the Crusade already
+            lCurrentUnits = units.owner(iPlayer).entities()  # HHG: was getUnit(rand(getNumUnits())) = an array slot
+            if not lCurrentUnits:
+                return
+            pUnit = lCurrentUnits[rand(len(lCurrentUnits))]
             # Absinthe: check only for combat units and ignore naval units
             if pUnit.baseCombatStr() > 0 and pUnit.getDomainType() != 0:
                 # Absinthe: mercenaries and leaders (units with attached Great Generals) won't go
@@ -757,7 +761,7 @@ def sendUnits(iPlayer):
                     else:
                         # Absinthe: much less chance for units currently on ships
                         if pUnit.isCargo() and percentage_chance(
-                            unitProbability(pUnit.getUnitType() / 2), strict=True
+                            unitProbability(pUnit.getUnitType()) / 2, strict=True  # HHG: was unitProbability(type / 2)
                         ):
                             iCrusadersSend += 1
                             sendUnit(pUnit)
@@ -789,13 +793,22 @@ def sendUnit(pUnit):
     data.players[iOwner].num_crusader_units_sent += 1  # Absinthe: counter for sent units per civ
     # Absinthe: faith point boost for each sent unit (might get some more on successful Crusade):
     player(iOwner).changeFaith(1)
-    message(
-        pUnit,
-        text("TXT_KEY_CRUSADE_LEAVE") + " " + pUnit.getName(),
-        sound="AS2D_BUILD_CATHOLIC",
-        color=MessageData.ORANGE,
-        location=location(pUnit),
-    )
+    if iOwner == human():
+        message(
+            pUnit,
+            text("TXT_KEY_CRUSADE_LEAVE") + " " + pUnit.getName(),
+            sound="AS2D_BUILD_CATHOLIC",
+            color=MessageData.ORANGE,
+            location=location(pUnit),
+        )
+    else:
+        message(
+            pUnit,
+            text("TXT_KEY_THEIR_CRUSADE_LEAVE", gc.getPlayer(iOwner).getName()) + " " + pUnit.getName(),
+            sound="AS2D_BUILD_CATHOLIC",
+            color=MessageData.LIME,
+            location=location(pUnit),
+        )
     pUnit.kill(0, -1)
 
 
@@ -918,6 +931,10 @@ def voteForCandidatesHuman():
 
 
 def selectVoteWinner():
+    # HHG: without a powerful candidate voteForCandidatesAI has already set the favourite as leader and left the votes
+    # of the previous crusade in place; comparing them could make the leader -1
+    if data.powerful_crusader == -1:
+        return
     if data.votes_for_powerful > data.votes_for_favorite:
         data.leader_of_crusade = data.powerful_crusader
     else:
@@ -988,7 +1005,7 @@ def decideDeviateAI():
             if not pTeamRichest.isVassal(iTeamCordoba):
                 # Only if Cordoba is Muslim and not a vassal
                 bIsNotAVassal = not isAVassal(Civ.CORDOBA)
-                if pCordoba.getStateReligion() == Religion.ISLAM and bIsNotAVassal:
+                if pCordoba.getStateReligion() == Religion.ISLAM and bIsNotAVassal and pCordoba.getNumCities() > 0:  # HHG: + a capital to target
                     crusadeStolenAI(iRichest, Civ.CORDOBA)
                     bStolen = True
     elif iRichest in [Civ.HUNGARY, Civ.POLAND, Civ.AUSTRIA]:
@@ -1001,7 +1018,7 @@ def decideDeviateAI():
             if not pTeamRichest.isVassal(iTeamTurkey):
                 # Only if the Ottomans are Muslim and not a vassal
                 bIsNotAVassal = not isAVassal(Civ.OTTOMAN)
-                if pTurkey.getStateReligion() == Religion.ISLAM and bIsNotAVassal:
+                if pTurkey.getStateReligion() == Religion.ISLAM and bIsNotAVassal and pTurkey.getNumCities() > 0:  # HHG: + a capital to target
                     crusadeStolenAI(iRichest, Civ.OTTOMAN)
                     bStolen = True
 
@@ -1029,6 +1046,9 @@ def startCrusade():
     iHuman = human()
     iLeader = data.leader_of_crusade
     pTargetCity = city(data.target)
+    if pTargetCity is None:  # HHG: target missing (e.g. a capital-less civ): Jerusalem instead (cannot be razed)
+        data.target = CITIES[City.JERUSALEM]
+        pTargetCity = city(data.target)
     iTargetPlayer = pTargetCity.getOwner()
     # Absinthe: in case the Crusader civ has been destroyed
     if not player(iLeader).isAlive():
@@ -1130,6 +1150,7 @@ def crusadeArrival(iActiveCrusade):
     # Absinthe: we try to spawn the army west from the target city (preferably northwest), or at least on as low x coordinates as possible
     # 			works great both for Jerusalem (try not to spawn across the Jordan river) and for Constantinople (European side, where the actual city is located)
     # 			also better for most cities in the Levant and in Egypt, and doesn't really matter for the rest
+    iChosenX, iChosenY = -1, -1  # HHG: no land plot at all left both unset (NameError below)
     if lFreeLandPlots:
         iChosenX = 200
         iChosenY = 200
@@ -1138,7 +1159,7 @@ def crusadeArrival(iActiveCrusade):
                 iChosenX = tFreeLandPlot[0]
                 iChosenY = tFreeLandPlot[1]
             elif tFreeLandPlot[0] == iChosenX:
-                if tFreeLandPlot[0] > iChosenY:
+                if tFreeLandPlot[1] > iChosenY:  # HHG: was tFreeLandPlot[0] (x compared with y)
                     iChosenY = tFreeLandPlot[1]
     elif lLandPlots:
         iChosenX = 200
@@ -1148,7 +1169,7 @@ def crusadeArrival(iActiveCrusade):
                 iChosenX = tLandPlot[0]
                 iChosenY = tLandPlot[1]
             elif tLandPlot[0] == iChosenX:
-                if tLandPlot[0] > iChosenY:
+                if tLandPlot[1] > iChosenY:  # HHG: was tLandPlot[0] (x compared with y)
                     iChosenY = tLandPlot[1]
         pPlot = gc.getMap().plot(iChosenX, iChosenY)
         for i in range(pPlot.getNumUnits()):
@@ -1230,32 +1251,34 @@ def crusadeMakeUnits(tPlot, iActiveCrusade):
     pPlot = gc.getMap().plot(*CITIES[City.JERUSALEM])
     iVictim = pPlot.getPlotCity().getOwner()
     # Absinthe: this reduction is very significant for an AI-controlled Jerusalem, but Crusades should remain an increasing threat to the human player
+    # HHG: factors as iRougeModifier * a / b; "*= a / b" divided first in Python 2 (7 / 5 = 1), so the reductions of
+    # RFCE 1.5 ("around 70% of the units will arrive for the first Crusade") never applied (also r1282)
     if iVictim != iHuman:
         if iActiveCrusade == 0:
-            iRougeModifier *= 7 / 5
+            iRougeModifier = iRougeModifier * 7 / 5
         elif iActiveCrusade == 1:
-            iRougeModifier *= 8 / 5
+            iRougeModifier = iRougeModifier * 8 / 5
         elif iActiveCrusade == 2:
-            iRougeModifier *= 9 / 5
+            iRougeModifier = iRougeModifier * 9 / 5
         elif iActiveCrusade == 3:
-            iRougeModifier *= 10 / 5
+            iRougeModifier = iRougeModifier * 10 / 5
         elif iActiveCrusade == 4:
-            iRougeModifier *= 12 / 5
+            iRougeModifier = iRougeModifier * 12 / 5
         else:
-            iRougeModifier *= 14 / 5
+            iRougeModifier = iRougeModifier * 14 / 5
     else:
         if iActiveCrusade == 0:
-            iRougeModifier *= 11 / 10
+            iRougeModifier = iRougeModifier * 11 / 10
         elif iActiveCrusade == 1:
-            iRougeModifier *= 5 / 5
+            iRougeModifier = iRougeModifier * 5 / 5
         elif iActiveCrusade == 2:
-            iRougeModifier *= 6 / 5
+            iRougeModifier = iRougeModifier * 6 / 5
         elif iActiveCrusade == 3:
-            iRougeModifier *= 7 / 5
+            iRougeModifier = iRougeModifier * 7 / 5
         elif iActiveCrusade == 4:
-            iRougeModifier *= 8 / 5
+            iRougeModifier = iRougeModifier * 8 / 5
         else:
-            iRougeModifier *= 8 / 5
+            iRougeModifier = iRougeModifier * 8 / 5
 
     if getSelectedUnit(0) > 0:
         make_crusade_units(
@@ -1338,7 +1361,7 @@ def freeCrusaders(iPlayer):
         iPrevGameTurn
     )  # Absinthe: the Crusader units are called back before the next Crusade is initialized
     iHuman = human()
-    for pUnit in units.owner(iPlayer).entities():
+    for pUnit in units.owner(iPlayer).live_entities():  # HHG: live_entities - a killed ship also kills its cargo
         if pUnit.getMercID() == (
             -5 - iActiveCrusade
         ):  # Absinthe: so this is a Crusader Unit of the active Crusade
@@ -1358,10 +1381,11 @@ def freeCrusaders(iPlayer):
                             continue
 
             if percentage_chance(iOdds, strict=True):
+                sUnitName = pUnit.getName()  # HHG: read before kill (the unit is deleted at once)
                 pUnit.kill(0, -1)
                 message(
                     iPlayer,
-                    text("TXT_KEY_CRUSADE_CRUSADERS_RETURNING_HOME") + " " + pUnit.getName(),
+                    text("TXT_KEY_CRUSADE_CRUSADERS_RETURNING_HOME") + " " + sUnitName,
                     color=MessageData.LIME,
                 )
 
@@ -1509,7 +1533,7 @@ def canDefensiveCrusade(iPlayer, iGameTurn):
             if isOrMasterChristian(iEnemy):
                 continue
             for pCity in cities.owner(iEnemy).entities():
-                if PROVINCES_MAP[pCity.getY()][pCity.getX()] in tPlayerDCMap:
+                if pCity.getProvinceID() in tPlayerDCMap:
                     return True
     return False
 
@@ -1552,7 +1576,7 @@ def makeDefensiveCrusadeUnits(iPlayer):
     iBestInfantry = getDefensiveCrusadeBestInfantry(iPlayer)
     iBestCavalry = getDefensiveCrusadeBestCavalry(iPlayer)
     pCapital = pPlayer.getCapitalCity()
-    if pCapital:
+    if not pCapital.isNone():  # HHG: was "if pCapital:" - a wrapper is always true, a capital-less civ got units at (-1, -1)
         iX = pCapital.getX()
         iY = pCapital.getY()
     else:
@@ -1743,4 +1767,6 @@ def jerusalem_conquered(owner, player_id, city, bConquest, bTrade):
 
 
 def return_relic(player_id):
+    if player(player_id).getCapitalCity().isNone():  # HHG: no capital, no place for the relic
+        return
     make_unit(player_id, Unit.HOLY_RELIC, player(player_id).getCapitalCity())

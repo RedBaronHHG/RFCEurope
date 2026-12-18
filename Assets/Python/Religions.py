@@ -39,7 +39,6 @@ from CvPythonExtensions import (
 )
 from Events import handler, popup_handler
 from LocationsData import CITIES
-from ProvinceMapData import PROVINCES_MAP
 from PyUtils import choice, percentage, percentage_chance, rand
 from ReligionData import RELIGIOUS_BUILDINGS, RELIGIOUS_WONDERS
 from RFCUtils import getBaseBuilding, prosecute
@@ -64,10 +63,10 @@ tPoland = [
     Province.LESSER_POLAND,
     Province.MASOVIA,
     Province.SILESIA,
-    Province.SUVALKIJA,
+    Province.SUDOVIA,
     Province.BREST,
     Province.POMERANIA,
-    Province.GALICJA,
+    Province.HALYCH,
 ]
 tGermany = [
     Province.LORRAINE,
@@ -103,9 +102,9 @@ tCentralEurope = [
     Province.GREATER_POLAND,
     Province.LESSER_POLAND,
     Province.MASOVIA,
-    Province.GALICJA,
+    Province.HALYCH,
     Province.BREST,
-    Province.SUVALKIJA,
+    Province.SUDOVIA,
     Province.LITHUANIA,
     Province.PRUSSIA,
     Province.POMERANIA,
@@ -433,7 +432,7 @@ def checkTurn(iGameTurn):
 
                 if iChosenPlayer.is_human():
                     sText = text("TXT_KEY_FAITH_GOLD_GIFT", iGift)
-                    message(civ.id, sText, color=MessageData.BLUE)
+                    message(iChosenPlayer.id, sText, color=MessageData.BLUE)  # HHG: was civ.id (last loop civ)
     # Free religious building
     if iGameTurn > year(800):  # The crowning of Charlemagne
         if iGameTurn > year(1648):  # End of religious wars
@@ -586,7 +585,7 @@ def selectRandomCityRegion(tProvinces, iReligionToSpread, bNoSpreadWithReligion=
         if not gc.getPlayer(iPlayer).isAlive():
             continue
         for city in cities.owner(iPlayer).entities():
-            if PROVINCES_MAP[city.getY()][city.getX()] in tProvinces:
+            if city.getProvinceID() in tProvinces:
                 # do not try to spread to cities which already have the desired religion
                 if not city.isHasReligion(iReligionToSpread):
                     if bNoSpreadWithReligion:
@@ -687,7 +686,7 @@ def onPlayerChangeAllCivics(
                     # no popup if no available religions
                     if religionList:
                         showFreeRevolutionPopup(iPlayer, religionList)
-                elif iPlayer < civilizations().main().len():
+                elif iPlayer < Civ.POPE:  # HHG: was civilizations().main().len() (26 in 1200 AD: left out Moscow, Dutch)
                     iBestReligionPoint = 0
                     iBestReligion = Religion.CATHOLICISM
                     # loop through all religions
@@ -720,16 +719,20 @@ def onPlayerChangeAllCivics(
 # Absinthe: free religion change popup
 def showFreeRevolutionPopup(iPlayer, religionList):
     """Possibility for the human player to select a religion anarchy-free."""
-    popup = Popup.PyPopup(7629, EventContextTypes.EVENTCONTEXT_ALL)
-    popup.setHeaderString("Religious Revolution")
-    popup.setBodyString("Choose the religion you want to adopt as your State Religion:")
+    # HHG: via event_popup (queued, stored in the save), was a PyPopup lost on reloading the autosave
+    labels = []
     for iReligion in religionList:
         strIcon = gc.getReligionInfo(iReligion).getType()
         strIcon = "[%s]" % (strIcon.replace("RELIGION_", "ICON_"))
         strButtonText = "%s %s" % (text(strIcon), gc.getReligionInfo(iReligion).getText())
-        popup.addButton(strButtonText)
-    popup.addButton("We don't want to adopt a State Religion right now")
-    popup.launch(False)
+        labels.append(strButtonText)
+    labels.append(text("TXT_KEY_RELIGION_FREE_REVOLUTION_NONE"))  # HHG: text key (was an English literal)
+    event_popup(
+        7629,
+        text("TXT_KEY_RELIGION_FREE_REVOLUTION_TITLE"),  # HHG: text key (was an English literal)
+        text("TXT_KEY_RELIGION_FREE_REVOLUTION_CHOOSE"),  # HHG: text key (was an English literal)
+        labels,
+    )
 
 
 @popup_handler(7629)
@@ -737,7 +740,10 @@ def FreeReligiousRevolutionEvent(playerID, netUserData, popupReturn):
     """Free religious revolution."""
     # Absinthe: event of the free religion change popup
     # the last option is the no change option
-    player(playerID).convertForFree(data.free_religion_choices[popupReturn.getButtonClicked()])
+    # HHG: restored r1282's check; the last button raised an IndexError
+    iButton = popupReturn.getButtonClicked()
+    if iButton < len(data.free_religion_choices):
+        player(playerID).convertForFree(data.free_religion_choices[iButton])
 
 
 # REFORMATION
@@ -834,7 +840,7 @@ def reformationyes(iCiv):
 
     # disband catholic missionaries of the AI civs on reformation
     if iCiv != human():
-        for pUnit in units.owner(iCiv).entities():
+        for pUnit in units.owner(iCiv).live_entities():  # HHG: live_entities - a killed ship also kills its cargo
             iUnitType = pUnit.getUnitType()
             if iUnitType == Unit.CATHOLIC_MISSIONARY:
                 pUnit.kill(0, -1)
@@ -1037,7 +1043,7 @@ def reformationOtherCity(pCity, iCiv):
 
 
 def doCounterReformation():
-    for iPlayer in range(Civ.POPE - 1):
+    for iPlayer in range(Civ.POPE):  # HHG: was range(Civ.POPE - 1), which left out the Dutch (27)
         pPlayer = gc.getPlayer(iPlayer)
         if pPlayer.isAlive() and pPlayer.getStateReligion() == Religion.CATHOLICISM:
             if pPlayer.isHuman():
@@ -1072,12 +1078,7 @@ def doCounterReformationHuman(iPlayer):
 
 
 def showCounterPopup(popupID, title, message, labels):
-    popup = Popup.PyPopup(popupID, EventContextTypes.EVENTCONTEXT_ALL)
-    popup.setHeaderString(title)
-    popup.setBodyString(message)
-    for i in labels:
-        popup.addButton(i)
-    popup.launch(False)
+    event_popup(popupID, title, message, list(labels))  # HHG: queued (stored in the save), was a PyPopup
 
 
 @popup_handler(7626)
@@ -1164,20 +1165,14 @@ def resettleRefugies():
             if iPlayer > Civ.POPE:
                 intolerance[iPlayer] += percentage()
     # once we have the list of potential nations
-    iCandidate1 = 0
-    for iPlayer in civilizations().ids():
-        if intolerance[iPlayer] > -1 and intolerance[iPlayer] < intolerance[iCandidate1]:
-            iCandidate1 = iPlayer
-    iCandidate2 = 0
-    if iCandidate2 == iCandidate1:
-        iCandidate2 = 1
-    for iPlayer in civilizations().ids():
-        if (
-            intolerance[iPlayer] > -1
-            and iPlayer != iCandidate1
-            and intolerance[iPlayer] < intolerance[iCandidate1]
-        ):
-            iCandidate2 = iPlayer
+    # HHG: the two most tolerant valid players (intolerance > -1); the old search started at players 0 and 1 and could
+    # keep a dead Byzantium / France and never found a real second candidate
+    lCandidates = [iPlayer for iPlayer in civilizations().ids() if intolerance[iPlayer] > -1]
+    if not lCandidates:
+        return
+    lCandidates.sort(key=lambda iPlayer: intolerance[iPlayer])  # stable: ties keep the player order
+    iCandidate1 = lCandidates[0]
+    iCandidate2 = lCandidates[min(1, len(lCandidates) - 1)]
 
     if percentage_chance(50, strict=True):
         migrateJews(iCandidate1)

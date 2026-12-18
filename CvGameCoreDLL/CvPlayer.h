@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 #pragma once
 
 // player.h
@@ -672,6 +673,10 @@ public:
   DllExport bool isStrike() const; // Exposed to Python
   void setStrike(bool bNewValue);
 
+  // HHG: Rhye's turn-end guard per player, saved (was the unsaved global turnPlayed[], as SoI/edead)
+  bool isTurnPlayed() const;
+  void setTurnPlayed(bool bNewValue);
+
   DllExport PlayerTypes getID() const; // Exposed to Python
 
   DllExport HandicapTypes getHandicapType() const; // Exposed to Python
@@ -1175,14 +1180,18 @@ public:
   void setUHV2of3(bool bNewValue);
   bool getUHV2of3();
   std::wstring getUHVDescription(int iUHV) const;
+  // HHG: goal text key of a civ - in a later scenario (start turn > 0) its <key>_1200AD variant where that text exists
+  static std::wstring getUHVTextKey(CivilizationTypes eCivilization, int iUHV);
+  static CvWString getUHVText(CivilizationTypes eCivilization, int iUHV); // HHG: with the province lists of its regions
+  std::wstring getUHVTextForPython(int iUHV) const;                         // HHG
 
-  // 3MiroProvinces: get and set the relation of a province for the player (default is 0, should be 0 <= iType < iNumProvinceTypes)
-  void setProvinceType(int iProvince, int iType);
-  int getProvinceType(int iProvince) const;
+  // 3MiroProvinces: get and set the relation of a province for the player (default is 0, should be 0 <= iType < iNumProvinceLevels)
+  void setProvinceLevel(int iProvince, int iType);
+  int getProvinceLevel(int iProvince) const;
   int getProvinceCurrentState(int iProvince); // own, conquer, etc ...
   int getProvinceCityCount(int iProvince);    // count number of cities in the province
-  int getForeignCitiesInMyProvinceType(
-      int iProvinceType); // counts foreign cities in all my provinces of type iProvinceType
+  int getForeignCitiesInMyProvinceLevel(
+      int iProvinceLevel); // counts foreign cities in all my provinces of type iProvinceLevel
 
   // 3MiroStability: functions to work with the stability
   int getStabilityBase(int iCathegory);
@@ -1281,7 +1290,7 @@ protected:
   bool m_aiUHV2of3;
 
   // 3MiroProvinces
-  int m_aiProvinceType[MAX_NUM_PROVINCES]; // core, outer, etc ...
+  int m_aiProvinceLevel[MAX_NUM_PROVINCES]; // core, outer, etc ...
 
   // 3MiroStability: the Stability parameters
   int m_aiStabilityBase[4]; // long term memory of past events
@@ -1407,6 +1416,7 @@ protected:
   bool m_bFoundedFirstCity;
   bool m_bStrike;
   bool m_bHuman;
+  bool m_bTurnPlayed; // HHG: after m_bHuman it takes a padding byte, the offsets of all other members stay
 
   //Leoreth
   int m_iInitialBirthTurn;

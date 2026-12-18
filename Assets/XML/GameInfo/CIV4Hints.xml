@@ -454,6 +454,9 @@
 		<HintInfo>
 			<Description>TXT_KEY_HINT_RFCE_82</Description>
 		</HintInfo>
+		<HintInfo>
+			<Description>TXT_KEY_HINT_RFCE_83</Description>
+		</HintInfo>
 	</HintInfos>
 		<!-- BUG Interface Hints -->
 		<HintInfo>

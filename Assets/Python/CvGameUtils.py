@@ -7,6 +7,8 @@ import PyHelpers
 from PyUtils import rand  # Absinthe
 from RFCUtils import prosecute
 import Stability  # Absinthe
+import Events  # HHG: speed measurement
+import time  # HHG: speed measurement
 
 gc = CyGlobalContext()
 PyPlayer = PyHelpers.PyPlayer  # Absinthe
@@ -243,6 +245,8 @@ class CvGameUtils:
         iCiv = argsList[0]
         bReportCity = argsList[1]
         iStateReligion = gc.getPlayer(iCiv).getStateReligion()
+        if iStateReligion < 0:  # HHG: no state religion, nothing to purge (was a KeyError on every update of the unit)
+            return False
         iTolerance = civilization(iCiv).religion.tolerance
         apCityList = PyPlayer(iCiv).getCityList()
         # Checks whether the AI controls a city with a target religion that is not the State Religion, not a Holy City, and doesn't have religious wonders in it
@@ -298,7 +302,7 @@ class CvGameUtils:
     def doInquisitorCore_AI(self, pUnit):
 
         iOwner = pUnit.getOwner()
-        pCity = self.isHasPurgeTarget(iOwner, True)
+        pCity = self.isHasPurgeTarget((iOwner, True))  # HHG: was (iOwner, True): TypeError, AI prosecutors never acted
         if pCity:
             city = pCity.GetCy()
             # if we can generate a valid path to the city
@@ -321,7 +325,7 @@ class CvGameUtils:
                 pUnit,
             )
         else:
-            prosecute(pCity.getX(), pCity.getY(), pUnit.getID())
+            prosecute(pCity.getX(), pCity.getY(), pUnit.getID(), -1, True)  # HHG: delayed kill (inside the DLL unit update)
 
     def AI_doWar(self, argsList):
         eTeam = argsList[0]
@@ -585,6 +589,15 @@ class CvGameUtils:
         return iCostMod
 
     def getBuildingCostMod(self, argsList):
+        # HHG 2026-12-14: speed measurement - calls and time counted in Events (PERF_LOG)
+        if Events.PERF_LOG:
+            t0 = time.clock()
+            iCostMod = self.getBuildingCostModImpl(argsList)
+            Events.perfCallback(time.clock() - t0)
+            return iCostMod
+        return self.getBuildingCostModImpl(argsList)
+
+    def getBuildingCostModImpl(self, argsList):
         iPlayer, iCityID, iBuilding = argsList
         pPlayer = gc.getPlayer(iPlayer)
         pCity = pPlayer.getCity(iCityID)
@@ -1004,7 +1017,7 @@ class CvGameUtils:
 
         # Go to City
         elif eWidgetType == WidgetTypes.WIDGET_GO_TO_CITY:
-            szHelp = "Locate this city in the world"
+            szHelp = text("TXT_KEY_WIDGET_GO_TO_CITY_HELP")  # HHG: was "Locate this city in the world"
             return szHelp
         return u""
 

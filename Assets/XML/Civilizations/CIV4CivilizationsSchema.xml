@@ -483,6 +483,16 @@
 	<ElementType name="CivilizationSelectionSound" content="textOnly"/>
 	<ElementType name="CivilizationActionSound" content="textOnly"/>
 	<ElementType name="UnitArtStyleType" content="textOnly"/>
+	<!-- HHG 2026-12-14: start province levels of a civ -->
+	<ElementType name="ProvinceType" content="textOnly"/>
+	<ElementType name="ProvinceLevelType" content="textOnly"/>
+	<ElementType name="ProvinceLevel" content="eltOnly">
+		<element type="ProvinceType"/>
+		<element type="ProvinceLevelType"/>
+	</ElementType>
+	<ElementType name="ProvinceLevels" content="eltOnly">
+		<element type="ProvinceLevel" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
 	<ElementType name="CivilizationInfo" content="eltOnly">
 		<element type="Type"/>
 		<element type="Description"/>
@@ -524,6 +534,7 @@
 		<element type="DerivativeCiv"/>
 		<element type="CivilizationSelectionSound"/>
 		<element type="CivilizationActionSound"/>
+		<element type="ProvinceLevels" minOccurs="0"/>
 	</ElementType>
 	<ElementType name="CivilizationInfos" content="eltOnly">
 		<element type="CivilizationInfo" maxOccurs="*"/>

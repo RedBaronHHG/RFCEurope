@@ -1,5 +1,8 @@
+# HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 from CvPythonExtensions import *
 from Core import (
+    civ_name,
+    info,
     event_popup,
     get_scenario,
     city,
@@ -51,8 +54,7 @@ from SettlerMapData import SETTLERS_MAP
 from StoredData import data
 from MiscData import GREAT_PROPHET_FAITH_POINT_BONUS
 
-from CoreTypes import ProvinceType
-from ProvinceMapData import PROVINCES_MAP
+from CoreTypes import ProvinceLevel
 from Consts import MINOR_CIVS, WORLD_HEIGHT, MessageData
 
 gc = CyGlobalContext()
@@ -406,13 +408,14 @@ def flipUnitsInArea(tTopLeft, tBottomRight, iNewOwner, iOldOwner, bSkipPlotCity,
                 for i in range(iNumUnitsInAPlot):
                     unit = plot.getUnit(j)
                     if unit.getOwner() == iOldOwner:
+                        iUnitType = unit.getUnitType()  # HHG: read before kill (the unit is deleted at once)
                         unit.kill(False, Civ.BARBARIAN)
                         if bKillSettlers:
-                            if unit.getUnitType() > Unit.SETTLER:
-                                make_unit(iNewOwner, unit.getUnitType(), (28, 0))
+                            if iUnitType > Unit.SETTLER:
+                                make_unit(iNewOwner, iUnitType, (28, 0))
                         else:
-                            if unit.getUnitType() >= Unit.SETTLER:  # skip animals
-                                make_unit(iNewOwner, unit.getUnitType(), (28, 0))
+                            if iUnitType >= Unit.SETTLER:  # skip animals
+                                make_unit(iNewOwner, iUnitType, (28, 0))
                     else:
                         j += 1
                 tempPlot = gc.getMap().plot(28, 0)
@@ -460,13 +463,14 @@ def flipUnitsInPlots(lPlots, iNewOwner, iOldOwner, bSkipPlotCity, bKillSettlers)
                 for i in range(iNumUnitsInAPlot):
                     unit = killPlot.getUnit(j)
                     if unit.getOwner() == iOldOwner:
+                        iUnitType = unit.getUnitType()  # HHG: read before kill (the unit is deleted at once)
                         unit.kill(False, Civ.BARBARIAN)
                         if bKillSettlers:
-                            if unit.getUnitType() > Unit.SETTLER:
-                                make_unit(iNewOwner, unit.getUnitType(), (28, 0))
+                            if iUnitType > Unit.SETTLER:
+                                make_unit(iNewOwner, iUnitType, (28, 0))
                         else:
-                            if unit.getUnitType() >= Unit.SETTLER:  # skip animals
-                                make_unit(iNewOwner, unit.getUnitType(), (28, 0))
+                            if iUnitType >= Unit.SETTLER:  # skip animals
+                                make_unit(iNewOwner, iUnitType, (28, 0))
                     else:
                         j += 1
                 tempPlot = gc.getMap().plot(28, 0)
@@ -505,6 +509,7 @@ def flipCity(tCityPlot, bConquest, bKillUnits, iNewOwner, lOldOwners):
                 for unit in units.at(x, y).filter(lambda unit: not unit.isCargo()).entities():
                     unit.kill(False, iNewOwner)
 
+            info("game", "flip: %s from %s to %s", (flipCity.getName(), civ_name(iOldOwner), civ_name(iNewOwner)))  # HHG
             pNewOwner.acquireCity(flipCity, bConquest, not bConquest)
 
             flippedCity = city(x, y)
@@ -577,7 +582,8 @@ def cultureManager(
                 for iMinor in MINOR_CIVS:
                     iPlotMinorCulture = plot.getCulture(iMinor)
                     if iPlotMinorCulture > 0:
-                        if plot.isNone() or location(plot) == tCityPlot:
+                        # HHG: was plot.isNone() (never true for a real plot); r1282: plots without a city + the city plot
+                        if not plot.isCity() or location(plot) == tCityPlot:
                             if bBarbarian2x2Decay:
                                 plot.setCulture(iMinor, iPlotMinorCulture / 4, True)
                             if bBarbarian2x2Conversion:
@@ -721,6 +727,9 @@ def createGarrisons(tCityPlot, iNewOwner, iNumUnits):
 
 
 def killAndFragmentCiv(iCiv, bBarbs, bAssignOneCity):
+    # HHG: progress line (collapse to barbarians/independents, civil war of the human keeps one city)
+    info("game", "collapse: %s, %d cities, to barbarians %s, one city kept %s",
+         (civ_name(iCiv), gc.getPlayer(iCiv).getNumCities(), bool(bBarbs), bool(bAssignOneCity)))
     clearPlague(iCiv)
     iNumLoyalCities = 0
     iCounter = rand(6)
@@ -805,7 +814,7 @@ def killAndFragmentCiv(iCiv, bBarbs, bAssignOneCity):
             flipUnitsInArea((iX - 1, iY - 1), (iX + 1, iY + 1), iNewCiv, iCiv, False, True)
     if not bAssignOneCity:
         # flipping units may cause a bug: if a unit is inside another civ's city when it becomes independent or barbarian, may raze it
-        for unit in units.owner(iCiv).entities():
+        for unit in units.owner(iCiv).live_entities():  # HHG: live_entities - a killed ship also kills its cargo
             unit.kill(False, Civ.BARBARIAN)
         resetUHV(iCiv)
 
@@ -979,13 +988,15 @@ def showPersecutionPopup():
         strButtonText = "%s %s" % (text(strIcon), gc.getReligionInfo(iReligion).getText())
         labels.append(strButtonText)
     event_popup(
-        7628, "Religious Persecution", "Choose a religious minority to deal with...", labels
+        7628, text("TXT_KEY_FAITH_PERSECUTION"), text("TXT_KEY_FAITH_PERSECUTION_CHOOSE"), labels  # HHG: text key (was an English literal)
     )
 
 
 # Absinthe: persecution
-def prosecute(iPlotX, iPlotY, iUnitID, iReligion=-1):
-    """Removes one religion from the city and handles the consequences."""
+def prosecute(iPlotX, iPlotY, iUnitID, iReligion=-1, bDelayKill=False):
+    """Removes one religion from the city and handles the consequences.
+    HHG: bDelayKill - the AI calls this from inside the DLL's unit update (CvUnitAI::AI_update), where the unit and its
+    group must not be deleted at once; the DLL removes a unit killed with delay at the end of the group update."""
 
     if gc.getMap().plot(iPlotX, iPlotY).isCity():
         city = gc.getMap().plot(iPlotX, iPlotY).getPlotCity()
@@ -1003,11 +1014,15 @@ def prosecute(iPlotX, iPlotY, iUnitID, iReligion=-1):
 
     # determine the target religion, if not supplied by the popup decision (for the AI)
     if iReligion == -1:
-        for iReligion in RELIGION_PERSECUTION_ORDER[iStateReligion]:
-            if not city.isHolyCityByType(iReligion):  # spare holy cities
-                if city.isHasReligion(iReligion):
+        # HHG: separate loop variable; without a match the loop left the last religion of the list in iReligion
+        for iTarget in RELIGION_PERSECUTION_ORDER[iStateReligion]:
+            if not city.isHolyCityByType(iTarget):  # spare holy cities
+                if city.isHasReligion(iTarget):
                     # so this will be the iReligion for further calculations
+                    iReligion = iTarget
                     break
+        if iReligion == -1:
+            return False
 
     # count the number of religious buildings and wonders (for the chance)
     if iReligion > -1:
@@ -1168,7 +1183,7 @@ def prosecute(iPlotX, iPlotY, iUnitID, iReligion=-1):
     city.changeOccupationTimer(1)
 
     # consume the inquisitor
-    pUnit.kill(0, -1)
+    pUnit.kill(bDelayKill, -1)  # HHG: was kill(0, -1) also for the AI (deleted inside its own unit update)
 
     return True
 
@@ -1233,12 +1248,7 @@ def toggleStabilityOverlay():
     )
 
     # set up colors
-    colors = []
-    colors.append("COLOR_HIGHLIGHT_FOREIGN")
-    colors.append("COLOR_HIGHLIGHT_BORDER")
-    colors.append("COLOR_HIGHLIGHT_POTENTIAL")
-    colors.append("COLOR_HIGHLIGHT_NATURAL")
-    colors.append("COLOR_HIGHLIGHT_CORE")
+    colors = getProvinceLevelColors()  # HHG: from CIV4ProvinceLevelInfos.xml
 
     # Globe View type civ choice
     # when one of the civs is clicked on, it will run the StabilityOverlayCiv function with the chosen civ (check handleInput in CvMainInterface.py)
@@ -1294,7 +1304,7 @@ def toggleStabilityOverlay():
     for i in range(map.numPlots()):
         plot = map.plotByIndex(i)
         if gc.getGame().isDebugMode() or plot.isRevealed(teamtype(), False):
-            if PROVINCES_MAP[plot.getY()][plot.getX()] == -1:  # ocean and non-province tiles
+            if plot.getProvinceID() == -1:  # ocean and non-province tiles
                 szColor = "COLOR_GREY"
             else:
                 szColor = colors[getProvinceStabilityLevel(human(), plot.getProvince())]
@@ -1313,12 +1323,7 @@ def refreshStabilityOverlay():
     engine = CyEngine()
     map = CyMap()
 
-    colors = []
-    colors.append("COLOR_HIGHLIGHT_FOREIGN")
-    colors.append("COLOR_HIGHLIGHT_BORDER")
-    colors.append("COLOR_HIGHLIGHT_POTENTIAL")
-    colors.append("COLOR_HIGHLIGHT_NATURAL")
-    colors.append("COLOR_HIGHLIGHT_CORE")
+    colors = getProvinceLevelColors()  # HHG: from CIV4ProvinceLevelInfos.xml
     iHuman = human()
     iHumanTeam = gc.getPlayer(iHuman).getTeam()
 
@@ -1337,7 +1342,7 @@ def refreshStabilityOverlay():
         for i in range(map.numPlots()):
             plot = map.plotByIndex(i)
             if gc.getGame().isDebugMode() or plot.isRevealed(iHumanTeam, False):
-                if PROVINCES_MAP[plot.getY()][plot.getX()] == -1:  # ocean and non-province tiles
+                if plot.getProvinceID() == -1:  # ocean and non-province tiles
                     szColor = "COLOR_GREY"
                 else:
                     szColor = colors[getProvinceStabilityLevel(iSelectedCivID, plot.getProvince())]
@@ -1357,13 +1362,7 @@ def StabilityOverlayCiv(iChoice):
     # clear the highlight
     engine.clearColoredPlots(PlotLandscapeLayers.PLOT_LANDSCAPE_LAYER_WORLD_BUILDER)
 
-    colors = [
-        "COLOR_HIGHLIGHT_FOREIGN",
-        "COLOR_HIGHLIGHT_BORDER",
-        "COLOR_HIGHLIGHT_POTENTIAL",
-        "COLOR_HIGHLIGHT_NATURAL",
-        "COLOR_HIGHLIGHT_CORE",
-    ]
+    colors = getProvinceLevelColors()  # HHG: from CIV4ProvinceLevelInfos.xml
 
     iHuman = human()
     iHumanTeam = gc.getPlayer(iHuman).getTeam()
@@ -1417,7 +1416,7 @@ def StabilityOverlayCiv(iChoice):
     # apply the highlight
     for plot in plots.all().land().entities():
         if gc.getGame().isDebugMode() or plot.isRevealed(iHumanTeam, False):
-            if PROVINCES_MAP[plot.getY()][plot.getX()] == -1:  # ocean and non-province tiles
+            if plot.getProvinceID() == -1:  # ocean and non-province tiles
                 szColor = "COLOR_GREY"
             else:
                 szColor = colors[getProvinceStabilityLevel(iChoice, plot.getProvince())]
@@ -1431,18 +1430,23 @@ def StabilityOverlayCiv(iChoice):
             )
 
 
+def getProvinceLevelColors():
+    # HHG: overlay colour of each province level (Provinces/CIV4ProvinceLevelInfos.xml), index = level
+    return [gc.getProvinceLevelInfo(i).getColor() for i in range(gc.getNumProvinceLevelInfos())]
+
+
 def getProvinceStabilityLevel(iCiv, iProvince):
     """Returns the stability level of the province for the given civ."""
 
     pPlayer = gc.getPlayer(iCiv)
-    iProvType = pPlayer.getProvinceType(iProvince)
-    if iProvType == ProvinceType.CORE:
+    iProvType = pPlayer.getProvinceLevel(iProvince)
+    if iProvType == ProvinceLevel.CORE:
         return 4  # core
-    elif iProvType == ProvinceType.HISTORICAL:
+    elif iProvType == ProvinceLevel.HISTORICAL:
         return 3  # natural/historical
-    elif iProvType == ProvinceType.POTENTIAL:
+    elif iProvType == ProvinceLevel.POTENTIAL:
         return 2  # potential
-    elif iProvType == ProvinceType.CONTESTED:
+    elif iProvType == ProvinceLevel.CONTESTED:
         return 1  # border/contested
     else:
         return 0  # unstable
@@ -1506,7 +1510,10 @@ def isWonder(iBuilding):
 
 def getDawnOfManText(iPlayer):
     scenario = get_scenario()
-    base_key = "TXT_KEY_DOM_%s" % str(name(iPlayer).replace(" ", "_").upper())
+    # HHG: key from the civ type (CIVILIZATION_FRANCE -> TXT_KEY_DOM_FRANCE); was the displayed civ name, which in other
+    # languages gave keys like TXT_KEY_DOM_FRANKREICH
+    sType = gc.getCivilizationInfo(player(iPlayer).getCivilizationType()).getType()
+    base_key = "TXT_KEY_DOM_%s" % sType[len("CIVILIZATION_"):]
 
     full_key = base_key
     if scenario == Scenario.i1200AD:
@@ -1523,8 +1530,10 @@ def change_attitude_extra_between_civ(iPlayer1, iPlayer2, iValue):
 def get_stability_category_value(iPlayer, stability_category):
     if stability_category == StabilityCategory.SWING:
         return player(iPlayer).getStabilitySwing()
-    else:
-        return player(iPlayer).getStabilityBase(stability_category)
+    else:  # HHG 2026-12-14: permanent + current part (was the permanent part only), so the F2 panels add up to the total
+        return player(iPlayer).getStabilityBase(stability_category) + player(iPlayer).getStabilityVary(
+            stability_category
+        )
 
 
 def stability(civ):
@@ -1541,7 +1550,7 @@ def stability(civ):
     elif 5 <= value < 15:
         _text = text("TXT_KEY_STABILITY_STABLE")
         _symbol = symbol(FontSymbols.STABLE_CHAR)
-    elif value >= 15:
+    elif 15 <= value < 25:  # HHG: was value >= 15, which also caught 25+ (Very Solid never shown)
         _text = text("TXT_KEY_STABILITY_SOLID")
         _symbol = symbol(FontSymbols.SOLID_CHAR)
     elif value >= 25:

@@ -1,6 +1,8 @@
 # ruff: noqa: F401
 import ScreensHandler
 
+import GameLog  # HHG 2026-12-18: progress lines (turn, autoplay, alive/dead); first, so the turn line comes first
+
 import CityNameManager
 import DynamicCivs
 import Civilizations

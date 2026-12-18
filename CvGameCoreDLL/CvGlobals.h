@@ -67,6 +67,10 @@ class CvBonusClassInfo;
 class CvBonusInfo;
 class CvFeatureInfo;
 class CvCivilizationInfo;
+class CvProvinceInfo;    // HHG: province model
+class CvProvinceMapInfo; // HHG
+class CvRegionInfo;      // HHG
+class CvProvinceLevelInfo; // HHG
 class CvLeaderHeadInfo;
 class CvTraitInfo;
 class CvCursorInfo;
@@ -1355,6 +1359,28 @@ protected:
   /* BETTER_BTS_AI_MOD                       END                                                  */
 
   /************************************************************************************************/
+
+  // HHG - start: province model (2026-12-10, as RFCCW); members appended at the class end
+public:
+  int getNumProvinceInfos();
+  std::vector<CvProvinceInfo *> &getProvinceInfo();
+  CvProvinceInfo &getProvinceInfo(ProvinceTypes eProvince);
+  int getNumProvinceMapInfos();
+  std::vector<CvProvinceMapInfo *> &getProvinceMapInfo();
+  CvProvinceMapInfo &getProvinceMapInfo(ProvinceMapTypes eProvinceMap);
+  int getNumRegionInfos();
+  std::vector<CvRegionInfo *> &getRegionInfo();
+  CvRegionInfo &getRegionInfo(int iRegion);
+  int getNumProvinceLevelInfos(); // HHG 2026-12-14: province levels
+  std::vector<CvProvinceLevelInfo *> &getProvinceLevelInfo();
+  CvProvinceLevelInfo &getProvinceLevelInfo(int iLevel);
+
+protected:
+  std::vector<CvProvinceInfo *> m_paProvinceInfo;
+  std::vector<CvProvinceMapInfo *> m_paProvinceMapInfo;
+  std::vector<CvRegionInfo *> m_paRegionInfo;
+  std::vector<CvProvinceLevelInfo *> m_paProvinceLevelInfo; // HHG 2026-12-14
+  // HHG - end
 };
 
 extern CvGlobals gGlobals; // for debugging

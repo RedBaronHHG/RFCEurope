@@ -47,36 +47,52 @@ class CvPediaUnit:
 
         self.X_UNIT_ANIMATION = self.X_UNIT_PANE + self.W_UNIT_PANE + 15
         self.Y_UNIT_ANIMATION = 62
-        self.W_UNIT_ANIMATION = 1000 - self.X_UNIT_ANIMATION
+        self.W_UNIT_ANIMATION = (self.top.W_SCREEN - 24) - self.X_UNIT_ANIMATION  # HHG: right edge follows the Civilopedia width (was 1000 - self.X_UNIT_ANIMATION)
         self.H_UNIT_ANIMATION = self.H_UNIT_PANE - 8
         self.X_ROTATION_UNIT_ANIMATION = -20
         self.Z_ROTATION_UNIT_ANIMATION = 30
         self.SCALE_ANIMATION = 0.82
 
-        self.X_PREREQ_PANE = self.X_UNIT_PANE
-        self.Y_PREREQ_PANE = self.Y_UNIT_PANE + self.H_UNIT_PANE + 5
-        self.W_PREREQ_PANE = 280
+        # HHG - start: common page layout (picture + key facts / effects / promotions / requires | upgrades to /
+        # Civilopedia text), every block as wide as the page; was special abilities and promotions side by side below
+        # requires | upgrades to
+        X0 = self.X_UNIT_PANE
+        R = self.top.W_SCREEN - 24
+        GAP = 5
+        HALF = (R - X0 - GAP) / 2
+
+        self.X_SPECIAL_PANE = X0
+        self.Y_SPECIAL_PANE = self.Y_UNIT_PANE + self.H_UNIT_PANE + GAP
+        self.W_SPECIAL_PANE = R - X0
+        self.H_SPECIAL_PANE = 110
+
+        self.X_PROMO_PANE = X0
+        self.Y_PROMO_PANE = self.Y_SPECIAL_PANE + self.H_SPECIAL_PANE + GAP
+        self.W_PROMO_PANE = R - X0
+        self.H_PROMO_PANE = 85
+
+        self.X_PREREQ_PANE = X0
+        self.Y_PREREQ_PANE = self.Y_PROMO_PANE + self.H_PROMO_PANE + GAP
+        self.W_PREREQ_PANE = HALF
         self.H_PREREQ_PANE = 110
 
-        self.X_UPGRADES_TO_PANE = self.X_UNIT_PANE + self.W_PREREQ_PANE + 10
-        self.Y_UPGRADES_TO_PANE = self.Y_UNIT_PANE + self.H_UNIT_PANE + 5
-        self.W_UPGRADES_TO_PANE = 1000 - self.X_UPGRADES_TO_PANE
+        # HHG: right half split into upgrades from | upgrades to
+        QUARTER = (R - (X0 + HALF + GAP) - GAP) / 2
+        self.X_UPGRADES_FROM_PANE = X0 + HALF + GAP
+        self.Y_UPGRADES_FROM_PANE = self.Y_PREREQ_PANE
+        self.W_UPGRADES_FROM_PANE = QUARTER
+        self.H_UPGRADES_FROM_PANE = 110
+
+        self.X_UPGRADES_TO_PANE = self.X_UPGRADES_FROM_PANE + QUARTER + GAP
+        self.Y_UPGRADES_TO_PANE = self.Y_PREREQ_PANE
+        self.W_UPGRADES_TO_PANE = R - self.X_UPGRADES_TO_PANE
         self.H_UPGRADES_TO_PANE = 110
 
-        self.X_SPECIAL_PANE = self.X_UNIT_PANE
-        self.Y_SPECIAL_PANE = self.Y_UPGRADES_TO_PANE + self.H_UPGRADES_TO_PANE + 5
-        self.W_SPECIAL_PANE = 280
-        self.H_SPECIAL_PANE = 175
-
-        self.X_PROMO_PANE = self.X_UNIT_PANE + self.W_PREREQ_PANE + 10
-        self.Y_PROMO_PANE = self.Y_UPGRADES_TO_PANE + self.H_UPGRADES_TO_PANE + 5
-        self.W_PROMO_PANE = 1000 - self.X_PROMO_PANE
-        self.H_PROMO_PANE = self.H_SPECIAL_PANE
-
-        self.X_HISTORY_PANE = self.X_UNIT_PANE
-        self.Y_HISTORY_PANE = self.Y_SPECIAL_PANE + self.H_SPECIAL_PANE + 5
-        self.W_HISTORY_PANE = 1000 - self.X_HISTORY_PANE
+        self.X_HISTORY_PANE = X0
+        self.Y_HISTORY_PANE = self.Y_PREREQ_PANE + self.H_PREREQ_PANE + GAP
+        self.W_HISTORY_PANE = R - X0
         self.H_HISTORY_PANE = 700 - self.Y_HISTORY_PANE
+        # HHG - end
 
     # Screen construction function
     def interfaceScreen(self, iUnit):
@@ -193,6 +209,7 @@ class CvPediaUnit:
         )
 
         self.placeStats()
+        self.placeUpgradesFrom()
         self.placeUpgradesTo()
         self.placeRequires()
         self.placeSpecial()
@@ -349,46 +366,19 @@ class CvPediaUnit:
         # add tech buttons
         iPrereq = gc.getUnitInfo(self.iUnit).getPrereqAndTech()
         if iPrereq >= 0:
-            screen.attachImageButton(
-                panelName,
-                "",
-                gc.getTechInfo(iPrereq).getButton(),
-                GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                WidgetTypes.WIDGET_PEDIA_JUMP_TO_TECH,
-                iPrereq,
-                1,
-                False,
-            )
+            self.top.attachRequirement(panelName, gc.getTechInfo(iPrereq).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_TECH, iPrereq, 1)
 
         for j in range(gc.getDefineINT("NUM_UNIT_AND_TECH_PREREQS")):
             iPrereq = gc.getUnitInfo(self.iUnit).getPrereqAndTechs(j)
             if iPrereq >= 0:
-                screen.attachImageButton(
-                    panelName,
-                    "",
-                    gc.getTechInfo(iPrereq).getButton(),
-                    GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                    WidgetTypes.WIDGET_PEDIA_JUMP_TO_TECH,
-                    iPrereq,
-                    -1,
-                    False,
-                )
+                self.top.attachRequirement(panelName, gc.getTechInfo(iPrereq).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_TECH, iPrereq, -1)
 
         # add resource buttons
         bFirst = True
         iPrereq = gc.getUnitInfo(self.iUnit).getPrereqAndBonus()
         if iPrereq >= 0:
             bFirst = False
-            screen.attachImageButton(
-                panelName,
-                "",
-                gc.getBonusInfo(iPrereq).getButton(),
-                GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                WidgetTypes.WIDGET_PEDIA_JUMP_TO_BONUS,
-                iPrereq,
-                -1,
-                False,
-            )
+            self.top.attachRequirement(panelName, gc.getBonusInfo(iPrereq).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_BONUS, iPrereq, -1)
 
         # count the number of OR resources
         nOr = 0
@@ -417,16 +407,7 @@ class CvPediaUnit:
                     screen.attachLabel(panelName, "", text("TXT_KEY_OR"))
                 else:
                     bFirst = False
-                screen.attachImageButton(
-                    panelName,
-                    "",
-                    gc.getBonusInfo(eBonus).getButton(),
-                    GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                    WidgetTypes.WIDGET_PEDIA_JUMP_TO_BONUS,
-                    eBonus,
-                    -1,
-                    False,
-                )
+                self.top.attachRequirement(panelName, gc.getBonusInfo(eBonus).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_BONUS, eBonus, -1)
 
         if len(szRightDelimeter) > 0:
             screen.attachLabel(panelName, "", szRightDelimeter)
@@ -434,72 +415,66 @@ class CvPediaUnit:
         # add religion buttons
         iPrereq = gc.getUnitInfo(self.iUnit).getPrereqReligion()
         if iPrereq >= 0:
-            screen.attachImageButton(
-                panelName,
-                "",
-                gc.getReligionInfo(iPrereq).getButton(),
-                GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                WidgetTypes.WIDGET_HELP_RELIGION,
-                iPrereq,
-                -1,
-                False,
-            )
+            self.top.attachRequirement(panelName, gc.getReligionInfo(iPrereq).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_RELIGION, iPrereq, -1)  # HHG: opens the religion page (was WIDGET_HELP_RELIGION)
 
         # add building buttons
         iPrereq = gc.getUnitInfo(self.iUnit).getPrereqBuilding()
         if iPrereq >= 0:
-            screen.attachImageButton(
-                panelName,
-                "",
-                gc.getBuildingInfo(iPrereq).getButton(),
-                GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                WidgetTypes.WIDGET_PEDIA_JUMP_TO_BUILDING,
-                iPrereq,
-                -1,
-                False,
-            )
+            self.top.attachRequirement(panelName, gc.getBuildingInfo(iPrereq).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_BUILDING, iPrereq, -1)
 
         # add company buttons
         iPrereq = gc.getUnitInfo(self.iUnit).getPrereqCorporation()
         if iPrereq >= 0:
-            screen.attachImageButton(
-                panelName,
-                "",
-                gc.getCorporationInfo(iPrereq).getButton(),
-                GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                WidgetTypes.WIDGET_PEDIA_JUMP_TO_CORPORATION,
-                iPrereq,
-                -1,
-                False,
-            )
+            self.top.attachRequirement(panelName, gc.getCorporationInfo(iPrereq).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_CORPORATION, iPrereq, -1)
 
         # add merc button
         if self.iUnit in MERCENARY_ONLY_UNITS:
-            screen.attachImageButton(
-                panelName,
-                "",
-                gc.getPromotionInfo(Promotion.MERC).getButton(),
-                GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                WidgetTypes.WIDGET_GENERAL,
-                1919,
-                -1,
-                False,
-            )
+            self.top.attachRequirement(panelName, gc.getPromotionInfo(Promotion.MERC).getButton(), WidgetTypes.WIDGET_GENERAL, 1919, -1)
 
         # add barb button
         if self.iUnit in BARBARIAN_ONLY_UNITS:
-            screen.attachImageButton(
-                panelName,
-                "",
-                gc.getCivilizationInfo(Civ.BARBARIAN).getButton(),
-                GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                WidgetTypes.WIDGET_GENERAL,
-                1920,
-                -1,
-                False,
-            )
+            self.top.attachRequirement(panelName, gc.getCivilizationInfo(Civ.BARBARIAN).getButton(), WidgetTypes.WIDGET_GENERAL, 1920, -1)
 
     # Place upgrades
+    # HHG - start: units that upgrade to this one
+    def placeUpgradesFrom(self):
+        screen = self.top.getScreen()
+        panelName = self.top.getNextWidgetName()
+        screen.addPanel(
+            panelName,
+            text("TXT_KEY_PEDIA_UPGRADES_FROM"),
+            "",
+            False,
+            True,
+            self.X_UPGRADES_FROM_PANE,
+            self.Y_UPGRADES_FROM_PANE,
+            self.W_UPGRADES_FROM_PANE,
+            self.H_UPGRADES_FROM_PANE,
+            PanelStyles.PANEL_STYLE_BLUE50,
+        )
+        screen.attachLabel(panelName, "", "  ")
+        iClass = gc.getUnitInfo(self.iUnit).getUnitClassType()
+        for k in range(gc.getNumUnitClassInfos()):
+            if self.top.iActivePlayer == -1:
+                eLoopUnit = gc.getUnitClassInfo(k).getDefaultUnitIndex()
+            else:
+                eLoopUnit = gc.getCivilizationInfo(
+                    gc.getGame().getActiveCivilizationType()
+                ).getCivilizationUnits(k)
+            if eLoopUnit >= 0 and eLoopUnit != self.iUnit and gc.getUnitInfo(eLoopUnit).getUpgradeUnitClass(iClass):
+                screen.attachImageButton(
+                    panelName,
+                    "",
+                    gc.getUnitInfo(eLoopUnit).getButton(),
+                    GenericButtonSizes.BUTTON_SIZE_CUSTOM,
+                    WidgetTypes.WIDGET_PEDIA_JUMP_TO_UNIT,
+                    eLoopUnit,
+                    1,
+                    False,
+                )
+
+    # HHG - end
+
     def placeUpgradesTo(self):
 
         screen = self.top.getScreen()

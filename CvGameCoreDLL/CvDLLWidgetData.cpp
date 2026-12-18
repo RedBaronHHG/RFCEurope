@@ -181,6 +181,18 @@ void CvDLLWidgetData::parseHelp(CvWStringBuffer &szBuffer, CvWidgetDataStruct &w
         szBuffer.append(NEWLINE);
         GAMETEXT.setCityBarHelp(szBuffer,
                                 GET_PLAYER((PlayerTypes)widgetDataStruct.m_iData1).getCity(widgetDataStruct.m_iData2));
+        // HHG - start (2026-12-18): the province of the city as the last line
+        CvCity *pZoomCity = GET_PLAYER((PlayerTypes)widgetDataStruct.m_iData1).getCity(widgetDataStruct.m_iData2);
+        if (pZoomCity != NULL)
+        {
+          int iProvince = pZoomCity->plot()->getProvinceID();
+          if (iProvince >= 0 && iProvince < GC.getNumProvinceInfos())
+          {
+            szBuffer.append(NEWLINE);
+            szBuffer.append(gDLL->getText("TXT_KEY_CITY_PROVINCE_LINE", GC.getProvinceInfo((ProvinceTypes)iProvince).getTextKeyWide()));
+          }
+        }
+        // HHG - end
       }
     }
     // BUG - Zoom City Details - end
@@ -1852,7 +1864,8 @@ void CvDLLWidgetData::parseTrainHelp(CvWidgetDataStruct &widgetDataStruct, CvWSt
     eUnit = (UnitTypes)GC.getCivilizationInfo(pHeadSelectedCity->getCivilizationType())
                 .getCivilizationUnits(widgetDataStruct.m_iData1);
 
-    GAMETEXT.setUnitHelp(szBuffer, eUnit, false, widgetDataStruct.m_bOption, false, pHeadSelectedCity);
+    // HHG: Shift shows the strategy tip in the city screen build buttons too (was only the production popup)
+    GAMETEXT.setUnitHelp(szBuffer, eUnit, false, (widgetDataStruct.m_bOption || gDLL->shiftKey()), false, pHeadSelectedCity);
   }
 }
 
@@ -1876,7 +1889,8 @@ void CvDLLWidgetData::parseConstructHelp(CvWidgetDataStruct &widgetDataStruct, C
                     .getCivilizationBuildings(widgetDataStruct.m_iData1);
 
     // BUG - Building Actual Effects - start
-    GAMETEXT.setBuildingHelpActual(szBuffer, eBuilding, false, widgetDataStruct.m_bOption, false, pHeadSelectedCity);
+    // HHG: Shift shows the strategy tip in the city screen build buttons too (was only the production popup)
+    GAMETEXT.setBuildingHelpActual(szBuffer, eBuilding, false, (widgetDataStruct.m_bOption || gDLL->shiftKey()), false, pHeadSelectedCity);
     // BUG - Building Actual Effects - end
   }
 }

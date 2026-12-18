@@ -25121,6 +25121,121 @@
 			<iPaganCulture>0</iPaganCulture>
 			<iPaganCulturePerCity>0</iPaganCulturePerCity>
 			<iInterestPerTurn>0</iInterestPerTurn>
+			<!-- HHG: Borgund -40% production cost of pagan and religious buildings in the owner's cities (was in Python, never called) -->
+			<BuildingCostModifiers>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_PAGAN_SHRINE</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_JEWISH_QUARTER</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_JEWISH_SHRINE</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_PROTESTANT_TEMPLE</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_PROTESTANT_SCHOOL</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_PROTESTANT_CATHEDRAL</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_PROTESTANT_CHAPEL</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_PROTESTANT_SEMINARY</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_PROTESTANT_SHRINE</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ISLAMIC_TEMPLE</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ISLAMIC_CHAPEL</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ISLAMIC_CATHEDRAL</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ISLAMIC_SCHOOL</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ISLAMIC_MADRASSA</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ISLAMIC_SHRINE</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_CATHOLIC_TEMPLE</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_CATHOLIC_CATHEDRAL</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_CATHOLIC_CHAPEL</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_CATHOLIC_MONASTERY</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_CATHOLIC_SEMINARY</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_CATHOLIC_SHRINE</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ORTHODOX_TEMPLE</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ORTHODOX_CATHEDRAL</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ORTHODOX_CHAPEL</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ORTHODOX_MONASTERY</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ORTHODOX_SEMINARY</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_ORTHODOX_SHRINE</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+				<BuildingCostModifier>
+					<BuildingType>BUILDINGCLASS_RELIQUARY</BuildingType>
+					<iCostModifier>-40</iCostModifier>
+				</BuildingCostModifier>
+			</BuildingCostModifiers>
 		</BuildingInfo>
 		<BuildingInfo> <!-- Blue Mosque -->
 			<BuildingClass>BUILDINGCLASS_BLUE_MOSQUE</BuildingClass>
@@ -25311,6 +25426,8 @@
 			<iPaganCulture>0</iPaganCulture>
 			<iPaganCulturePerCity>0</iPaganCulturePerCity>
 			<iInterestPerTurn>0</iInterestPerTurn>
+			<!-- HHG: Blue Mosque -20% production cost in the owner's other cities for buildings the capital has (was in Python, never called) -->
+			<iCapitalBuildingCostModifier>-20</iCapitalBuildingCostModifier>
 		</BuildingInfo>
 		<BuildingInfo> <!-- Selimiye Mosque -->
 			<BuildingClass>BUILDINGCLASS_SELIMIYE_MOSQUE</BuildingClass>

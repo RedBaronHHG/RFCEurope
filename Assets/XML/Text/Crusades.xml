@@ -7,7 +7,7 @@
 		<French>Croisade!</French>
 		<German>Kreuzzug!</German>
 		<Italian>Crociata!</Italian>
-		<Spanish>Crusade!</Spanish>
+		<Spanish>&#161;Cruzada!</Spanish>
 		<Portuguese>Cruzada!</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -16,7 +16,7 @@
 		<French>Le Pape a appel&#233; &#224; une croisade en Terre Sainte pour d&#233;fendre la ville sainte de J&#233;rusalem. Accepteriez-vous de votre devoir, de prendre votre &#233;p&#233;e, et partir pour la Terre Sainte?</French>
 		<German>Der Papst hat die christlichen V&#246;lker zu einem Kreuzzug ins Heilige Land aufgerufen um die Heilige Stadt Jerusalem vor den Ungl&#228;ubigen zu verteidigen. Wollt ihr diesem Ruf folgen und ins Heilige Land aufbrechen?</German>
 		<Italian>Il Papa ha richiesto una Crociata in Terra Santa per difendere la Citt&#224; Santa di Gerusalemme dagli infedeli. Acceterai, prenderai la tua spada, e partirai per la Terra Santa?</Italian>
-		<Spanish>The Pope has called for a Crusade to the Holy Land to defend the Holy City of Jerusalem from the infidel pest. Would you accept your duty, take up your sword, and leave for the Holy Land?</Spanish>
+		<Spanish>El Papa ha convocado una cruzada a Tierra Santa para defender la Ciudad Santa de Jerusal&#233;n de la plaga infiel. &#191;Aceptar&#225;s tu deber, tomar&#225;s la espada y partir&#225;s hacia Tierra Santa?</Spanish>
 		<Portuguese>O Papa organiza uma cruzada para defender a cidade sagrada de Jerusalem na Terra Santa contra a peste infiel. Voc&#234; aceitar&#225; o dever, desembainhar&#225; sua espada, e lutar&#225; pela Terra Santa?</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -25,25 +25,25 @@
 		<French>Sur mon honneur et au nom de mon Dieu, je vais d&#233;fendre la Terre Sainte!</French>
 		<German>Bei meiner Ehre, ich werde im Namen Gottes aufbrechen um das Heilige Land zu verteidigen!</German>
 		<Italian>Giuro sul mio Onore e nel nome di Dio che difender&#242; la Terra Santa!</Italian>
-		<Spanish>By my Honor and in the name of my God I will defend the Holy Land!</Spanish>
+		<Spanish>&#161;Por mi honor y en nombre de mi Dios defender&#233; Tierra Santa!</Spanish>
 		<Portuguese>Pela minha Honra e no nome de meu Deus, eu defenderei a Terra Santa!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_BRIBE_OUT</Tag>
 		<English>Bribe everyone involved! Err... I mean, would a small monetary contribution (%d1) to the cause suffice?</English>
-		<French>Bribe everyone involved! Err... I mean, would a small monetary contribution (%d1) to the cause suffice?</French>
-		<German>Bribe everyone involved! Err... I mean, would a small monetary contribution (%d1) to the cause suffice?</German>
-		<Italian>Bribe everyone involved! Err... I mean, would a small monetary contribution (%d1) to the cause suffice?</Italian>
-		<Spanish>Bribe everyone involved! Err... I mean, would a small monetary contribution (%d1) to the cause suffice?</Spanish>
+		<French>Soudoyez tout le monde ! Euh... je veux dire, une petite contribution financi&#232;re (%d1) &#224; la cause suffirait-elle ?</French>
+		<German>Bestecht alle Beteiligten! &#196;h ... ich meine: W&#252;rde ein kleiner Geldbeitrag (%d1) f&#252;r die Sache gen&#252;gen?</German>
+		<Italian>Corrompi tutti! Ehm... voglio dire, basterebbe un piccolo contributo in denaro (%d1) alla causa?</Italian>
+		<Spanish>&#161;Soborna a todos! Eh... quiero decir, &#191;bastar&#237;a una peque&#241;a contribuci&#243;n econ&#243;mica (%d1) a la causa?</Spanish>
 		<Portuguese>Bribe everyone involved! Err... I mean, would a small monetary contribution (%d1) to the cause suffice?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_DENY</Tag>
 		<English>No, we can't afford to participate in the Crusade in our current situation.</English>
-		<French>No, we can't afford to participate in the Crusade in our current situation.</French>
-		<German>No, we can't afford to participate in the Crusade in our current situation.</German>
-		<Italian>No, we can't afford to participate in the Crusade in our current situation.</Italian>
-		<Spanish>No, we can't afford to participate in the Crusade in our current situation.</Spanish>
+		<French>Non, dans notre situation actuelle, nous ne pouvons pas nous permettre de participer &#224; la croisade.</French>
+		<German>Nein, in unserer jetzigen Lage k&#246;nnen wir uns die Teilnahme am Kreuzzug nicht leisten.</German>
+		<Italian>No, nella nostra situazione attuale non possiamo permetterci di partecipare alla crociata.</Italian>
+		<Spanish>No, en nuestra situaci&#243;n actual no podemos permitirnos participar en la cruzada.</Spanish>
 		<Portuguese>No, we can't afford to participate in the Crusade in our current situation.</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -52,25 +52,25 @@
 		<French>Je ne serais JAMAIS le pantin de ce serpent de Pape!</French>
 		<German>Ich werde mich nicht an den Machtspielchen dieses hinterlistigen Papstes beteiligen!</German>
 		<Italian>Non sar&#242; MAI una pedina nelle mani di quel serpente del Papa!</Italian>
-		<Spanish>I will never play a role in this scheme of that snake of a Pope!</Spanish>
+		<Spanish>&#161;Jam&#225;s participar&#233; en las intrigas de esa v&#237;bora de Papa!</Spanish>
 		<Portuguese>Eu NUNCA farei parte dos esquemas desta v&#237;bora de um Papa!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_DENY_FAITH</Tag>
 		<English>Seeing that God's will is not sacred to you, your people lose faith in the Catholic cause!</English>
-		<French>Seeing that God's will is not sacred to you, your people lose faith in the Catholic cause!</French>
-		<German>Seeing that God's will is not sacred to you, your people lose faith in the Catholic cause!</German>
-		<Italian>Seeing that God's will is not sacred to you, your people lose faith in the Catholic cause!</Italian>
-		<Spanish>Seeing that God's will is not sacred to you, your people lose faith in the Catholic cause!</Spanish>
+		<French>Voyant que la volont&#233; de Dieu ne vous est pas sacr&#233;e, votre peuple perd foi en la cause catholique !</French>
+		<German>Da Euch Gottes Wille nicht heilig ist, verliert Euer Volk den Glauben an die katholische Sache!</German>
+		<Italian>Vedendo che la volont&#224; di Dio non ti &#232; sacra, il tuo popolo perde la fede nella causa cattolica!</Italian>
+		<Spanish>&#161;Al ver que la voluntad de Dios no es sagrada para ti, tu pueblo pierde la fe en la causa cat&#243;lica!</Spanish>
 		<Portuguese>Seeing that God's will is not sacred to you, your people lose faith in the Catholic cause!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_DENY_LEAVE_ANYWAY</Tag>
 		<English>The Chivalric Orders can't agree with your decision, some soldiers are even abandoning your rule! They plan to go on the Crusade anyway!</English>
-		<French>The Chivalric Orders can't agree with your decision, some soldiers are even abandoning your rule! They plan to go on the Crusade anyway!</French>
-		<German>The Chivalric Orders can't agree with your decision, some soldiers are even abandoning your rule! They plan to go on the Crusade anyway!</German>
-		<Italian>The Chivalric Orders can't agree with your decision, some soldiers are even abandoning your rule! They plan to go on the Crusade anyway!</Italian>
-		<Spanish>The Chivalric Orders can't agree with your decision, some soldiers are even abandoning your rule! They plan to go on the Crusade anyway!</Spanish>
+		<French>Les ordres de chevalerie d&#233;sapprouvent votre d&#233;cision, certains soldats renient m&#234;me votre autorit&#233; ! Ils comptent partir en croisade malgr&#233; tout !</French>
+		<German>Die Ritterorden billigen Eure Entscheidung nicht, manche Krieger sagen sich sogar von Eurer Herrschaft los! Sie wollen trotzdem am Kreuzzug teilnehmen!</German>
+		<Italian>Gli ordini cavallereschi disapprovano la tua decisione, alcuni soldati rinnegano persino il tuo dominio! Intendono partire comunque per la crociata!</Italian>
+		<Spanish>&#161;Las &#243;rdenes de caballer&#237;a no aprueban tu decisi&#243;n, algunos soldados incluso abandonan tu autoridad! &#161;Piensan ir a la cruzada de todos modos!</Spanish>
 		<Portuguese>The Chivalric Orders can't agree with your decision, some soldiers are even abandoning your rule! They plan to go on the Crusade anyway!</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -79,7 +79,7 @@
 		<French>Voter pour le Leader</French>
 		<German>W&#228;hle einen Anf&#252;hrer aus</German>
 		<Italian>Vota per un Leader</Italian>
-		<Spanish>Vote for a Leader</Spanish>
+		<Spanish>Vota por un l&#237;der</Spanish>
 		<Portuguese>Vote em um L&#237;der</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -88,7 +88,7 @@
 		<French> Qui allez-vous voter pour conduire la croisade?</French>
 		<German> Wer soll den Kreuzzug anf&#252;hren?</German>
 		<Italian> Per chi voterai come comandante della Crociata?</Italian>
-		<Spanish> Who will you vote for to lead the Crusade?</Spanish>
+		<Spanish> &#191;A qui&#233;n votar&#225;s para dirigir la cruzada?</Spanish>
 		<Portuguese> Em quem ir&#225;s votar para liderar a Cruzada?</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -97,7 +97,7 @@
 		<French>Le Pape a appel&#233; &#224; une croisade!</French>
 		<German>Der Papst hat zu einem Kreuzzug aufgerufen!</German>
 		<Italian>Il Papa ha richiesto una Crociata!</Italian>
-		<Spanish>The Pope has called for a crusade!</Spanish>
+		<Spanish>&#161;El Papa ha convocado una cruzada!</Spanish>
 		<Portuguese>O Papa organiza uma Cruzada!</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -106,7 +106,7 @@
 		<French>Leader choisi pour les Croisades:</French>
 		<German>F&#252;hrung des Kreuzzugs auserw&#228;hlt:</German>
 		<Italian>Leader scelto per la Crociata:</Italian>
-		<Spanish>Crusade Leader Chosen:</Spanish>
+		<Spanish>L&#237;der de la cruzada elegido:</Spanish>
 		<Portuguese>Escolhido o L&#237;der da Cruzada:</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -115,14 +115,14 @@
 		<French>[SPACE]a &#233;t&#233; choisi pour diriger la croisade!</French>
 		<German>[SPACE]wurde ausgew&#228;hlt um den Kreuzzug anzuf&#252;hren!</German>
 		<Italian>[SPACE]&#232; stato scelto per comandare la Crociata!</Italian>
-		<Spanish>[SPACE]was chosen to lead the Crusade!</Spanish>
+		<Spanish>[SPACE]ha sido elegido para dirigir la cruzada.</Spanish>
 		<Portuguese>[SPACE]foi escolhido para liderar a Cruzada</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_OK</Tag>
 		<English> OK </English>
 		<French> OK </French>
-		<German> OK </German>
+		<German>OK</German>
 		<Italian> OK </Italian>
 		<Spanish> OK </Spanish>
 		<Portuguese> OK </Portuguese>
@@ -133,7 +133,7 @@
 		<French>Le pape &#233;tend son influence sur la vie spirituelle des catholiques, mais il existe des forces plus puissantes que la foi. Vous avez construit un empire de la richesse et de bien des fa&#231;ons de votre influence politique s'&#233;tend au-del&#224; de celui du Pape. Vous avez la possibilit&#233; d'utiliser cette influence et prendre le commandement de la croisade.[NEWLINE]</French>
 		<German>Der Papst besitzt gro&#223;en Einfluss auf das spirituelle Leben der Katholiken, aber es gibt Kr&#228;fte, die sind st&#228;rker als der Glauben. Ihr habt ein Reich voll Reichtum aufgebaut und habt weit mehr politischen Einfluss als der Papst. Ihr k&#246;nnt diesen Einfluss nutzen um die Kontrolle &#252;ber den Kreuzzug zu erlangen und ein neues Ziel aussuchen.</German>
 		<Italian>Il Papa influenza la vit&#224; spirituale dei Cattolici, ma ci sono forze pi&#249; potenti della fede. Hai fondato un impero sulla ricchezza e in molti modi la tua influenza politica si estende oltre quella del Papa. Hai l'opportunit&#224; di usare quest'influenza per prendere il comando della Crociata e deviarla su un obbiettivo che trovi pi&#249; appropriato.[NEWLINE]</Italian>
-		<Spanish>The Pope spreads his influence over the spiritual life of the Catholics, but there are forces more powerful than faith. You have built an empire of wealth and in many ways your political influence extends beyond that of the Pope. You have the opportunity to use that influence and take over command of the Crusade, deviating it to whatever target you find appropriate.[NEWLINE]</Spanish>
+		<Spanish>El Papa extiende su influencia sobre la vida espiritual de los cat&#243;licos, pero hay fuerzas m&#225;s poderosas que la fe. Has construido un imperio de riqueza y, en muchos sentidos, tu influencia pol&#237;tica supera la del Papa. Puedes usar esa influencia para tomar el mando de la cruzada y desviarla hacia el objetivo que consideres oportuno.[NEWLINE]</Spanish>
 		<Portuguese>O Papa espalha sua influ&#234;ncia sobre a vida espiritual dos Cat&#243;licos, mas h&#225; for&#231;as ainda mais poderosas que a f&#233;. Voc&#234; construiu um imp&#233;rio de riquezas e de muitas maneiras sua influ&#234;ncia pol&#237;tica extende-se al&#233;m daquela do Papa. Voc&#234; tem a oportunidade de usar esta influ&#234;ncia e tomar as r&#233;deas da Cruzada,desviando-a para qualquer alvo que voc&#234; achar apropriado.[NEWLINE]</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -142,7 +142,7 @@
 		<French>Le co&#251;t pour prendre en charge </French>
 		<German>Die Kosten zur &#220;bernahme </German>
 		<Italian>Il prezzo da pagare</Italian>
-		<Spanish>The cost to take over </Spanish>
+		<Spanish>El coste de tomar el mando </Spanish>
 		<Portuguese>O custo de tomar </Portuguese>
 	</TEXT>
 	<TEXT>
@@ -151,7 +151,7 @@
 		<French>or.[NEWLINE]</French>
 		<German>Gold.[NEWLINE]</German>
 		<Italian>oro.[NEWLINE]</Italian>
-		<Spanish>gold.[NEWLINE]</Spanish>
+		<Spanish>oro.[NEWLINE]</Spanish>
 		<Portuguese>ouro.[NEWLINE]</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -160,7 +160,7 @@
 		<French>est le leader choisi.</French>
 		<German>f&#252;hrt den Kreuzzug momentan an.</German>
 		<Italian>&#232; il leader scelto per la crociata.</Italian>
-		<Spanish>is the current chosen leader. </Spanish>
+		<Spanish>es el l&#237;der elegido actualmente. </Spanish>
 		<Portuguese>&#233; o atual l&#237;der escolhido. </Portuguese>
 	</TEXT>
 	<TEXT>
@@ -169,25 +169,25 @@
 		<French>Richesse ou Foi</French>
 		<German>Reichtum oder Glaube</German>
 		<Italian>Ricchezza o Fede</Italian>
-		<Spanish>Wealth or Faith</Spanish>
+		<Spanish>Riqueza o fe</Spanish>
 		<Portuguese>Riqueza ou F&#233;</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_DECIDE_WEALTH</Tag>
 		<English>Take over the Crusade, for it is wealth that moves the world and profit that rules it.</English>
-		<French>Prendre en charge la croisade, c'est la richesse qui meut le monde et sans but lucratif qui la dirige.</French>
+		<French>Prendre la t&#234;te de la croisade, car c'est la richesse qui fait tourner le monde et le profit qui le gouverne.</French>
 		<German>&#220;bernehmt die Kontrolle des Kreuzuges, denn Reichtum bewegt die Welt und Profit regiert sie.</German>
 		<Italian>Prendi il comando della Crociata, &#232; il denaro che muove il mondo ed il profitto che lo governa.</Italian>
-		<Spanish>Take over the Crusade, for it is wealth that moves the world and profit that rules it.</Spanish>
+		<Spanish>Toma el mando de la cruzada, pues es la riqueza la que mueve el mundo y el beneficio el que lo gobierna.</Spanish>
 		<Portuguese>Tomemos a Cruzada, pois &#233; a riqueza que move o mundo e o lucro que o governa.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_DECIDE_FAITH</Tag>
 		<English>Do not interfere with the Divine will, money is the root of all evil.</English>
-		<French>N'interf&#232;rent pas avec la volont&#233; Divine, l'argent est la racine de tout mal.</French>
+		<French>Ne pas s'opposer &#224; la volont&#233; divine, l'argent est la racine de tous les maux.</French>
 		<German>Lasst uns nicht Gottes Willen behindern, Geld ist die Wurzel alles B&#246;sen.</German>
 		<Italian>Non interferire con la volont&#224; del Divino, il denaro &#232; la radice di ogni male.</Italian>
-		<Spanish>Do not interfere with the Divine will, money is the root of all evil.</Spanish>
+		<Spanish>No interfieras en la voluntad divina; el dinero es la ra&#237;z de todos los males.</Spanish>
 		<Portuguese>N&#227;o vamos interferir com a vontade Divina, dinheiro &#233; a ra&#237;z de todo mal.</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -196,7 +196,7 @@
 		<French>Soudoyer la Croisade</French>
 		<German>K&#228;uflicher Kreuzzug</German>
 		<Italian>Corrompi la Crociata</Italian>
-		<Spanish>Corrupt Crusade</Spanish>
+		<Spanish>Cruzada corrupta</Spanish>
 		<Portuguese>Cruzada Corrupta</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -205,7 +205,7 @@
 		<French>Choisissez une nouvelle cible pour la Croisade!</French>
 		<German>W&#228;hlt ein neues Ziel f&#252;r den Kreuzzug!</German>
 		<Italian>Scegli un nuovo obbiettivo per la Crociata!</Italian>
-		<Spanish>Choose a new target for the Crusade!</Spanish>
+		<Spanish>&#161;Elige un nuevo objetivo para la cruzada!</Spanish>
 		<Portuguese>Escolha um novo alvo para a Cruzada!</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -214,43 +214,43 @@
 		<French>[SPACE]a utilis&#233; la puissance financi&#232;re pour prendre le contr&#244;le de la croisade.</French>
 		<German>[SPACE]hat seine finanzielle Macht genutzt um die Kontrolle &#252;ber den Kreuzzug zu erlangen.</German>
 		<Italian>[SPACE]ha usato il potere finanziario per prendere il comando della Crociata.</Italian>
-		<Spanish>[SPACE]has used financial power to take control of the Crusade.</Spanish>
+		<Spanish>[SPACE]ha usado su poder financiero para tomar el control de la cruzada.</Spanish>
 		<Portuguese>[SPACE]usou o poder financeiro para tomar o controle da Cruzada.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_UNDER_ATTACK</Tag>
 		<English>Under Crusade Attack</English>
-		<French>En vertu de la Croisade</French>
-		<German>Unter Kreuzzug Angriff</German>
+		<French>Cible de la croisade</French>
+		<German>Ziel des Kreuzzugs</German>
 		<Italian>Sotto attacco da parte della Crociata</Italian>
-		<Spanish>Under Crusade Attack</Spanish>
+		<Spanish>Objetivo de la cruzada</Spanish>
 		<Portuguese>Sob Ataque Cruzado</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_UNDER_ATTACK1</Tag>
 		<English>The Crusaders under the %s1_civ_adjective leadership of %s2_name have chosen our beautiful city of %s3_city as their target. They will arrive in 3 Turns. </English>
-		<French>Les crois&#233;s ont choisi notre belle ville de %s3_city comme leur cible. Ils arriveront en 3 tours</French>
+		<French>Les crois&#233;s, sous la direction %s1_civ_adjective de %s2_name, ont choisi pour cible notre belle ville de %s3_city. Ils arriveront dans 3 tours. </French>
 		<German>Die Kreuzfahrer unter der %s1:2_civ_adjective F&#252;hrung von %s2_name haben unsere sch&#246;ne Stadt %s3_city als Ziel ihres Kreuzzuges ausgew&#228;hlt. Sie werden in 3 Runden eintreffen.</German>
 		<Italian>I Crociati sotto il comando dei %s1_civ_adjective guidati da %s2_name hanno scelto la nostra citt&#224; di %s3_city come loro obbiettivo. Arriveranno in 3 turni.</Italian>
-		<Spanish>The Crusaders under the %s1_civ_adjective leadership of %s2_name have chosen our beautiful city of %s3_city as their target. They will arrive in 3 Turns. </Spanish>
+		<Spanish>Los cruzados, bajo el liderazgo %s1_civ_adjective de %s2_name, han elegido como objetivo nuestra hermosa ciudad de %s3_city. Llegar&#225;n en 3 turnos. </Spanish>
 		<Portuguese>Os cruzados sob o comando %s1_civ_adjective de %s2_name escolheram nossa bela cidade de %s3_city como seu alvo. Eles chegar&#227;o em 3 Turnos.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_PREPARE</Tag>
-		<English> We have to prepare our defences! </English>
-		<French> OK </French>
-		<German> OK </German>
-		<Italian> OK </Italian>
-		<Spanish> OK </Spanish>
+		<English>We have to prepare our defences!</English>
+		<French>Nous devons pr&#233;parer nos d&#233;fenses !</French>
+		<German>Wir m&#252;ssen unsere Verteidigung vorbereiten!</German>
+		<Italian>Dobbiamo preparare le nostre difese!</Italian>
+		<Spanish>&#161;Debemos preparar nuestras defensas!</Spanish>
 		<Portuguese> OK </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_START</Tag>
 		<English>Crusaders are leaving under the %s1_civ_adjective leadership of %s2_name to conquer the %s3_civ_adjective city of %s4_city in the name of their god.</English>
-		<French>Les Crois&#233;s sont laiss&#233; sous la direction de</French>
+		<French>Les crois&#233;s partent sous la direction %s1_civ_adjective de %s2_name pour conqu&#233;rir la ville %s3_civ_adjective de %s4_city au nom de leur dieu.</French>
 		<German>Die Kreuzfahrer brechen unter der %s1:2_civ_adjective F&#252;hrung von %s2_name auf um die %s3:3_civ_adjective Stadt %s4_city im Namen ihres Gottes zuerobern.</German>
-		<Italian>I Crociati stanno partendo sotto il comando di %s2_name per conquistare la citt&#224; %s3_civ_adjective di %s4_city nel nome del loro dio.</Italian>
-		<Spanish>Crusaders are leaving under the %s1_civ_adjective leadership of %s2_name to conquer the %s3_civ_adjective city of %s4_city in the name of their god.</Spanish>
+		<Italian>I crociati partono sotto la guida %s1_civ_adjective di %s2_name per conquistare la citt&#224; %s3_civ_adjective di %s4_city nel nome del loro dio.</Italian>
+		<Spanish>Los cruzados parten bajo el liderazgo %s1_civ_adjective de %s2_name para conquistar la ciudad %s3_civ_adjective de %s4_city en nombre de su dios.</Spanish>
 		<Portuguese>Os Cruzados est&#227;o partindo sob a lideran&#231;a ????? de %s2_name para conquistar a cidade ????? de %s4_city em nome de seu deus.</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -259,79 +259,88 @@
 		<French>Votre Unit&#233;e est partis pour la Croisade: </French>
 		<German>Unsere Einheit bricht auf um am Kreuzzug teilzunehmen: </German>
 		<Italian>La nostra Unit&#224; sta partendo per la Crociata:</Italian>
-		<Spanish>Our Unit is leaving for the Crusade: </Spanish>
+		<Spanish>Nuestra unidad parte hacia la cruzada: </Spanish>
 		<Portuguese>Nossas unidades est&#227;o partindo para a Cruzada: </Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_THEIR_CRUSADE_LEAVE</Tag>
+		<English>Unit of %s1_name is leaving for the Crusade: </English>
+		<French>Une unit&#233; de %s1_name part pour la croisade : </French>
+		<German>Einheit von %s1_name bricht auf um am Kreuzzug teilzunehmen: </German>
+		<Italian>La Unit&#224; di %s1_name sta partendo per la Crociata:</Italian>
+		<Spanish>Una unidad de %s1_name parte hacia la cruzada: </Spanish>
+		<Portuguese>Unidades de %s1_name est&#227;o partindo para a Cruzada: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_ARRIVAL</Tag>
 		<English>Our Crusading army successfully arrived near %s1_city_name</English>
-		<French>Votre Unit&#233;e est partis pour la Croisade: </French>
-		<German>Unsere Einheit bricht auf um am Kreuzzug teilzunehmen: </German>
-		<Italian>La nostra Unit&#224; sta partendo per la Crociata:</Italian>
-		<Spanish>Our Crusading army successfully arrived near %s1_city_name</Spanish>
-		<Portuguese>Nossas unidades est&#227;o partindo para a Cruzada: </Portuguese>
+		<French>Notre arm&#233;e de crois&#233;s est bien arriv&#233;e pr&#232;s de %s1_city_name</French>
+		<German>Unser Kreuzfahrerheer ist bei %s1_city_name angekommen</German>
+		<Italian>Il nostro esercito crociato &#232; arrivato nei pressi di %s1_city_name</Italian>
+		<Spanish>Nuestro ej&#233;rcito cruzado ha llegado cerca de %s1_city_name</Spanish>
+		<Portuguese>Our Crusading army successfully arrived near %s1_city_name</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_JERUSALEM_SAFE</Tag>
 		<English>Our glorious armies ensured that the sacred city of %s1_city_name is safe for all those of the one true faith!</English>
-		<French>Votre Unit&#233;e est partis pour la Croisade: </French>
-		<German>Unsere Einheit bricht auf um am Kreuzzug teilzunehmen: </German>
-		<Italian>La nostra Unit&#224; sta partendo per la Crociata:</Italian>
-		<Spanish>Our glorious armies ensured that the sacred city of %s1_city_name is safe for all those of the one true faith!</Spanish>
-		<Portuguese>Nossas unidades est&#227;o partindo para a Cruzada: </Portuguese>
+		<French>Nos glorieuses arm&#233;es ont rendu la ville sainte de %s1_city_name s&#251;re pour tous ceux de la seule vraie foi !</French>
+		<German>Unsere glorreichen Heere haben die heilige Stadt %s1_city_name f&#252;r alle Anh&#228;nger des einen wahren Glaubens gesichert!</German>
+		<Italian>I nostri gloriosi eserciti hanno reso la citt&#224; santa di %s1_city_name sicura per tutti i seguaci dell'unica vera fede!</Italian>
+		<Spanish>&#161;Nuestros gloriosos ej&#233;rcitos han hecho segura la ciudad santa de %s1_city_name para todos los de la &#250;nica fe verdadera!</Spanish>
+		<Portuguese>Our glorious armies ensured that the sacred city of %s1_city_name is safe for all those of the one true faith!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_RETURNING_AFTER_VICTORY</Tag>
 		<English>After successfully capturing the Holy City, Crusaders are returning home: </English>
-		<French>After successfully capturing the Holy City, Crusaders are returning home: </French>
+		<French>Apr&#232;s avoir pris la ville sainte, les crois&#233;s rentrent chez eux : </French>
 		<German>Nach der Eroberung der Heiligen Stadt kehren die Kreuzfahrer heim: </German>
 		<Italian>Dopo aver catturato la Citt&#224; Santa, i Crociati stanno tornando a casa: </Italian>
-		<Spanish>After successfully capturing the Holy City, Crusaders are returning home: </Spanish>
+		<Spanish>Tras conquistar la Ciudad Santa, los cruzados regresan a casa: </Spanish>
 		<Portuguese>Ap&#243;s a captura bem sucedida da Cidade Santa, Cruzados est&#227;o retornando a casa: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_CRUSADERS_RETURNING_HOME</Tag>
 		<English>After years of fighting to accomplish their mission, some of our Crusaders are returning home: </English>
-		<French>After years of fighting to accomplish their mission, some of our Crusaders are returning home: </French>
-		<German>After years of fighting to accomplish their mission, some of our Crusaders are returning home: </German>
-		<Italian>After years of fighting to accomplish their mission, some of our Crusaders are returning home: </Italian>
-		<Spanish>After years of fighting to accomplish their mission, some of our Crusaders are returning home: </Spanish>
+		<French>Apr&#232;s des ann&#233;es de combat pour accomplir leur mission, certains de nos crois&#233;s rentrent chez eux : </French>
+		<German>Nach Jahren des Kampfes f&#252;r ihre Mission kehren einige unserer Kreuzfahrer heim:</German>
+		<Italian>Dopo anni di combattimenti per compiere la loro missione, alcuni dei nostri crociati tornano a casa: </Italian>
+		<Spanish>Tras a&#241;os de lucha para cumplir su misi&#243;n, algunos de nuestros cruzados regresan a casa: </Spanish>
 		<Portuguese>After years of fighting to accomplish their mission, some of our Crusaders are returning home: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_CRUSADERS_ARRIVED_HOME</Tag>
 		<English>Our Crusading units return home to their families, strengthening the faith throughout the nation and sharing their warfare experiences.</English>
-		<French>Our Crusading units return home to their families, strengthening the faith throughout the nation and sharing their warfare experiences.</French>
-		<German>Our Crusading units return home to their families, strengthening the faith throughout the nation and sharing their warfare experiences.</German>
-		<Italian>Our Crusading units return home to their families, strengthening the faith throughout the nation and sharing their warfare experiences.</Italian>
-		<Spanish>Our Crusading units return home to their families, strengthening the faith throughout the nation and sharing their warfare experiences.</Spanish>
+		<French>Nos crois&#233;s retrouvent leurs familles, raffermissent la foi dans tout le pays et partagent leur exp&#233;rience de la guerre.</French>
+		<German>Unsere Kreuzfahrer kehren zu ihren Familien heim, st&#228;rken den Glauben im ganzen Reich und berichten von ihren Kriegserfahrungen.</German>
+		<Italian>I nostri crociati tornano dalle loro famiglie, rafforzano la fede in tutto il paese e condividono la loro esperienza di guerra.</Italian>
+		<Spanish>Nuestros cruzados vuelven con sus familias, fortalecen la fe en todo el pa&#237;s y comparten su experiencia de guerra.</Spanish>
 		<Portuguese>Our Crusading units return home to their families, strengthening the faith throughout the nation and sharing their warfare experiences.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_NEW_RELIC</Tag>
 		<English>Your armies have returned with some Holy Relics from the last Crusade!</English>
-		<French>Your armies have returned with some Holy Relics from the last Crusade!</French>
-		<German>Your armies have returned with some Holy Relics from the last Crusade!</German>
-		<Italian>Your armies have returned with some Holy Relics from the last Crusade!</Italian>
-		<Spanish>Your armies have returned with some Holy Relics from the last Crusade!</Spanish>
+		<French>Vos arm&#233;es sont revenues de la derni&#232;re croisade avec de saintes reliques !</French>
+		<German>Eure Heere sind mit Heiligen Reliquien vom letzten Kreuzzug heimgekehrt!</German>
+		<Italian>I tuoi eserciti sono tornati dall'ultima crociata con sante reliquie!</Italian>
+		<Spanish>&#161;Tus ej&#233;rcitos han vuelto de la &#250;ltima cruzada con santas reliquias!</Spanish>
 		<Portuguese>Your armies have returned with some Holy Relics from the last Crusade!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_JERUSALEM_PILGRIMS</Tag>
 		<English>Christian pilgrims are filling the roads of Jerusalem!</English>
-		<French>Christian pilgrims are filling the roads of Jerusalem!</French>
-		<German>Christian pilgrims are filling the roads of Jerusalem!</German>
-		<Italian>Christian pilgrims are filling the roads of Jerusalem!</Italian>
-		<Spanish>Christian pilgrims are filling the roads of Jerusalem!</Spanish>
+		<French>Des p&#232;lerins chr&#233;tiens emplissent les rues de J&#233;rusalem !</French>
+		<German>Christliche Pilger f&#252;llen die Stra&#223;en Jerusalems!</German>
+		<Italian>Pellegrini cristiani affollano le strade di Gerusalemme!</Italian>
+		<Spanish>&#161;Peregrinos cristianos llenan las calles de Jerusal&#233;n!</Spanish>
 		<Portuguese>Christian pilgrims are filling the roads of Jerusalem!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_DEFENSIVE_PROPOSAL_POPUP</Tag>
 		<English>Defensive Crusade</English>
 		<French>Croisade D&#233;fensive</French>
-		<German>Verteidigender Kreuzzug</German>
+		<German>Kreuzzug zur Verteidigung</German>
 		<Italian>Crociata Difensiva</Italian>
-		<Spanish>Defensive Crusade</Spanish>
+		<Spanish>Cruzada defensiva</Spanish>
 		<Portuguese>Cruzada Defensiva</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -340,7 +349,7 @@
 		<French>Votre Majest&#233;, allons-nous demander &#224; notre Saint-P&#232;re de faire appel &#224; nos fr&#232;res et soeurs catholiques afin de nous aider contre les infid&#232;les?</French>
 		<German>Eure Majest&#228;t, sollen wir den Heiligen Vater bitten unsere katholischen Br&#252;der und Schwestern zur Hilfe gegen die Ungl&#228;ubigen zu rufen?</German>
 		<Italian>Sua Maest&#224;, dobbiamo chiedere ai nostri fratelli e sorelle Cattolici di aiutarci contro gli infedeli?</Italian>
-		<Spanish>Your Majesty, shall we ask our Holy Father to call on our Catholic brothers and sisters to help us against the infidels?</Spanish>
+		<Spanish>Majestad, &#191;pedimos al Santo Padre que llame a nuestros hermanos y hermanas cat&#243;licos a ayudarnos contra los infieles?</Spanish>
 		<Portuguese>Vossa Majestade, devemos pedir ao nosso Santo Padre para chamar nossos irm&#227;os e irm&#227;s Cat&#243;licos para nos ajudar contra os infi&#233;is?</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -349,7 +358,7 @@
 		<French>OUI, laissez les infid&#232;les sentir notre col&#232;re!</French>
 		<German>Ja, lasst die Ungl&#228;ubigen unseren gemeinsamen Zorn sp&#252;ren.</German>
 		<Italian>SI, lascia che gli infedeli provino la nostra furia combinata!</Italian>
-		<Spanish>YES, let the infidels feel our combined wrath!</Spanish>
+		<Spanish>S&#205;, &#161;que los infieles sientan nuestra ira unida!</Spanish>
 		<Portuguese>SIM, deixe os infi&#233;is sentirem nossa f&#250;ria combinada!</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -358,7 +367,7 @@
 		<French>NON, nous pouvons &#233;craser l'&#233;cume nous-m&#234;mes!</French>
 		<German>Nein, wir zerquetschen den Abschaum alleine!</German>
 		<Italian>NO, possiamo distruggerli da soli!</Italian>
-		<Spanish>NO, we can crush the scum ourselves!</Spanish>
+		<Spanish>NO, &#161;podemos aplastar a esa escoria nosotros solos!</Spanish>
 		<Portuguese>N&#195;O, n&#243;s podemos esmagar essa esc&#243;ria n&#243;s mesmos!</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -367,16 +376,16 @@
 		<French>Le Pape a appel&#233; pour la Croisade en aide &#224; </French>
 		<German>Der Papst ruft einen Kreuzzug aus zur Hilfe von</German>
 		<Italian>Il Papa ha richiesto una Crociata per aiutare</Italian>
-		<Spanish>The Pope has called for a Crusade to aid </Spanish>
+		<Spanish>El Papa ha convocado una cruzada en ayuda de </Spanish>
 		<Portuguese>O Papa organizou uma Cruzada para ajudar </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CRUSADE_DEFENSIVE_HUMAN_MESSAGE</Tag>
 		<English>The Crusaders already arrived in our capital, eager to protect the realm!</English>
-		<French>The Crusaders already arrived in our capital, eager to protect the realm!</French>
-		<German>The Crusaders already arrived in our capital, eager to protect the realm!</German>
-		<Italian>The Crusaders already arrived in our capital, eager to protect the realm!</Italian>
-		<Spanish>The Crusaders already arrived in our capital, eager to protect the realm!</Spanish>
+		<French>Les crois&#233;s sont d&#233;j&#224; arriv&#233;s dans notre capitale, pr&#234;ts &#224; prot&#233;ger le royaume !</French>
+		<German>Die Kreuzfahrer sind bereits in unserer Hauptstadt eingetroffen, bereit, das Reich zu sch&#252;tzen!</German>
+		<Italian>I crociati sono gi&#224; arrivati nella nostra capitale, pronti a proteggere il regno!</Italian>
+		<Spanish>&#161;Los cruzados ya han llegado a nuestra capital, dispuestos a proteger el reino!</Spanish>
 		<Portuguese>The Crusaders already arrived in our capital, eager to protect the realm!</Portuguese>
 	</TEXT>
 </Civ4GameText>

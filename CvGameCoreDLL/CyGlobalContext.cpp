@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 //
 // Python wrapper class for global vars and fxns
 // Author - Mustafa Thamer
@@ -663,7 +664,7 @@ void CyGlobalContext::setSizeNPlayers(int iMaxX, int iMaxY, int iNumPlayers, int
   provinceMap = new int[EARTH_X * EARTH_Y];
   for (i = 0; i < EARTH_X * EARTH_Y; i++)
   {
-    provinceMap[i] = MAX_NUM_PROVINCES + 1;
+    provinceMap[i] = MAX_NUM_PROVINCES; // HHG: was MAX_NUM_PROVINCES + 1, written past provinceSizeList[MAX_NUM_PROVINCES]
   }; // no provinces
   provinceRegionMap = new int[MAX_NUM_PROVINCES];
   for (i = 0; i < MAX_NUM_PROVINCES; i++)
@@ -699,6 +700,15 @@ void CyGlobalContext::setSizeNPlayers(int iMaxX, int iMaxY, int iNumPlayers, int
   {
     CoreAreasRect[i] = new int[4];
     NormalAreasRect[i] = new int[4];
+    // HHG: empty rectangles until Python sets them (the independents and the barbarian never get one: garbage before)
+    CoreAreasRect[i][0] = -1;
+    CoreAreasRect[i][1] = -1;
+    CoreAreasRect[i][2] = -2;
+    CoreAreasRect[i][3] = -2;
+    NormalAreasRect[i][0] = -1;
+    NormalAreasRect[i][1] = -1;
+    NormalAreasRect[i][2] = -2;
+    NormalAreasRect[i][3] = -2;
     CoreAreasMinusCount[i] = 0;
     NormalAreasMinusCount[i] = 0;
     CoreAreasMinus[i] = NULL;
@@ -861,9 +871,7 @@ void CyGlobalContext::setSizeNPlayers(int iMaxX, int iMaxY, int iNumPlayers, int
   for (int i = 0; i < NUM_ALL_PLAYERS_B; i++)
     startingWorkers[i] = 0;
 
-  turnPlayed = new int[NUM_ALL_PLAYERS_B];
-  for (int i = 0; i < NUM_ALL_PLAYERS_B; i++)
-    turnPlayed[i] = 0;
+  // HHG: turnPlayed array removed (now CvPlayer::m_bTurnPlayed, saved)
 
   StrategicTileX = new int[NUM_ALL_PLAYERS_B];
   StrategicTileY = new int[NUM_ALL_PLAYERS_B];
@@ -1025,6 +1033,25 @@ bool CyGlobalContext::safeMotherland(int iCiv)
   return getCyGame()->safeMotherland(iCiv);
 };
 
+// HHG - start: the birth culture switch (withinSpawnDate) is set in CvGame::doTurn for the turn being ended and is not
+// saved; after a load it was false (new session) or the previous game's value (same session) until the next turn.
+// Python calls this on OnLoad: the same rule for the last ended turn (= current turn - 1).
+void CyGlobalContext::updateWithinSpawnDate()
+{
+  int iTurn = GC.getGameINLINE().getGameTurn() - 1;
+  withinSpawnDate = false;
+  for (int iI = 0; iI < NUM_MAJOR_PLAYERS; iI++)
+  {
+    if (iTurn < GET_PLAYER((PlayerTypes)iI).getLastBirthTurn() + getTurns(2) &&
+        iTurn >= GET_PLAYER((PlayerTypes)iI).getLastBirthTurn() - getTurns(1))
+    {
+      withinSpawnDate = true;
+      break;
+    }
+  }
+};
+// HHG - end
+
 bool CyGlobalContext::canSeeAllTerrain(int iCiv, int iTerrain)
 {
   return getCyGame()->canSeeAllTerrain(iCiv, iTerrain);
@@ -1047,9 +1074,11 @@ void CyGlobalContext::setCoreNormal(int iCiv, int iCBLx, int iCBLy, int iCTRx, i
   NormalAreasRect[iCiv][2] = iNTRx;
   NormalAreasRect[iCiv][3] = iNTRy;
   CoreAreasMinusCount[iCiv] = 0;
+  SAFE_DELETE_ARRAY(CoreAreasMinus[iCiv]); // HHG: the old arrays leaked on every GameStart/OnLoad
   if (iCCE > 0)
     CoreAreasMinus[iCiv] = new int[2 * iCCE];
   NormalAreasMinusCount[iCiv] = 0;
+  SAFE_DELETE_ARRAY(NormalAreasMinus[iCiv]); // HHG
   if (iCNE > 0)
     NormalAreasMinus[iCiv] = new int[2 * iCNE];
 };
@@ -1122,7 +1151,7 @@ void CyGlobalContext::setIndependnets(int iIndyStart, int iIndyEnd, int iBarb)
   INDEP_START = iIndyStart;
   INDEP_END = iIndyEnd;
   BARBARIAN = iBarb;
-  AI_INDEP_HUNT = new bool[INDEP_END - INDEP_START + 1];
+  // HHG: AI_INDEP_HUNT allocation removed (uninitialised and leaked on every load)
 };
 
 void CyGlobalContext::setPapalPlayer(int iCiv, int iReligion)
@@ -1245,45 +1274,8 @@ void CyGlobalContext::setProvince(int iX, int iY, int iProvince)
 };
 
 void CyGlobalContext::createProvinceCrossreferenceList()
-{ // call this after setting all provinces
-  int i, j, prov;
-  provinceSizeList = new int[MAX_NUM_PROVINCES + 1];
-  for (i = 0; i < MAX_NUM_PROVINCES + 1; i++)
-  {
-    provinceSizeList[i] = 0;
-  };
-  for (i = 0; i < EARTH_Y; i++)
-  {
-    for (j = 0; j < EARTH_X; j++)
-    {
-      provinceSizeList[provinceMap[i * EARTH_X + j]]++;
-    };
-  };
-  provinceSizeList[MAX_NUM_PROVINCES] = 0; // last province is "no" province with no size
-  provinceTileList = new int *[MAX_NUM_PROVINCES + 1];
-  for (i = 0; i < MAX_NUM_PROVINCES; i++)
-  {
-    provinceTileList[i] = new int[2 * provinceSizeList[i]];
-  };
-  provinceTileList[MAX_NUM_PROVINCES] = NULL;
-  for (i = 0; i < MAX_NUM_PROVINCES + 1; i++)
-  {
-    provinceSizeList[i] = 0;
-  };
-  for (i = 0; i < EARTH_Y; i++)
-  {
-    for (j = 0; j < EARTH_X; j++)
-    {
-      prov = provinceMap[i * EARTH_X + j];
-      if (prov < MAX_NUM_PROVINCES)
-      {
-        provinceTileList[prov][2 * provinceSizeList[prov]] = j;     // save the x value
-        provinceTileList[prov][2 * provinceSizeList[prov] + 1] = i; // save the y value
-        provinceSizeList[prov]++;
-      };
-    };
-  };
-  provinceSizeList[MAX_NUM_PROVINCES] = 0; // just in case
+{ // HHG: province map from Maps/CIV4MapInfos.xml (was: build the plot lists from the provinces set by Python)
+  initProvinceMap();
 };
 void CyGlobalContext::setNumRegions(int iNumRegions)
 { // set the total number of regions (this should speedup the AI)
@@ -1299,34 +1291,37 @@ void CyGlobalContext::setCultureImmume(int iProvince, int iPlayerException, int 
   iCultureImmune[iProvince] = iNumTurns;
   iCultureImmuneException[iProvince] = iPlayerException;
 };
-void CyGlobalContext::setProvinceTypeNumber(int iNum)
-{ // set the number of province types
-  int i = 0;
-  iNumProvinceTypes = iNum;
-  iSettlerValuesPerProvinceType = new int[iNumProvinceTypes];
-  iWarValuesPerProvinceType = new int[iNumProvinceTypes];
-  iModCultureTop = new int[iNumProvinceTypes];
-  iModCultureBottom = new int[iNumProvinceTypes];
-  for (i = 0; i < iNumProvinceTypes; i++)
-  {
-    iModCultureTop[i] = 1;
-    iModCultureBottom[i] = 1;
-  };
-};
-void CyGlobalContext::setProvinceTypeParams(int iType, int iSettlerValue, int iWarValue, int iCultureTop,
-                                            int iCultureBottom)
+// HHG 2026-12-14: setProvinceLevelNumber/setProvinceLevelParams removed - levels come from CIV4ProvinceLevelInfos.xml
+void CyGlobalContext::setVassalagaeCondition(int iPlayer, int iWhoTo, int iCondition, int iProvinceLevel)
 {
-  iSettlerValuesPerProvinceType[iType] = iSettlerValue;
-  iWarValuesPerProvinceType[iType] = iWarValue;
-  iModCultureTop[iType] = iCultureTop;
-  iModCultureBottom[iType] = iCultureBottom;
-};
-void CyGlobalContext::setVassalagaeCondition(int iPlayer, int iWhoTo, int iCondition, int iProvinceType)
-{
-  provinceFlagToVassalize = iProvinceType;
+  provinceFlagToVassalize = iProvinceLevel;
   conditionalVassalage[iPlayer * NUM_ALL_PLAYERS_B + iWhoTo] = iCondition;
 };
 
+int CyGlobalContext::getNumProvinceInfos()
+{ // HHG: province model
+  return GC.getNumProvinceInfos();
+}
+int CyGlobalContext::getNumRegionInfos()
+{ // HHG: goal regions
+  return GC.getNumRegionInfos();
+}
+int CyGlobalContext::getRegionNumProvinces(int iRegion)
+{ // HHG
+  return GC.getRegionInfo(iRegion).getNumProvinces();
+}
+int CyGlobalContext::getRegionProvince(int iRegion, int iIndex)
+{ // HHG
+  return GC.getRegionInfo(iRegion).getProvince(iIndex);
+}
+int CyGlobalContext::getNumProvinceLevelInfos()
+{ // HHG 2026-12-14: province levels
+  return GC.getNumProvinceLevelInfos();
+}
+CvProvinceLevelInfo *CyGlobalContext::getProvinceLevelInfo(int iLevel) const
+{ // HHG: level info (colour, culture factor, stability values); replaces getProvinceLevelColor
+  return ((iLevel >= 0) && (iLevel < GC.getNumProvinceLevelInfos())) ? &GC.getProvinceLevelInfo(iLevel) : NULL;
+}
 int CyGlobalContext::getNumProvinceTiles(int iProvince)
 {
   return provinceSizeList[iProvince];

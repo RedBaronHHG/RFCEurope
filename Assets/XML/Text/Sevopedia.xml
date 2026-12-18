@@ -7,10 +7,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_SEVOPEDIA_TITLE</Tag>
 		<English>SEVOPEDIA</English>
-		<French>SEVOPEDIA</French>
+		<French>CIVILOP&#201;DIE</French>
 		<German>SEVOPEDIA</German>
-		<Italian>SEVOPEDIA</Italian>
-		<Spanish>SEVOPEDIA</Spanish>
+		<Italian>CIVILOPEDIA</Italian>
+		<Spanish>CIVILOPEDIA</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_SCREEN_INDEX</Tag>
@@ -34,7 +34,7 @@
 		<French>Am&#233;liorations des Unit&#233;s</French>
 		<German>Modernisierungen</German>
 		<Italian>Avanzamenti</Italian>
-		<Spanish>Unit Upgrades</Spanish>
+		<Spanish>Mejoras de unidades</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_CATEGORY_PROMOTION_TREE</Tag>
@@ -42,7 +42,7 @@
 		<French>Arborescence des Promotions</French>
 		<German>Bef&#246;rderungsbaum</German>
 		<Italian>Albero Promoz.</Italian>
-		<Spanish>Promotion Tree</Spanish>
+		<Spanish>&#193;rbol de ascensos</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_CATEGORY_NATIONAL_WONDERS</Tag>
@@ -50,7 +50,7 @@
 		<French>Merveilles Nationales</French>
 		<German>Nationalwunder</German>
 		<Italian>Merav. Naz.</Italian>
-		<Spanish>National Wonders</Spanish>
+		<Spanish>Edificios nacionales</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_CATEGORY_GREAT_WONDERS</Tag>
@@ -58,7 +58,7 @@
 		<French>Merveilles Mondiales</French>
 		<German>Weltwunder</German>
 		<Italian>Grandi Merav.</Italian>
-		<Spanish>Great Wonders</Spanish>
+		<Spanish>Maravillas del mundo</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_CATEGORY_CONCEPT_NEW</Tag>
@@ -66,15 +66,15 @@
 		<French>Conceptes BTS</French>
 		<German>Beyond the Sword-Konzepte</German>
 		<Italian>Concetti di BTS</Italian>
-		<Spanish>BTS Concepts</Spanish>
+		<Spanish>Conceptos de BTS</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNIQUE_BUILDINGS</Tag>
-		<English>Unique Buildings</English>
+		<English>Unique Building</English>
 		<French>B&#226;timents Uniques</French>
-		<German>Einzigartige Geb&#228;ude</German>
+		<German>Einzigartiges Geb&#228;ude</German>
 		<Italian>Edifici Unici</Italian>
-		<Spanish>Unique Buildings</Spanish>
+		<Spanish>Edificio &#250;nico</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_FAV_CIVIC_AND_RELIGION</Tag>
@@ -83,5 +83,68 @@
 		<German>Bevorzugte Staatsform und Religion</German>
 		<Italian>Forme di governo e Religioni preferite</Italian>
 		<Spanish>Principio y religi&#243;n favoritos</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEDIA_UNIQUE_UNIT_BUILDING</Tag>
+		<English>Unique Unit and Building</English>
+		<French>Unit&#233; et b&#226;timent uniques</French>
+		<German>Einzigartige Einheit und einzigartiges Geb&#228;ude</German>
+		<Italian>Unit&#224; ed edificio unici</Italian>
+		<Spanish>Unidad y edificio &#250;nicos</Spanish>
+		<Portuguese>Unique Unit and Building</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEDIA_UPGRADES_FROM</Tag>
+		<English>Upgrades From</English>
+		<French>Am&#233;lioration de</French>
+		<German>Modernisierung von</German>
+		<Italian>Aggiornamento da</Italian>
+		<Spanish>Mejora de</Spanish>
+		<Portuguese>Upgrades From</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEDIA_PREFERRED_BY</Tag>
+		<English>Preferred By</English>
+		<French>Pr&#233;f&#233;r&#233; par</French>
+		<German>Bevorzugt von</German>
+		<Italian>Preferito da</Italian>
+		<Spanish>Preferido por</Spanish>
+		<Portuguese>Preferred By</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEDIA_CATEGORY_WORLD_WONDER</Tag>
+		<English>World Wonders</English>
+		<French>Merveilles du monde</French>
+		<German>Weltwunder</German>
+		<Italian>Meraviglie del mondo</Italian>
+		<Spanish>Maravillas del mundo</Spanish>
+		<Portuguese>World Wonders</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEDIA_CATEGORY_NATIONAL_PROJECT</Tag>
+		<English>National Projects</English>
+		<French>Projets nationaux</French>
+		<German>Nationale Projekte</German>
+		<Italian>Progetti nazionali</Italian>
+		<Spanish>Proyectos nacionales</Spanish>
+		<Portuguese>National Projects</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEDIA_CATEGORY_WORLD_PROJECT</Tag>
+		<English>World Projects</English>
+		<French>Projets mondiaux</French>
+		<German>Weltprojekte</German>
+		<Italian>Progetti mondiali</Italian>
+		<Spanish>Proyectos mundiales</Spanish>
+		<Portuguese>World Projects</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEDIA_NATIONAL_BUILDING</Tag>
+		<English>National Building</English>
+		<French>B&#226;timent national</French>
+		<German>Nationales Geb&#228;ude</German>
+		<Italian>Edificio nazionale</Italian>
+		<Spanish>Edificio nacional</Spanish>
+		<Portuguese>National Building</Portuguese>
 	</TEXT>
 </Civ4GameText>

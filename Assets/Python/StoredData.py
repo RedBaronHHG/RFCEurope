@@ -1,4 +1,4 @@
-from Core import civilizations
+from Core import civilizations, gc  # HHG: + gc
 from CoreTypes import Civ, RandomEvent
 from MiscData import NUM_CRUSADES
 from PyUtils import rand
@@ -204,7 +204,7 @@ class GameData(BaseData):
         self.init_mercenaries()
         self.init_civics_values()
 
-        self.ignore_ai_uhv = True
+        self.ignore_ai_uhv = gc.getDefineINT("NO_AI_UHV_CHECKS") == 1  # HHG: was True (overrode the define)
         self.next_turn_ai_war = -1
 
 

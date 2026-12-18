@@ -685,6 +685,8 @@ public:
   // BUG - Unit Name - end
   DllExport const wchar *getNameKey() const; // Exposed to Python
   const CvWString &getNameNoDesc() const;    // Exposed to Python
+  const wchar *getMessageNameKey() const; // HHG: unit type key for barbarian group units (combat messages)
+  CvWString getGroupSuffix() const;        // HHG: " of the <group>" for barbarian group units, else empty
   void setName(const CvWString szNewValue);  // Exposed to Python
 
   // Script data needs to be a narrow string for pickling in Python

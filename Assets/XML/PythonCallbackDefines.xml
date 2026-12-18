@@ -50,7 +50,7 @@
 	</Define>
 	<Define>
 		<DefineName>USE_GET_BUILDING_COST_MOD_CALLBACK</DefineName>
-		<iDefineIntVal>1</iDefineIntVal>
+		<iDefineIntVal>0</iDefineIntVal>	<!-- HHG: was 1 - BUG answers every call with -1 (no change) without reaching CvGameUtils, so the result stays the same; saves the Python call in every building cost query -->
 	</Define>
 	<Define>
 		<DefineName>USE_GET_CITY_FOUND_VALUE_CALLBACK</DefineName>

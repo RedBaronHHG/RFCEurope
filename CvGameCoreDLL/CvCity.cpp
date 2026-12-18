@@ -2946,6 +2946,55 @@ int CvCity::getProductionNeeded(BuildingTypes eBuilding) const
     }
   }
 
+  // HHG - start: wonder cost discounts for the owner from CIV4BuildingInfos.xml (Borgund -40% religious buildings, Blue
+  // Mosque -20% in the other cities for buildings the capital has; added up as RFCE's Python rule, which was never reached)
+  {
+    static std::vector<BuildingTypes> s_aeCostWonders; // buildings that carry a cost modifier (XML is loaded once)
+    static bool s_bCostWondersInit = false;
+    if (!s_bCostWondersInit)
+    {
+      for (int iI = 0; iI < GC.getNumBuildingInfos(); iI++)
+      {
+        CvBuildingInfo &kInfo = GC.getBuildingInfo((BuildingTypes)iI);
+        bool bAny = (kInfo.getCapitalBuildingCostModifier() != 0);
+        for (int iJ = 0; !bAny && iJ < GC.getNumBuildingClassInfos(); iJ++)
+        {
+          bAny = (kInfo.getBuildingCostModifier(iJ) != 0);
+        }
+        if (bAny)
+        {
+          s_aeCostWonders.push_back((BuildingTypes)iI);
+        }
+      }
+      s_bCostWondersInit = true;
+    }
+    int iCostModifier = 0;
+    CvPlayer &kOwner = GET_PLAYER(getOwnerINLINE());
+    int iClass = GC.getBuildingInfo(eBuilding).getBuildingClassType();
+    for (int iW = 0; iW < (int)s_aeCostWonders.size(); iW++)
+    {
+      CvBuildingInfo &kWonder = GC.getBuildingInfo(s_aeCostWonders[iW]);
+      if (kOwner.getBuildingClassCount((BuildingClassTypes)kWonder.getBuildingClassType()) > 0)
+      {
+        iCostModifier += kWonder.getBuildingCostModifier(iClass);
+        if (kWonder.getCapitalBuildingCostModifier() != 0)
+        {
+          CvCity *pCapital = kOwner.getCapitalCity();
+          if (pCapital != NULL && pCapital != this && pCapital->getNumActiveBuilding(eBuilding) > 0)
+          {
+            iCostModifier += kWonder.getCapitalBuildingCostModifier();
+          }
+        }
+      }
+    }
+    if (iCostModifier != 0)
+    {
+      iProductionNeeded *= std::max(0, 100 + iCostModifier);
+      iProductionNeeded /= 100;
+    }
+  }
+  // HHG - end
+
   return iProductionNeeded;
 }
 
@@ -9470,9 +9519,10 @@ int CvCity::getAdditionalBaseCommerceRateByBuildingImpl(CommerceTypes eIndex, Bu
     }
     if (kBuilding.getGlobalReligionCommerce() != NO_RELIGION)
     {
-      iExtraRate +=
+      // HHG: capped at MAX_COM_SHRINE as the real shrine income (getBuildingCommerceByBuilding); the AI estimate was uncapped
+      iExtraRate += std::min(MAX_COM_SHRINE,
           GC.getReligionInfo((ReligionTypes)(kBuilding.getGlobalReligionCommerce())).getGlobalReligionCommerce(eIndex) *
-          GC.getGameINLINE().countReligionLevels((ReligionTypes)(kBuilding.getGlobalReligionCommerce()));
+          GC.getGameINLINE().countReligionLevels((ReligionTypes)(kBuilding.getGlobalReligionCommerce())));
     }
     if (kBuilding.getGlobalCorporationCommerce() != NO_CORPORATION)
     {
@@ -13228,6 +13278,12 @@ void CvCity::doProduction(bool bAllowNoProduction)
 
   if (!bAllowNoProduction && !isProduction())
   {
+    // HHG: a human city with an empty build queue keeps this turn's production as overflow (was lost, e.g. after a
+    // city flipped to the player and the production question came only at the next turn start)
+    if (isHuman() && !isProductionAutomated() && !isDisorder())
+    {
+      changeOverflowProduction(getCurrentProductionDifference(false, false), getProductionModifier());
+    }
     return;
   }
 

@@ -1530,7 +1530,10 @@ class CvCustomizableDomesticAdvisor:
         nExitTextWidth = CyInterface().determineWidth(
             localText.getText("TXT_KEY_PEDIA_SCREEN_EXIT", ()).upper()
         )
-        self.X_SPLIT = self.X_EXIT - 50 - nExitTextWidth
+        # HHG: the exit text is drawn right-justified at X_EXIT in the title font, measured here in the normal font; count
+        # it twice and keep the button (28 px) and a gap of 12 px left of it (German "VERLASSEN" reached under the button;
+        # 1.5 times was not enough)
+        self.X_SPLIT = self.X_EXIT - nExitTextWidth * 2 - 28 - 12
         self.Y_SPLIT = self.Y_TEXT - 8
 
         # BUG - Colony Split - end

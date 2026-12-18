@@ -333,7 +333,9 @@ class CvHallOfFameScreen:
     
 # BUG - Win/Loss Info - start
     def isReplayWinner(self, replay):
-        szWinText = localText.getText("TXT_KEY_GAME_WON", ("(.*)", "(.*)"))
+        # HHG: escape the text (German starts with "***" = invalid pattern), only the two names are wildcards
+        szWinText = localText.getText("TXT_KEY_GAME_WON", ("HHGWINNERX", "HHGVICTORYX"))
+        szWinText = re.escape(szWinText).replace("HHGWINNERX", "(.*)").replace("HHGVICTORYX", "(.*)")
         reWinText = re.compile(szWinText)
         leaderGroup = 1
         typeGroup = 2

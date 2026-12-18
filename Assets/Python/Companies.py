@@ -429,11 +429,11 @@ def getCityValue(city, iCompany):
         elif iCompany == Company.CALATRAVA:
             iValue -= 2
     if owner.getCivics(5) == Civic.OCCUPATION:
-        if iCompany in [
+        if iCompany in [  # HHG: was [HOSPITALLERS, TEMPLARS, iCompany, iCompany == CALATRAVA]: true for every company
             Company.HOSPITALLERS,
             Company.TEMPLARS,
-            iCompany,
-            iCompany == Company.CALATRAVA,
+            Company.TEUTONS,
+            Company.CALATRAVA,
         ]:
             iValue += 1
 

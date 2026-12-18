@@ -53,7 +53,7 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Monarch</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_EMPEROR</Tag>
@@ -78,42 +78,42 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Emperor</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_VICEROY_HELP</Tag>
 		<English>Viceroy is a relatively easy difficulty level - good for when you want to try a new strategy. Barbarians are not too strong and your people are more forgiving, resulting in higher stability. You might find the UHVs too easy after a few games with RFCE.</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>Vice-roi est un niveau de difficult&#233; plut&#244;t facile, id&#233;al pour essayer une nouvelle strat&#233;gie. Les barbares ne sont pas trop forts et votre peuple est plus indulgent, ce qui donne une meilleure stabilit&#233;. Apr&#232;s quelques parties de RFCE, les objectifs historiques pourraient vous sembler trop faciles.</French>
+		<German>Vizek&#246;nig ist eine recht leichte Schwierigkeitsstufe - gut, um eine neue Strategie auszuprobieren. Die Barbaren sind nicht allzu stark und Euer Volk ist nachsichtiger, was zu h&#246;herer Stabilit&#228;t f&#252;hrt. Nach einigen Partien RFCE k&#246;nnten Euch die UHVs zu leicht erscheinen.</German>
+		<Italian>Vicer&#233; &#232; un livello di difficolt&#224; piuttosto facile, adatto per provare una nuova strategia. I barbari non sono troppo forti e il tuo popolo &#232; pi&#249; indulgente, il che d&#224; una stabilit&#224; maggiore. Dopo qualche partita a RFCE, gli obiettivi storici potrebbero sembrarti troppo facili.</Italian>
+		<Spanish>Virrey es un nivel de dificultad bastante f&#225;cil, ideal para probar una nueva estrategia. Los b&#225;rbaros no son demasiado fuertes y tu pueblo es m&#225;s indulgente, lo que da m&#225;s estabilidad. Tras unas cuantas partidas de RFCE, los objetivos hist&#243;ricos podr&#237;an parecerte demasiado f&#225;ciles.</Spanish>
+		<Portuguese>Viceroy is a relatively easy difficulty level - good for when you want to try a new strategy. Barbarians are not too strong and your people are more forgiving, resulting in higher stability. You might find the UHVs too easy after a few games with RFCE.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_MONARCH_HELP</Tag>
 		<English>The challenges definitely start to ramp up on Monarch. Barbarians are a threat now, upkeep is higher, your people are harder to please so you may run into frequent stability issues, and your computer opponents are just plain smarter. This is the most balanced level for RFCE, the UHVs should be fairly challenging.</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>Les difficult&#233;s augmentent nettement au niveau Monarque. Les barbares deviennent une menace, l'entretien est plus &#233;lev&#233;, votre peuple est plus difficile &#224; satisfaire, ce qui peut causer de fr&#233;quents probl&#232;mes de stabilit&#233;, et vos adversaires sont tout simplement plus intelligents. C'est le niveau le plus &#233;quilibr&#233; de RFCE ; les objectifs historiques devraient &#234;tre un vrai d&#233;fi.</French>
+		<German>Auf Monarch nehmen die Herausforderungen deutlich zu. Barbaren sind nun eine Bedrohung, der Unterhalt ist h&#246;her, Euer Volk ist schwerer zufriedenzustellen, sodass h&#228;ufiger Stabilit&#228;tsprobleme auftreten k&#246;nnen, und Eure Gegner sind schlicht kl&#252;ger. Dies ist die ausgewogenste Stufe f&#252;r RFCE; die UHVs sollten eine echte Herausforderung sein.</German>
+		<Italian>A livello Monarca le sfide crescono nettamente. I barbari diventano una minaccia, il mantenimento &#232; pi&#249; alto, il tuo popolo &#232; pi&#249; difficile da accontentare, con frequenti problemi di stabilit&#224;, e gli avversari sono semplicemente pi&#249; abili. &#200; il livello pi&#249; equilibrato di RFCE; gli obiettivi storici dovrebbero essere una vera sfida.</Italian>
+		<Spanish>En el nivel Monarca los retos aumentan claramente. Los b&#225;rbaros se vuelven una amenaza, el mantenimiento es mayor, tu pueblo es m&#225;s dif&#237;cil de contentar, lo que puede causar frecuentes problemas de estabilidad, y tus rivales son sencillamente m&#225;s listos. Es el nivel m&#225;s equilibrado de RFCE; los objetivos hist&#243;ricos deber&#237;an ser un verdadero reto.</Spanish>
+		<Portuguese>The challenges definitely start to ramp up on Monarch. Barbarians are a threat now, upkeep is higher, your people are harder to please so you may run into frequent stability issues, and your computer opponents are just plain smarter. This is the most balanced level for RFCE, the UHVs should be fairly challenging.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_EMPEROR_HELP</Tag>
 		<English>Are you ready to be an Emperor? If so, you will need to prove yourself by overcoming a lot of difficulties. Raging barbarians, strong opponents and difficult finances, while it is much harder to keep your people statisifed, thus your state stable. Can you achieve all UHVs in time? This is a true test for Civ experts.</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>&#202;tes-vous pr&#234;t &#224; &#234;tre empereur ? Alors vous devrez faire vos preuves face &#224; de nombreuses difficult&#233;s : barbares d&#233;cha&#238;n&#233;s, adversaires puissants et finances difficiles, tandis qu'il est bien plus dur de satisfaire votre peuple et donc de garder votre &#201;tat stable. Pouvez-vous atteindre tous les objectifs historiques &#224; temps ? Une v&#233;ritable &#233;preuve pour les experts de Civ.</French>
+		<German>Seid Ihr bereit, Kaiser zu sein? Dann m&#252;sst Ihr Euch gegen viele Widrigkeiten behaupten: w&#252;tende Barbaren, starke Gegner und schwierige Finanzen, und es ist viel schwerer, Euer Volk zufriedenzustellen und so Euren Staat stabil zu halten. K&#246;nnt Ihr alle UHVs rechtzeitig erreichen? Eine wahre Pr&#252;fung f&#252;r Civ-Experten.</German>
+		<Italian>Sei pronto a essere imperatore? Allora dovrai dimostrarlo superando molte difficolt&#224;: barbari scatenati, avversari forti e finanze difficili, mentre &#232; molto pi&#249; duro accontentare il popolo e quindi tenere stabile lo Stato. Riuscirai a raggiungere in tempo tutti gli obiettivi storici? Una vera prova per gli esperti di Civ.</Italian>
+		<Spanish>&#191;Est&#225;s listo para ser emperador? Entonces tendr&#225;s que demostrarlo superando muchas dificultades: b&#225;rbaros desatados, rivales fuertes y finanzas dif&#237;ciles, mientras es mucho m&#225;s dif&#237;cil contentar a tu pueblo y mantener as&#237; estable tu Estado. &#191;Lograr&#225;s todos los objetivos hist&#243;ricos a tiempo? Una verdadera prueba para los expertos en Civ.</Spanish>
+		<Portuguese>Are you ready to be an Emperor? If so, you will need to prove yourself by overcoming a lot of difficulties. Raging barbarians, strong opponents and difficult finances, while it is much harder to keep your people statisifed, thus your state stable. Can you achieve all UHVs in time? This is a true test for Civ experts.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LANGUAGE_5</Tag>
 		<English>Portuguese</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>Portugais</French>
+		<German>Portugisisch</German>
+		<Italian>Portoghese</Italian>
+		<Spanish>Portugu&#233;s</Spanish>
 		<Portuguese>Portugu&#234;s</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -183,7 +183,7 @@
 		<Tag>TXT_KEY_BC</Tag>
 		<English>BC</English>
 		<French>av. J.-C.</French>
-		<German>v. Chr.</German>
+		<German>v.Chr.</German>
 		<Italian>a.C.</Italian>
 		<Spanish>a.C.</Spanish>
 		<Portuguese>AC</Portuguese>
@@ -192,7 +192,7 @@
 		<Tag>TXT_KEY_AD</Tag>
 		<English>AD</English>
 		<French>ap. J.-C.</French>
-		<German>n. Chr.</German>
+		<German>n.Chr.</German>
 		<Italian>d.C.</Italian>
 		<Spanish>d.C.</Spanish>
 		<Portuguese>DC</Portuguese>
@@ -264,7 +264,7 @@
 		<Tag>TXT_KEY_FOUNDED_BEFORE_START</Tag>
 		<English>Good Ol' Days</English>
 		<French>Haut Moyen &#194;ge</French>
-		<German>Fr&#252;hes Mittelalter</German>
+		<German>Gute Alte Zeit</German>
 		<Italian>Alto Medioevo</Italian>
 		<Spanish>Alta Edad Media</Spanish>
 		<Portuguese>Alta Idade M&#233;dia</Portuguese>
@@ -273,7 +273,7 @@
 		<Tag>TXT_KEY_FOUNDED_BEFORE_ERA</Tag>
 		<English>Before our Age</English>
 		<French>Haut Moyen &#194;ge</French>
-		<German>Fr&#252;hes Mittelalter</German>
+		<German>Vor unserer Zeit</German>
 		<Italian>Alto Medioevo</Italian>
 		<Spanish>Alta Edad Media</Spanish>
 		<Portuguese>Alta Idade M&#233;dia</Portuguese>
@@ -282,7 +282,7 @@
 		<Tag>TXT_KEY_FOUNDED_BEFORE_500AD</Tag>
 		<English>Before 500 AD</English>
 		<French>Haut Moyen &#194;ge</French>
-		<German>Fr&#252;hes Mittelalter</German>
+		<German>Vor 500 n.Chr.</German>
 		<Italian>Alto Medioevo</Italian>
 		<Spanish>Alta Edad Media</Spanish>
 		<Portuguese>Alta Idade M&#233;dia</Portuguese>
@@ -291,7 +291,7 @@
 		<Tag>TXT_KEY_FOUNDED_BEFORE_1200AD</Tag>
 		<English>Before 1200 AD</English>
 		<French>Haut Moyen &#194;ge</French>
-		<German>Fr&#252;hes Mittelalter</German>
+		<German>Vor 1200 n.Chr.</German>
 		<Italian>Alto Medioevo</Italian>
 		<Spanish>Alta Edad Media</Spanish>
 		<Portuguese>Alta Idade M&#233;dia</Portuguese>
@@ -300,7 +300,7 @@
 		<Tag>TXT_KEY_MISC_FOUNDED</Tag>
 		<English>Founded: %s1_DateStr</English>
 		<French>Haut Moyen &#194;ge</French>
-		<German>Fr&#252;hes Mittelalter</German>
+		<German>Gegr&#252;ndet: %s1_DateStr</German>
 		<Italian>Alto Medioevo</Italian>
 		<Spanish>Alta Edad Media</Spanish>
 		<Portuguese>Alta Idade M&#233;dia</Portuguese>
@@ -308,26 +308,26 @@
 	<TEXT>
 		<Tag>TXT_KEY_INFO_UNKNOWN_CITY</Tag>
 		<English>Unknown city</English>
-		<French>Unknown city</French>
-		<German>Unknown city</German>
-		<Italian>Unknown city</Italian>
-		<Spanish>Unknown city</Spanish>
+		<French>Ville inconnue</French>
+		<German>Unbekannte Stadt</German>
+		<Italian>Citt&#224; sconosciuta</Italian>
+		<Spanish>Ciudad desconocida</Spanish>
 		<Portuguese>Unknown city</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INFO_WONDER_CITY_NAME</Tag>
 		<English>City: %s1_CityStr</English>
-		<French>City: %s1_CityStr</French>
-		<German>City: %s1_CityStr</German>
-		<Italian>City: %s1_CityStr</Italian>
-		<Spanish>City: %s1_CityStr</Spanish>
+		<French>Ville : %s1_CityStr</French>
+		<German>Stadt: %s1_CityStr</German>
+		<Italian>Citt&#224;: %s1_CityStr</Italian>
+		<Spanish>Ciudad: %s1_CityStr</Spanish>
 		<Portuguese>City: %s1_CityStr</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INFO_WONDER_DATE</Tag>
 		<English>Completed: %s1_DateStr</English>
 		<French>Date: %s1_DateStr</French>
-		<German>Date: %s1_DateStr</German>
+		<German>Datum: %s1_DateStr</German>
 		<Italian>Date: %s1_DateStr</Italian>
 		<Spanish>Date: %s1_DateStr</Spanish>
 		<Portuguese>Date: %s1_DateStr</Portuguese>
@@ -335,10 +335,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_INFO_WONDER_CIV_NAME</Tag>
 		<English>Civ: %s1_CivStr</English>
-		<French>Civ: %s1_CivStr</French>
-		<German>Civ: %s1_CivStr</German>
-		<Italian>Civ: %s1_CivStr</Italian>
-		<Spanish>Civ: %s1_CivStr</Spanish>
+		<French>Civ. : %s1_CivStr</French>
+		<German>Ziv: %s1_CivStr</German>
+		<Italian>Civ.: %s1_CivStr</Italian>
+		<Spanish>Civ.: %s1_CivStr</Spanish>
 		<Portuguese>Civ: %s1_CivStr</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -353,7 +353,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_MM_SCIENCE</Tag>
 		<English>[ICON_BULLET]Science: </English>
-		<French>[ICON_BULLET]Science: </French>
+		<French>[ICON_BULLET]Science : </French>
 		<German>[ICON_BULLET]Wissenschaft: </German>
 		<Italian>[ICON_BULLET]Scienza: </Italian>
 		<Spanish>[ICON_BULLET]Ciencia: </Spanish>
@@ -371,7 +371,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_MM_PRODUCTION</Tag>
 		<English>[ICON_BULLET]Production: </English>
-		<French>[ICON_BULLET]Production: </French>
+		<French>[ICON_BULLET]Production : </French>
 		<German>[ICON_BULLET]Produktion: </German>
 		<Italian>[ICON_BULLET]Produzione: </Italian>
 		<Spanish>[ICON_BULLET]Producci&#243;n: </Spanish>
@@ -380,7 +380,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_MM_CULTURE</Tag>
 		<English>[ICON_BULLET]Culture: </English>
-		<French>[ICON_BULLET]Culture: </French>
+		<French>[ICON_BULLET]Culture : </French>
 		<German>[ICON_BULLET]Kultur: </German>
 		<Italian>[ICON_BULLET]Cultura: </Italian>
 		<Spanish>[ICON_BULLET]Cultura: </Spanish>
@@ -487,21 +487,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_CHECKF2</Tag>
-		<English>Check the Interior Advisor (F2) for details</English>
-		<French>Consulter le Conseiller aux affaires int&#233;rieures (F2) pour de plus amples d&#233;tails</French>
-		<German>Einzelheiten im Inlandsberater (F2)</German>
-		<Italian>Per avere ulteriori dettagli consulta il Consigliere per gli interni (F2)</Italian>
-		<Spanish>Revisa el Consejero de Interior [F2] para obtener m&#225;s detalles.</Spanish>
-		<Portuguese>Consulte o Conselheiro do Interior (F2) para maiores detalhes</Portuguese>
+		<English>Check the Finance and Stability Advisor (F2) for details</English>
+		<French>D&#233;tails dans le conseiller financier et de stabilit&#233; (F2)</French>
+		<German>Einzelheiten im Finanz- und Stabilit&#228;tsberater (F2)</German>
+		<Italian>Dettagli nel consigliere delle finanze e della stabilit&#224; (F2)</Italian>
+		<Spanish>Detalles en el consejero de finanzas y estabilidad (F2)</Spanish>
+		<Portuguese>Check the Finance and Stability Advisor (F2) for details</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_VICTORY_CHECKF8</Tag>
-		<English>Check the Victory Conditions (F8) for details</English>
-		<French>Consulter les conditions de victoire (F8) pour de plus amples d&#233;tails</French>
-		<German>Einzelheiten in den Siegbedingungen (F8)</German>
-		<Italian>Per ulteriori dettagli consulta le Condizioni di vittoria (F8)</Italian>
-		<Spanish>Revisa las condiciones para la victoria [F8] para obtener m&#225;s detalles.</Spanish>
-		<Portuguese>Consulte as Condi&#231;&#245;es de Vit&#243;ria (F8) para maiores detalhes</Portuguese>
+		<English>Check the Victory Conditions (F10) for details</English>
+		<French>Consulter les conditions de victoire (F10) pour de plus amples d&#233;tails</French>
+		<German>Einzelheiten in den Siegvarianten (F10)</German>
+		<Italian>Per ulteriori dettagli consulta le Condizioni di vittoria (F10)</Italian>
+		<Spanish>Revisa las condiciones para la victoria [F10] para obtener m&#225;s detalles.</Spanish>
+		<Portuguese>Consulte as Condi&#231;&#245;es de Vit&#243;ria (F10) para maiores detalhes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_PLAYER_GOLDEN_AGE_BEGINS</Tag>
@@ -587,10 +587,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_CARGO</Tag>
 		<English>Cargo Capacity</English>
-		<French>Cargo Capacity</French>
-		<German>Cargo Capacity</German>
-		<Italian>Cargo Capacity</Italian>
-		<Spanish>Cargo Capacity</Spanish>
+		<French>Capacit&#233; de transport</French>
+		<German>Ladekapazit&#228;t</German>
+		<Italian>Capacit&#224; di carico</Italian>
+		<Spanish>Capacidad de carga</Spanish>
 		<Russian>Cargo Capacity</Russian>
 	</TEXT>
 	<TEXT>
@@ -600,7 +600,7 @@
 		<German>Na sch&#246;n, weiter geht's ...</German>
 		<Italian>Molto bene, continua pure...</Italian>
 		<Spanish>Muy bien, seguid as&#237;...</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Very well, carry on then...</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_ACCOMPLISHED_MORE</Tag>
@@ -609,52 +609,52 @@
 		<German>Wie ist die Lage?</German>
 		<Italian>Qual &#232; il grande piano?</Italian>
 		<Spanish>&#191;Cu&#225;l es la visi&#243;n de conjunto?</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>What's the Big Picture?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_UNITCOMBAT_ARCHER</Tag>
 		<English>Congratulations, you have trained your first Archery Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! These units get a special first-strike ability that allows them a chance to hit their opponent before regular combat begins.</English>
 		<French>F&#233;licitations, vous venez d'entra&#238;ner votre premi&#232;re unit&#233; d'archers ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) &#224; %s2City_Name ! Ces unit&#233;s b&#233;n&#233;ficient d'une premi&#232;re attaque qui leur laisse une chance de toucher leur adversaire avant le d&#233;but du combat.</French>
-		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Eure erste Bogensch&#252;tzeneinheit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name errichtet! Diese Einheiten besitzen eine spezielle Erstangriffsf&#228;higkeit, die es ihnen erlaubt, den Gegner bereits anzugreifen, bevor der regul&#228;re Kampf beginnt.</German>
+		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Eure erste Bogensch&#252;tzeneinheit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name ausgebildet! Diese Einheiten besitzen eine spezielle Erstangriffsf&#228;higkeit, die es ihnen erlaubt, den Gegner bereits anzugreifen, bevor der regul&#228;re Kampf beginnt.</German>
 		<Italian>Congratulazioni, hai realizzato la tua prima unit&#224; ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) a %s2City_Name! Queste unit&#224; possiedono l'abilit&#224; speciale attacco improvviso, che fornisce la possibilit&#224; di colpire il nemico prima dell'inizio del combattimento.</Italian>
 		<Spanish>Felicidades, hab&#233;is entrenado en %s2City_Name a vuestra primera unidad con proyectiles, [NUM1:un:una:unos:unas] [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]. Estas unidades tienen la capacidad especial de ataque de iniciativa, que les permite intentar alcanzar a sus oponentes antes de que empiece el combate normal.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations, you have trained your first Archery Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! These units get a special first-strike ability that allows them a chance to hit their opponent before regular combat begins.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_UNITCOMBAT_LIGHT_CAVALRY</Tag>
 		<English>Congratulations, you have trained your first Light Cavalry Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! These units can move very fast, allowing them to wreak havoc behind enemy lines.</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, vous avez entra&#238;n&#233; votre premi&#232;re unit&#233; de cavalerie l&#233;g&#232;re ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) &#224; %s2City_Name ! Ces unit&#233;s sont tr&#232;s rapides et peuvent semer le chaos derri&#232;re les lignes ennemies.</French>
+		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Eure erste Leichte Kavalerieeinheit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name ausgebildet! Diese Einheiten bewegen sich sehr schnell, was ihnen erlaubt hinter den feindlichen Linien Verw&#252;stung zu verursachen.</German>
+		<Italian>Congratulazioni, hai addestrato la tua prima unit&#224; di cavalleria leggera ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) a %s2City_Name! Queste unit&#224; sono molto veloci e possono seminare il caos dietro le linee nemiche.</Italian>
+		<Spanish>&#161;Enhorabuena, has entrenado tu primera unidad de caballer&#237;a ligera ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) en %s2City_Name! Estas unidades son muy r&#225;pidas y pueden sembrar el caos tras las l&#237;neas enemigas.</Spanish>
+		<Portuguese>Congratulations, you have trained your first Light Cavalry Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! These units can move very fast, allowing them to wreak havoc behind enemy lines.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_UNITCOMBAT_HEAVY_CAVALRY</Tag>
 		<English>Congratulations, you have trained your first Heavy Cavalry Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! The strongest units in the medieval armies, while still considerably fast. If you have access to both iron and horse, don't hesitate to build them!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, vous avez entra&#238;n&#233; votre premi&#232;re unit&#233; de cavalerie lourde ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) &#224; %s2City_Name ! Ce sont les unit&#233;s les plus fortes des arm&#233;es m&#233;di&#233;vales, et elles restent assez rapides. Si vous avez acc&#232;s au fer et aux chevaux, n'h&#233;sitez pas &#224; en construire !</French>
+		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Eure erste Schwere Kavalerieeinheit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name ausgebildet! Die st&#228;rksten Einheiten in mittelalterlichen Armeen, und wesentlich schnell. Falls ihr Zugriff auf Eisen und Pferde habt scheut nicht dvor zur&#252;ck welche auszubilden!</German>
+		<Italian>Congratulazioni, hai addestrato la tua prima unit&#224; di cavalleria pesante ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) a %s2City_Name! Sono le unit&#224; pi&#249; forti degli eserciti medievali e restano piuttosto veloci. Se hai accesso a ferro e cavalli, non esitare ad addestrarle!</Italian>
+		<Spanish>&#161;Enhorabuena, has entrenado tu primera unidad de caballer&#237;a pesada ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) en %s2City_Name! Son las unidades m&#225;s fuertes de los ej&#233;rcitos medievales y siguen siendo bastante r&#225;pidas. Si tienes acceso a hierro y caballos, &#161;no dudes en entrenarlas!</Spanish>
+		<Portuguese>Congratulations, you have trained your first Heavy Cavalry Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! The strongest units in the medieval armies, while still considerably fast. If you have access to both iron and horse, don't hesitate to build them!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_UNITCOMBAT_POLEARM</Tag>
 		<English>Congratulations, you have trained your first Polearm Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! They are effective against both Light and Heavy Cavalry units - use them to break the mounted dominance on the battlefields!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, vous avez entra&#238;n&#233; votre premi&#232;re unit&#233; d'hast ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) &#224; %s2City_Name ! Elles sont efficaces contre la cavalerie l&#233;g&#232;re comme lourde : servez-vous-en pour briser la domination des cavaliers sur les champs de bataille !</French>
+		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Eure erste Stangenwaffeneinheit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name ausgebildet! Diese Einheiten sind effektiv gegen Leicht und Schwere Kavalerieeinheiten - verwendet sie um die berittene Dominanz auf dem Schlachtfeld zu brechen!</German>
+		<Italian>Congratulazioni, hai addestrato la tua prima unit&#224; di armi in asta ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) a %s2City_Name! Sono efficaci contro la cavalleria leggera e pesante: usale per spezzare il predominio dei cavalieri sui campi di battaglia!</Italian>
+		<Spanish>&#161;Enhorabuena, has entrenado tu primera unidad de armas de asta ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) en %s2City_Name! Son eficaces contra la caballer&#237;a ligera y pesada: &#161;&#250;salas para romper el dominio de los jinetes en los campos de batalla!</Spanish>
+		<Portuguese>Congratulations, you have trained your first Polearm Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! They are effective against both Light and Heavy Cavalry units - use them to break the mounted dominance on the battlefields!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_UNITCOMBAT_HEAVY_INFANTRY</Tag>
 		<English>Congratulations, you have trained your first Heavy Infantry Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! These melee units form the backbone of your armies.</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, vous avez entra&#238;n&#233; votre premi&#232;re unit&#233; d'infanterie lourde ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) &#224; %s2City_Name ! Ces unit&#233;s de m&#234;l&#233;e forment l'&#233;pine dorsale de vos arm&#233;es.</French>
+		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Eure erste Schwere Infanterieeinheit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name ausgebildet! Diese Nahkampfeinheiten bilden das R&#252;ckgrat Eurer Armeen!</German>
+		<Italian>Congratulazioni, hai addestrato la tua prima unit&#224; di fanteria pesante ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) a %s2City_Name! Queste unit&#224; da mischia sono la spina dorsale dei tuoi eserciti.</Italian>
+		<Spanish>&#161;Enhorabuena, has entrenado tu primera unidad de infanter&#237;a pesada ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) en %s2City_Name! Estas unidades cuerpo a cuerpo son la columna vertebral de tus ej&#233;rcitos.</Spanish>
+		<Portuguese>Congratulations, you have trained your first Heavy Infantry Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! These melee units form the backbone of your armies.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_UNITCOMBAT_SIEGE</Tag>
@@ -663,16 +663,16 @@
 		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Eure erste Belagerungseinheit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name errichtet! Diese Einheiten verursachen auf den Gel&#228;ndefeldern, auf denen sie angreifen, Kollateralsch&#228;den und verwunden mehrere feindliche Einheiten gleichzeitig.</German>
 		<Italian>Congratulazioni, hai realizzato la tua prima unit&#224; d'assedio ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) a %s2City_Name! Queste unit&#224; infliggono danni collaterali nelle caselle attaccate, danneggiando pi&#249; nemici con un colpo.</Italian>
 		<Spanish>Felicidades, hab&#233;is entrenado en %s2City_Name a vuestra primera unidad de asedio, [NUM1:un:una:unos:unas] [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]. Estas unidades pueden causar da&#241;os colaterales en las casillas que ataquen y alcanzar as&#237; a varios enemigos a la vez.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations, you have trained your first Siege Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! These units cause collateral damage to the tiles they attack, damaging multiple units at once.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_UNITCOMBAT_GUN</Tag>
 		<English>Congratulations, you have trained your first Gunpowder Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! All units whose weaponry is based on gunpowder can ignore man-made city fortifications.</English>
 		<French>F&#233;licitations, vous venez d'entra&#238;ner votre premi&#232;re unit&#233; &#233;quip&#233;e d'armes &#224; feu ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) &#224; %s2City_Name ! Toutes les unit&#233;s &#233;quip&#233;es d'armes &#224; feu peuvent ignorer les fortifications construites par l'homme.</French>
-		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Eure erste Schie&#223;pulver-Einheit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name errichtet! F&#252;r alle Einheiten mit Schie&#223;pulverbewaffnung sind von Menschenhand errichtete Stadtbefestigungen kein Problem.</German>
+		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Eure erste Schie&#223;pulvereinheit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name ausgebildet! Alle Schie&#223;pulvereinheiten k&#246;nnen von Menschen errichtete Stadtbefestigungen ignorieren.</German>
 		<Italian>Congratulazioni, hai realizzato la tua prima unit&#224; con armi da fuoco ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) a %s2City_Name! Tutte le unit&#224; con armi da fuoco possono ignorare le fortificazioni artificiali delle citt&#224;.</Italian>
 		<Spanish>Felicidades, hab&#233;is entrenado en %s2City_Name a vuestra primera unidad con armas de p&#243;lvora, [NUM1:un:una:unos:unas] [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]. Las unidades con armamento de p&#243;lvora no se ven afectadas por las fortificaciones hechas por el hombre.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations, you have trained your first Gunpowder Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! All units whose weaponry is based on gunpowder can ignore man-made city fortifications.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_UNITCOMBAT_NAVAL</Tag>
@@ -681,7 +681,7 @@
 		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Eure erste Marineeinheit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name errichtet! Die Sicherung Eurer K&#252;stenst&#228;dte ist ein wichtiger Faktor f&#252;r die Verteidigungsf&#228;higkeit Eurer Nation. Au&#223;erdem k&#246;nnen Marineeinheiten feindliche St&#228;dte blockieren, so dass sie keine benachbarten Wasser-Gel&#228;ndefelder bearbeiten k&#246;nnen.</German>
 		<Italian>Congratulazioni, hai realizzato la tua prima unit&#224; navale ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) a %s2City_Name! Proteggere le citt&#224; costiere &#232; un punto fondamentale della tua difesa nazionale. Le unit&#224; navali possono bloccare i paesi nemici, impedendo la lavorazione delle caselle d'acqua adiacenti.</Italian>
 		<Spanish>Felicidades, hab&#233;is entrenado en %s2City_Name a vuestra primera unidad naval, [NUM1:un:una:unos:unas] [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]. Proteger las ciudades costeras es una parte crucial de la defensa nacional. Las unidades navales tambi&#233;n pueden someter a bloqueo a las ciudades enemigas, impidi&#233;ndoles faenar en las casillas de agua adyacentes.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations, you have trained your first Naval Unit ([COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT]) in %s2City_Name! Protecting coastal cities is a crucial part your national defense. Naval units can also blockade enemy towns, preventing them from working adjacent water tiles.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_UNIT_PRIVATEER</Tag>
@@ -690,7 +690,7 @@
 		<German>Gl&#252;ckwunsch, Sie haben Ihre erste Einheit [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT] in %s2City_Name ausgebildet! Die Nationalit&#228;t dieser Einheit ist f&#252;r Ihre Gegner unsichtbar, Sie k&#246;nnen mit dieser Einheit also gegnerische Schiffe angreifen, ohne ihnen den Krieg zu erkl&#228;ren. Sie k&#246;nnen auch gegnerische Handelswege blockieren und pl&#252;ndern, ohne Krieg zu f&#252;hren.</German>
 		<Italian>Congratulazioni, hai addestrato la tua prima unit&#224; [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT] in %s2City_Name! La nazionalit&#224; di questa unit&#224; non sar&#224; visibile ai nemici, il che significa che potrai usarla per attaccare le loro navi senza bisogno di dichiarare guerra. Allo stesso modo, potrai anche stringere d'assedio e saccheggiare le rotte commerciali nemiche senza necessit&#224; di essere in guerra.</Italian>
 		<Spanish>&#161;Felicidades! Hab&#233;is entrenado a [NUM1:vuestro primer:vuestra primera:vuestros primeros:vuestras primeras] [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT] en %s2City_Name. Los pabellones de dichas unidades son invisibles para vuestros rivales, por lo que pod&#233;is usarlas para atacar a sus barcos sin declarar la guerra. Tambi&#233;n pod&#233;is bloquear y saquear las rutas comerciales rivales sin tener que estar en guerra.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations, you have trained your first [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT] in %s2City_Name! The nationality of this unit is invisible to your rivals, so you may use it to attack their ships without having to declare war. You may also blockade and plunder rival trade routes without having to be at war.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_UNIT_SPY</Tag>
@@ -699,16 +699,16 @@
 		<German>Gl&#252;ckwunsch, Sie haben Ihre erste Einheit [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT] in %s2City_Name ausgebildet! Da diese Einheit f&#252;r die anderen Spieler unsichtbar ist, k&#246;nnen Sie mit ihr in gegnerische Gebiete vordringen, um Geheiminformationen zu sammeln und Spionagemissionen auszuf&#252;hren. Vergessen Sie jedoch nicht, dass diese Einheiten zwar nicht sichtbar sind, aber dennoch bei Eins&#228;tzen in gegnerischen Gebieten gefasst werden k&#246;nnen und dann m&#246;glicherweise ihre Identit&#228;t preisgeben, was zu Spannungen in Ihren internationalen Beziehungen f&#252;hren w&#252;rde.</German>
 		<Italian>Congratulazioni, hai addestrato la tua prima unit&#224; [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT] in %s2City_Name! Questa unit&#224; non &#232; visibile agli altri giocatori, il che ti permetter&#224; di entrare nel loro territorio per raccogliere informazioni e svolgere missioni di spionaggio. Stai attento, tuttavia, perch&#233; anche se non pu&#242; essere vista, quest'unit&#224; pu&#242; essere catturata quando opera in territorio nemico, con il rischio che riveli la sua identit&#224; e causi quindi tensione nelle relazioni diplomatiche.</Italian>
 		<Spanish>&#161;Felicidades! Hab&#233;is entrenado a [NUM1:vuestro primer:vuestra primera:vuestros primeros:vuestras primeras] [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT] en %s2City_Name. Los pabellones de dichas unidades son invisibles para vuestros rivales, cosa que os permite entrar en su territorio para recoger informaci&#243;n y realizar misiones de espionaje. Sin embargo, id con cuidado: aunque no se la pueda detectar, esta unidad todav&#237;a puede ser apresada mientras opera en territorio rival, con el riesgo de que revele su identidad y la consecuente tensi&#243;n que crear&#237;a en vuestras relaciones internacionales.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations, you have trained your first [COLOR_UNIT_TEXT]%s1Unit_Name[COLOR_REVERT] in %s2City_Name! This unit is invisible to other players, which allows you to enter into their territory to gather intelligence and to perform Espionage Missions. Be aware, however, that even though it cannot be seen, this unit still has a chance to get caught when operating in rival territory, possibly revealing its identity and causing tension in your international relations.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_NATIONAL_WONDER</Tag>
-		<English>Congratulations, you have completed your first National Wonder ([COLOR_BUILDING_TEXT]%s1Building_Name[COLOR_REVERT]) in %s2City_Name! These powerful buildings are useful for specializing your cities - it is wise to plan ahead, though, as only two National Wonders can be built in each one.</English>
-		<French>F&#233;licitations, vous venez de construire votre premi&#232;re merveille ([COLOR_BUILDING_TEXT]%s1Building_Name[COLOR_REVERT]) &#224; %s2City_Name ! Ces puissants &#233;difices permettent de sp&#233;cialiser vos villes. Toutefois, il faut bien planifier leur construction, le nombre de merveilles nationales &#233;tant limit&#233; &#224; 2 par ville.</French>
-		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Euer erstes Nationales Wunder ([COLOR_BUILDING_TEXT]%s1Building_Name[COLOR_REVERT]) in %s2City_Name fertig gestellt! Diese m&#228;chtigen Geb&#228;ude eignen sich f&#252;r die Spezialisierung Eurer St&#228;dte - Bauvorhaben dieser Art sollten allerdings im Voraus geplant werden, da in jeder Stadt nur zwei Nationale Wunder errichtet werden k&#246;nnen.</German>
-		<Italian>Congratulazioni, hai completato la tua prima Meraviglia Nazionale ([COLOR_BUILDING_TEXT]%s1Building_Name[COLOR_REVERT]) a %s2City_Name! Questi potenti edifici sono particolarmente indicati per specializzare le tue citt&#224;. Tuttavia, dovrai progettare con attenzione la loro costruzione, poich&#233; ogni citt&#224; pu&#242; contenere soltanto due Meraviglie Nazionali.</Italian>
-		<Spanish>Felicidades, hab&#233;is completado en %s2City_Name vuestra primera maravilla nacional, [COLOR_BUILDING_TEXT]%s1Unit_Name[COLOR_REVERT]. Estos poderosos edificios son &#250;tiles para especializar las ciudades. Sin embargo, es aconsejable planearlo antes, ya que solo se pueden construir dos maravillas nacionales en cada ciudad.</Spanish>
-		<Portuguese></Portuguese>
+		<English>Congratulations, you have completed your first National Building ([COLOR_BUILDING_TEXT]%s1Building_Name[COLOR_REVERT]) in %s2City_Name! Each of these buildings can be built only once in your civilization.</English>
+		<French>F&#233;licitations, vous avez achev&#233; votre premier b&#226;timent national ([COLOR_BUILDING_TEXT]%s1Building_Name[COLOR_REVERT]) &#224; %s2City_Name ! Chacun de ces b&#226;timents ne peut &#234;tre construit qu'une fois dans votre civilisation.</French>
+		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Euer erstes nationales Geb&#228;ude ([COLOR_BUILDING_TEXT]%s1Building_Name[COLOR_REVERT]) in %s2City_Name fertiggestellt! Jedes dieser Geb&#228;ude kann in Eurem Reich nur einmal errichtet werden.</German>
+		<Italian>Congratulazioni, hai completato il tuo primo edificio nazionale ([COLOR_BUILDING_TEXT]%s1Building_Name[COLOR_REVERT]) a %s2City_Name! Ognuno di questi edifici pu&#242; essere costruito una sola volta nella tua civilt&#224;.</Italian>
+		<Spanish>&#161;Enhorabuena, has completado tu primer edificio nacional ([COLOR_BUILDING_TEXT]%s1Building_Name[COLOR_REVERT]) en %s2City_Name! Cada uno de estos edificios solo puede construirse una vez en tu civilizaci&#243;n.</Spanish>
+		<Portuguese>Congratulations, you have completed your first National Building ([COLOR_BUILDING_TEXT]%s1Building_Name[COLOR_REVERT]) in %s2City_Name! Each of these buildings can be built only once in your civilization.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_TRADE_ROUTE</Tag>
@@ -717,7 +717,7 @@
 		<German>Herzlichen Gl&#252;ckwunsch! Ihr habt Eure erste Stadt (%s1City_Name) mit Eurer Hauptstadt verbunden. Verbundene St&#228;dte nutzen ihre Ressourcenvorr&#228;te gemeinsam und steigern somit ihr Wirtschaftseinkommen.</German>
 		<Italian>Congratulazioni, hai collegato la tua citt&#224; (%s1City_Name) con la capitale. Ora che le citt&#224; sono collegate, condivideranno le proprie risorse e aumenteranno il commercio.</Italian>
 		<Spanish>&#161;Felicidades! Hab&#233;is comunicado vuestra primera ciudad, %s1City_Name, con la capital. Cuando las ciudades est&#225;n comunicadas comparten recursos y ven incrementado su comercio.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations! You have connected your first city (%s1City_Name) with your Capital. Because the cities are connected, they will share resources and increase their commerce.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_COPPER_CONNECTED</Tag>
@@ -726,7 +726,7 @@
 		<German>Herzlichen Gl&#252;ckwunsch! Ihr verf&#252;gt nun &#252;ber die wichtige strategische Ressource [COLOR_HIGHLIGHT_TEXT]Kupfer[COLOR_REVERT]! St&#228;dte mit Zugang zu [COLOR_HIGHLIGHT_TEXT]Kupfervorkommen[COLOR_REVERT] k&#246;nnen starke Nahkampfeinheiten errichten.</German>
 		<Italian>Congratulazioni, hai ottenuto l'accesso alla risorsa [COLOR_HIGHLIGHT_TEXT]rame[COLOR_REVERT], un'importante risorsa strategica! Le citt&#224; con accesso al [COLOR_HIGHLIGHT_TEXT]rame[COLOR_REVERT] possono realizzare delle potenti unit&#224; da mischia.</Italian>
 		<Spanish>&#161;Felicidades! Hab&#233;is conseguido acceder al [COLOR_HIGHLIGHT_TEXT]Cobre[COLOR_REVERT], un importante recurso estrat&#233;gico. Las ciudades con acceso a &#233;l pueden crear fuertes unidades de cuerpo a cuerpo.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations! You have gained access to [COLOR_HIGHLIGHT_TEXT]Copper[COLOR_REVERT], an important strategic resource! Cities with access to [COLOR_HIGHLIGHT_TEXT]Copper[COLOR_REVERT] can build strong melee units.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_HORSE_CONNECTED</Tag>
@@ -735,7 +735,7 @@
 		<German>Herzlichen Gl&#252;ckwunsch! Ihr verf&#252;gt nun &#252;ber die wichtige strategische Ressource [COLOR_HIGHLIGHT_TEXT]Pferde[COLOR_REVERT]! St&#228;dte mit Zugang zu [COLOR_HIGHLIGHT_TEXT]Pferdevorkommen[COLOR_REVERT] k&#246;nnen schnelle berittene Einheiten errichten.</German>
 		<Italian>Congratulazioni, hai ottenuto l'accesso alla risorsa [COLOR_HIGHLIGHT_TEXT]cavalli[COLOR_REVERT], un'importante risorsa strategica! Le citt&#224; con accesso ai [COLOR_HIGHLIGHT_TEXT]cavalli[COLOR_REVERT] possono realizzare delle veloci unit&#224; montate.</Italian>
 		<Spanish>&#161;Felicidades! Hab&#233;is conseguido acceder a los [COLOR_HIGHLIGHT_TEXT]Caballos[COLOR_REVERT], un importante recurso estrat&#233;gico. Las ciudades con acceso a ellos pueden crear r&#225;pidas unidades montadas.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations! You have gained access to [COLOR_HIGHLIGHT_TEXT]Horses[COLOR_REVERT], an important strategic resource! Cities with access to [COLOR_HIGHLIGHT_TEXT]Horses[COLOR_REVERT] can build fast mounted units.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_IRON_CONNECTED</Tag>
@@ -744,7 +744,7 @@
 		<German>Herzlichen Gl&#252;ckwunsch! Ihr verf&#252;gt nun &#252;ber die wichtige strategische Ressource [COLOR_HIGHLIGHT_TEXT]Eisen[COLOR_REVERT]! St&#228;dte mit Zugang zu [COLOR_HIGHLIGHT_TEXT]Eisenvorkommen[COLOR_REVERT] k&#246;nnen starke Nahkampfeinheiten errichten.</German>
 		<Italian>Congratulazioni, hai ottenuto l'accesso alla risorsa [COLOR_HIGHLIGHT_TEXT]ferro[COLOR_REVERT], un'importante risorsa strategica! Le citt&#224; con accesso al [COLOR_HIGHLIGHT_TEXT]ferro[COLOR_REVERT] possono realizzare delle potenti unit&#224; da mischia.</Italian>
 		<Spanish>&#161;Felicidades! Hab&#233;is conseguido acceder al [COLOR_HIGHLIGHT_TEXT]Hierro[COLOR_REVERT], un importante recurso estrat&#233;gico. Las ciudades con acceso a &#233;l pueden crear fuertes unidades de cuerpo a cuerpo.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations! You have gained access to [COLOR_HIGHLIGHT_TEXT]Iron[COLOR_REVERT], an important strategic resource! Cities with access to [COLOR_HIGHLIGHT_TEXT]Iron[COLOR_REVERT] can build strong melee units.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_LUXURY_CONNECTED</Tag>
@@ -753,7 +753,7 @@
 		<German>Herzlichen Gl&#252;ckwunsch! Ihr verf&#252;gt nun &#252;ber Euer erstes Luxusgut ([COLOR_HIGHLIGHT_TEXT]%s1Luxury_Name[COLOR_REVERT])! Diese Ressource erzeugt in allen St&#228;dten, die mit Eurer Hauptstadt verbunden sind, Zufriedenheit und erleichtert Euch die "Verwaltung" Eurer B&#252;rger.</German>
 		<Italian>Congratulazioni, hai ottenuto l'accesso alla risorsa di lusso ([COLOR_HIGHLIGHT_TEXT]%s1Luxury_Name[COLOR_REVERT])! Questa risorsa generer&#224; felicit&#224; in tutte le citt&#224; collegate alla tua capitale, rendendo i cittadini pi&#249; facili da gestire.</Italian>
 		<Spanish>&#161;Felicidades! Hab&#233;is conseguido acceder a vuestro primer recurso de lujo, [NUM1:el:la:los:las] [COLOR_HIGHLIGHT_TEXT]%s1Luxury_Name[COLOR_REVERT]. &#201;ste llevar&#225; Felicidad a todas las ciudades comunicadas con la capital, de modo que los ciudadanos ser&#225;n m&#225;s manejables.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations! You have gained access to your first luxury resource ([COLOR_HIGHLIGHT_TEXT]%s1Luxury_Name[COLOR_REVERT])! This resource will create happiness in all cities connected to your Capital, making your citizens easier to manage.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_FOOD_CONNECTED</Tag>
@@ -762,7 +762,7 @@
 		<German>Herzlichen Gl&#252;ckwunsch! Ihr verf&#252;gt nun &#252;ber Eure erste Nahrungsressource ([COLOR_HIGHLIGHT_TEXT]%s1Food_Name[COLOR_REVERT])! Diese Ressource steigert die Gesundheit in allen St&#228;dten, die mit Eurer Hauptstadt verbunden sind, und erm&#246;glicht so ein schnelleres Wachstum.</German>
 		<Italian>Congratulazioni, hai ottenuto l'accesso alla risorsa di cibo ([COLOR_HIGHLIGHT_TEXT]%s1Food_Name[COLOR_REVERT])! Questa risorsa aumenter&#224; la salute in tutte le citt&#224; collegate alla tua capitale, rendendo i cittadini pi&#249; facili da gestire.</Italian>
 		<Spanish>&#161;Felicidades! Hab&#233;is conseguido acceder a vuestro primer recurso de Alimentos, [NUM1:el:la:los:las] [COLOR_HIGHLIGHT_TEXT]%s1Food_Name[COLOR_REVERT]. &#201;ste subir&#225; el nivel de salud en todas las ciudades comunicadas con la capital, lo que propiciar&#225; un crecimiento m&#225;s r&#225;pido.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations! You have gained access to your first food resource ([COLOR_HIGHLIGHT_TEXT]%s1Food_Name[COLOR_REVERT])! This resource will raise the health level in all cities connected to your Capital, encouraging faster growth.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_CORPORATION_ENABLED</Tag>
@@ -771,115 +771,115 @@
 		<German>Gl&#252;ckwunsch! Sie verf&#252;gen jetzt &#252;ber das Wissen, um die Kapitalgesellschaft [COLOR_HIGHLIGHT_TEXT]%s1_corporation[COLOR_REVERT] zu gr&#252;nden. Sie k&#246;nnen eine Einheit [COLOR_UNIT_TEXT]%s2_unit[COLOR_REVERT] einsetzen, um den Unternehmenssitz in einer Stadt zu errichten, die Zugang zum Bonusgut [COLOR_HIGHLIGHT_TEXT]%s3_bonus_list[COLOR_REVERT] hat.</German>
 		<Italian>Congratulazioni! Ora sei in possesso della conoscenza richiesta per fondare [COLOR_HIGHLIGHT_TEXT]%s1_corporation[COLOR_REVERT]. Puoi usare un'unit&#224; [COLOR_UNIT_TEXT]%s2_unit[COLOR_REVERT] per costruire i quartieri generali in qualunque citt&#224; con accesso a [COLOR_HIGHLIGHT_TEXT]%s3_bonus_list[COLOR_REVERT].</Italian>
 		<Spanish>&#161;Felicidades! Ya ten&#233;is el conocimiento necesario para fundar la [COLOR_HIGHLIGHT_TEXT]%s1_corporation[COLOR_REVERT]. Pod&#233;is usar [NUM2:un:una:unos:unas] [COLOR_UNIT_TEXT]%s2_unit[COLOR_REVERT] para construir la sede en cualquier ciudad con acceso a [COLOR_HIGHLIGHT_TEXT]%s3_bonus_list[COLOR_REVERT].</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Congratulations! You now possess the knowledge required to found [COLOR_HIGHLIGHT_TEXT]%s1_corporation[COLOR_REVERT]. You may use a [COLOR_UNIT_TEXT]%s2_unit[COLOR_REVERT] to build the Headquarters in any city with access to [COLOR_HIGHLIGHT_TEXT]%s3_bonus_list[COLOR_REVERT].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_100_THOUSAND</Tag>
 		<English>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of One Hundred Thousand souls! Larger cities allow more citizens and specialists, increasing our productivity!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, la florissante %s1Civ_Name compte d&#233;sormais une population urbaine de cent mille &#226;mes ! Des villes plus grandes permettent davantage de citoyens et de sp&#233;cialistes et augmentent notre productivit&#233; !</French>
+		<German>Gl&#252;ckwunsch! Die aufkeimende %s1Civ_Name erreicht nun eine Stadtbev&#246;lkerung von Hunderttausend Seelen! Gr&#246;&#223;ere St&#228;dte erlauben mehr B&#252;rger und Spezialisten zur Erh&#246;hung unserere Produktivit&#228;t!</German>
+		<Italian>Congratulazioni, la fiorente %s1Civ_Name ha raggiunto una popolazione urbana di centomila anime! Citt&#224; pi&#249; grandi permettono pi&#249; cittadini e specialisti e aumentano la nostra produttivit&#224;!</Italian>
+		<Spanish>&#161;Enhorabuena, la floreciente %s1Civ_Name ha alcanzado una poblaci&#243;n urbana de cien mil almas! &#161;Las ciudades m&#225;s grandes permiten m&#225;s ciudadanos y especialistas y aumentan nuestra productividad!</Spanish>
+		<Portuguese>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of One Hundred Thousand souls! Larger cities allow more citizens and specialists, increasing our productivity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_200_THOUSAND</Tag>
 		<English>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Two Hundred Thousand souls! Larger cities allow more citizens and specialists, increasing our productivity!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, la florissante %s1Civ_Name compte d&#233;sormais une population urbaine de deux cent mille &#226;mes ! Des villes plus grandes permettent davantage de citoyens et de sp&#233;cialistes et augmentent notre productivit&#233; !</French>
+		<German>Gl&#252;ckwunsch! Die aufkeimende %s1Civ_Name erreicht nun eine Stadtbev&#246;lkerung von Zweihunderttausend Seelen! Gr&#246;&#223;ere St&#228;dte erlauben mehr B&#252;rger und Spezialisten zur Erh&#246;hung unserere Produktivit&#228;t!</German>
+		<Italian>Congratulazioni, la fiorente %s1Civ_Name ha raggiunto una popolazione urbana di duecentomila anime! Citt&#224; pi&#249; grandi permettono pi&#249; cittadini e specialisti e aumentano la nostra produttivit&#224;!</Italian>
+		<Spanish>&#161;Enhorabuena, la floreciente %s1Civ_Name ha alcanzado una poblaci&#243;n urbana de doscientas mil almas! &#161;Las ciudades m&#225;s grandes permiten m&#225;s ciudadanos y especialistas y aumentan nuestra productividad!</Spanish>
+		<Portuguese>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Two Hundred Thousand souls! Larger cities allow more citizens and specialists, increasing our productivity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_500_THOUSAND</Tag>
 		<English>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Five Hundred Thousand souls! Larger cities allow more citizens and specialists, increasing our productivity!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, la florissante %s1Civ_Name compte d&#233;sormais une population urbaine de cinq cent mille &#226;mes ! Des villes plus grandes permettent davantage de citoyens et de sp&#233;cialistes et augmentent notre productivit&#233; !</French>
+		<German>Gl&#252;ckwunsch! Die aufkeimende %s1Civ_Name erreicht nun eine Stadtbev&#246;lkerung von F&#252;nfhunderttausend Seelen! Gr&#246;&#223;ere St&#228;dte erlauben mehr B&#252;rger und Spezialisten zur Erh&#246;hung unserere Produktivit&#228;t!</German>
+		<Italian>Congratulazioni, la fiorente %s1Civ_Name ha raggiunto una popolazione urbana di cinquecentomila anime! Citt&#224; pi&#249; grandi permettono pi&#249; cittadini e specialisti e aumentano la nostra produttivit&#224;!</Italian>
+		<Spanish>&#161;Enhorabuena, la floreciente %s1Civ_Name ha alcanzado una poblaci&#243;n urbana de quinientas mil almas! &#161;Las ciudades m&#225;s grandes permiten m&#225;s ciudadanos y especialistas y aumentan nuestra productividad!</Spanish>
+		<Portuguese>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Five Hundred Thousand souls! Larger cities allow more citizens and specialists, increasing our productivity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_1_MILLION</Tag>
 		<English>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of One Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, la florissante %s1Civ_Name compte d&#233;sormais une population urbaine de un million d' &#226;mes ! Des villes plus grandes permettent davantage de citoyens et de sp&#233;cialistes et augmentent notre productivit&#233; !</French>
+		<German>Gl&#252;ckwunsch! Die aufkeimende %s1Civ_Name erreicht nun eine Stadtbev&#246;lkerung von Einer Million Seelen! Gr&#246;&#223;ere St&#228;dte erlauben mehr B&#252;rger und Spezialisten zur Erh&#246;hung unserere Produktivit&#228;t!</German>
+		<Italian>Congratulazioni, la fiorente %s1Civ_Name ha raggiunto una popolazione urbana di un milione di anime! Citt&#224; pi&#249; grandi permettono pi&#249; cittadini e specialisti e aumentano la nostra produttivit&#224;!</Italian>
+		<Spanish>&#161;Enhorabuena, la floreciente %s1Civ_Name ha alcanzado una poblaci&#243;n urbana de un mill&#243;n de almas! &#161;Las ciudades m&#225;s grandes permiten m&#225;s ciudadanos y especialistas y aumentan nuestra productividad!</Spanish>
+		<Portuguese>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of One Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_2_MILLION</Tag>
 		<English>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Two Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, la florissante %s1Civ_Name compte d&#233;sormais une population urbaine de deux millions d' &#226;mes ! Des villes plus grandes permettent davantage de citoyens et de sp&#233;cialistes et augmentent notre productivit&#233; !</French>
+		<German>Gl&#252;ckwunsch! Die aufkeimende %s1Civ_Name erreicht nun eine Stadtbev&#246;lkerung von Zwei Millionen Seelen! Gr&#246;&#223;ere St&#228;dte erlauben mehr B&#252;rger und Spezialisten zur Erh&#246;hung unserere Produktivit&#228;t!</German>
+		<Italian>Congratulazioni, la fiorente %s1Civ_Name ha raggiunto una popolazione urbana di due milioni di anime! Citt&#224; pi&#249; grandi permettono pi&#249; cittadini e specialisti e aumentano la nostra produttivit&#224;!</Italian>
+		<Spanish>&#161;Enhorabuena, la floreciente %s1Civ_Name ha alcanzado una poblaci&#243;n urbana de dos millones de almas! &#161;Las ciudades m&#225;s grandes permiten m&#225;s ciudadanos y especialistas y aumentan nuestra productividad!</Spanish>
+		<Portuguese>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Two Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_5_MILLION</Tag>
 		<English>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Five Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, la florissante %s1Civ_Name compte d&#233;sormais une population urbaine de cinq millions d' &#226;mes ! Des villes plus grandes permettent davantage de citoyens et de sp&#233;cialistes et augmentent notre productivit&#233; !</French>
+		<German>Gl&#252;ckwunsch! Die aufkeimende %s1Civ_Name erreicht nun eine Stadtbev&#246;lkerung von F&#252;nf Millionen Seelen! Gr&#246;&#223;ere St&#228;dte erlauben mehr B&#252;rger und Spezialisten zur Erh&#246;hung unserere Produktivit&#228;t!</German>
+		<Italian>Congratulazioni, la fiorente %s1Civ_Name ha raggiunto una popolazione urbana di cinque milioni di anime! Citt&#224; pi&#249; grandi permettono pi&#249; cittadini e specialisti e aumentano la nostra produttivit&#224;!</Italian>
+		<Spanish>&#161;Enhorabuena, la floreciente %s1Civ_Name ha alcanzado una poblaci&#243;n urbana de cinco millones de almas! &#161;Las ciudades m&#225;s grandes permiten m&#225;s ciudadanos y especialistas y aumentan nuestra productividad!</Spanish>
+		<Portuguese>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Five Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_10_MILLION</Tag>
 		<English>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Ten Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, la florissante %s1Civ_Name compte d&#233;sormais une population urbaine de dix millions d' &#226;mes ! Des villes plus grandes permettent davantage de citoyens et de sp&#233;cialistes et augmentent notre productivit&#233; !</French>
+		<German>Gl&#252;ckwunsch! Die aufkeimende %s1Civ_Name erreicht nun eine Stadtbev&#246;lkerung von Zehn Million Seelen! Gr&#246;&#223;ere St&#228;dte erlauben mehr B&#252;rger und Spezialisten zur Erh&#246;hung unserere Produktivit&#228;t!</German>
+		<Italian>Congratulazioni, la fiorente %s1Civ_Name ha raggiunto una popolazione urbana di dieci milioni di anime! Citt&#224; pi&#249; grandi permettono pi&#249; cittadini e specialisti e aumentano la nostra produttivit&#224;!</Italian>
+		<Spanish>&#161;Enhorabuena, la floreciente %s1Civ_Name ha alcanzado una poblaci&#243;n urbana de diez millones de almas! &#161;Las ciudades m&#225;s grandes permiten m&#225;s ciudadanos y especialistas y aumentan nuestra productividad!</Spanish>
+		<Portuguese>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Ten Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_20_MILLION</Tag>
 		<English>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Twenty Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, la florissante %s1Civ_Name compte d&#233;sormais une population urbaine de vingt millions d' &#226;mes ! Des villes plus grandes permettent davantage de citoyens et de sp&#233;cialistes et augmentent notre productivit&#233; !</French>
+		<German>Gl&#252;ckwunsch! Die aufkeimende %s1Civ_Name erreicht nun eine Stadtbev&#246;lkerung von Zwanzig Millionen Seelen! Gr&#246;&#223;ere St&#228;dte erlauben mehr B&#252;rger und Spezialisten zur Erh&#246;hung unserere Produktivit&#228;t!</German>
+		<Italian>Congratulazioni, la fiorente %s1Civ_Name ha raggiunto una popolazione urbana di venti milioni di anime! Citt&#224; pi&#249; grandi permettono pi&#249; cittadini e specialisti e aumentano la nostra produttivit&#224;!</Italian>
+		<Spanish>&#161;Enhorabuena, la floreciente %s1Civ_Name ha alcanzado una poblaci&#243;n urbana de veinte millones de almas! &#161;Las ciudades m&#225;s grandes permiten m&#225;s ciudadanos y especialistas y aumentan nuestra productividad!</Spanish>
+		<Portuguese>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Twenty Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_50_MILLION</Tag>
 		<English>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Fifty Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, la florissante %s1Civ_Name compte d&#233;sormais une population urbaine de cinquante millions d' &#226;mes ! Des villes plus grandes permettent davantage de citoyens et de sp&#233;cialistes et augmentent notre productivit&#233; !</French>
+		<German>Gl&#252;ckwunsch! Die aufkeimende %s1Civ_Name erreicht nun eine Stadtbev&#246;lkerung von F&#252;nfzig Millionen Seelen! Gr&#246;&#223;ere St&#228;dte erlauben mehr B&#252;rger und Spezialisten zur Erh&#246;hung unserere Produktivit&#228;t!</German>
+		<Italian>Congratulazioni, la fiorente %s1Civ_Name ha raggiunto una popolazione urbana di cinquanta milioni di anime! Citt&#224; pi&#249; grandi permettono pi&#249; cittadini e specialisti e aumentano la nostra produttivit&#224;!</Italian>
+		<Spanish>&#161;Enhorabuena, la floreciente %s1Civ_Name ha alcanzado una poblaci&#243;n urbana de cincuenta millones de almas! &#161;Las ciudades m&#225;s grandes permiten m&#225;s ciudadanos y especialistas y aumentan nuestra productividad!</Spanish>
+		<Portuguese>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of Fifty Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEAT_100_MILLION</Tag>
 		<English>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of One Hundred Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>F&#233;licitations, la florissante %s1Civ_Name compte d&#233;sormais une population urbaine de cent millions d' &#226;mes ! Des villes plus grandes permettent davantage de citoyens et de sp&#233;cialistes et augmentent notre productivit&#233; !</French>
+		<German>Gl&#252;ckwunsch! Die aufkeimende %s1Civ_Name erreicht nun eine Stadtbev&#246;lkerung von Hundert Millionen Seelen! Gr&#246;&#223;ere St&#228;dte erlauben mehr B&#252;rger und Spezialisten zur Erh&#246;hung unserere Produktivit&#228;t!</German>
+		<Italian>Congratulazioni, la fiorente %s1Civ_Name ha raggiunto una popolazione urbana di cento milioni di anime! Citt&#224; pi&#249; grandi permettono pi&#249; cittadini e specialisti e aumentano la nostra produttivit&#224;!</Italian>
+		<Spanish>&#161;Enhorabuena, la floreciente %s1Civ_Name ha alcanzado una poblaci&#243;n urbana de cien millones de almas! &#161;Las ciudades m&#225;s grandes permiten m&#225;s ciudadanos y especialistas y aumentan nuestra productividad!</Spanish>
+		<Portuguese>Congratulations, the burgeoning %s1Civ_Name now reached an urban population of One Hundred Million souls! Larger cities allow more citizens and specialists, increasing our productivity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEMO_SCREEN_MILITARY_TEXT</Tag>
 		<English>Military Power</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>Puissance militaire</French>
+		<German>Milit&#228;rmacht</German>
+		<Italian>Potenza militare</Italian>
+		<Spanish>Poder militar</Spanish>
+		<Portuguese>Military Power</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEMO_SCREEN_MILITARY_MEASURE</Tag>
 		<English> Military Power Index</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French> Indice de puissance militaire</French>
+		<German>Milit&#228;rmachtindex</German>
+		<Italian> Indice di potenza militare</Italian>
+		<Spanish> &#205;ndice de poder militar</Spanish>
+		<Portuguese> Military Power Index</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEMO_SCREEN_SOLDIERS_TEXT</Tag>
@@ -888,16 +888,16 @@
 		<German>Soldaten</German>
 		<Italian>Soldati</Italian>
 		<Spanish>Soldados</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Soldiers</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEMO_SCREEN_SOLDIERS_MEASURE</Tag>
 		<English> Current Military Units</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French> Unit&#233;s militaires actuelles</French>
+		<German>Aktuelle Milit&#228;reinheiten</German>
+		<Italian> Aktuelle Milit&#228;reinheiten</Italian>
+		<Spanish> Unidades militares actuales</Spanish>
+		<Portuguese> Current Military Units</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEMO_SCREEN_POPULATION_TEXT</Tag>
@@ -906,34 +906,34 @@
 		<German>Bev&#246;lkerung</German>
 		<Italian>Popolazione</Italian>
 		<Spanish>Poblaci&#243;n</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Urban Population</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEMO_SCREEN_POPULATION_MEASURE</Tag>
 		<English> Population in your cities</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French> Population de vos villes</French>
+		<German> Bev&#246;lkerung in Euren St&#228;dten</German>
+		<Italian> Popolazione delle tue citt&#224;</Italian>
+		<Spanish> Poblaci&#243;n de tus ciudades</Spanish>
+		<Portuguese> Population in your cities</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEMO_SCREEN_TOTAL_POPULATION_TEXT</Tag>
 		<English>Total Population</English>
 		<French>Population</French>
-		<German>Bev&#246;lkerung</German>
+		<German>Gesamtbev&#246;lkerung</German>
 		<Italian>Popolazione</Italian>
 		<Spanish>Poblaci&#243;n</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Total Population</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEMO_SCREEN_TOTAL_POPULATION_MEASURE</Tag>
 		<English> All your subjects (estimate)</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French> Tous vos sujets (estimation)</French>
+		<German> All Ihre Untertanen (gesch&#228;tzt)</German>
+		<Italian> Tutti i tuoi sudditi (stima)</Italian>
+		<Spanish> Todos tus s&#250;bditos (estimaci&#243;n)</Spanish>
+		<Portuguese> All your subjects (estimate)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEMO_SCREEN_HAPPINESS_TEXT</Tag>
@@ -942,25 +942,25 @@
 		<German>Billigungsrate</German>
 		<Italian>Grado di approvazione</Italian>
 		<Spanish>Ritmo aprobaci&#243;n</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>Approval Rate</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEMO_SCREEN_HAPPINESS_MEASURE</Tag>
 		<English> Based on happiness</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French> D'apr&#232;s le bonheur</French>
+		<German> Basiert auf Zufriedenheit</German>
+		<Italian> In base alla felicit&#224;</Italian>
+		<Spanish> Seg&#250;n la felicidad</Spanish>
+		<Portuguese> Based on happiness</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEMO_SCREEN_HEALTH_MEASURE</Tag>
 		<English> Based on health, in years</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French> D'apr&#232;s la sant&#233;, en ann&#233;es</French>
+		<German> Baisert auf Gesundheit, in Jahren</German>
+		<Italian> In base alla salute, in anni</Italian>
+		<Spanish> Seg&#250;n la salud, en a&#241;os</Spanish>
+		<Portuguese> Based on health, in years</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_CATEGORY_UPGRADES</Tag>
@@ -974,64 +974,64 @@
 	<TEXT>
 		<Tag>TXT_KEY_MISC_WONDER_DESTROYED_1</Tag>
 		<English>You have destroyed the wonder %s1!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>Vous avez d&#233;truit la merveille %s1 !</French>
+		<German>Ihr habt das Wunder %s1 zerst&#246;rt!</German>
+		<Italian>Hai distrutto la meraviglia %s1!</Italian>
+		<Spanish>&#161;Has destruido la maravilla %s1!</Spanish>
+		<Portuguese>You have destroyed the wonder %s1!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_WONDER_DESTROYED_2</Tag>
 		<English>The %s1 has destroyed the wonder %s2!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>%s1 a d&#233;truit la merveille %s2 !</French>
+		<German>%s1 hat das Wunder %s2 zerst&#246;rt!</German>
+		<Italian>%s1 ha distrutto la meraviglia %s2!</Italian>
+		<Spanish>&#161;%s1 ha destruido la maravilla %s2!</Spanish>
+		<Portuguese>The %s1 has destroyed the wonder %s2!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_WONDER_DESTROYED_3</Tag>
 		<English>The %s1 lost the wonder %s2, it has been destroyed!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>%s1 a perdu la merveille %s2, elle a &#233;t&#233; d&#233;truite !</French>
+		<German>%s1 hat das Wunder %s2 verloren, es wurde zerst&#246;rt!</German>
+		<Italian>%s1 ha perso la meraviglia %s2: &#232; stata distrutta!</Italian>
+		<Spanish>&#161;%s1 ha perdido la maravilla %s2: ha sido destruida!</Spanish>
+		<Portuguese>The %s1 lost the wonder %s2, it has been destroyed!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_WONDER_CAPTURED_1</Tag>
 		<English>You have captured the wonder %s1!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>Vous avez pris la merveille %s1 !</French>
+		<German>Ihr habt das Wunder %s1 erobert!</German>
+		<Italian>Hai conquistato la meraviglia %s1!</Italian>
+		<Spanish>&#161;Has capturado la maravilla %s1!</Spanish>
+		<Portuguese>You have captured the wonder %s1!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_WONDER_CAPTURED_2</Tag>
 		<English>The %s1 has captured the wonder %s2!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>%s1 a pris la merveille %s2 !</French>
+		<German>%s1 hat das Wunder %s2 erobert!</German>
+		<Italian>%s1 ha conquistato la meraviglia %s2!</Italian>
+		<Spanish>&#161;%s1 ha capturado la maravilla %s2!</Spanish>
+		<Portuguese>The %s1 has captured the wonder %s2!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_WONDER_CAPTURED_3</Tag>
 		<English>The %s1 lost the wonder %s2, it has been captured!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese></Portuguese>
+		<French>%s1 a perdu la merveille %s2, elle a &#233;t&#233; prise !</French>
+		<German>%s1 hat das Wunder %s2 verloren, es wurde erobert!</German>
+		<Italian>%s1 ha perso la meraviglia %s2: &#232; stata conquistata!</Italian>
+		<Spanish>&#161;%s1 ha perdido la maravilla %s2: ha sido capturada!</Spanish>
+		<Portuguese>The %s1 lost the wonder %s2, it has been captured!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HAPPY_CIV_SPECIFIC_UP</Tag>
 		<English>+%d1_Change[ICON_HAPPY]: "Our nation is the best!"</English>
-		<French>+%d1_Change[ICON_HAPPY]: "Our nation is the best!"</French>
-		<German>+%d1_Change[ICON_HAPPY]: "Our nation is the best!"</German>
-		<Italian>+%d1_Change[ICON_HAPPY]: "Our nation is the best!"</Italian>
-		<Spanish>+%d1_Change[ICON_HAPPY]: "Our nation is the best!"</Spanish>
+		<French>+%d1_Change[ICON_HAPPY] : "Notre nation est la meilleure !"</French>
+		<German>+%d1_Change[ICON_HAPPY]: "Unsere Nation ist die Beste!"</German>
+		<Italian>+%d1_Change[ICON_HAPPY]: "La nostra nazione &#232; la migliore!"</Italian>
+		<Spanish>+%d1_Change[ICON_HAPPY]: "&#161;Nuestra naci&#243;n es la mejor!"</Spanish>
 		<Portuguese>+%d1_Change[ICON_HAPPY]: "Our nation is the best!"</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1046,9 +1046,9 @@
 	<TEXT>
 		<Tag>TXT_KEY_MISC_HELP_PAGAN_CULTURE</Tag>
 		<English>[ICON_BULLET]%D1%F2 pagan culture</English>
-		<French>[ICON_BULLET]%D1%F2 pagan culture</French>
-		<German>[ICON_BULLET]%D1%F2 pagan culture</German>
-		<Italian>[ICON_BULLET]%D1%F2 pagan culture</Italian>
+		<French>[ICON_BULLET]%D1%F2 de culture pa&#239;enne</French>
+		<German>[ICON_BULLET]%D1%F2 heidnische Kultur</German>
+		<Italian>[ICON_BULLET]%D1%F2 di cultura pagana</Italian>
 		<Spanish>[ICON_BULLET]%D1 %F2 pagan culture</Spanish>
 		<Portuguese>[ICON_BULLET]%D1 %F2 pagan culture</Portuguese>
 	</TEXT>
@@ -1063,18 +1063,18 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CLEANSE_RELIGION_MOUSE_OVER</Tag>
-		<English>Remove non-state religion</English>
+		<English>Purge a non-state religion</English>
 		<French>Supprime religion non-officiel</French>
-		<German>Nicht-staatliche Religion entfernen</German>
+		<German>Eine nichtstaatliche Religion vertreiben</German>
 		<Italian>Rimuovi la religione non-ufficiale</Italian>
-		<Spanish>Remove non-state religion</Spanish>
+		<Spanish>Purgar una religi&#243;n no oficial</Spanish>
 		<Portuguese>Remove religi&#227;o estrangeira</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ACTION_SHOW_CORPORATION_SCREEN</Tag>
 		<English>Company Advisor</English>
 		<French>Conseiller des soci&#233;t&#233;s commerciales</French>
-		<German>Unternehmensberater</German>
+		<German>Kompanieberater</German>
 		<Italian>Consigliere corporativo</Italian>
 		<Spanish>Consejero de corporaci&#243;n</Spanish>
 		<Portuguese>Company Advisor</Portuguese>
@@ -1083,7 +1083,7 @@
 		<Tag>TXT_KEY_ACTION_SHOW_CIVICS_SCREEN</Tag>
 		<English>Civics Advisor</English>
 		<French>Changer de doctrine</French>
-		<German>Staatsformen &#228;ndern</German>
+		<German>Sozialberater</German>
 		<Italian>Cambia forme di governo</Italian>
 		<Spanish>Cambiar de principios</Spanish>
 		<Portuguese>Civics Advisor</Portuguese>
@@ -1092,7 +1092,7 @@
 		<Tag>TXT_KEY_ACTION_SHOW_RELIGION_SCREEN</Tag>
 		<English>Religion Advisor</English>
 		<French>Ecran de Religion</French>
-		<German>Religion wechseln</German>
+		<German>Religionsberater</German>
 		<Italian>Conversione alla religione</Italian>
 		<Spanish>Convertirse a una religi&#243;n</Spanish>
 		<Portuguese>Religion Advisor</Portuguese>
@@ -1101,115 +1101,115 @@
 		<Tag>TXT_KEY_FINANCIAL_ADVISOR_MERCENARY_MAINTENANCE</Tag>
 		<English>Mercenary Maintenance</English>
 		<French>Co&#251;t d'entretien des mercenaires</French>
-		<German>S&#246;ldner-Unterhaltskosten</German>
+		<German>S&#246;ldnerunterhalt</German>
 		<Italian>Costo mantenimento Mercenari</Italian>
 		<Spanish>Coste de mantenimiento de mercenarios</Spanish>
 		<Portuguese>Mercenary Maintenance</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ECON_AMOUNT_MONEY_MERCENARY_MAINTENANCE</Tag>
-		<English>The Amount of Money Spent on Mercenary Maintenance</English>
-		<French>The Amount of Money Spent on Mercenary Maintenance</French>
-		<German>The Amount of Money Spent on Mercenary Maintenance</German>
-		<Italian>The Amount of Money Spent on Mercenary Maintenance</Italian>
-		<Spanish>The Amount of Money Spent on Mercenary Maintenance</Spanish>
-		<Portuguese>The Amount of Money Spent on Mercenary Maintenance</Portuguese>
+		<English>Gold Spent on Mercenary Maintenance</English>
+		<French>Or d&#233;pens&#233; pour l'entretien des mercenaires</French>
+		<German>Gold f&#252;r den S&#246;ldnerunterhalt</German>
+		<Italian>Oro speso per il mantenimento dei mercenari</Italian>
+		<Spanish>Oro gastado en el mantenimiento de mercenarios</Spanish>
+		<Portuguese>Gold Spent on Mercenary Maintenance</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FINANCE_ADVISOR_MERCENARY_MAINTENANCE_COST</Tag>
-		<English>[NEWLINE]%d1[ICON_GOLD]: Mercenary maintenance[NEWLINE]------------------------[NEWLINE]TOTAL MERCENARY MAINTENANCE: %d2[ICON_GOLD]</English>
-		<French>[NEWLINE]%d1[ICON_GOLD]: Mercenary maintenance[NEWLINE]------------------------[NEWLINE]TOTAL MERCENARY MAINTENANCE: %d2[ICON_GOLD]</French>
-		<German>[NEWLINE]%d1[ICON_GOLD]: Mercenary maintenance[NEWLINE]------------------------[NEWLINE]TOTAL MERCENARY MAINTENANCE: %d2[ICON_GOLD]</German>
-		<Italian>[NEWLINE]%d1[ICON_GOLD]: Mercenary maintenance[NEWLINE]------------------------[NEWLINE]TOTAL MERCENARY MAINTENANCE: %d2[ICON_GOLD]</Italian>
-		<Spanish>[NEWLINE]%d1[ICON_GOLD]: Mercenary maintenance[NEWLINE]------------------------[NEWLINE]TOTAL MERCENARY MAINTENANCE: %d2[ICON_GOLD]</Spanish>
-		<Portuguese>[NEWLINE]%d1[ICON_GOLD]: Mercenary maintenance[NEWLINE]------------------------[NEWLINE]TOTAL MERCENARY MAINTENANCE: %d2[ICON_GOLD]</Portuguese>
+		<English>[NEWLINE]%d1[ICON_GOLD]: Mercenary Maintenance[NEWLINE]------------------------[NEWLINE]Total: %d2[ICON_GOLD]</English>
+		<French>[NEWLINE]%d1[ICON_GOLD] : entretien des mercenaires[NEWLINE]------------------------[NEWLINE]Total : %d2[ICON_GOLD]</French>
+		<German>[NEWLINE]%d1[ICON_GOLD]: S&#246;ldnerunterhalt[NEWLINE]------------------------[NEWLINE]Gesamt: %d2[ICON_GOLD]</German>
+		<Italian>[NEWLINE]%d1[ICON_GOLD]: mantenimento dei mercenari[NEWLINE]------------------------[NEWLINE]Totale: %d2[ICON_GOLD]</Italian>
+		<Spanish>[NEWLINE]%d1[ICON_GOLD]: mantenimiento de mercenarios[NEWLINE]------------------------[NEWLINE]Total: %d2[ICON_GOLD]</Spanish>
+		<Portuguese>[NEWLINE]%d1[ICON_GOLD]: Mercenary Maintenance[NEWLINE]------------------------[NEWLINE]Total: %d2[ICON_GOLD]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FINANCIAL_ADVISOR_COLONY_UPKEEP</Tag>
 		<English>Colony Upkeep</English>
-		<French>Colony Upkeep</French>
-		<German>Colony Upkeep</German>
-		<Italian>Colony Upkeep</Italian>
-		<Spanish>Colony Upkeep</Spanish>
+		<French>Entretien des colonies</French>
+		<German>Kolonieerhaltung</German>
+		<Italian>Mantenimento delle colonie</Italian>
+		<Spanish>Mantenimiento de colonias</Spanish>
 		<Portuguese>Colony Upkeep</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ECON_AMOUNT_MONEY_COLONY_UPKEEP</Tag>
-		<English>The Amount of Money Spent on Colony Maintenance</English>
-		<French>The Amount of Money Spent on Colony Maintenance</French>
-		<German>The Amount of Money Spent on Colony Maintenance</German>
-		<Italian>The Amount of Money Spent on Colony Maintenance</Italian>
-		<Spanish>The Amount of Money Spent on Colony Maintenance</Spanish>
-		<Portuguese>The Amount of Money Spent on Colony Maintenance</Portuguese>
+		<English>Gold Spent on Colony Maintenance</English>
+		<French>Or d&#233;pens&#233; pour l'entretien des colonies</French>
+		<German>Gold f&#252;r den Unterhalt der Kolonien</German>
+		<Italian>Oro speso per il mantenimento delle colonie</Italian>
+		<Spanish>Oro gastado en el mantenimiento de colonias</Spanish>
+		<Portuguese>Gold Spent on Colony Maintenance</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FINANCE_ADVISOR_COLONY_UPKEEP_COST</Tag>
-		<English>[NEWLINE]%d1[ICON_GOLD]: Upkeep of %d2 colonies[NEWLINE]------------------------[NEWLINE]TOTAL COLONY UPKEEP: %d3[ICON_GOLD]</English>
-		<French>[NEWLINE]%d1[ICON_GOLD]: Upkeep of %d2 colonies[NEWLINE]------------------------[NEWLINE]TOTAL COLONY UPKEEP: %d3[ICON_GOLD]</French>
-		<German>[NEWLINE]%d1[ICON_GOLD]: Upkeep of %d2 colonies[NEWLINE]------------------------[NEWLINE]TOTAL COLONY UPKEEP: %d3[ICON_GOLD]</German>
-		<Italian>[NEWLINE]%d1[ICON_GOLD]: Upkeep of %d2 colonies[NEWLINE]------------------------[NEWLINE]TOTAL COLONY UPKEEP: %d3[ICON_GOLD]</Italian>
-		<Spanish>[NEWLINE]%d1[ICON_GOLD]: Upkeep of %d2 colonies[NEWLINE]------------------------[NEWLINE]TOTAL COLONY UPKEEP: %d3[ICON_GOLD]</Spanish>
-		<Portuguese>[NEWLINE]%d1[ICON_GOLD]: Upkeep of %d2 colonies[NEWLINE]------------------------[NEWLINE]TOTAL COLONY UPKEEP: %d3[ICON_GOLD]</Portuguese>
+		<English>[NEWLINE]%d1[ICON_GOLD]: Maintenance for %d2 colonies[NEWLINE]------------------------[NEWLINE]Total: %d3[ICON_GOLD]</English>
+		<French>[NEWLINE]%d1[ICON_GOLD] : entretien de %d2 colonies[NEWLINE]------------------------[NEWLINE]Total : %d3[ICON_GOLD]</French>
+		<German>[NEWLINE]%d1[ICON_GOLD]: Unterhalt f&#252;r %d2 Kolonien[NEWLINE]------------------------[NEWLINE]Gesamt: %d3[ICON_GOLD]</German>
+		<Italian>[NEWLINE]%d1[ICON_GOLD]: mantenimento di %d2 colonie[NEWLINE]------------------------[NEWLINE]Totale: %d3[ICON_GOLD]</Italian>
+		<Spanish>[NEWLINE]%d1[ICON_GOLD]: mantenimiento de %d2 colonias[NEWLINE]------------------------[NEWLINE]Total: %d3[ICON_GOLD]</Spanish>
+		<Portuguese>[NEWLINE]%d1[ICON_GOLD]: Maintenance for %d2 colonies[NEWLINE]------------------------[NEWLINE]Total: %d3[ICON_GOLD]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FINANCE_ADVISOR_CITY_MAINT_COST</Tag>
-		<English>[NEWLINE]%d1[ICON_GOLD]: Distance Maintenance[NEWLINE]%d2[ICON_GOLD]: Number of Cities Maintenance[NEWLINE]%d3[ICON_GOLD]: Extra Expenses from Oversea Cities[NEWLINE]%d4[ICON_GOLD]: Company Payments[NEWLINE]------------------------[NEWLINE]TOTAL CITY MAINTENANCE COST: %d5[ICON_GOLD]</English>
+		<English>[NEWLINE]%d1[ICON_GOLD]: Distance Maintenance[NEWLINE]%d2[ICON_GOLD]: Number of Cities Maintenance[NEWLINE]%d3[ICON_GOLD]: Overseas Cities Maintenance[NEWLINE]%d4[ICON_GOLD]: Company Maintenance[NEWLINE]------------------------[NEWLINE]Total: %d5[ICON_GOLD]</English>
 		<French>[NEWLINE]%d1[ICON_GOLD] : entretien li&#233; &#224; la distance[NEWLINE]%d2[ICON_GOLD] : entretien li&#233; au nombre de villes[NEWLINE]%d3[ICON_GOLD] : d&#233;penses des colonies[NEWLINE]%d4[ICON_GOLD] : paiements des soci&#233;t&#233;s commerciales[NEWLINE]------------------------[NEWLINE]CO&#219;T D'ENTRETIEN TOTAL DES VILLES : %d5[ICON_GOLD]</French>
-		<German>[NEWLINE]%d1[ICON_GOLD]: Unterhalt f&#252;r entfernte St&#228;dte[NEWLINE]%d2[ICON_GOLD]: Anzahl der unterhaltspflichtigen St&#228;dte[NEWLINE]%d3[ICON_GOLD]: Kolonialausgaben[NEWLINE]%d4[ICON_GOLD]: Zahlungen f&#252;r Kapitalgesellschaften[NEWLINE]------------------------[NEWLINE]STADTUNTERHALTSKOSTEN GESAMT: %d5[ICON_GOLD]</German>
+		<German>[NEWLINE]%d1[ICON_GOLD]: Unterhalt f&#252;r ferne St&#228;dte[NEWLINE]%d2[ICON_GOLD]: Unterhalt f&#252;r die St&#228;dtezahl[NEWLINE]%d3[ICON_GOLD]: Unterhalt f&#252;r St&#228;dte in &#220;bersee[NEWLINE]%d4[ICON_GOLD]: Unterhalt f&#252;r Kompanien[NEWLINE]------------------------[NEWLINE]Gesamt: %d5[ICON_GOLD]</German>
 		<Italian>[NEWLINE]%d1[ICON_GOLD]: Distanza Mantenimento[NEWLINE]%d2[ICON_GOLD]: Numero di citt&#224; Mantenimento[NEWLINE]%d3[ICON_GOLD]: Spese per le colonie[NEWLINE]%d4[ICON_GOLD]: Pagamenti corporativi[NEWLINE]------------------------[NEWLINE]COSTO TOTALE MANTENIMENTO CITT&#192;: %d5[ICON_GOLD]</Italian>
 		<Spanish>[NEWLINE]%d1 [ICON_GOLD]: mantenimiento por lejan&#237;a[NEWLINE]%d2 [ICON_GOLD]: mantenimiento por cantidad de ciudades[NEWLINE]%d3[ICON_GOLD]: gastos de la colonia[NEWLINE]%d4 [ICON_GOLD]: pagos a la corporaci&#243;n[NEWLINE]------------------------[NEWLINE]COSTE TOTAL MANTENIMIENTO CIUDAD: %d5 [ICON_GOLD]</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>[NEWLINE]%d1[ICON_GOLD]: Distance Maintenance[NEWLINE]%d2[ICON_GOLD]: Number of Cities Maintenance[NEWLINE]%d3[ICON_GOLD]: Overseas Cities Maintenance[NEWLINE]%d4[ICON_GOLD]: Company Maintenance[NEWLINE]------------------------[NEWLINE]Total: %d5[ICON_GOLD]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FINANCE_ADVISOR_UNIT_COST_BASIL</Tag>
 		<English>[NEWLINE]%d1[ICON_GOLD]: St. Basil's Cathedral unit cost reduction</English>
-		<French>[NEWLINE]%d1[ICON_GOLD]: St. Basil's Cathedral unit cost reduction</French>
-		<German>[NEWLINE]%d1[ICON_GOLD]: St. Basil's Cathedral unit cost reduction</German>
-		<Italian>[NEWLINE]%d1[ICON_GOLD]: St. Basil's Cathedral unit cost reduction</Italian>
-		<Spanish>[NEWLINE]%d1[ICON_GOLD]: St. Basil's Cathedral unit cost reduction</Spanish>
+		<French>[NEWLINE]%d1[ICON_GOLD] : r&#233;duction du co&#251;t des unit&#233;s par la cath&#233;drale Saint-Basile</French>
+		<German>[NEWLINE]%d1[ICON_GOLD]: Basiliuskathedrale Reduktion der Einheitenkosten</German>
+		<Italian>[NEWLINE]%d1[ICON_GOLD]: riduzione del costo delle unit&#224; per la cattedrale di San Basilio</Italian>
+		<Spanish>[NEWLINE]%d1[ICON_GOLD]: reducci&#243;n del coste de unidades por la catedral de San Basilio</Spanish>
 		<Portuguese>[NEWLINE]%d1[ICON_GOLD]: St. Basil's Cathedral unit cost reduction</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_WEALTH</Tag>
 		<English>Wealth (33%)</English>
-		<French>Wealth (33%)</French>
-		<German>Wealth (33%)</German>
-		<Italian>Wealth (33%)</Italian>
-		<Spanish>Wealth (33%)</Spanish>
+		<French>Richesse (33%)</French>
+		<German>Wohlstand (33%)</German>
+		<Italian>Ricchezza (33%)</Italian>
+		<Spanish>Riqueza (33%)</Spanish>
 		<Portuguese>Wealth (33%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_WEALTH_2</Tag>
 		<English>Wealth (50%)</English>
-		<French>Wealth (50%)</French>
-		<German>Wealth (50%)</German>
-		<Italian>Wealth (50%)</Italian>
-		<Spanish>Wealth (50%)</Spanish>
+		<French>Richesse (50%)</French>
+		<German>Wohlstand (50%)</German>
+		<Italian>Ricchezza (50%)</Italian>
+		<Spanish>Riqueza (50%)</Spanish>
 		<Portuguese>Wealth (50%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_WEALTH_3</Tag>
 		<English>Wealth (67%)</English>
-		<French>Wealth (67%)</French>
-		<German>Wealth (67%)</German>
-		<Italian>Wealth (67%)</Italian>
-		<Spanish>Wealth (67%)</Spanish>
+		<French>Richesse (67%)</French>
+		<German>Wohlstand (67%)</German>
+		<Italian>Ricchezza (67%)</Italian>
+		<Spanish>Riqueza (67%)</Spanish>
 		<Portuguese>Wealth (67%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_WEALTH_EXTRA</Tag>
 		<English>Wealth (San Giorgio)</English>
-		<French>Wealth (San Giorgio)</French>
-		<German>Wealth (San Giorgio)</German>
-		<Italian>Wealth (San Giorgio)</Italian>
-		<Spanish>Wealth (San Giorgio)</Spanish>
+		<French>Richesse (San Giorgio)</French>
+		<German>Wohlstand (San Giorgio)</German>
+		<Italian>Ricchezza (San Giorgio)</Italian>
+		<Spanish>Riqueza (San Giorgio)</Spanish>
 		<Portuguese>Wealth (San Giorgio)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_WEALTH_STRATEGY</Tag>
 		<English>Focusing on wealth turns production into commerce within that particular city.</English>
 		<French>Si vous favorisez la richesse, la production est transform&#233;e en commerce dans cette ville.</French>
-		<German>Konzentrieren Sie sich auf den Wohlstand, tritt in der jeweiligen Stadt die Wirtschaft an die Stelle der Produktion.</German>
+		<German>Durch Fokusierung auf Wohlstand wird in der jeweiligen Stadt die Produktion in Wirtschaft gewandelt.</German>
 		<Italian>Concentrandoti sulla ricchezza, trasformerai la produzione in commercio in una determinata citt&#224;.</Italian>
 		<Spanish>Al centrarse en la riqueza, la producci&#243;n se convierte en comercio en esa ciudad en concreto.</Spanish>
 		<Portuguese>Al centrarse en la riqueza, la producci&#243;n se convierte en comercio en esa ciudad en concreto.</Portuguese>
@@ -1217,35 +1217,35 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_RESEARCH</Tag>
 		<English>Research (33%)</English>
-		<French>Research (33%)</French>
-		<German>Research (33%)</German>
-		<Italian>Research (33%)</Italian>
-		<Spanish>Research (33%)</Spanish>
+		<French>Recherche (33%)</French>
+		<German>Forschung (33%)</German>
+		<Italian>Ricerca (33%)</Italian>
+		<Spanish>Investigaci&#243;n (33%)</Spanish>
 		<Portuguese>Research (33%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_RESEARCH_2</Tag>
 		<English>Research (50%)</English>
-		<French>Research (50%)</French>
-		<German>Research (50%)</German>
-		<Italian>Research (50%)</Italian>
-		<Spanish>Research (50%)</Spanish>
+		<French>Recherche (50%)</French>
+		<German>Forschung (50%)</German>
+		<Italian>Ricerca (50%)</Italian>
+		<Spanish>Investigaci&#243;n (50%)</Spanish>
 		<Portuguese>Research (50%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_RESEARCH_3</Tag>
 		<English>Research (67%)</English>
-		<French>Research (67%)</French>
-		<German>Research (67%)</German>
-		<Italian>Research (67%)</Italian>
-		<Spanish>Research (67%)</Spanish>
+		<French>Recherche (67%)</French>
+		<German>Forschung (67%)</German>
+		<Italian>Ricerca (67%)</Italian>
+		<Spanish>Investigaci&#243;n (67%)</Spanish>
 		<Portuguese>Research (67%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_RESEARCH_STRATEGY</Tag>
 		<English>Focusing on research converts production into research within that particular city.</English>
 		<French>Si vous favorisez la recherche, la production est transform&#233;e en recherche dans cette ville.</French>
-		<German>Konzentrieren Sie sich auf die Forschung, tritt in der jeweiligen Stadt die Forschung an die Stelle der Produktion.</German>
+		<German>Durch Fokusierung auf Forschung wird in der jeweiligen Stadt die Produktion in Forschung gewandelt.</German>
 		<Italian>Concentrandoti sulla ricerca, trasformerai la produzione in ricerca in una determinata citt&#224;.</Italian>
 		<Spanish>Al centrarse en la investigaci&#243;n, la producci&#243;n se convierte en investigaci&#243;n en esa ciudad en concreto.</Spanish>
 		<Portuguese>Al centrarse en la investigaci&#243;n, la producci&#243;n se convierte en investigaci&#243;n en esa ciudad en concreto.</Portuguese>
@@ -1254,34 +1254,34 @@
 		<Tag>TXT_KEY_PROCESS_CULTURE</Tag>
 		<English>Culture (33%)</English>
 		<French>Culture (33%)</French>
-		<German>Culture (33%)</German>
-		<Italian>Culture (33%)</Italian>
-		<Spanish>Culture (33%)</Spanish>
+		<German>Kultur (33%)</German>
+		<Italian>Cultura (33%)</Italian>
+		<Spanish>Cultura (33%)</Spanish>
 		<Portuguese>Culture (33%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_CULTURE_2</Tag>
 		<English>Culture (50%)</English>
 		<French>Culture (50%)</French>
-		<German>Culture (50%)</German>
-		<Italian>Culture (50%)</Italian>
-		<Spanish>Culture (50%)</Spanish>
+		<German>Kultur (50%)</German>
+		<Italian>Cultura (50%)</Italian>
+		<Spanish>Cultura (50%)</Spanish>
 		<Portuguese>Culture (50%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_CULTURE_3</Tag>
 		<English>Culture (67%)</English>
 		<French>Culture (67%)</French>
-		<German>Culture (67%)</German>
-		<Italian>Culture (67%)</Italian>
-		<Spanish>Culture (67%)</Spanish>
+		<German>Kultur (67%)</German>
+		<Italian>Cultura (67%)</Italian>
+		<Spanish>Cultura (67%)</Spanish>
 		<Portuguese>Culture (67%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_CULTURE_STRATEGY</Tag>
 		<English>Focusing on culture converts production into culture within that particular city.</English>
 		<French>Si vous favorisez la culture, la production est transform&#233;e en culture dans cette ville.</French>
-		<German>Konzentrieren Sie sich auf die Kultur, tritt in der jeweiligen Stadt die Kultur an die Stelle der Produktion.</German>
+		<German>Durch Fokusierung auf Kultur wird in der jeweiligen Stadt die Produktion in Kultur gewandelt.</German>
 		<Italian>Concentrandoti sulla cultura, trasformerai la produzione in cultura in una determinata citt&#224;.</Italian>
 		<Spanish>Al centrarse en la cultura, la producci&#243;n se convierte en cultura en esa ciudad en concreto.</Spanish>
 		<Portuguese>Al centrarse en la cultura, la producci&#243;n se convierte en cultura en esa ciudad en concreto.</Portuguese>
@@ -1289,35 +1289,35 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_ESPIONAGE</Tag>
 		<English>Espionage (33%)</English>
-		<French>Espionage (33%)</French>
-		<German>Espionage (33%)</German>
-		<Italian>Espionage (33%)</Italian>
-		<Spanish>Espionage (33%)</Spanish>
+		<French>Espionnage (33%)</French>
+		<German>Spionage (33%)</German>
+		<Italian>Spionaggio (33%)</Italian>
+		<Spanish>Espionaje (33%)</Spanish>
 		<Portuguese>Espionage (33%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_ESPIONAGE_2</Tag>
 		<English>Espionage (50%)</English>
-		<French>Espionage (50%)</French>
-		<German>Espionage (50%)</German>
-		<Italian>Espionage (50%)</Italian>
-		<Spanish>Espionage (50%)</Spanish>
+		<French>Espionnage (50%)</French>
+		<German>Spionage (50%)</German>
+		<Italian>Spionaggio (50%)</Italian>
+		<Spanish>Espionaje (50%)</Spanish>
 		<Portuguese>Espionage (50%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_ESPIONAGE_3</Tag>
 		<English>Espionage (67%)</English>
-		<French>Espionage (67%)</French>
-		<German>Espionage (67%)</German>
-		<Italian>Espionage (67%)</Italian>
-		<Spanish>Espionage (67%)</Spanish>
+		<French>Espionnage (67%)</French>
+		<German>Spionage (67%)</German>
+		<Italian>Spionaggio (67%)</Italian>
+		<Spanish>Espionaje (67%)</Spanish>
 		<Portuguese>Espionage (67%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROCESS_ESPIONAGE_STRATEGY</Tag>
 		<English>Focusing on espionage converts production into espionage within that particular city.</English>
 		<French>Si vous favorisez la culture, la production est transform&#233;e en culture dans cette ville.</French>
-		<German>Konzentrieren Sie sich auf die Kultur, tritt in der jeweiligen Stadt die Kultur an die Stelle der Produktion.</German>
+		<German>Durch Fokusierung auf Spionage wird in der jeweiligen Stadt die Produktion in Spionage gewandelt.</German>
 		<Italian>Concentrandoti sulla cultura, trasformerai la produzione in cultura in una determinata citt&#224;.</Italian>
 		<Spanish>Al centrarse en la cultura, la producci&#243;n se convierte en cultura en esa ciudad en concreto.</Spanish>
 		<Portuguese>Al centrarse en la cultura, la producci&#243;n se convierte en cultura en esa ciudad en concreto.</Portuguese>
@@ -1326,7 +1326,7 @@
 		<Tag>TXT_KEY_MISC_IMP_DESTROYED</Tag>
 		<English>A %s1_ImpName has been destroyed by a marauding %s3_civ_adjective %s2_UnitName!</English>
 		<French>Destruction de [NUM1:un:une:des:des] %s1_ImpName - %s2_UnitName (%s3_civ_adjective) !</French>
-		<German>Eine Modernisierung %s1_ImpName wurde vernichtet - %s2_UnitName (%s3_civ_adjective)!</German>
+		<German>Eine Modernisierung %s1_ImpName wurde zerst&#246;rt - %s2_UnitName (%s3_civ_adjective)!</German>
 		<Italian>[NUM1:Un:Una] %s1_ImpName &#232; [NUM1:stato sabotato:stata sabotata] - %s2_UnitName (%s3_civ_adjective)!</Italian>
 		<Spanish>[NUM1:Un:Una:Unos:Unas] %s1_ImpName [NUM1:ha sido destruido:ha sido destruida:han sido destruidos:han sido destruidas] - %s2_UnitName (%s3_civ_adjective).</Spanish>
 		<Portuguese>A %s1_ImpName has been destroyed by a marauding %s3_civ_adjective %s2_UnitName!</Portuguese>
@@ -1334,10 +1334,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_MISC_ROAD_DESTROYED</Tag>
 		<English>A road system has been made impassable by a marauding %s2_civ_adjective %s1_UnitName!</English>
-		<French>A road system has been made impassable by a marauding %s2_civ_adjective %s1_UnitName!</French>
-		<German>A road system has been made impassable by a marauding %s2_civ_adjective %s1_UnitName!</German>
-		<Italian>A road system has been made impassable by a marauding %s2_civ_adjective %s1_UnitName!</Italian>
-		<Spanish>A road system has been made impassable by a marauding %s2_civ_adjective %s1_UnitName!</Spanish>
+		<French>Un r&#233;seau de routes a &#233;t&#233; rendu impraticable par un %s1_UnitName %s2_civ_adjective en maraude !</French>
+		<German>Ein Stra&#223;ensystem wurde durch eine pl&#252;ndernde %s2_civ_adjective %s1_UnitName unpassierbar!</German>
+		<Italian>Una rete stradale &#232; stata resa impraticabile da un %s1_UnitName %s2_civ_adjective predone!</Italian>
+		<Spanish>&#161;Un %s1_UnitName %s2_civ_adjective merodeador ha dejado intransitable una red de caminos!</Spanish>
 		<Portuguese>A road system has been made impassable by a marauding %s2_civ_adjective %s1_UnitName!</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1370,19 +1370,55 @@
 	<TEXT>
 		<Tag>TXT_KEY_DENIAL_LOW_STABILITY</Tag>
 		<English>"We are afraid our nation is not stable enough."</English>
-		<French>"We are afraid our nation is not stable enough."</French>
-		<German>"We are afraid our nation is not stable enough."</German>
-		<Italian>"We are afraid our nation is not stable enough."</Italian>
-		<Spanish>"We are afraid our nation is not stable enough."</Spanish>
+		<French>"Nous craignons que notre nation ne soit pas assez stable."</French>
+		<German>"Wir bef&#252;rchten unsere Nation ist nicht stabil genug."</German>
+		<Italian>"Temiamo che la nostra nazione non sia abbastanza stabile."</Italian>
+		<Spanish>"Tememos que nuestra naci&#243;n no sea lo bastante estable."</Spanish>
 		<Portuguese>"We are afraid our nation is not stable enough."</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DENIAL_TOO_FAR_CITY</Tag>
 		<English>"It's too far from our territory."</English>
-		<French>"It's too far from our territory."</French>
-		<German>"It's too far from our territory."</German>
-		<Italian>"It's too far from our territory."</Italian>
-		<Spanish>"It's too far from our territory."</Spanish>
+		<French>"C'est trop loin de notre territoire."</French>
+		<German>"Es ist zu weit von unserem Gebiet entfernt."</German>
+		<Italian>"&#200; troppo lontano dal nostro territorio."</Italian>
+		<Spanish>"Est&#225; demasiado lejos de nuestro territorio."</Spanish>
 		<Portuguese>"It's too far from our territory."</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WIDGET_GO_TO_CITY_HELP</Tag>
+		<English>Locate this city in the world</English>
+		<French>Localiser cette ville sur la carte</French>
+		<German>Diese Stadt auf der Karte anzeigen</German>
+		<Italian>Mostra questa citt&#224; sulla mappa</Italian>
+		<Spanish>Localizar esta ciudad en el mapa</Spanish>
+		<Portuguese>Locate this city in the world</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_ESPIONAGE_SCREEN_RESET_WEIGHTS</Tag>
+		<English>Reset Weights</English>
+		<French>R&#233;initialiser les priorit&#233;s</French>
+		<German>Gewichtung zur&#252;cksetzen</German>
+		<Italian>Azzera le priorit&#224;</Italian>
+		<Spanish>Restablecer prioridades</Spanish>
+		<Portuguese>Reset Weights</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_ESPIONAGE_SCREEN_GO_TO_CITY</Tag>
+		<English>Go to City</English>
+		<French>Aller &#224; la ville</French>
+		<German>Zur Stadt</German>
+		<Italian>Vai alla citt&#224;</Italian>
+		<Spanish>Ir a la ciudad</Spanish>
+		<Portuguese>Go to City</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_REQUIRED_TO_BUILD_WONDERS</Tag>
+		<English>[ICON_BULLET]Required to Build Wonders[SPACE]</English>
+		<French>[ICON_BULLET]Requis pour les merveilles :[SPACE]</French>
+		<German>[ICON_BULLET]erforderlich f&#252;r die Wunder:[SPACE]</German>
+		<Italian>[ICON_BULLET]Necessario per le meraviglie:[SPACE]</Italian>
+		<Spanish>[ICON_BULLET]Necesario para las maravillas:[SPACE]</Spanish>
+		<Portuguese>[ICON_BULLET]Required to Build Wonders[SPACE]</Portuguese>
 	</TEXT>
 </Civ4GameText>

@@ -4367,9 +4367,11 @@ bool CvSelectionGroup::generatePath(const CvPlot *pFromPlot, const CvPlot *pToPl
 
   gDLL->getFAStarIFace()->SetData(&GC.getPathFinder(), this);
 
+  HHGPathMemoBegin(); // HHG: speed memo of the path callbacks, only for this search
   bSuccess =
       gDLL->getFAStarIFace()->GeneratePath(&GC.getPathFinder(), pFromPlot->getX_INLINE(), pFromPlot->getY_INLINE(),
                                            pToPlot->getX_INLINE(), pToPlot->getY_INLINE(), false, iFlags, bReuse);
+  HHGPathMemoEnd(); // HHG
 
   if (piPathTurns != NULL)
   {

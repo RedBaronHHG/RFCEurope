@@ -18,11 +18,6 @@
 			<Civilopedia>TXT_KEY_CONCEPT_COLONIES_PEDIA</Civilopedia>
 		</NewConceptInfo>
 		<NewConceptInfo>
-			<Type>CONCEPT_CORPORATIONS</Type>
-			<Description>TXT_KEY_CONCEPT_CORPORATIONS</Description>
-			<Civilopedia>TXT_KEY_CONCEPT_CORPORATIONS_PEDIA</Civilopedia>
-		</NewConceptInfo>
-		<NewConceptInfo>
 			<Type>CONCEPT_SEA_TRADE</Type>
 			<Description>TXT_KEY_CONCEPT_SEA_TRADE</Description>
 			<Civilopedia>TXT_KEY_CONCEPT_SEA_TRADE_PEDIA_TR</Civilopedia>
@@ -86,16 +81,6 @@
 			<Type>CONCEPT_BTS_TECHS</Type>
 			<Description>TXT_KEY_BTS_TECHS</Description>
 			<Civilopedia>TXT_KEY_BTS_TECHS_PEDIA</Civilopedia>
-		</NewConceptInfo>
-		<NewConceptInfo>
-			<Type>CONCEPT_BTS_RULES_CHANGES</Type>
-			<Description>TXT_KEY_BTS_RULES_CHANGES</Description>
-			<Civilopedia>TXT_KEY_BTS_RULES_CHANGES_PEDIA_SR</Civilopedia>
-		</NewConceptInfo>
-		<NewConceptInfo>
-			<Type>CONCEPT_BTS_FOREST_PRESERVE</Type>
-			<Description>TXT_KEY_BTS_FOREST_PRESERVE</Description>
-			<Civilopedia>TXT_KEY_BTS_FOREST_PRESERVE_PEDIA</Civilopedia>
 		</NewConceptInfo>
 		<NewConceptInfo>
 			<Type>CONCEPT_APOSTOLIC_PALACE</Type>

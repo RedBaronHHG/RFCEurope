@@ -2,6 +2,8 @@ from CvPythonExtensions import CyGlobalContext
 
 from Consts import MessageData
 from Core import (
+    civ_name,
+    info,
     civilization,
     civilizations,
     event_popup,
@@ -182,6 +184,10 @@ def resurectCiv(iDeadCiv):
         iOwner = gc.getMap().plot(x, y).getPlotCity().getOwner()
         if iOwner < civilizations().majors().len():
             lCityCount[iOwner] += 1
+        elif is_minor_civ(iOwner):
+            # HHG: independents and barbarians cannot suppress it - with only their cities listed the resurrection never
+            # happened (bSuppressed stayed True; also r1282)
+            bSuppressed = False
 
     # Absinthe: if any of the AI civs didn't manage to suppress it, there is resurrection
     for iCiv in civilizations().majors().ids():
@@ -203,6 +209,7 @@ def resurectCiv(iDeadCiv):
     if bSuppressed:
         return
 
+    info("game", "resurrection: %s, %d cities listed", (civ_name(iDeadCiv), len(data.cities_to_resurrect)))  # HHG
     pDeadCiv = gc.getPlayer(iDeadCiv)
     teamDeadCiv = gc.getTeam(pDeadCiv.getTeam())
 
@@ -222,14 +229,17 @@ def resurectCiv(iDeadCiv):
 
     # Absinthe: we shouldn't get a previous leader on respawn - would be changed to a newer one in a couple turns anyway
     # 			instead we have a random chance to remain with the leader before the collapse, or to switch to the next one
-    leaders = civilization(iDeadCiv).leaders[LeaderType.LATE]
-    if leaders:
-        # no change if we are already at the last leader
-        for leader in leaders[:-1]:
-            if pDeadCiv.getLeader() == leader[0]:
-                if percentage_chance(60, strict=True):
-                    pDeadCiv.setLeader(leader[0])
-                break
+    # HHG: was setLeader(leader[0]) = the current leader again (no-op, also r1282), and only the late leaders were
+    # searched (a civ on its early leader never matched); now early -> late order, 60% for the next one
+    leaders = [civilization(iDeadCiv).leaders[LeaderType.EARLY]] + [
+        leader[0] for leader in civilization(iDeadCiv).leaders[LeaderType.LATE]
+    ]
+    # no change if we are already at the last leader
+    for i in range(len(leaders) - 1):
+        if pDeadCiv.getLeader() == leaders[i]:
+            if percentage_chance(60, strict=True):
+                pDeadCiv.setLeader(leaders[i + 1])
+            break
 
     for iCiv in civilizations().majors().ids():
         if iCiv != iDeadCiv:
@@ -274,7 +284,7 @@ def resurectCiv(iDeadCiv):
             flipUnitsInCityBefore(tCity, iDeadCiv, iOwner)
             setTempFlippingCity(tCity)
             flipCity(tCity, 0, 0, iDeadCiv, [iOwner])
-            flipUnitsInCityAfter(tCity, iOwner)
+            flipUnitsInCityAfter(tCity, iDeadCiv)  # HHG: was iOwner (the minor civ got the free defender)
             flipUnitsInArea(
                 (tCity[0] - 2, tCity[1] - 2),
                 (tCity[0] + 2, tCity[1] + 2),
@@ -391,11 +401,11 @@ def resurectCiv(iDeadCiv):
 
 def moveBackCapital(iCiv):
     cityList = cities.owner(iCiv).entities()
-    tiles = civilization(iCiv).location.get(
-        lambda c: c.new_capital, [civilization(iCiv).location.capital]
-    )
+    # HHG: the respawn capital table was never read (get() with a lambda as key always gave the default) and the
+    # for/else without break always ran the best-city rule too (palace moved again, respawn units twice, also r1282);
+    # now the first listed city the civ owns gets the palace and the units once, else the best city as before
+    tiles = civilization(iCiv).location.new_capital or [civilization(iCiv).location.capital]
 
-    # TODO: remove for/else implementation
     for tile in tiles:
         plot = gc.getMap().plot(*tile)
         if plot.isCity():
@@ -405,22 +415,23 @@ def moveBackCapital(iCiv):
                     for city in cityList:
                         city.setHasRealBuilding((Building.PALACE), False)
                     newCapital.setHasRealBuilding((Building.PALACE), True)
-                    makeResurectionUnits(iCiv, newCapital.getX(), newCapital.getY())
-    else:
-        iMaxValue = 0
-        bestCity = None
+                makeResurectionUnits(iCiv, newCapital.getX(), newCapital.getY())
+                return
+    # HHG: best-city rule (was the else branch of the for loop)
+    iMaxValue = 0
+    bestCity = None
+    for loopCity in cityList:
+        # loopCity.AI_cityValue() doesn't work as area AI types aren't updated yet
+        loopValue = max(0, 500 - loopCity.getGameTurnFounded()) + loopCity.getPopulation() * 10
+        if loopValue > iMaxValue:
+            iMaxValue = loopValue
+            bestCity = loopCity
+    if bestCity is not None:
         for loopCity in cityList:
-            # loopCity.AI_cityValue() doesn't work as area AI types aren't updated yet
-            loopValue = max(0, 500 - loopCity.getGameTurnFounded()) + loopCity.getPopulation() * 10
-            if loopValue > iMaxValue:
-                iMaxValue = loopValue
-                bestCity = loopCity
-        if bestCity is not None:
-            for loopCity in cityList:
-                if loopCity != bestCity:
-                    loopCity.setHasRealBuilding((Building.PALACE), False)
-            bestCity.setHasRealBuilding((Building.PALACE), True)
-            makeResurectionUnits(iCiv, bestCity.getX(), bestCity.getY())
+            if loopCity != bestCity:
+                loopCity.setHasRealBuilding((Building.PALACE), False)
+        bestCity.setHasRealBuilding((Building.PALACE), True)
+        makeResurectionUnits(iCiv, bestCity.getX(), bestCity.getY())
 
 
 def makeResurectionUnits(iPlayer, iX, iY):

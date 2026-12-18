@@ -4,17 +4,17 @@
 <TEXT>
 		<Tag>TXT_KEY_ESPIONAGE_SEE_ESPIONAGE</Tag>
 		<English>See Espionage</English>
-		<French>See Espionage</French>
+		<French>Voir l'espionnage</French>
 		<German>Spionage Anzeigen</German>
-		<Italian>See Espionage</Italian>
-		<Spanish>See Espionage</Spanish>
+		<Italian>Vedi spionaggio</Italian>
+		<Spanish>Ver espionaje</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ESPIONAGE_SEE_ESPIONAGE_HELP</Tag>
 		<English>Lets you see more details about a rival civilization's espionage against you in the Espionage Advisor.</English>
-		<French>Lets you see more details about a rival civilization's espionage against you in the Espionage Advisor.</French>
-		<German>Lets you see more details about a rival civilization's espionage against you in the Espionage Advisor.</German>
-		<Italian>Lets you see more details about a rival civilization's espionage against you in the Espionage Advisor.</Italian>
-		<Spanish>Lets you see more details about a rival civilization's espionage against you in the Espionage Advisor.</Spanish>
+		<French>Vous montre plus de d&#233;tails sur l'espionnage d'une civilisation rivale contre vous dans le conseiller d'espionnage.</French>
+		<German>Zeigt Euch im Spionagebildschirm mehr Einzelheiten &#252;ber die Spionage einer rivalisierenden Zivilisation gegen Euch.</German>
+		<Italian>Ti mostra pi&#249; dettagli sullo spionaggio di una civilt&#224; rivale contro di te nel consigliere per lo spionaggio.</Italian>
+		<Spanish>Te muestra m&#225;s detalles sobre el espionaje de una civilizaci&#243;n rival contra ti en el consejero de espionaje.</Spanish>
 	</TEXT>
 </Civ4GameText>

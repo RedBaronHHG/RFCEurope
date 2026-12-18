@@ -2844,4 +2844,16 @@ enum ScenarioTypes
   NUM_SCENARIO_TYPES,
 };
 
+// HHG - start: province model (2026-12-10, as RFCCW): provinces and province maps from XML
+enum ProvinceTypes
+{
+  NO_PROVINCE = -1,
+};
+
+enum ProvinceMapTypes
+{
+  NO_PROVINCEMAP = -1,
+};
+// HHG - end
+
 #endif // CVENUMS_h

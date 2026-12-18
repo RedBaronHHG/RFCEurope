@@ -4,36 +4,36 @@
 	<TEXT>
 		<Tag>TXT_KEY_UNIT_GREAT_THEOLOGIAN</Tag>
 		<English>Great Theologian</English>
-		<French>Great Theologian</French>
+		<French>Th&#233;ologien illustre</French>
 		<German>Gro&#223;er Theologe</German>
-		<Italian>Grande Teologo</Italian>
-		<Spanish>Great Theologian</Spanish>
+		<Italian>Grande teologo</Italian>
+		<Spanish>Gran te&#243;logo</Spanish>
 		<Portuguese>Grande Te&#243;logo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALIST_GREAT_THEOLOGIAN</Tag>
 		<English>Great Theologian</English>
-		<French>Great Theologian</French>
+		<French>Th&#233;ologien illustre</French>
 		<German>Gro&#223;er Theologe</German>
-		<Italian>Grande Teologo</Italian>
-		<Spanish>Great Theologian</Spanish>
+		<Italian>Grande teologo</Italian>
+		<Spanish>Gran te&#243;logo</Spanish>
 		<Portuguese>Grande Te&#243;logo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALIST_SCHOLAR</Tag>
 		<English>Scholar</English>
-		<French>Scientifique</French>
+		<French>&#201;rudit</French>
 		<German>Gelehrter</German>
-		<Italian>Scienziato</Italian>
+		<Italian>Erudito</Italian>
 		<Spanish>Erudito</Spanish>
 		<Portuguese>Intelectual</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALIST_GREAT_SCHOLAR</Tag>
 		<English>Great Scholar</English>
-		<French>Scientifique Illustre</French>
+		<French>&#201;rudit illustre</French>
 		<German>Gro&#223;er Gelehrter</German>
-		<Italian>Grande Scienziato</Italian>
+		<Italian>Grande erudito</Italian>
 		<Spanish>Gran erudito</Spanish>
 		<Portuguese>Grande Intelectual</Portuguese>
 	</TEXT>
@@ -67,12 +67,12 @@
 	</TEXT>-->
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ABD_ALLAH_IBN_SENA</Tag>
-		<English>Abd Allah Ibn Sena</English>
-		<French>Abd Allah Ibn Sena</French>
-		<German>Abd Allah Ibn Sena</German>
-		<Italian>Abd Allah Ibn Sena</Italian>
-		<Spanish>Abd Allah Ibn Sena</Spanish>
-		<Portuguese>Abd Allah Ibn Sena</Portuguese>
+		<English>Ibn Sina</English>
+		<French>Ibn Sina</French>
+		<German>Avicenna</German>
+		<Italian>Ibn Sina</Italian>
+		<Spanish>Ibn Sina</Spanish>
+		<Portuguese>Ibn Sina</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CLEMENT_OF_OHRID</Tag>
@@ -85,30 +85,30 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AL_MAIMONIDES</Tag>
-		<English>Al Maimonides</English>
-		<French>Al Maimonides</French>
-		<German>Al Maimonides</German>
-		<Italian>Al Maimonides</Italian>
-		<Spanish>Al Maimonides</Spanish>
-		<Portuguese>Al Maimonides</Portuguese>
+		<English>Maimonides</English>
+		<French>Maimonides</French>
+		<German>Maimonides</German>
+		<Italian>Maimonides</Italian>
+		<Spanish>Maimonides</Spanish>
+		<Portuguese>Maimonides</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IGNATIUS_LOYOLA</Tag>
-		<English>Ignatius Loyola</English>
-		<French>Ignatius Loyola</French>
-		<German>Ignatius Loyola</German>
-		<Italian>Ignatius Loyola</Italian>
-		<Spanish>Ignatius Loyola</Spanish>
-		<Portuguese>Ignatius Loyola</Portuguese>
+		<English>Ignatius of Loyola</English>
+		<French>Ignatius of Loyola</French>
+		<German>Ignatius von Loyola</German>
+		<Italian>Ignatius of Loyola</Italian>
+		<Spanish>Ignatius of Loyola</Spanish>
+		<Portuguese>Ignatius of Loyola</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GISBERTUS_VOETIS</Tag>
-		<English>Gisbertus Voetis</English>
-		<French>Gisbertus Voetis</French>
-		<German>Gisbertus Voetis</German>
-		<Italian>Gisbertus Voetis</Italian>
-		<Spanish>Gisbertus Voetis</Spanish>
-		<Portuguese>Gisbertus Voetis</Portuguese>
+		<English>Gisbertus Voetius</English>
+		<French>Gisbertus Voetius</French>
+		<German>Gisbertus Voetius</German>
+		<Italian>Gisbertus Voetius</Italian>
+		<Spanish>Gisbertus Voetius</Spanish>
+		<Portuguese>Gisbertus Voetius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCESCO_PETRARCA</Tag>
@@ -123,7 +123,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_VLADIMIR_SVIATOSLAVICH</Tag>
 		<English>Vladimir Sviatoslavich</English>
 		<French>Vladimir Sviatoslavich</French>
-		<German>Vladimir Sviatoslavich</German>
+		<German>Wladimir Swjatoslawitsch</German>
 		<Italian>Vladimir Sviatoslavich</Italian>
 		<Spanish>Vladimir Sviatoslavich</Spanish>
 		<Portuguese>Vladimir Sviatoslavich</Portuguese>
@@ -141,7 +141,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_ST_AUGUSTINE</Tag>
 		<English>St. Augustine</English>
 		<French>St. Augustine</French>
-		<German>St. Augustine</German>
+		<German>Sankt Augustinus</German>
 		<Italian>St. Augustine</Italian>
 		<Spanish>St. Augustine</Spanish>
 		<Portuguese>St. Augustine</Portuguese>
@@ -159,7 +159,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_JOHN_CANTIUS</Tag>
 		<English>John Cantius</English>
 		<French>John Cantius</French>
-		<German>John Cantius</German>
+		<German>Johannes Cantius</German>
 		<Italian>John Cantius</Italian>
 		<Spanish>John Cantius</Spanish>
 		<Portuguese>John Cantius</Portuguese>
@@ -169,34 +169,34 @@
 		<Tag>TXT_KEY_GREAT_PERSON_ALEXANDER_NEVSKY</Tag>
 		<English>Alexander Nevsky</English>
 		<French>Alexander Nevsky</French>
-		<German>Alexander Nevsky</German>
+		<German>Alexander Newski</German>
 		<Italian>Alexander Nevsky</Italian>
 		<Spanish>Alexander Nevsky</Spanish>
 		<Portuguese>Alexander Nevsky</Portuguese>
 	</TEXT>-->
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ST_THOMAS_BECKETT</Tag>
-		<English>St. Thomas Beckett</English>
-		<French>St. Thomas Beckett</French>
-		<German>St. Thomas Beckett</German>
-		<Italian>St. Thomas Beckett</Italian>
-		<Spanish>St. Thomas Beckett</Spanish>
-		<Portuguese>St. Thomas Beckett</Portuguese>
+		<English>St. Thomas Becket</English>
+		<French>St. Thomas Becket</French>
+		<German>Hl. Thomas Becket</German>
+		<Italian>St. Thomas Becket</Italian>
+		<Spanish>St. Thomas Becket</Spanish>
+		<Portuguese>St. Thomas Becket</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_URIEL_DA_COSTA</Tag>
-		<English>Uriel Da Costa</English>
-		<French>Uriel Da Costa</French>
-		<German>Uriel Da Costa</German>
-		<Italian>Uriel Da Costa</Italian>
-		<Spanish>Uriel Da Costa</Spanish>
-		<Portuguese>Uriel Da Costa</Portuguese>
+		<English>Uriel da Costa</English>
+		<French>Uriel da Costa</French>
+		<German>Uriel da Costa</German>
+		<Italian>Uriel da Costa</Italian>
+		<Spanish>Uriel da Costa</Spanish>
+		<Portuguese>Uriel da Costa</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ST_THOMAS_AQUINAS</Tag>
 		<English>St. Thomas Aquinas</English>
 		<French>St. Thomas Aquinas</French>
-		<German>St. Thomas Aquinas</German>
+		<German>Sankt Thomas von Aquin</German>
 		<Italian>St. Thomas Aquinas</Italian>
 		<Spanish>St. Thomas Aquinas</Spanish>
 		<Portuguese>St. Thomas Aquinas</Portuguese>
@@ -205,7 +205,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_ST_WENCESLAUS</Tag>
 		<English>St. Wenceslaus</English>
 		<French>St. Wenceslaus</French>
-		<German>St. Wenceslaus</German>
+		<German>Hl. Wenzel</German>
 		<Italian>St. Wenceslaus</Italian>
 		<Spanish>St. Wenceslaus</Spanish>
 		<Portuguese>St. Wenceslaus</Portuguese>
@@ -214,25 +214,25 @@
 		<Tag>TXT_KEY_GREAT_PERSON_BORIS_GODUNOV</Tag>
 		<English>Boris Godunov</English>
 		<French>Boris Godunov</French>
-		<German>Boris Godunov</German>
+		<German>Boris Godunow</German>
 		<Italian>Boris Godunov</Italian>
 		<Spanish>Boris Godunov</Spanish>
 		<Portuguese>Boris Godunov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_EMMANUEL_SWEDENBORG</Tag>
-		<English>Emmanuel Swedenborg</English>
-		<French>Emmanuel Swedenborg</French>
-		<German>Emmanuel Swedenborg</German>
-		<Italian>Emmanuel Swedenborg</Italian>
-		<Spanish>Emmanuel Swedenborg</Spanish>
-		<Portuguese>Emmanuel Swedenborg</Portuguese>
+		<English>Emanuel Swedenborg</English>
+		<French>Emanuel Swedenborg</French>
+		<German>Emanuel Swedenborg</German>
+		<Italian>Emanuel Swedenborg</Italian>
+		<Spanish>Emanuel Swedenborg</Spanish>
+		<Portuguese>Emanuel Swedenborg</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_DESIDERIUS_ERASMUS</Tag>
 		<English>Desiderius Erasmus</English>
 		<French>Desiderius Erasmus</French>
-		<German>Desiderius Erasmus</German>
+		<German>Erasmus von Rotterdam</German>
 		<Italian>Desiderius Erasmus</Italian>
 		<Spanish>Desiderius Erasmus</Spanish>
 		<Portuguese>Desiderius Erasmus</Portuguese>
@@ -248,12 +248,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IBN_AL_HATHAM</Tag>
-		<English>Ibn Al Hatham</English>
-		<French>Ibn Al Hatham</French>
-		<German>Ibn Al Hatham</German>
-		<Italian>Ibn Al Hatham</Italian>
-		<Spanish>Ibn Al Hatham</Spanish>
-		<Portuguese>Ibn Al Hatham</Portuguese>
+		<English>Ibn al-Haytham</English>
+		<French>Ibn al-Haytham</French>
+		<German>Ibn al-Haitham</German>
+		<Italian>Ibn al-Haytham</Italian>
+		<Spanish>Ibn al-Haytham</Spanish>
+		<Portuguese>Ibn al-Haytham</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IMMANUEL_KANT</Tag>
@@ -268,19 +268,19 @@
 		<Tag>TXT_KEY_GREAT_PERSON_SIR_THOMAS_MORE</Tag>
 		<English>Sir Thomas More</English>
 		<French>Sir Thomas More</French>
-		<German>Sir Thomas More</German>
+		<German>Thomas Morus</German>
 		<Italian>Sir Thomas More</Italian>
 		<Spanish>Sir Thomas More</Spanish>
 		<Portuguese>Sir Thomas More</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAN_VAN_EYCK</Tag>
-		<English>Jan Van Eyck</English>
-		<French>Jan Van Eyck</French>
-		<German>Jan Van Eyck</German>
-		<Italian>Jan Van Eyck</Italian>
-		<Spanish>Jan Van Eyck</Spanish>
-		<Portuguese>Jan Van Eyck</Portuguese>
+		<English>Jan van Eyck</English>
+		<French>Jan van Eyck</French>
+		<German>Jan van Eyck</German>
+		<Italian>Jan van Eyck</Italian>
+		<Spanish>Jan van Eyck</Spanish>
+		<Portuguese>Jan van Eyck</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_THEOPHANES</Tag>
@@ -293,12 +293,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCOIS_RABELAIS</Tag>
-		<English>Francois Rabelais</English>
-		<French>Francois Rabelais</French>
-		<German>Francois Rabelais</German>
-		<Italian>Francois Rabelais</Italian>
-		<Spanish>Francois Rabelais</Spanish>
-		<Portuguese>Francois Rabelais</Portuguese>
+		<English>Fran&#231;ois Rabelais</English>
+		<French>Fran&#231;ois Rabelais</French>
+		<German>Fran&#231;ois Rabelais</German>
+		<Italian>Fran&#231;ois Rabelais</Italian>
+		<Spanish>Fran&#231;ois Rabelais</Spanish>
+		<Portuguese>Fran&#231;ois Rabelais</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_OMAR_KHAYYAM</Tag>
@@ -320,21 +320,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ABU_IBN_TUFAIL</Tag>
-		<English>Abu Ibn Tufail</English>
-		<French>Abu Ibn Tufail</French>
-		<German>Abu Ibn Tufail</German>
-		<Italian>Abu Ibn Tufail</Italian>
-		<Spanish>Abu Ibn Tufail</Spanish>
-		<Portuguese>Abu Ibn Tufail</Portuguese>
+		<English>Ibn Tufail</English>
+		<French>Ibn Tufail</French>
+		<German>Ibn Tufail</German>
+		<Italian>Ibn Tufail</Italian>
+		<Spanish>Ibn Tufail</Spanish>
+		<Portuguese>Ibn Tufail</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MIGUEL_DE_CERVANTES</Tag>
-		<English>Miguel De Cervantes</English>
-		<French>Miguel De Cervantes</French>
-		<German>Miguel De Cervantes</German>
-		<Italian>Miguel De Cervantes</Italian>
-		<Spanish>Miguel De Cervantes</Spanish>
-		<Portuguese>Miguel De Cervantes</Portuguese>
+		<English>Miguel de Cervantes</English>
+		<French>Miguel de Cervantes</French>
+		<German>Miguel de Cervantes</German>
+		<Italian>Miguel de Cervantes</Italian>
+		<Spanish>Miguel de Cervantes</Spanish>
+		<Portuguese>Miguel de Cervantes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GUSTAVE_VIGELAND</Tag>
@@ -347,18 +347,18 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JACOBO_TINTORETTO</Tag>
-		<English>Jacobo Tintoretto</English>
-		<French>Jacobo Tintoretto</French>
-		<German>Jacobo Tintoretto</German>
-		<Italian>Jacobo Tintoretto</Italian>
-		<Spanish>Jacobo Tintoretto</Spanish>
-		<Portuguese>Jacobo Tintoretto</Portuguese>
+		<English>Jacopo Tintoretto</English>
+		<French>Jacopo Tintoretto</French>
+		<German>Jacopo Tintoretto</German>
+		<Italian>Jacopo Tintoretto</Italian>
+		<Spanish>Jacopo Tintoretto</Spanish>
+		<Portuguese>Jacopo Tintoretto</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MAXIM_BEREZOVSKY</Tag>
 		<English>Maxim Berezovsky</English>
 		<French>Maxim Berezovsky</French>
-		<German>Maxim Berezovsky</German>
+		<German>Maxim Beresowski</German>
 		<Italian>Maxim Berezovsky</Italian>
 		<Spanish>Maxim Berezovsky</Spanish>
 		<Portuguese>Maxim Berezovsky</Portuguese>
@@ -374,27 +374,27 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ALBRECHT_DURER</Tag>
-		<English>Albrecht Durer</English>
-		<French>Albrecht Durer</French>
-		<German>Albrecht Durer</German>
-		<Italian>Albrecht Durer</Italian>
-		<Spanish>Albrecht Durer</Spanish>
-		<Portuguese>Albrecht Durer</Portuguese>
+		<English>Albrecht D&#252;rer</English>
+		<French>Albrecht D&#252;rer</French>
+		<German>Albrecht D&#252;rer</German>
+		<Italian>Albrecht D&#252;rer</Italian>
+		<Spanish>Albrecht D&#252;rer</Spanish>
+		<Portuguese>Albrecht D&#252;rer</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HIERONIMUS_BOSCH</Tag>
-		<English>Hieronimus Bosch</English>
-		<French>Hieronimus Bosch</French>
-		<German>Hieronimus Bosch</German>
-		<Italian>Hieronimus Bosch</Italian>
-		<Spanish>Hieronimus Bosch</Spanish>
-		<Portuguese>Hieronimus Bosch</Portuguese>
+		<English>Hieronymus Bosch</English>
+		<French>Hieronymus Bosch</French>
+		<German>Hieronymus Bosch</German>
+		<Italian>Hieronymus Bosch</Italian>
+		<Spanish>Hieronymus Bosch</Spanish>
+		<Portuguese>Hieronymus Bosch</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANDREI_RUBLEV</Tag>
 		<English>Andrei Rublev</English>
 		<French>Andrei Rublev</French>
-		<German>Andrei Rublev</German>
+		<German>Andrei Rubljow</German>
 		<Italian>Andrei Rublev</Italian>
 		<Spanish>Andrei Rublev</Spanish>
 		<Portuguese>Andrei Rublev</Portuguese>
@@ -403,7 +403,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_MICHAELANGELO</Tag>
 		<English>Michaelangelo</English>
 		<French>Michaelangelo</French>
-		<German>Michaelangelo</German>
+		<German>Michelangelo</German>
 		<Italian>Michaelangelo</Italian>
 		<Spanish>Michaelangelo</Spanish>
 		<Portuguese>Michaelangelo</Portuguese>
@@ -464,18 +464,18 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ZAMAN_AL_HAMADHANI</Tag>
-		<English>Zaman Al Hamadhani</English>
-		<French>Zaman Al Hamadhani</French>
-		<German>Zaman Al Hamadhani</German>
-		<Italian>Zaman Al Hamadhani</Italian>
-		<Spanish>Zaman Al Hamadhani</Spanish>
-		<Portuguese>Zaman Al Hamadhani</Portuguese>
+		<English>Al-Hamadhani</English>
+		<French>Al-Hamadhani</French>
+		<German>Al-Hamadhani</German>
+		<Italian>Al-Hamadhani</Italian>
+		<Spanish>Al-Hamadhani</Spanish>
+		<Portuguese>Al-Hamadhani</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAN_ALEXANDER</Tag>
 		<English>Ivan Alexander</English>
 		<French>Ivan Alexander</French>
-		<German>Ivan Alexander</German>
+		<German>Iwan Alexander</German>
 		<Italian>Ivan Alexander</Italian>
 		<Spanish>Ivan Alexander</Spanish>
 		<Portuguese>Ivan Alexander</Portuguese>
@@ -491,21 +491,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_DIEGO_VELASQUEZ</Tag>
-		<English>Diego Velasquez</English>
-		<French>Diego Velasquez</French>
-		<German>Diego Velasquez</German>
-		<Italian>Diego Velasquez</Italian>
-		<Spanish>Diego Velasquez</Spanish>
-		<Portuguese>Diego Velasquez</Portuguese>
+		<English>Diego Vel&#225;zquez</English>
+		<French>Diego Vel&#225;zquez</French>
+		<German>Diego Vel&#225;zquez</German>
+		<Italian>Diego Vel&#225;zquez</Italian>
+		<Spanish>Diego Vel&#225;zquez</Spanish>
+		<Portuguese>Diego Vel&#225;zquez</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TIZIANO_VERCELLI</Tag>
-		<English>Tiziano Vercelli</English>
-		<French>Tiziano Vercelli</French>
-		<German>Tiziano Vercelli</German>
-		<Italian>Tiziano Vercelli</Italian>
-		<Spanish>Tiziano Vercelli</Spanish>
-		<Portuguese>Tiziano Vercelli</Portuguese>
+		<English>Tiziano Vecellio</English>
+		<French>Tiziano Vecellio</French>
+		<German>Tizian</German>
+		<Italian>Tiziano Vecellio</Italian>
+		<Spanish>Tiziano Vecellio</Spanish>
+		<Portuguese>Tiziano Vecellio</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HANS_HOLBEIN</Tag>
@@ -545,12 +545,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCISCO_ZUBARAN</Tag>
-		<English>Francisco Zubaran</English>
-		<French>Francisco Zubaran</French>
-		<German>Francisco Zubaran</German>
-		<Italian>Francisco Zubaran</Italian>
-		<Spanish>Francisco Zubaran</Spanish>
-		<Portuguese>Francisco Zubaran</Portuguese>
+		<English>Francisco de Zurbar&#225;n</English>
+		<French>Francisco de Zurbar&#225;n</French>
+		<German>Francisco de Zurbar&#225;n</German>
+		<Italian>Francisco de Zurbar&#225;n</Italian>
+		<Spanish>Francisco de Zurbar&#225;n</Spanish>
+		<Portuguese>Francisco de Zurbar&#225;n</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ALEXANDRE_DUMAS</Tag>
@@ -563,12 +563,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_VASILY_TEDIAKOVSKY</Tag>
-		<English>Vasily Tediakovsky</English>
-		<French>Vasily Tediakovsky</French>
-		<German>Vasily Tediakovsky</German>
-		<Italian>Vasily Tediakovsky</Italian>
-		<Spanish>Vasily Tediakovsky</Spanish>
-		<Portuguese>Vasily Tediakovsky</Portuguese>
+		<English>Vasily Trediakovsky</English>
+		<French>Vasily Trediakovsky</French>
+		<German>Wassili Trediakowski</German>
+		<Italian>Vasily Trediakovsky</Italian>
+		<Spanish>Vasily Trediakovsky</Spanish>
+		<Portuguese>Vasily Trediakovsky</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANS_HALS</Tag>
@@ -601,19 +601,19 @@
 		<Tag>TXT_KEY_GREAT_PERSON_RENE_DESCARTES</Tag>
 		<English>Rene Descartes</English>
 		<French>Rene Descartes</French>
-		<German>Rene Descartes</German>
+		<German>Ren&#233; Descartes</German>
 		<Italian>Rene Descartes</Italian>
 		<Spanish>Rene Descartes</Spanish>
 		<Portuguese>Rene Descartes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IBN_AL_KHARIZMI</Tag>
-		<English>Ibn Al Kharizmi</English>
-		<French>Ibn Al Kharizmi</French>
-		<German>Ibn Al Kharizmi</German>
-		<Italian>Ibn Al Kharizmi</Italian>
-		<Spanish>Ibn Al Kharizmi</Spanish>
-		<Portuguese>Ibn Al Kharizmi</Portuguese>
+		<English>Al-Khwarizmi</English>
+		<French>Al-Khwarizmi</French>
+		<German>Al-Chwarizmi</German>
+		<Italian>Al-Khwarizmi</Italian>
+		<Spanish>Al-Khwarizmi</Spanish>
+		<Portuguese>Al-Khwarizmi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHN_EXARCH</Tag>
@@ -626,21 +626,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ABU_AL_QASIM</Tag>
-		<English>Abu Al Qasim</English>
-		<French>Abu Al Qasim</French>
-		<German>Abu Al Qasim</German>
-		<Italian>Abu Al Qasim</Italian>
-		<Spanish>Abu Al Qasim</Spanish>
-		<Portuguese>Abu Al Qasim</Portuguese>
+		<English>Abu al-Qasim</English>
+		<French>Abu al-Qasim</French>
+		<German>Abu al-Qasim</German>
+		<Italian>Abu al-Qasim</Italian>
+		<Spanish>Abu al-Qasim</Spanish>
+		<Portuguese>Abu al-Qasim</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOSE_DE_ACOSTA</Tag>
-		<English>Jose De Acosta</English>
-		<French>Jose De Acosta</French>
-		<German>Jose De Acosta</German>
-		<Italian>Jose De Acosta</Italian>
-		<Spanish>Jose De Acosta</Spanish>
-		<Portuguese>Jose De Acosta</Portuguese>
+		<English>Jos&#233; de Acosta</English>
+		<French>Jos&#233; de Acosta</French>
+		<German>Jos&#233; de Acosta</German>
+		<Italian>Jos&#233; de Acosta</Italian>
+		<Spanish>Jos&#233; de Acosta</Spanish>
+		<Portuguese>Jos&#233; de Acosta</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TYCHO_BRAHE</Tag>
@@ -653,18 +653,18 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_LEONARDO_DA_VINCI</Tag>
-		<English>Leonardo Da Vinci</English>
-		<French>Leonardo Da Vinci</French>
-		<German>Leonardo Da Vinci</German>
-		<Italian>Leonardo Da Vinci</Italian>
-		<Spanish>Leonardo Da Vinci</Spanish>
-		<Portuguese>Leonardo Da Vinci</Portuguese>
+		<English>Leonardo da Vinci</English>
+		<French>Leonardo da Vinci</French>
+		<German>Leonardo da Vinci</German>
+		<Italian>Leonardo da Vinci</Italian>
+		<Spanish>Leonardo da Vinci</Spanish>
+		<Portuguese>Leonardo da Vinci</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAN_SHUVALOV</Tag>
 		<English>Ivan Shuvalov</English>
 		<French>Ivan Shuvalov</French>
-		<German>Ivan Shuvalov</German>
+		<German>Iwan Schuwalow</German>
 		<Italian>Ivan Shuvalov</Italian>
 		<Spanish>Ivan Shuvalov</Spanish>
 		<Portuguese>Ivan Shuvalov</Portuguese>
@@ -691,7 +691,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_NICOLAUS_COPERNICUS</Tag>
 		<English>Nicolaus Copernicus</English>
 		<French>Nicolaus Copernicus</French>
-		<German>Nicolaus Copernicus</German>
+		<German>Nikolaus Kopernikus</German>
 		<Italian>Nicolaus Copernicus</Italian>
 		<Spanish>Nicolaus Copernicus</Spanish>
 		<Portuguese>Nicolaus Copernicus</Portuguese>
@@ -707,39 +707,39 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ABU_AL_BIRUNI</Tag>
-		<English>Abu Al Biruni</English>
-		<French>Abu Al Biruni</French>
-		<German>Abu Al Biruni</German>
-		<Italian>Abu Al Biruni</Italian>
-		<Spanish>Abu Al Biruni</Spanish>
-		<Portuguese>Abu Al Biruni</Portuguese>
+		<English>Al-Biruni</English>
+		<French>Al-Biruni</French>
+		<German>Al-Biruni</German>
+		<Italian>Al-Biruni</Italian>
+		<Spanish>Al-Biruni</Spanish>
+		<Portuguese>Al-Biruni</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MIKHAIL_LOMONOSOV</Tag>
 		<English>Mikhail Lomonosov</English>
 		<French>Mikhail Lomonosov</French>
-		<German>Mikhail Lomonosov</German>
+		<German>Michail Lomonossow</German>
 		<Italian>Mikhail Lomonosov</Italian>
 		<Spanish>Mikhail Lomonosov</Spanish>
 		<Portuguese>Mikhail Lomonosov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ISSAC_NEWTON</Tag>
-		<English>Issac Newton</English>
-		<French>Issac Newton</French>
-		<German>Issac Newton</German>
-		<Italian>Issac Newton</Italian>
-		<Spanish>Issac Newton</Spanish>
-		<Portuguese>Issac Newton</Portuguese>
+		<English>Isaac Newton</English>
+		<French>Isaac Newton</French>
+		<German>Isaac Newton</German>
+		<Italian>Isaac Newton</Italian>
+		<Spanish>Isaac Newton</Spanish>
+		<Portuguese>Isaac Newton</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GARCIA_DE_ORTA</Tag>
-		<English>Garcia De Orta</English>
-		<French>Garcia De Orta</French>
-		<German>Garcia De Orta</German>
-		<Italian>Garcia De Orta</Italian>
-		<Spanish>Garcia De Orta</Spanish>
-		<Portuguese>Garcia De Orta</Portuguese>
+		<English>Garcia de Orta</English>
+		<French>Garcia de Orta</French>
+		<German>Garcia de Orta</German>
+		<Italian>Garcia de Orta</Italian>
+		<Spanish>Garcia de Orta</Spanish>
+		<Portuguese>Garcia de Orta</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_WOLFGANG_LAZIUS</Tag>
@@ -752,12 +752,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_QAZI_ZEDAH</Tag>
-		<English>Qazi Zedah</English>
-		<French>Qazi Zedah</French>
-		<German>Qazi Zedah</German>
-		<Italian>Qazi Zedah</Italian>
-		<Spanish>Qazi Zedah</Spanish>
-		<Portuguese>Qazi Zedah</Portuguese>
+		<English>Qadizade</English>
+		<French>Qadizade</French>
+		<German>Qadizade</German>
+		<Italian>Qadizade</Italian>
+		<Spanish>Qadizade</Spanish>
+		<Portuguese>Qadizade</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANDERS_CELSIUS</Tag>
@@ -770,12 +770,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CHRISTIAN_HUYGENS</Tag>
-		<English>Christian Huygens</English>
-		<French>Christian Huygens</French>
-		<German>Christian Huygens</German>
-		<Italian>Christian Huygens</Italian>
-		<Spanish>Christian Huygens</Spanish>
-		<Portuguese>Christian Huygens</Portuguese>
+		<English>Christiaan Huygens</English>
+		<French>Christiaan Huygens</French>
+		<German>Christiaan Huygens</German>
+		<Italian>Christiaan Huygens</Italian>
+		<Spanish>Christiaan Huygens</Spanish>
+		<Portuguese>Christiaan Huygens</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GEORGIUS_GEMISTUS</Tag>
@@ -788,21 +788,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANTOINE_LEVOISIER</Tag>
-		<English>Antoine Levoisier</English>
-		<French>Antoine Levoisier</French>
-		<German>Antoine Levoisier</German>
-		<Italian>Antoine Levoisier</Italian>
-		<Spanish>Antoine Levoisier</Spanish>
-		<Portuguese>Antoine Levoisier</Portuguese>
+		<English>Antoine Lavoisier</English>
+		<French>Antoine Lavoisier</French>
+		<German>Antoine Lavoisier</German>
+		<Italian>Antoine Lavoisier</Italian>
+		<Spanish>Antoine Lavoisier</Spanish>
+		<Portuguese>Antoine Lavoisier</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IBRAHIM_AL_ZARQALI</Tag>
-		<English>Ibrahim Al Zarqali</English>
-		<French>Ibrahim Al Zarqali</French>
-		<German>Ibrahim Al Zarqali</German>
-		<Italian>Ibrahim Al Zarqali</Italian>
-		<Spanish>Ibrahim Al Zarqali</Spanish>
-		<Portuguese>Ibrahim Al Zarqali</Portuguese>
+		<English>Al-Zarqali</English>
+		<French>Al-Zarqali</French>
+		<German>Al-Zarqali</German>
+		<Italian>Al-Zarqali</Italian>
+		<Spanish>Al-Zarqali</Spanish>
+		<Portuguese>Al-Zarqali</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GREGOR_TSAMBLAK</Tag>
@@ -815,12 +815,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BLASCO_DE_GARAY</Tag>
-		<English>Blasco De Garay</English>
-		<French>Blasco De Garay</French>
-		<German>Blasco De Garay</German>
-		<Italian>Blasco De Garay</Italian>
-		<Spanish>Blasco De Garay</Spanish>
-		<Portuguese>Blasco De Garay</Portuguese>
+		<English>Blasco de Garay</English>
+		<French>Blasco de Garay</French>
+		<German>Blasco de Garay</German>
+		<Italian>Blasco de Garay</Italian>
+		<Spanish>Blasco de Garay</Spanish>
+		<Portuguese>Blasco de Garay</Portuguese>
 	</TEXT>
 	<!-- currently a leader -->
 	<!--<TEXT>
@@ -834,30 +834,30 @@
 	</TEXT>-->
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FILIPPO_BRUNNELLESCHI</Tag>
-		<English>Filippo Brunnelleschi</English>
-		<French>Filippo Brunnelleschi</French>
-		<German>Filippo Brunnelleschi</German>
-		<Italian>Filippo Brunnelleschi</Italian>
-		<Spanish>Filippo Brunnelleschi</Spanish>
-		<Portuguese>Filippo Brunnelleschi</Portuguese>
+		<English>Filippo Brunelleschi</English>
+		<French>Filippo Brunelleschi</French>
+		<German>Filippo Brunelleschi</German>
+		<Italian>Filippo Brunelleschi</Italian>
+		<Spanish>Filippo Brunelleschi</Spanish>
+		<Portuguese>Filippo Brunelleschi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GOTTFRIED_LEIBNITZ</Tag>
-		<English>Gottfried Leibnitz</English>
-		<French>Gottfried Leibnitz</French>
-		<German>Gottfried Leibnitz</German>
-		<Italian>Gottfried Leibnitz</Italian>
-		<Spanish>Gottfried Leibnitz</Spanish>
-		<Portuguese>Gottfried Leibnitz</Portuguese>
+		<English>Gottfried Wilhelm Leibniz</English>
+		<French>Gottfried Wilhelm Leibniz</French>
+		<German>Gottfried Wilhelm Leibniz</German>
+		<Italian>Gottfried Wilhelm Leibniz</Italian>
+		<Spanish>Gottfried Wilhelm Leibniz</Spanish>
+		<Portuguese>Gottfried Wilhelm Leibniz</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MICHAEL_SEDZIWJ</Tag>
-		<English>Michael Sedziwj</English>
-		<French>Michael Sedziwj</French>
-		<German>Michael Sedziwj</German>
-		<Italian>Michael Sedziwj</Italian>
-		<Spanish>Michael Sedziwj</Spanish>
-		<Portuguese>Michael Sedziwj</Portuguese>
+		<English>Michael Sendivogius</English>
+		<French>Michael Sendivogius</French>
+		<German>Michael Sendivogius</German>
+		<Italian>Michael Sendivogius</Italian>
+		<Spanish>Michael Sendivogius</Spanish>
+		<Portuguese>Michael Sendivogius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_LOUIS_PASTEUR</Tag>
@@ -934,12 +934,12 @@
 	</TEXT>-->
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SERGEI_STROGANOFF</Tag>
-		<English>Sergei Stroganoff</English>
-		<French>Sergei Stroganoff</French>
-		<German>Sergei Stroganoff</German>
-		<Italian>Sergei Stroganoff</Italian>
-		<Spanish>Sergei Stroganoff</Spanish>
-		<Portuguese>Sergei Stroganoff</Portuguese>
+		<English>Sergei Stroganov</English>
+		<French>Sergei Stroganov</French>
+		<German>Sergei Stroganow</German>
+		<Italian>Sergei Stroganov</Italian>
+		<Spanish>Sergei Stroganov</Spanish>
+		<Portuguese>Sergei Stroganov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOSEPH_PRIESTLEY</Tag>
@@ -952,12 +952,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BERTRAND_DE_LA_BROQUIRE</Tag>
-		<English>Bertrand De La Broquire</English>
-		<French>Bertrand De La Broquire</French>
-		<German>Bertrand De La Broquire</German>
-		<Italian>Bertrand De La Broquire</Italian>
-		<Spanish>Bertrand De La Broquire</Spanish>
-		<Portuguese>Bertrand De La Broquire</Portuguese>
+		<English>Bertrandon de la Broqui&#232;re</English>
+		<French>Bertrandon de la Broqui&#232;re</French>
+		<German>Bertrandon de la Broqui&#232;re</German>
+		<Italian>Bertrandon de la Broqui&#232;re</Italian>
+		<Spanish>Bertrandon de la Broqui&#232;re</Spanish>
+		<Portuguese>Bertrandon de la Broqui&#232;re</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HIEROCLES_OF_ATHENS</Tag>
@@ -997,27 +997,27 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MOHAMMED_IBN_BATTUTA</Tag>
-		<English>Mohammed Ibn Battuta</English>
-		<French>Mohammed Ibn Battuta</French>
-		<German>Mohammed Ibn Battuta</German>
-		<Italian>Mohammed Ibn Battuta</Italian>
-		<Spanish>Mohammed Ibn Battuta</Spanish>
-		<Portuguese>Mohammed Ibn Battuta</Portuguese>
+		<English>Ibn Battuta</English>
+		<French>Ibn Battuta</French>
+		<German>Ibn Battuta</German>
+		<Italian>Ibn Battuta</Italian>
+		<Spanish>Ibn Battuta</Spanish>
+		<Portuguese>Ibn Battuta</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FERNANDO_DE_SOTO</Tag>
-		<English>Fernando De Soto</English>
-		<French>Fernando De Soto</French>
-		<German>Fernando De Soto</German>
-		<Italian>Fernando De Soto</Italian>
-		<Spanish>Fernando De Soto</Spanish>
-		<Portuguese>Fernando De Soto</Portuguese>
+		<English>Hernando de Soto</English>
+		<French>Hernando de Soto</French>
+		<German>Hernando de Soto</German>
+		<Italian>Hernando de Soto</Italian>
+		<Spanish>Hernando de Soto</Spanish>
+		<Portuguese>Hernando de Soto</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_LEIF_ERICKSON</Tag>
 		<English>Leif Erickson</English>
 		<French>Leif Erickson</French>
-		<German>Leif Erickson</German>
+		<German>Leif Eriksson</German>
 		<Italian>Leif Erickson</Italian>
 		<Spanish>Leif Erickson</Spanish>
 		<Portuguese>Leif Erickson</Portuguese>
@@ -1033,27 +1033,27 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AFANASIJ_NIKITIN</Tag>
-		<English>Afanasij Nikitin</English>
-		<French>Afanasij Nikitin</French>
-		<German>Afanasij Nikitin</German>
-		<Italian>Afanasij Nikitin</Italian>
-		<Spanish>Afanasij Nikitin</Spanish>
-		<Portuguese>Afanasij Nikitin</Portuguese>
+		<English>Afanasy Nikitin</English>
+		<French>Afanasy Nikitin</French>
+		<German>Afanassi Nikitin</German>
+		<Italian>Afanasy Nikitin</Italian>
+		<Spanish>Afanasy Nikitin</Spanish>
+		<Portuguese>Afanasy Nikitin</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SANDOR_KOROSI_CSOMA</Tag>
-		<English>Sandor Korosi Csoma</English>
-		<French>Sandor Korosi Csoma</French>
-		<German>Sandor Korosi Csoma</German>
-		<Italian>Sandor Korosi Csoma</Italian>
-		<Spanish>Sandor Korosi Csoma</Spanish>
-		<Portuguese>Sandor Korosi Csoma</Portuguese>
+		<English>S&#225;ndor K&#246;r&#246;si Csoma</English>
+		<French>S&#225;ndor K&#246;r&#246;si Csoma</French>
+		<German>S&#225;ndor K&#246;r&#246;si Csoma</German>
+		<Italian>S&#225;ndor K&#246;r&#246;si Csoma</Italian>
+		<Spanish>S&#225;ndor K&#246;r&#246;si Csoma</Spanish>
+		<Portuguese>S&#225;ndor K&#246;r&#246;si Csoma</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JACOB_FUGGER</Tag>
 		<English>Jacob Fugger</English>
 		<French>Jacob Fugger</French>
-		<German>Jacob Fugger</German>
+		<German>Jakob Fugger</German>
 		<Italian>Jacob Fugger</Italian>
 		<Spanish>Jacob Fugger</Spanish>
 		<Portuguese>Jacob Fugger</Portuguese>
@@ -1078,12 +1078,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CHRISTOBAL_COLON</Tag>
-		<English>Christobal Colon</English>
-		<French>Christobal Colon</French>
-		<German>Christobal Colon</German>
-		<Italian>Christobal Colon</Italian>
-		<Spanish>Christobal Colon</Spanish>
-		<Portuguese>Christobal Colon</Portuguese>
+		<English>Crist&#243;bal Col&#243;n</English>
+		<French>Crist&#243;bal Col&#243;n</French>
+		<German>Christoph Kolumbus</German>
+		<Italian>Crist&#243;bal Col&#243;n</Italian>
+		<Spanish>Crist&#243;bal Col&#243;n</Spanish>
+		<Portuguese>Crist&#243;bal Col&#243;n</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCIS_DRAKE</Tag>
@@ -1096,12 +1096,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_VASCO_DA_GAMA</Tag>
-		<English>Vasco Da Gama</English>
-		<French>Vasco Da Gama</French>
-		<German>Vasco Da Gama</German>
-		<Italian>Vasco Da Gama</Italian>
-		<Spanish>Vasco Da Gama</Spanish>
-		<Portuguese>Vasco Da Gama</Portuguese>
+		<English>Vasco da Gama</English>
+		<French>Vasco da Gama</French>
+		<German>Vasco da Gama</German>
+		<Italian>Vasco da Gama</Italian>
+		<Spanish>Vasco da Gama</Spanish>
+		<Portuguese>Vasco da Gama</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JUSTUS_PERTHES</Tag>
@@ -1132,21 +1132,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANTONIE_VAN_DIEMAN</Tag>
-		<English>Antonie Van Dieman</English>
-		<French>Antonie Van Dieman</French>
-		<German>Antonie Van Dieman</German>
-		<Italian>Antonie Van Dieman</Italian>
-		<Spanish>Antonie Van Dieman</Spanish>
-		<Portuguese>Antonie Van Dieman</Portuguese>
+		<English>Anthony van Diemen</English>
+		<French>Anthony van Diemen</French>
+		<German>Anthony van Diemen</German>
+		<Italian>Anthony van Diemen</Italian>
+		<Spanish>Anthony van Diemen</Spanish>
+		<Portuguese>Anthony van Diemen</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SAMUEL_DE_CHAMPLAIN</Tag>
-		<English>Samuel De Champlain</English>
-		<French>Samuel De Champlain</French>
-		<German>Samuel De Champlain</German>
-		<Italian>Samuel De Champlain</Italian>
-		<Spanish>Samuel De Champlain</Spanish>
-		<Portuguese>Samuel De Champlain</Portuguese>
+		<English>Samuel de Champlain</English>
+		<French>Samuel de Champlain</French>
+		<German>Samuel de Champlain</German>
+		<Italian>Samuel de Champlain</Italian>
+		<Spanish>Samuel de Champlain</Spanish>
+		<Portuguese>Samuel de Champlain</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AHMAD_IBN_RUSTAH</Tag>
@@ -1159,12 +1159,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PONCE_DE_LEON</Tag>
-		<English>Ponce De Leon</English>
-		<French>Ponce De Leon</French>
-		<German>Ponce De Leon</German>
-		<Italian>Ponce De Leon</Italian>
-		<Spanish>Ponce De Leon</Spanish>
-		<Portuguese>Ponce De Leon</Portuguese>
+		<English>Juan Ponce de Le&#243;n</English>
+		<French>Juan Ponce de Le&#243;n</French>
+		<German>Juan Ponce de Le&#243;n</German>
+		<Italian>Juan Ponce de Le&#243;n</Italian>
+		<Spanish>Juan Ponce de Le&#243;n</Spanish>
+		<Portuguese>Juan Ponce de Le&#243;n</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANTONIO_GRIMALDI</Tag>
@@ -1186,12 +1186,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BARTHOLOMEW_DIAZ</Tag>
-		<English>Bartholomew Diaz</English>
-		<French>Bartholomew Diaz</French>
-		<German>Bartholomew Diaz</German>
-		<Italian>Bartholomew Diaz</Italian>
-		<Spanish>Bartholomew Diaz</Spanish>
-		<Portuguese>Bartholomew Diaz</Portuguese>
+		<English>Bartolomeu Dias</English>
+		<French>Bartolomeu Dias</French>
+		<German>Bartolomeu Dias</German>
+		<Italian>Bartolomeu Dias</Italian>
+		<Spanish>Bartolomeu Dias</Spanish>
+		<Portuguese>Bartolomeu Dias</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MEHMET_ASIF_ERSOY</Tag>
@@ -1204,12 +1204,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GRIGORIJ_STROGANOFF</Tag>
-		<English>Grigorij Stroganoff</English>
-		<French>Grigorij Stroganoff</French>
-		<German>Grigorij Stroganoff</German>
-		<Italian>Grigorij Stroganoff</Italian>
-		<Spanish>Grigorij Stroganoff</Spanish>
-		<Portuguese>Grigorij Stroganoff</Portuguese>
+		<English>Grigory Stroganov</English>
+		<French>Grigory Stroganov</French>
+		<German>Grigori Stroganow</German>
+		<Italian>Grigory Stroganov</Italian>
+		<Spanish>Grigory Stroganov</Spanish>
+		<Portuguese>Grigory Stroganov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ABEL_TASMAN</Tag>
@@ -1249,12 +1249,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JABIR_IBN_HAYYAM</Tag>
-		<English>Jabir Ibn Hayyam</English>
-		<French>Jabir Ibn Hayyam</French>
-		<German>Jabir Ibn Hayyam</German>
-		<Italian>Jabir Ibn Hayyam</Italian>
-		<Spanish>Jabir Ibn Hayyam</Spanish>
-		<Portuguese>Jabir Ibn Hayyam</Portuguese>
+		<English>Jabir ibn Hayyan</English>
+		<French>Jabir ibn Hayyan</French>
+		<German>Dschabir ibn Hayyan</German>
+		<Italian>Jabir ibn Hayyan</Italian>
+		<Spanish>Jabir ibn Hayyan</Spanish>
+		<Portuguese>Jabir ibn Hayyan</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_KOLYU_FICHETO</Tag>
@@ -1276,12 +1276,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FELIZ_DE_AZARA</Tag>
-		<English>Feliz De Azara</English>
-		<French>Feliz De Azara</French>
-		<German>Feliz De Azara</German>
-		<Italian>Feliz De Azara</Italian>
-		<Spanish>Feliz De Azara</Spanish>
-		<Portuguese>Feliz De Azara</Portuguese>
+		<English>F&#233;lix de Azara</English>
+		<French>F&#233;lix de Azara</French>
+		<German>F&#233;lix de Azara</German>
+		<Italian>F&#233;lix de Azara</Italian>
+		<Spanish>F&#233;lix de Azara</Spanish>
+		<Portuguese>F&#233;lix de Azara</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAR_GIAVER</Tag>
@@ -1305,19 +1305,19 @@
 		<Tag>TXT_KEY_GREAT_PERSON_VASILY_STASOV</Tag>
 		<English>Vasily Stasov</English>
 		<French>Vasily Stasov</French>
-		<German>Vasily Stasov</German>
+		<German>Wassili Stassow</German>
 		<Italian>Vasily Stasov</Italian>
 		<Spanish>Vasily Stasov</Spanish>
 		<Portuguese>Vasily Stasov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOZSEF_HILD</Tag>
-		<English>Jozsef Hild</English>
-		<French>Jozsef Hild</French>
-		<German>Jozsef Hild</German>
-		<Italian>Jozsef Hild</Italian>
-		<Spanish>Jozsef Hild</Spanish>
-		<Portuguese>Jozsef Hild</Portuguese>
+		<English>J&#243;zsef Hild</English>
+		<French>J&#243;zsef Hild</French>
+		<German>J&#243;zsef Hild</German>
+		<Italian>J&#243;zsef Hild</Italian>
+		<Spanish>J&#243;zsef Hild</Spanish>
+		<Portuguese>J&#243;zsef Hild</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PETER_VISCHER</Tag>
@@ -1339,12 +1339,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_POSTNIAK_YAKOVLEV</Tag>
-		<English>Postniak Yakovlev</English>
-		<French>Postniak Yakovlev</French>
-		<German>Postniak Yakovlev</German>
-		<Italian>Postniak Yakovlev</Italian>
-		<Spanish>Postniak Yakovlev</Spanish>
-		<Portuguese>Postniak Yakovlev</Portuguese>
+		<English>Postnik Yakovlev</English>
+		<French>Postnik Yakovlev</French>
+		<German>Postnik Jakowlew</German>
+		<Italian>Postnik Yakovlev</Italian>
+		<Spanish>Postnik Yakovlev</Spanish>
+		<Portuguese>Postnik Yakovlev</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GIOVANNI_CASSINI</Tag>
@@ -1375,12 +1375,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHAN_VON_HILDEBRANDT</Tag>
-		<English>Johan Von Hildebrandt</English>
-		<French>Johan Von Hildebrandt</French>
-		<German>Johan Von Hildebrandt</German>
-		<Italian>Johan Von Hildebrandt</Italian>
-		<Spanish>Johan Von Hildebrandt</Spanish>
-		<Portuguese>Johan Von Hildebrandt</Portuguese>
+		<English>Johann Lucas von Hildebrandt</English>
+		<French>Johann Lucas von Hildebrandt</French>
+		<German>Johann Lucas von Hildebrandt</German>
+		<Italian>Johann Lucas von Hildebrandt</Italian>
+		<Spanish>Johann Lucas von Hildebrandt</Spanish>
+		<Portuguese>Johann Lucas von Hildebrandt</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TEKEN_DERECI</Tag>
@@ -1393,12 +1393,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_NICOMEDUS_TESSIN</Tag>
-		<English>Nicomedus Tessin</English>
-		<French>Nicomedus Tessin</French>
-		<German>Nicomedus Tessin</German>
-		<Italian>Nicomedus Tessin</Italian>
-		<Spanish>Nicomedus Tessin</Spanish>
-		<Portuguese>Nicomedus Tessin</Portuguese>
+		<English>Nicodemus Tessin</English>
+		<French>Nicodemus Tessin</French>
+		<German>Nicodemus Tessin</German>
+		<Italian>Nicodemus Tessin</Italian>
+		<Spanish>Nicodemus Tessin</Spanish>
+		<Portuguese>Nicodemus Tessin</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HUGO_GROTIUS</Tag>
@@ -1411,21 +1411,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MARQUIS_DE_VAUBAN</Tag>
-		<English>Marquis De Vauban</English>
-		<French>Marquis De Vauban</French>
-		<German>Marquis De Vauban</German>
-		<Italian>Marquis De Vauban</Italian>
-		<Spanish>Marquis De Vauban</Spanish>
-		<Portuguese>Marquis De Vauban</Portuguese>
+		<English>Marquis de Vauban</English>
+		<French>Marquis de Vauban</French>
+		<German>Marquis de Vauban</German>
+		<Italian>Marquis de Vauban</Italian>
+		<Spanish>Marquis de Vauban</Spanish>
+		<Portuguese>Marquis de Vauban</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TAQI_AL_DIN</Tag>
-		<English>Taqi Al Din</English>
-		<French>Taqi Al Din</French>
-		<German>Taqi Al Din</German>
-		<Italian>Taqi Al Din</Italian>
-		<Spanish>Taqi Al Din</Spanish>
-		<Portuguese>Taqi Al Din</Portuguese>
+		<English>Taqi ad-Din</English>
+		<French>Taqi ad-Din</French>
+		<German>Taqi ad-Din</German>
+		<Italian>Taqi ad-Din</Italian>
+		<Spanish>Taqi ad-Din</Spanish>
+		<Portuguese>Taqi ad-Din</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GIACOMO_LEONE</Tag>
@@ -1456,21 +1456,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GALLEAZO_ALLESSI</Tag>
-		<English>Galleazo Allessi</English>
-		<French>Galleazo Allessi</French>
-		<German>Galleazo Allessi</German>
-		<Italian>Galleazo Allessi</Italian>
-		<Spanish>Galleazo Allessi</Spanish>
-		<Portuguese>Galleazo Allessi</Portuguese>
+		<English>Galeazzo Alessi</English>
+		<French>Galeazzo Alessi</French>
+		<German>Galeazzo Alessi</German>
+		<Italian>Galeazzo Alessi</Italian>
+		<Spanish>Galeazzo Alessi</Spanish>
+		<Portuguese>Galeazzo Alessi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_DIOGO_DA_BOITACA</Tag>
-		<English>Diogo Da Boitaca</English>
-		<French>Diogo Da Boitaca</French>
-		<German>Diogo Da Boitaca</German>
-		<Italian>Diogo Da Boitaca</Italian>
-		<Spanish>Diogo Da Boitaca</Spanish>
-		<Portuguese>Diogo Da Boitaca</Portuguese>
+		<English>Diogo de Boitaca</English>
+		<French>Diogo de Boitaca</French>
+		<German>Diogo de Boitaca</German>
+		<Italian>Diogo de Boitaca</Italian>
+		<Spanish>Diogo de Boitaca</Spanish>
+		<Portuguese>Diogo de Boitaca</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAKOB_PRANDTAUER</Tag>
@@ -1483,12 +1483,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ERWIN_VON_STEINBACH</Tag>
-		<English>Erwin Von Steinbach</English>
-		<French>Erwin Von Steinbach</French>
-		<German>Erwin Von Steinbach</German>
-		<Italian>Erwin Von Steinbach</Italian>
-		<Spanish>Erwin Von Steinbach</Spanish>
-		<Portuguese>Erwin Von Steinbach</Portuguese>
+		<English>Erwin von Steinbach</English>
+		<French>Erwin von Steinbach</French>
+		<German>Erwin von Steinbach</German>
+		<Italian>Erwin von Steinbach</Italian>
+		<Spanish>Erwin von Steinbach</Spanish>
+		<Portuguese>Erwin von Steinbach</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SVEN_HEDIN</Tag>
@@ -1501,18 +1501,18 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CORNELIUS_DREBBEL</Tag>
-		<English>Cornelius Drebbel</English>
-		<French>Cornelius Drebbel</French>
-		<German>Cornelius Drebbel</German>
-		<Italian>Cornelius Drebbel</Italian>
-		<Spanish>Cornelius Drebbel</Spanish>
-		<Portuguese>Cornelius Drebbel</Portuguese>
+		<English>Cornelis Drebbel</English>
+		<French>Cornelis Drebbel</French>
+		<German>Cornelis Drebbel</German>
+		<Italian>Cornelis Drebbel</Italian>
+		<Spanish>Cornelis Drebbel</Spanish>
+		<Portuguese>Cornelis Drebbel</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BELISARIUS</Tag>
 		<English>Belisarius</English>
 		<French>Belisarius</French>
-		<German>Belisarius</German>
+		<German>Belisar</German>
 		<Italian>Belisarius</Italian>
 		<Spanish>Belisarius</Spanish>
 		<Portuguese>Belisarius</Portuguese>
@@ -1522,7 +1522,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_BASIL_II</Tag>
 		<English>Basil II</English>
 		<French>Basil II</French>
-		<German>Basil II</German>
+		<German>Basileios II.</German>
 		<Italian>Basil II</Italian>
 		<Spanish>Basil II</Spanish>
 		<Portuguese>Basil II</Portuguese>
@@ -1540,7 +1540,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_PHILIP_THE_GOOD</Tag>
 		<English>Philip the Good</English>
 		<French>Philip the Good</French>
-		<German>Philip the Good</German>
+		<German>Philipp der Gute</German>
 		<Italian>Philip the Good</Italian>
 		<Spanish>Philip the Good</Spanish>
 		<Portuguese>Philip the Good</Portuguese>
@@ -1549,43 +1549,43 @@
 		<Tag>TXT_KEY_GREAT_PERSON_CHARLES_MARTEL</Tag>
 		<English>Charles Martel</English>
 		<French>Charles Martel</French>
-		<German>Charles Martel</German>
+		<German>Karl Martell</German>
 		<Italian>Charles Martel</Italian>
 		<Spanish>Charles Martel</Spanish>
 		<Portuguese>Charles Martel</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_KHALID_IBN_AL_WALID</Tag>
-		<English>Khalid Ibn Al Walid</English>
-		<French>Khalid Ibn Al Walid</French>
-		<German>Khalid Ibn Al Walid</German>
-		<Italian>Khalid Ibn Al Walid</Italian>
-		<Spanish>Khalid Ibn Al Walid</Spanish>
-		<Portuguese>Khalid Ibn Al Walid</Portuguese>
+		<English>Khalid ibn al-Walid</English>
+		<French>Khalid ibn al-Walid</French>
+		<German>Chalid ibn al-Walid</German>
+		<Italian>Khalid ibn al-Walid</Italian>
+		<Spanish>Khalid ibn al-Walid</Spanish>
+		<Portuguese>Khalid ibn al-Walid</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAN_ASEN</Tag>
 		<English>Ivan Asen</English>
 		<French>Ivan Asen</French>
-		<German>Ivan Asen</German>
+		<German>Iwan Asen</German>
 		<Italian>Ivan Asen</Italian>
 		<Spanish>Ivan Asen</Spanish>
 		<Portuguese>Ivan Asen</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TARIK_IBN_ZIHAD</Tag>
-		<English>Tarik Ibn Zihad</English>
-		<French>Tarik Ibn Zihad</French>
-		<German>Tarik Ibn Zihad</German>
-		<Italian>Tarik Ibn Zihad</Italian>
-		<Spanish>Tarik Ibn Zihad</Spanish>
-		<Portuguese>Tarik Ibn Zihad</Portuguese>
+		<English>Tariq ibn Ziyad</English>
+		<French>Tariq ibn Ziyad</French>
+		<German>Tariq ibn Ziyad</German>
+		<Italian>Tariq ibn Ziyad</Italian>
+		<Spanish>Tariq ibn Ziyad</Spanish>
+		<Portuguese>Tariq ibn Ziyad</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HERNAN_CORTES</Tag>
 		<English>Hernan Cortes</English>
 		<French>Hernan Cortes</French>
-		<German>Hernan Cortes</German>
+		<German>Hern&#225;n Cort&#233;s</German>
 		<Italian>Hernan Cortes</Italian>
 		<Spanish>Hernan Cortes</Spanish>
 		<Portuguese>Hernan Cortes</Portuguese>
@@ -1594,7 +1594,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_ERIC_BLOODAXE</Tag>
 		<English>Eric Bloodaxe</English>
 		<French>Eric Bloodaxe</French>
-		<German>Eric Bloodaxe</German>
+		<German>Erik Blutaxt</German>
 		<Italian>Eric Bloodaxe</Italian>
 		<Spanish>Eric Bloodaxe</Spanish>
 		<Portuguese>Eric Bloodaxe</Portuguese>
@@ -1613,37 +1613,37 @@
 		<Tag>TXT_KEY_GREAT_PERSON_SVIATOSLAV_I</Tag>
 		<English>Sviatoslav I</English>
 		<French>Sviatoslav I</French>
-		<German>Sviatoslav I</German>
+		<German>Swjatoslaw I.</German>
 		<Italian>Sviatoslav I</Italian>
 		<Spanish>Sviatoslav I</Spanish>
 		<Portuguese>Sviatoslav I</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JANOS_HUNYADI</Tag>
-		<English>Janos Hunyadi</English>
-		<French>Janos Hunyadi</French>
-		<German>Janos Hunyadi</German>
-		<Italian>Janos Hunyadi</Italian>
-		<Spanish>Janos Hunyadi</Spanish>
-		<Portuguese>Janos Hunyadi</Portuguese>
+		<English>J&#225;nos Hunyadi</English>
+		<French>J&#225;nos Hunyadi</French>
+		<German>J&#225;nos Hunyadi</German>
+		<Italian>J&#225;nos Hunyadi</Italian>
+		<Spanish>J&#225;nos Hunyadi</Spanish>
+		<Portuguese>J&#225;nos Hunyadi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GEORGE_FREDERICK_WALDECK</Tag>
 		<English>George Frederick Waldeck</English>
 		<French>George Frederick Waldeck</French>
-		<German>George Frederick Waldeck</German>
+		<German>Georg Friedrich von Waldeck</German>
 		<Italian>George Frederick Waldeck</Italian>
 		<Spanish>George Frederick Waldeck</Spanish>
 		<Portuguese>George Frederick Waldeck</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ISTVAN_BATHORY</Tag>
-		<English>Istvan Bathory</English>
-		<French>Istvan Bathory</French>
-		<German>Istvan Bathory</German>
-		<Italian>Istvan Bathory</Italian>
-		<Spanish>Istvan Bathory</Spanish>
-		<Portuguese>Istvan Bathory</Portuguese>
+		<English>Istv&#225;n B&#225;thory</English>
+		<French>Istv&#225;n B&#225;thory</French>
+		<German>Istv&#225;n B&#225;thory</German>
+		<Italian>Istv&#225;n B&#225;thory</Italian>
+		<Spanish>Istv&#225;n B&#225;thory</Spanish>
+		<Portuguese>Istv&#225;n B&#225;thory</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_VLADIMIR_THE_BOLD</Tag>
@@ -1667,7 +1667,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_EDWARD_LONGSHANKS</Tag>
 		<English>Edward Longshanks</English>
 		<French>Edward Longshanks</French>
-		<German>Edward Longshanks</German>
+		<German>Eduard I.</German>
 		<Italian>Edward Longshanks</Italian>
 		<Spanish>Edward Longshanks</Spanish>
 		<Portuguese>Edward Longshanks</Portuguese>
@@ -1683,12 +1683,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_EUGENE_VON_SAVOYEN</Tag>
-		<English>Eugene Von Savoyen</English>
-		<French>Eugene Von Savoyen</French>
-		<German>Eugene Von Savoyen</German>
-		<Italian>Eugene Von Savoyen</Italian>
-		<Spanish>Eugene Von Savoyen</Spanish>
-		<Portuguese>Eugene Von Savoyen</Portuguese>
+		<English>Eugene of Savoy</English>
+		<French>Eugene of Savoy</French>
+		<German>Prinz Eugen</German>
+		<Italian>Eugene of Savoy</Italian>
+		<Spanish>Eugene of Savoy</Spanish>
+		<Portuguese>Eugene of Savoy</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ORHAN_GHAZI</Tag>
@@ -1701,21 +1701,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_RICHARD_COEUR_DE_LION</Tag>
-		<English>Richard Coeur de Lion</English>
-		<French>Richard Coeur de Lion</French>
-		<German>Richard Coeur de Lion</German>
-		<Italian>Richard Coeur de Lion</Italian>
-		<Spanish>Richard Coeur de Lion</Spanish>
-		<Portuguese>Richard Coeur de Lion</Portuguese>
+		<English>Richard the Lionheart</English>
+		<French>Richard the Lionheart</French>
+		<German>Richard L&#246;wenherz</German>
+		<Italian>Richard the Lionheart</Italian>
+		<Spanish>Richard the Lionheart</Spanish>
+		<Portuguese>Richard the Lionheart</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MICHIEL_DE_RUYTER</Tag>
-		<English>Michiel De Ruyter</English>
-		<French>Michiel De Ruyter</French>
-		<German>Michiel De Ruyter</German>
-		<Italian>Michiel De Ruyter</Italian>
-		<Spanish>Michiel De Ruyter</Spanish>
-		<Portuguese>Michiel De Ruyter</Portuguese>
+		<English>Michiel de Ruyter</English>
+		<French>Michiel de Ruyter</French>
+		<German>Michiel de Ruyter</German>
+		<Italian>Michiel de Ruyter</Italian>
+		<Spanish>Michiel de Ruyter</Spanish>
+		<Portuguese>Michiel de Ruyter</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CHARLES_THE_BALD</Tag>
@@ -1730,7 +1730,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_CHARLES_THE_BOLD</Tag>
 		<English>Charles the Bold</English>
 		<French>Charles the Bold</French>
-		<German>Charles the Bold</German>
+		<German>Karl der K&#252;hne</German>
 		<Italian>Charles the Bold</Italian>
 		<Spanish>Charles the Bold</Spanish>
 		<Portuguese>Charles the Bold</Portuguese>
@@ -1739,28 +1739,28 @@
 		<Tag>TXT_KEY_GREAT_PERSON_HERACLIUS</Tag>
 		<English>Heraclius</English>
 		<French>Heraclius</French>
-		<German>Heraclius</German>
+		<German>Herakleios</German>
 		<Italian>Heraclius</Italian>
 		<Spanish>Heraclius</Spanish>
 		<Portuguese>Heraclius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HENRI_TURENNE</Tag>
-		<English>Henri Turenne</English>
-		<French>Henri Turenne</French>
-		<German>Henri Turenne</German>
-		<Italian>Henri Turenne</Italian>
-		<Spanish>Henri Turenne</Spanish>
-		<Portuguese>Henri Turenne</Portuguese>
+		<English>Henri de Turenne</English>
+		<French>Henri de Turenne</French>
+		<German>Henri de Turenne</German>
+		<Italian>Henri de Turenne</Italian>
+		<Spanish>Henri de Turenne</Spanish>
+		<Portuguese>Henri de Turenne</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AMIR_IBN_AL_AS</Tag>
-		<English>Amir Ibn Al As</English>
-		<French>Amir Ibn Al As</French>
-		<German>Amir Ibn Al As</German>
-		<Italian>Amir Ibn Al As</Italian>
-		<Spanish>Amir Ibn Al As</Spanish>
-		<Portuguese>Amir Ibn Al As</Portuguese>
+		<English>Amr ibn al-As</English>
+		<French>Amr ibn al-As</French>
+		<German>Amr ibn al-As</German>
+		<Italian>Amr ibn al-As</Italian>
+		<Spanish>Amr ibn al-As</Spanish>
+		<Portuguese>Amr ibn al-As</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MAURICE_OF_NASSAU</Tag>
@@ -1773,27 +1773,27 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_YUSUF_IBN_TASHFIN</Tag>
-		<English>Yusuf Ibn Tashfin</English>
-		<French>Yusuf Ibn Tashfin</French>
-		<German>Yusuf Ibn Tashfin</German>
-		<Italian>Yusuf Ibn Tashfin</Italian>
-		<Spanish>Yusuf Ibn Tashfin</Spanish>
-		<Portuguese>Yusuf Ibn Tashfin</Portuguese>
+		<English>Yusuf ibn Tashfin</English>
+		<French>Yusuf ibn Tashfin</French>
+		<German>Yusuf ibn Taschfin</German>
+		<Italian>Yusuf ibn Tashfin</Italian>
+		<Spanish>Yusuf ibn Tashfin</Spanish>
+		<Portuguese>Yusuf ibn Tashfin</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GONZALO_DE_CORDOBA</Tag>
-		<English>Gonzalo De Cordoba</English>
-		<French>Gonzalo De Cordoba</French>
-		<German>Gonzalo De Cordoba</German>
-		<Italian>Gonzalo De Cordoba</Italian>
-		<Spanish>Gonzalo De Cordoba</Spanish>
-		<Portuguese>Gonzalo De Cordoba</Portuguese>
+		<English>Gonzalo Fern&#225;ndez de C&#243;rdoba</English>
+		<French>Gonzalo Fern&#225;ndez de C&#243;rdoba</French>
+		<German>Gonzalo Fern&#225;ndez de C&#243;rdoba</German>
+		<Italian>Gonzalo Fern&#225;ndez de C&#243;rdoba</Italian>
+		<Spanish>Gonzalo Fern&#225;ndez de C&#243;rdoba</Spanish>
+		<Portuguese>Gonzalo Fern&#225;ndez de C&#243;rdoba</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SWEYN_FORKBEARD</Tag>
 		<English>Sweyn Forkbeard</English>
 		<French>Sweyn Forkbeard</French>
-		<German>Sweyn Forkbeard</German>
+		<German>Sven Gabelbart</German>
 		<Italian>Sweyn Forkbeard</Italian>
 		<Spanish>Sweyn Forkbeard</Spanish>
 		<Portuguese>Sweyn Forkbeard</Portuguese>
@@ -1811,34 +1811,34 @@
 		<Tag>TXT_KEY_GREAT_PERSON_ROMAN_MSTISLAVICH</Tag>
 		<English>Roman Mstislavich</English>
 		<French>Roman Mstislavich</French>
-		<German>Roman Mstislavich</German>
+		<German>Roman Mstislawitsch</German>
 		<Italian>Roman Mstislavich</Italian>
 		<Spanish>Roman Mstislavich</Spanish>
 		<Portuguese>Roman Mstislavich</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PAL_KINIZSI</Tag>
-		<English>Pal Kinizsi</English>
-		<French>Pal Kinizsi</French>
-		<German>Pal Kinizsi</German>
-		<Italian>Pal Kinizsi</Italian>
-		<Spanish>Pal Kinizsi</Spanish>
-		<Portuguese>Pal Kinizsi</Portuguese>
+		<English>P&#225;l Kinizsi</English>
+		<French>P&#225;l Kinizsi</French>
+		<German>P&#225;l Kinizsi</German>
+		<Italian>P&#225;l Kinizsi</Italian>
+		<Spanish>P&#225;l Kinizsi</Spanish>
+		<Portuguese>P&#225;l Kinizsi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GEBHARD_VON_BLUCHER</Tag>
-		<English>Gebhard Von Blucher</English>
-		<French>Gebhard Von Blucher</French>
-		<German>Gebhard Von Blucher</German>
-		<Italian>Gebhard Von Blucher</Italian>
-		<Spanish>Gebhard Von Blucher</Spanish>
-		<Portuguese>Gebhard Von Blucher</Portuguese>
+		<English>Gebhard von Bl&#252;cher</English>
+		<French>Gebhard von Bl&#252;cher</French>
+		<German>Gebhard Leberecht von Bl&#252;cher</German>
+		<Italian>Gebhard von Bl&#252;cher</Italian>
+		<Spanish>Gebhard von Bl&#252;cher</Spanish>
+		<Portuguese>Gebhard von Bl&#252;cher</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SELIM_I</Tag>
 		<English>Selim I</English>
 		<French>Selim I</French>
-		<German>Selim I</German>
+		<German>Selim I.</German>
 		<Italian>Selim I</Italian>
 		<Spanish>Selim I</Spanish>
 		<Portuguese>Selim I</Portuguese>
@@ -1847,7 +1847,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_MIKHAIL_KUTUZOV</Tag>
 		<English>Mikhail Kutuzov</English>
 		<French>Mikhail Kutuzov</French>
-		<German>Mikhail Kutuzov</German>
+		<German>Michail Kutusow</German>
 		<Italian>Mikhail Kutuzov</Italian>
 		<Spanish>Mikhail Kutuzov</Spanish>
 		<Portuguese>Mikhail Kutuzov</Portuguese>
@@ -1872,12 +1872,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ALBRECHT_VON_WALLENSTEIN</Tag>
-		<English>Albrecht Von Wallenstein</English>
-		<French>Albrecht Von Wallenstein</French>
-		<German>Albrecht Von Wallenstein</German>
-		<Italian>Albrecht Von Wallenstein</Italian>
-		<Spanish>Albrecht Von Wallenstein</Spanish>
-		<Portuguese>Albrecht Von Wallenstein</Portuguese>
+		<English>Albrecht von Wallenstein</English>
+		<French>Albrecht von Wallenstein</French>
+		<German>Albrecht von Wallenstein</German>
+		<Italian>Albrecht von Wallenstein</Italian>
+		<Spanish>Albrecht von Wallenstein</Spanish>
+		<Portuguese>Albrecht von Wallenstein</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_LENNART_TORSTENSON</Tag>
@@ -1899,12 +1899,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAN_BREYDAL</Tag>
-		<English>Jan Breydal</English>
-		<French>Jan Breydal</French>
-		<German>Jan Breydal</German>
-		<Italian>Jan Breydal</Italian>
-		<Spanish>Jan Breydal</Spanish>
-		<Portuguese>Jan Breydal</Portuguese>
+		<English>Jan Breydel</English>
+		<French>Jan Breydel</French>
+		<German>Jan Breydel</German>
+		<Italian>Jan Breydel</Italian>
+		<Spanish>Jan Breydel</Spanish>
+		<Portuguese>Jan Breydel</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHN_KINNAMOS</Tag>
@@ -1926,11 +1926,11 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HASSAN_IBN_SABAH</Tag>
-		<English>Hassan Ibn Sabah</English>
-		<French>Hassan Ibn Sabah</French>
-		<German>Hassan Ibn Sabah</German>
-		<Italian>Hassan Ibn Sabah</Italian>
-		<Spanish>Hassan Ibn Sabah</Spanish>
+		<English>Hassan-i Sabbah</English>
+		<French>Hassan-i Sabbah</French>
+		<German>Hassan-i Sabbah</German>
+		<Italian>Hassan-i Sabbah</Italian>
+		<Spanish>Hassan-i Sabbah</Spanish>
 		<Portuguese>Chevalier D'eon</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -1953,12 +1953,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TORQUEMADA</Tag>
-		<English>Torquemada</English>
-		<French>Torquemada</French>
-		<German>Torquemada</German>
-		<Italian>Torquemada</Italian>
-		<Spanish>Torquemada</Spanish>
-		<Portuguese>Torquemada</Portuguese>
+		<English>Tom&#225;s de Torquemada</English>
+		<French>Tom&#225;s de Torquemada</French>
+		<German>Tom&#225;s de Torquemada</German>
+		<Italian>Tom&#225;s de Torquemada</Italian>
+		<Spanish>Tom&#225;s de Torquemada</Spanish>
+		<Portuguese>Tom&#225;s de Torquemada</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAR_THE_BONELESS</Tag>
@@ -1982,7 +1982,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_COUNT_RAZUMOVSKY</Tag>
 		<English>Count Razumovsky</English>
 		<French>Count Razumovsky</French>
-		<German>Count Razumovsky</German>
+		<German>Graf Rasumowski</German>
 		<Italian>Count Razumovsky</Italian>
 		<Spanish>Count Razumovsky</Spanish>
 		<Portuguese>Count Razumovsky</Portuguese>
@@ -2018,7 +2018,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_VASILY_DOLGORUKOV</Tag>
 		<English>Vasily Dolgorukov</English>
 		<French>Vasily Dolgorukov</French>
-		<German>Vasily Dolgorukov</German>
+		<German>Wassili Dolgorukow</German>
 		<Italian>Vasily Dolgorukov</Italian>
 		<Spanish>Vasily Dolgorukov</Spanish>
 		<Portuguese>Vasily Dolgorukov</Portuguese>
@@ -2043,30 +2043,30 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PERO_DA_COVILHA</Tag>
-		<English>Pero Da Covilha</English>
-		<French>Pero Da Covilha</French>
-		<German>Pero Da Covilha</German>
-		<Italian>Pero Da Covilha</Italian>
-		<Spanish>Pero Da Covilha</Spanish>
-		<Portuguese>Pero Da Covilha</Portuguese>
+		<English>P&#234;ro da Covilh&#227;</English>
+		<French>P&#234;ro da Covilh&#227;</French>
+		<German>P&#234;ro da Covilh&#227;</German>
+		<Italian>P&#234;ro da Covilh&#227;</Italian>
+		<Spanish>P&#234;ro da Covilh&#227;</Spanish>
+		<Portuguese>P&#234;ro da Covilh&#227;</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAN_ZIZKA</Tag>
 		<English>Jan Zizka</English>
 		<French>Jan Zizka</French>
-		<German>Jan Zizka</German>
+		<German>Jan Ziska</German>
 		<Italian>Jan Zizka</Italian>
 		<Spanish>Jan Zizka</Spanish>
 		<Portuguese>Jan Zizka</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HAYREDDIN</Tag>
-		<English>Hayreddin</English>
-		<French>Hayreddin</French>
-		<German>Hayreddin</German>
-		<Italian>Hayreddin</Italian>
-		<Spanish>Hayreddin</Spanish>
-		<Portuguese>Hayreddin</Portuguese>
+		<English>Hayreddin Barbarossa</English>
+		<French>Hayreddin Barbarossa</French>
+		<German>Chaireddin Barbarossa</German>
+		<Italian>Hayreddin Barbarossa</Italian>
+		<Spanish>Hayreddin Barbarossa</Spanish>
+		<Portuguese>Hayreddin Barbarossa</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PER_BRAHE</Tag>
@@ -2079,21 +2079,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAN_COEN</Tag>
-		<English>Jan Coen</English>
-		<French>Jan Coen</French>
-		<German>Jan Coen</German>
-		<Italian>Jan Coen</Italian>
-		<Spanish>Jan Coen</Spanish>
-		<Portuguese>Jan Coen</Portuguese>
+		<English>Jan Pieterszoon Coen</English>
+		<French>Jan Pieterszoon Coen</French>
+		<German>Jan Pieterszoon Coen</German>
+		<Italian>Jan Pieterszoon Coen</Italian>
+		<Spanish>Jan Pieterszoon Coen</Spanish>
+		<Portuguese>Jan Pieterszoon Coen</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PIETER_DE_CONNICK</Tag>
-		<English>Pieter De Connick</English>
-		<French>Pieter De Connick</French>
-		<German>Pieter De Connick</German>
-		<Italian>Pieter De Connick</Italian>
-		<Spanish>Pieter De Connick</Spanish>
-		<Portuguese>Pieter De Connick</Portuguese>
+		<English>Pieter de Coninck</English>
+		<French>Pieter de Coninck</French>
+		<German>Pieter de Coninck</German>
+		<Italian>Pieter de Coninck</Italian>
+		<Spanish>Pieter de Coninck</Spanish>
+		<Portuguese>Pieter de Coninck</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_THEODOSIUS_OF_NICEA</Tag>
@@ -2106,12 +2106,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_RASHID_AD_DIN_SINAN</Tag>
-		<English>Rashid Ad Din Sinan</English>
-		<French>Rashid Ad Din Sinan</French>
-		<German>Rashid Ad Din Sinan</German>
-		<Italian>Rashid Ad Din Sinan</Italian>
-		<Spanish>Rashid Ad Din Sinan</Spanish>
-		<Portuguese>Rashid Ad Din Sinan</Portuguese>
+		<English>Rashid ad-Din Sinan</English>
+		<French>Rashid ad-Din Sinan</French>
+		<German>Raschid ad-Din Sinan</German>
+		<Italian>Rashid ad-Din Sinan</Italian>
+		<Spanish>Rashid ad-Din Sinan</Spanish>
+		<Portuguese>Rashid ad-Din Sinan</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ENRICO_DE_CANDIA</Tag>
@@ -2135,7 +2135,7 @@
 		<Tag>TXT_KEY_GREAT_PERSON_COUNT_RAZUMOVSKY</Tag>
 		<English>Count Razumovsky</English>
 		<French>Count Razumovsky</French>
-		<German>Count Razumovsky</German>
+		<German>Graf Rasumowski</German>
 		<Italian>Count Razumovsky</Italian>
 		<Spanish>Count Razumovsky</Spanish>
 		<Portuguese>Count Razumovsky</Portuguese>
@@ -2178,21 +2178,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAN_SUSHANIN</Tag>
-		<English>Ivan Sushanin</English>
-		<French>Ivan Sushanin</French>
-		<German>Ivan Sushanin</German>
-		<Italian>Ivan Sushanin</Italian>
-		<Spanish>Ivan Sushanin</Spanish>
-		<Portuguese>Ivan Sushanin</Portuguese>
+		<English>Ivan Susanin</English>
+		<French>Ivan Susanin</French>
+		<German>Iwan Sussanin</German>
+		<Italian>Ivan Susanin</Italian>
+		<Spanish>Ivan Susanin</Spanish>
+		<Portuguese>Ivan Susanin</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ZRINYI_PETER</Tag>
-		<English>Zrinyi Peter</English>
-		<French>Zrinyi Peter</French>
-		<German>Zrinyi Peter</German>
-		<Italian>Zrinyi Peter</Italian>
-		<Spanish>Zrinyi Peter</Spanish>
-		<Portuguese>Zrinyi Peter</Portuguese>
+		<English>P&#233;ter Zr&#237;nyi</English>
+		<French>P&#233;ter Zr&#237;nyi</French>
+		<German>P&#233;ter Zr&#237;nyi</German>
+		<Italian>P&#233;ter Zr&#237;nyi</Italian>
+		<Spanish>P&#233;ter Zr&#237;nyi</Spanish>
+		<Portuguese>P&#233;ter Zr&#237;nyi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BUVAR_KUND</Tag>
@@ -2225,19 +2225,19 @@
 		<Tag>TXT_KEY_GREAT_PERSON_ALEXANDER_BEZBORODKO</Tag>
 		<English>Alexander Bezborodko</English>
 		<French>Alexander Bezborodko</French>
-		<German>Alexander Bezborodko</German>
+		<German>Alexander Besborodko</German>
 		<Italian>Alexander Bezborodko</Italian>
 		<Spanish>Alexander Bezborodko</Spanish>
 		<Portuguese>Alexander Bezborodko</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GIOVANNI_GUISTIANI</Tag>
-		<English>Giovanni Guistiani</English>
-		<French>Giovanni Guistiani</French>
-		<German>Giovanni Guistiani</German>
-		<Italian>Giovanni Guistiani</Italian>
-		<Spanish>Giovanni Guistiani</Spanish>
-		<Portuguese>Giovanni Guistiani</Portuguese>
+		<English>Giovanni Giustiniani</English>
+		<French>Giovanni Giustiniani</French>
+		<German>Giovanni Giustiniani</German>
+		<Italian>Giovanni Giustiniani</Italian>
+		<Spanish>Giovanni Giustiniani</Spanish>
+		<Portuguese>Giovanni Giustiniani</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCIS_WALSINGHAM</Tag>
@@ -2250,21 +2250,21 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOAO_ESTEVES</Tag>
-		<English>Joao Esteves</English>
-		<French>Joao Esteves</French>
-		<German>Joao Esteves</German>
-		<Italian>Joao Esteves</Italian>
-		<Spanish>Joao Esteves</Spanish>
-		<Portuguese>Joao Esteves</Portuguese>
+		<English>Jo&#227;o Esteves</English>
+		<French>Jo&#227;o Esteves</French>
+		<German>Jo&#227;o Esteves</German>
+		<Italian>Jo&#227;o Esteves</Italian>
+		<Spanish>Jo&#227;o Esteves</Spanish>
+		<Portuguese>Jo&#227;o Esteves</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GEORGE_VON_FRUNDSBERG</Tag>
-		<English>George Von Frundsberg</English>
-		<French>George Von Frundsberg</French>
-		<German>George Von Frundsberg</German>
-		<Italian>George Von Frundsberg</Italian>
-		<Spanish>George Von Frundsberg</Spanish>
-		<Portuguese>George Von Frundsberg</Portuguese>
+		<English>Georg von Frundsberg</English>
+		<French>Georg von Frundsberg</French>
+		<German>Georg von Frundsberg</German>
+		<Italian>Georg von Frundsberg</Italian>
+		<Spanish>Georg von Frundsberg</Spanish>
+		<Portuguese>Georg von Frundsberg</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TURGUT_REIS</Tag>
@@ -2277,12 +2277,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CORNELIUS_JOL</Tag>
-		<English>Cornelius Jol</English>
-		<French>Cornelius Jol</French>
-		<German>Cornelius Jol</German>
-		<Italian>Cornelius Jol</Italian>
-		<Spanish>Cornelius Jol</Spanish>
-		<Portuguese>Cornelius Jol</Portuguese>
+		<English>Cornelis Jol</English>
+		<French>Cornelis Jol</French>
+		<German>Cornelis Jol</German>
+		<Italian>Cornelis Jol</Italian>
+		<Spanish>Cornelis Jol</Spanish>
+		<Portuguese>Cornelis Jol</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_OMURTAG</Tag>
@@ -2322,30 +2322,30 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ST_KIRIL</Tag>
-		<English>St. Kiril</English>
-		<French>St. Kiril</French>
-		<German>St. Kiril</German>
-		<Italian>St. Kiril</Italian>
-		<Spanish>St. Kiril</Spanish>
-		<Portuguese>St. Kiril</Portuguese>
+		<English>St. Cyril</English>
+		<French>St. Cyril</French>
+		<German>Hl. Kyrill</German>
+		<Italian>St. Cyril</Italian>
+		<Spanish>St. Cyril</Spanish>
+		<Portuguese>St. Cyril</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ST_KLIMENT</Tag>
-		<English>St. Kliment</English>
-		<French>St. Kliment</French>
-		<German>St. Kliment</German>
-		<Italian>St. Kliment</Italian>
-		<Spanish>St. Kliment</Spanish>
-		<Portuguese>St. Kliment</Portuguese>
+		<English>St. Clement of Ohrid</English>
+		<French>St. Clement of Ohrid</French>
+		<German>Hl. Kliment von Ohrid</German>
+		<Italian>St. Clement of Ohrid</Italian>
+		<Spanish>St. Clement of Ohrid</Spanish>
+		<Portuguese>St. Clement of Ohrid</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANREI_RUBLEV</Tag>
-		<English>Anrei Rublev</English>
-		<French>Anrei Rublev</French>
-		<German>Anrei Rublev</German>
-		<Italian>Anrei Rublev</Italian>
-		<Spanish>Anrei Rublev</Spanish>
-		<Portuguese>Anrei Rublev</Portuguese>
+		<English>Andrei Rublev</English>
+		<French>Andrei Rublev</French>
+		<German>Andrei Rubljow</German>
+		<Italian>Andrei Rublev</Italian>
+		<Spanish>Andrei Rublev</Spanish>
+		<Portuguese>Andrei Rublev</Portuguese>
 	</TEXT>
 	<!-- currently a leader -->
 	<!--<TEXT>

@@ -1185,7 +1185,7 @@
 		<Tag>TXT_KEY_EVENT_PARTISANS_OTHER_1</Tag>
 		<English>%s1_civ_adjective citizens from the city we just razed are taking to the surrounding countryside to form Partisan resistance units!</English>
 		<French>Les citoyens %s1:2_civ_adjective de la ville que nous venons de raser forment des unit&#233;s de r&#233;sistance partisane dans la campagne environnante !</French>
-		<German>%s1:3_civ_adjective Bewohner aus der Stadt, die wir gerade zerst&#246;rt haben, fl&#252;chten in die umliegenden Gebiete, um f&#252;r den Widerstand Partisanen-Einheiten zu bilden!</German>
+		<German>%s1:3_civ_adjective Bewohner aus der Stadt, die wir gerade geschleift haben, fl&#252;chten in die umliegenden Gebiete, um f&#252;r den Widerstand Partisanen-Einheiten zu bilden!</German>
 		<Italian>I cittadini %s1:3_civ_adjective della citt&#224; che abbiamo appena razziato stanno fuggendo nelle campagne, per formare unit&#224; partigiane per la resistenza!</Italian>
 		<Spanish>&#161;Ciudadanos %s1:3_civ_adjective de la ciudad que acabamos de arrasar est&#225;n tomando la campi&#241;a de los alrededores para crear unidades de resistencia formadas por partisanos!</Spanish>
 	</TEXT>
@@ -1193,7 +1193,7 @@
 		<Tag>TXT_KEY_EVENT_PARTISANS_OTHER_2</Tag>
 		<English>%s1_civ_adjective citizens from the city we just razed are fleeing toward their capital and are expected to form Partisan resistance units there!</English>
 		<French>Les citoyens %s1:2_civ_adjective de la ville que nous venons de raser fuient vers leur capitale et esp&#232;rent former des unit&#233;s de r&#233;sistance partisane l&#224;-bas !</French>
-		<German>%s1:3_civ_adjective Bewohner aus der Stadt, die wir gerade zerst&#246;rt haben, fliehen zu ihrer Hauptstadt und werden dort wahrscheinlich Partisanen-Einheiten f&#252;r den Widerstand bilden!</German>
+		<German>%s1:3_civ_adjective Bewohner aus der Stadt, die wir gerade geschleift haben, fliehen zu ihrer Hauptstadt und werden dort wahrscheinlich Partisanen-Einheiten f&#252;r den Widerstand bilden!</German>
 		<Italian>I cittadini %s1:3_civ_adjective della citt&#224; che abbiamo appena razziato stanno fuggendo verso la propria capitale, dove crediamo formeranno unit&#224; partigiane!</Italian>
 		<Spanish>&#161;Ciudadanos %s1:3_civ_adjective de la ciudad que acabamos de arrasar huyen hacia su capital, donde se espera que creen unidades de resistencia formadas por partisanos!</Spanish>
 	</TEXT>

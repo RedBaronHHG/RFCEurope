@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<!-- HHG: RFCE province levels (2026-12-14): order = CoreTypes.ProvinceLevel (index = level, compared by rank: NONE lowest, CORE highest);
+     culture spread on a plot of this level: change * iCultureNumerator / iCultureDenominator (formerly Init.py); Color = stability overlay;
+     stability per level (formerly Stability.py): iFoundingStability = permanent Expansion change for a city founded there (also
+     cities preplaced in the scenario), iCityStability = Expansion value of each own city there, iForeignCityStability = Expansion
+     value of each foreign city in a province of this level, iCityLostStability/iCityLostSwing = old owner on losing a city there,
+     iCityConqueredStability/iCityConqueredSwing = new owner on acquiring a city there -->
+<Civ4ProvinceLevelInfos xmlns="x-schema:CIV4ProvinceSchema.xml">
+	<ProvinceLevelInfos>
+		<ProvinceLevelInfo>
+			<Type>PROVINCELEVEL_NONE</Type>
+			<Description>TXT_KEY_PROVINCE_TYPE_0</Description>
+			<Color>COLOR_HIGHLIGHT_FOREIGN</Color>
+			<iCultureNumerator>1</iCultureNumerator>
+			<iCultureDenominator>3</iCultureDenominator>
+			<iFoundingStability>-2</iFoundingStability>
+			<iCityStability>-5</iCityStability>
+			<iForeignCityStability>0</iForeignCityStability>
+			<iCityLostStability>0</iCityLostStability>
+			<iCityLostSwing>-2</iCityLostSwing>
+			<iCityConqueredStability>0</iCityConqueredStability>
+			<iCityConqueredSwing>0</iCityConqueredSwing>
+		</ProvinceLevelInfo>
+		<ProvinceLevelInfo>
+			<Type>PROVINCELEVEL_CONTESTED</Type>
+			<Description>TXT_KEY_PROVINCE_TYPE_1</Description>
+			<Color>COLOR_HIGHLIGHT_BORDER</Color>
+			<iCultureNumerator>1</iCultureNumerator>
+			<iCultureDenominator>1</iCultureDenominator>
+			<iFoundingStability>-1</iFoundingStability>
+			<iCityStability>-2</iCityStability>
+			<iForeignCityStability>0</iForeignCityStability>
+			<iCityLostStability>0</iCityLostStability>
+			<iCityLostSwing>-2</iCityLostSwing>
+			<iCityConqueredStability>0</iCityConqueredStability>
+			<iCityConqueredSwing>0</iCityConqueredSwing>
+		</ProvinceLevelInfo>
+		<ProvinceLevelInfo>
+			<Type>PROVINCELEVEL_POTENTIAL</Type>
+			<Description>TXT_KEY_PROVINCE_TYPE_2</Description>
+			<Color>COLOR_HIGHLIGHT_POTENTIAL</Color>
+			<iCultureNumerator>1</iCultureNumerator>
+			<iCultureDenominator>1</iCultureDenominator>
+			<iFoundingStability>0</iFoundingStability>
+			<iCityStability>0</iCityStability>
+			<iForeignCityStability>0</iForeignCityStability>
+			<iCityLostStability>0</iCityLostStability>
+			<iCityLostSwing>-2</iCityLostSwing>
+			<iCityConqueredStability>0</iCityConqueredStability>
+			<iCityConqueredSwing>0</iCityConqueredSwing>
+		</ProvinceLevelInfo>
+		<ProvinceLevelInfo>
+			<Type>PROVINCELEVEL_HISTORICAL</Type>
+			<Description>TXT_KEY_PROVINCE_TYPE_3</Description>
+			<Color>COLOR_HIGHLIGHT_NATURAL</Color>
+			<iCultureNumerator>2</iCultureNumerator>
+			<iCultureDenominator>1</iCultureDenominator>
+			<iFoundingStability>0</iFoundingStability>
+			<iCityStability>0</iCityStability>
+			<iForeignCityStability>-1</iForeignCityStability>
+			<iCityLostStability>-3</iCityLostStability>
+			<iCityLostSwing>-4</iCityLostSwing>
+			<iCityConqueredStability>1</iCityConqueredStability>
+			<iCityConqueredSwing>3</iCityConqueredSwing>
+		</ProvinceLevelInfo>
+		<ProvinceLevelInfo>
+			<Type>PROVINCELEVEL_CORE</Type>
+			<Description>TXT_KEY_PROVINCE_TYPE_4</Description>
+			<Color>COLOR_HIGHLIGHT_CORE</Color>
+			<iCultureNumerator>3</iCultureNumerator>
+			<iCultureDenominator>1</iCultureDenominator>
+			<iFoundingStability>1</iFoundingStability>
+			<iCityStability>0</iCityStability>
+			<iForeignCityStability>-3</iForeignCityStability>
+			<iCityLostStability>-3</iCityLostStability>
+			<iCityLostSwing>-4</iCityLostSwing>
+			<iCityConqueredStability>1</iCityConqueredStability>
+			<iCityConqueredSwing>3</iCityConqueredSwing>
+		</ProvinceLevelInfo>
+	</ProvinceLevelInfos>
+</Civ4ProvinceLevelInfos>

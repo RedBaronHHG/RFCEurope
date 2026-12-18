@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 //Rhye
 
 #include "CvGameCoreDLL.h"
@@ -5,7 +6,7 @@
 
 // rhyes.cpp
 
-int *turnPlayed = NULL;
+// HHG: turnPlayed removed (now CvPlayer::m_bTurnPlayed, saved)
 int *civSpreadFactor = NULL;
 
 int techFoundedDate[120];
@@ -109,7 +110,7 @@ int UNIT_SAINT_3_TRESHHOLD = 0;
 int INDEP_START = -1;
 int INDEP_END = -1;
 int BARBARIAN = -1;
-bool *AI_INDEP_HUNT = NULL;
+// HHG: AI_INDEP_HUNT removed (local array in CvUnitAI::AI_attackCityMove)
 
 bool USE_GLOBAL_WARMING = true;
 int FAST_TERRAIN = -1;
@@ -153,11 +154,7 @@ int **provinceTileList = NULL;
 int numRegions = 1;            // for map areas, give the number of regions
 int *provinceRegionMap = NULL; // give the region for each province (province -1 is default reigion 0)
 
-int iNumProvinceTypes;                     // how many type of provinces are there
-int *iSettlerValuesPerProvinceType = NULL; // how do settlers value tiles from the specific province (AI purposes)
-int *iWarValuesPerProvinceType = NULL;     // how do you consider attacking a specific province (AI purposes)
-int *iModCultureTop = NULL;                // how do you modify culture for the specific province
-int *iModCultureBottom = NULL;             // Culture * Top / Bottom
+// HHG 2026-12-14: province level count, settler/war values and culture factors removed - see CIV4ProvinceLevelInfos.xml
 int *iCultureImmune = NULL;          // locks a province so that only the player in exception can put culture in it
 int *iCultureImmuneException = NULL; // the only player that can put culture on the tiles of this province
 
@@ -290,3 +287,77 @@ int getModifiedTechCostForTurn(int iTech, int iTurn)
   };
   return iCost / 100;
 };
+
+// HHG - start: province model (2026-12-10): the province of every plot comes from Maps/CIV4MapInfos.xml (was handed over
+// from Python plot by plot, Init.py). Runs after the XML load and whenever Python asks (createProvinceCrossreferenceList);
+// does nothing until both setSizeNPlayers (Python, allocates provinceMap) and the XML load have happened.
+void initProvinceMap()
+{
+  int i, j, prov;
+  if (provinceMap == NULL || GC.getNumProvinceMapInfos() == 0)
+  {
+    return;
+  }
+  CvProvinceMapInfo &kMap = GC.getProvinceMapInfo((ProvinceMapTypes)0);
+  FAssertMsg(kMap.getWidth() == EARTH_X && kMap.getHeight() == EARTH_Y, "province map size differs from the map");
+  for (i = 0; i < EARTH_X * EARTH_Y; i++)
+  {
+    provinceMap[i] = MAX_NUM_PROVINCES; // no province
+  }
+  for (i = 0; i < EARTH_Y && i < kMap.getHeight(); i++)
+  {
+    for (j = 0; j < EARTH_X && j < kMap.getWidth(); j++)
+    {
+      prov = kMap.getPlotMapID(j, i);
+      if (prov >= 0 && prov < MAX_NUM_PROVINCES)
+      {
+        provinceMap[i * EARTH_X + j] = prov;
+      }
+    }
+  }
+
+  // plot lists per province (was CyGlobalContext::createProvinceCrossreferenceList); a rebuild frees the old lists
+  if (provinceTileList != NULL)
+  {
+    for (i = 0; i < MAX_NUM_PROVINCES; i++)
+    {
+      SAFE_DELETE_ARRAY(provinceTileList[i]);
+    }
+    SAFE_DELETE_ARRAY(provinceTileList);
+  }
+  SAFE_DELETE_ARRAY(provinceSizeList);
+  provinceSizeList = new int[MAX_NUM_PROVINCES + 1];
+  for (i = 0; i < MAX_NUM_PROVINCES + 1; i++)
+  {
+    provinceSizeList[i] = 0;
+  }
+  for (i = 0; i < EARTH_X * EARTH_Y; i++)
+  {
+    provinceSizeList[provinceMap[i]]++;
+  }
+  provinceSizeList[MAX_NUM_PROVINCES] = 0; // the last entry is "no province" with no size
+  provinceTileList = new int *[MAX_NUM_PROVINCES + 1];
+  for (i = 0; i < MAX_NUM_PROVINCES; i++)
+  {
+    provinceTileList[i] = new int[2 * provinceSizeList[i]];
+  }
+  provinceTileList[MAX_NUM_PROVINCES] = NULL;
+  for (i = 0; i < MAX_NUM_PROVINCES + 1; i++)
+  {
+    provinceSizeList[i] = 0;
+  }
+  for (i = 0; i < EARTH_Y; i++)
+  {
+    for (j = 0; j < EARTH_X; j++)
+    {
+      prov = provinceMap[i * EARTH_X + j];
+      if (prov < MAX_NUM_PROVINCES)
+      {
+        provinceTileList[prov][2 * provinceSizeList[prov]] = j;     // x
+        provinceTileList[prov][2 * provinceSizeList[prov] + 1] = i; // y
+        provinceSizeList[prov]++;
+      }
+    }
+  }
+}
+// HHG - end

@@ -21,12 +21,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_NEWCIV_MESSAGE</Tag>
-		<English>Do you wish to take permanent control of the %s1 civilization?</English>
-		<French>Voulez-vous prendre le contr&#244;le permanent de la civilisation %s1:2</French>
-		<German>Wollt Ihr die permanente Kontrolle &#252;ber das %s1:3 Volk &#252;bernehmen?</German>
-		<Italian>Vuoi assumere il controllo permanente della civilt&#224; %s1:2?</Italian>
-		<Spanish>&#191;Deseas tomar el control permanente de la civilizaci&#243;n %s1:2?</Spanish>
-		<Portuguese>Desejas tomar o controle permanente da civiliza&#231;&#227;o %s1:2</Portuguese>
+		<English>Do you wish to take permanent control of %s1?</English>
+		<French>Voulez-vous prendre d&#233;finitivement le contr&#244;le de %s1 ?</French>
+		<German>Wollt Ihr unwiderruflich die F&#252;hrung von %s1 &#252;bernehmen?</German>
+		<Italian>Vuoi assumere definitivamente il controllo di %s1?</Italian>
+		<Spanish>&#191;Quieres tomar el control definitivo de %s1?</Spanish>
+		<Portuguese>Do you wish to take permanent control of %s1?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_NEWCIV_MESSAGE1</Tag>
@@ -139,64 +139,64 @@
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_HUMAN</Tag>
 		<English>The people of %s1_CivName are trying to regain their independence and rebuild their nation. Cities from our empire want to join them!</English>
-		<French></French>
+		<French>Le peuple de %s1_CivName tente de retrouver son ind&#233;pendance et de reb&#226;tir sa nation. Des villes de notre empire veulent le rejoindre !</French>
 		<German>Die Einwohner von %s1_CivName versuchen ihre Unabh&#228;ngigkeit wiederzuerlangen und ihre Nation wieder aufzubauen. St&#228;dte aus unserem Reich m&#246;chten sich ihnen anschlie&#223;en!</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Il popolo di %s1_CivName cerca di riconquistare l'indipendenza e di ricostruire la sua nazione. Alcune citt&#224; del nostro impero vogliono unirsi a lui!</Italian>
+		<Spanish>&#161;El pueblo de %s1_CivName intenta recuperar su independencia y reconstruir su naci&#243;n. Algunas ciudades de nuestro imperio quieren unirse a &#233;l!</Spanish>
 		<Portuguese>O povo de %s1_CivName est&#225; tentando reconquistar sua independ&#234;ncia e reconstruir sua na&#231;&#227;o. Cidades do nosso imp&#233;rio podem querer juntar-se a eles!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_LETGO</Tag>
 		<English>A sign of weakness: Let them go, they contribute nothing to our glorious empire are not worth the trouble.</English>
-		<French></French>
+		<French>Un signe de faiblesse : laissons-les partir, ils n'apportent rien &#224; notre glorieux empire et ne valent pas cette peine.</French>
 		<German>Ein Anzeichen von Schw&#228;che: Lasst sie ziehen, sie tragen nichts zu unserem gloreichen Reich bei und sind den &#196;rger nicht Wert.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Un segno di debolezza: lasciali andare, non danno nulla al nostro glorioso impero e non valgono il disturbo.</Italian>
+		<Spanish>Una se&#241;al de debilidad: d&#233;jalos marchar, no aportan nada a nuestro glorioso imperio y no merecen la molestia.</Spanish>
 		<Portuguese>Um sinal de fraqueza: Deixe-os ir, eles n&#227;o contribuem em nada ao nosso glorioso imp&#233;rio.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_DONOTHING</Tag>
 		<English>Stretched too thin: We cannot deal with them right now. Let the local garrison best deal with the situation on their own.</English>
-		<French></French>
+		<French>Trop dispers&#233;s : nous ne pouvons pas nous en occuper maintenant. Que la garnison locale r&#232;gle la situation au mieux.</French>
 		<German>In die L&#228;nge ziehen: Wir k&#246;nnen uns im Moment nicht um sie k&#252;mmern. Die &#246;rtliche Besatzung soll das beste aus der Situation machen.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Troppo dispersi: ora non possiamo occuparcene. Che la guarnigione locale affronti la situazione come meglio pu&#242;.</Italian>
+		<Spanish>Demasiado dispersos: ahora no podemos ocuparnos de ellos. Que la guarnici&#243;n local resuelva la situaci&#243;n lo mejor que pueda.</Spanish>
 		<Portuguese>Desgaste geral: N&#227;o podemos lidar com eles agora. Deixe as guarni&#231;&#245;es locais lidarem da melhor forma poss&#237;vel por si s&#243;s.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_CRACK</Tag>
 		<English>The whip: Let them feel the strength of our Empire, no one rebel against my rule!</English>
-		<French></French>
+		<French>Le fouet : qu'ils sentent la force de notre empire, personne ne se rebelle contre mon autorit&#233; !</French>
 		<German>Die Peitsche: Lasst sie die St&#228;rke unseres Reiches sp&#252;ren, kein Rebell gegen meine Herrschaft!</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>La frusta: che sentano la forza del nostro impero, nessuno si ribella al mio dominio!</Italian>
+		<Spanish>El l&#225;tigo: que sientan la fuerza de nuestro imperio, &#161;nadie se rebela contra mi autoridad!</Spanish>
 		<Portuguese>O chicote: Deixe-os sentir a for&#231;a de nosso Imp&#233;rio, ningu&#233;m se rebela contra meu dom&#237;nio!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_BRIBE</Tag>
 		<English>The price of loyalty: Bribe the local lords, with them on our side we will not have to bother with the peasants. Bribe: </English>
-		<French></French>
+		<French>Le prix de la loyaut&#233; : soudoyez les seigneurs locaux ; avec eux de notre c&#244;t&#233;, les paysans ne nous causeront aucun souci. Pot-de-vin : </French>
 		<German>Der loyale Prinz: Bestecht die &#246;rtlichen F&#252;rsten, mit ihnen auf unserer Seite m&#252;ssen wir uns um die Bauern keine Sorge machen. Bestechungsgeld: </German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Il prezzo della lealt&#224;: corrompi i signori locali; con loro dalla nostra parte non dovremo preoccuparci dei contadini. Tangente: </Italian>
+		<Spanish>El precio de la lealtad: soborna a los se&#241;ores locales; con ellos de nuestro lado, los campesinos no nos dar&#225;n problemas. Soborno: </Spanish>
 		<Portuguese>O pr&#237;ncipe da lealdade: Suborne os lordes locais, com eles do nosso lado n&#227;o teremos de nos preocupar com camponeses. Suborno: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_BOTH</Tag>
 		<English>Sticks and carrots: Do whatever it takes, but keep those cities loyal and subjugated.</English>
-		<French></French>
+		<French>La carotte et le b&#226;ton : faites tout ce qu'il faut, mais gardez ces villes loyales et soumises.</French>
 		<German>Zuckerbrot und Peitsche: Unternehmt alles was m&#246;glich ist, aber haltet diese St&#228;dte loyal und unterworfen.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Il bastone e la carota: fai tutto il necessario, ma mantieni queste citt&#224; leali e sottomesse.</Italian>
+		<Spanish>Palo y zanahoria: haz lo que haga falta, pero mant&#233;n esas ciudades leales y sometidas.</Spanish>
 		<Portuguese>Cenoura na Vara: Fa&#231;a tudo que se pode, mas mantenha estas cidades leais e subjugadas</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SUPPRESSED_RESURRECTION</Tag>
 		<English>Wonderful news! Our suppression efforts were successful, the cities remained in our hands!</English>
-		<French>Wonderful news! Our suppression efforts were successful, the cities remained in our hands!</French>
-		<German>Wonderful news! Our suppression efforts were successful, the cities remained in our hands!</German>
-		<Italian>Wonderful news! Our suppression efforts were successful, the cities remained in our hands!</Italian>
-		<Spanish>Wonderful news! Our suppression efforts were successful, the cities remained in our hands!</Spanish>
+		<French>Excellente nouvelle ! Nos efforts de r&#233;pression ont r&#233;ussi, les villes sont rest&#233;es entre nos mains !</French>
+		<German>Wunderbare Nachrichten! Unsere Bem&#252;hungen, den Aufstand niederzuschlagen, waren erfolgreich, die St&#228;dte bleiben in unserer Hand!</German>
+		<Italian>Splendide notizie! La repressione ha avuto successo, le citt&#224; sono rimaste nelle nostre mani!</Italian>
+		<Spanish>&#161;Magn&#237;ficas noticias! La represi&#243;n ha tenido &#233;xito, &#161;las ciudades siguen en nuestras manos!</Spanish>
 		<Portuguese>Wonderful news! Our suppression efforts were successful, the cities remained in our hands!</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -301,37 +301,37 @@
 	<TEXT>
 		<Tag>TXT_KEY_REDUCE_CITY_1</Tag>
 		<English>Due to the growth of other cities,</English>
-		<French>Due to the growth of other cities,</French>
-		<German>Due to the growth of other cities,</German>
-		<Italian>Due to the growth of other cities,</Italian>
-		<Spanish>Due to the growth of other cities,</Spanish>
+		<French>En raison de la croissance d'autres villes,</French>
+		<German>Durch das Wachstum anderer St&#228;dte hat</German>
+		<Italian>A causa della crescita di altre citt&#224;,</Italian>
+		<Spanish>Debido al crecimiento de otras ciudades,</Spanish>
 		<Portuguese>Due to the growth of other cities,</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REDUCE_CITY_2</Tag>
 		<English>has lost most of its significance.</English>
-		<French>has lost most of its significance.</French>
-		<German>has lost most of its significance.</German>
-		<Italian>has lost most of its significance.</Italian>
-		<Spanish>has lost most of its significance.</Spanish>
+		<French>a perdu l'essentiel de son importance.</French>
+		<German>stark an Bedeutung verloren.</German>
+		<Italian>ha perso gran parte della sua importanza.</Italian>
+		<Spanish>ha perdido la mayor parte de su importancia.</Spanish>
 		<Portuguese>has lost most of its significance.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LEADER_SWITCH</Tag>
 		<English>%s1 has risen as the new leader of the %s2!</English>
-		<French>%s1 has risen as the new leader of the %s2!</French>
-		<German>%s1 has risen as the new leader of the %s2!</German>
-		<Italian>%s1 has risen as the new leader of the %s2!</Italian>
-		<Spanish>%s1 has risen as the new leader of the %s2!</Spanish>
+		<French>%s2 : %s1 est le nouveau dirigeant !</French>
+		<German>%s2: %s1 ist der neue Herrscher!</German>
+		<Italian>%s2: %s1 &#232; il nuovo sovrano!</Italian>
+		<Spanish>%s2: &#161;%s1 es el nuevo gobernante!</Spanish>
 		<Portuguese>%s1 has risen as the new leader of the %s2!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GLORY_ON_CONQUEST</Tag>
 		<English>Our armies have triumphed and now Constantinople, the Queen of Cities, is in our hands! As the new heirs to the Roman Empire, we are clearly destined to dominate the world! Stability is on the rise in our realm!</English>
-		<French>You managed to secure the very core of the once wonderful empire, now your people believe you are clearly destined to dominate the world! Stability is on the rise in your realm!</French>
-		<German>You managed to secure the very core of the once wonderful empire, now your people believe you are clearly destined to dominate the world! Stability is on the rise in your realm!</German>
-		<Italian>You managed to secure the very core of the once wonderful empire, now your people believe you are clearly destined to dominate the world! Stability is on the rise in your realm!</Italian>
-		<Spanish>You managed to secure the very core of the once wonderful empire, now your people believe you are clearly destined to dominate the world! Stability is on the rise in your realm!</Spanish>
-		<Portuguese>You managed to secure the very core of the once wonderful empire, now your people believe you are clearly destined to dominate the world! Stability is on the rise in your realm!</Portuguese>
+		<French>Nos arm&#233;es ont triomph&#233; et Constantinople, la reine des villes, est entre nos mains ! En nouveaux h&#233;ritiers de l'Empire romain, nous sommes destin&#233;s &#224; dominer le monde ! La stabilit&#233; de notre royaume s'accro&#238;t !</French>
+		<German>Unsere Heere haben gesiegt, und Konstantinopel, die K&#246;nigin der St&#228;dte, ist in unserer Hand! Als neue Erben des R&#246;mischen Reiches sind wir dazu bestimmt, die Welt zu beherrschen! Die Stabilit&#228;t unseres Reiches w&#228;chst!</German>
+		<Italian>I nostri eserciti hanno trionfato e Costantinopoli, la regina delle citt&#224;, &#232; nelle nostre mani! Come nuovi eredi dell'Impero romano siamo destinati a dominare il mondo! La stabilit&#224; del nostro regno cresce!</Italian>
+		<Spanish>&#161;Nuestros ej&#233;rcitos han triunfado y Constantinopla, la reina de las ciudades, est&#225; en nuestras manos! &#161;Como nuevos herederos del Imperio romano, estamos destinados a dominar el mundo! &#161;La estabilidad de nuestro reino aumenta!</Spanish>
+		<Portuguese>Our armies have triumphed and now Constantinople, the Queen of Cities, is in our hands! As the new heirs to the Roman Empire, we are clearly destined to dominate the world! Stability is on the rise in our realm!</Portuguese>
 	</TEXT>
 </Civ4GameText>

@@ -835,9 +835,11 @@ class CvMainInterface:
         # < Mercenaries Start >
         iBtnX += iBtnAdvance
         # Set the mercenary manager button in the interface
+        # HHG - start: icon from Assets (was the RFCE theme style Button_HUDMercenary_Style, which needs the
+        # mod's Resource folder in the BtS install folder); RFCE now runs with the stock BtS theme
         screen.setImageButton(
             "MercenaryManagerButton",
-            "",
+            ArtFileMgr.getInterfaceArtInfo("INTERFACE_MERCENARIES_MANAGER").getPath(),
             iBtnX,
             iBtnY - 2,
             iBtnWidth,
@@ -846,7 +848,7 @@ class CvMainInterface:
             gc.getControlInfo(ControlTypes.CONTROL_MERCENARIES_MANAGER).getActionInfoIndex(),
             -1,
         )
-        screen.setStyle("MercenaryManagerButton", "Button_HUDMercenary_Style")
+        # HHG - end
         # Hide the mercenary manager button
         screen.hide("MercenaryManagerButton")
         # < Mercenaries End >

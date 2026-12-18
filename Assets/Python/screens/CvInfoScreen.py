@@ -47,6 +47,9 @@ class CvInfoScreen:
     def __init__(self, screenId):
 
         self.screenId = screenId
+        # HHG: the smoothing dropdowns exist only after the graph tab was drawn; handleInput compares against them on every tab
+        self.szGraphSmoothingDropdownWidget_1in1 = ""
+        self.szGraphSmoothingDropdownWidget_7in1 = ""
         self.DEMO_SCREEN_NAME = "DemographicsScreen"
         self.TOP_CITIES_SCREEN_NAME = "TopCitiesScreen"
 
@@ -3886,42 +3889,36 @@ class CvInfoScreen:
 
                         szCommerce = gc.getCommerceInfo(k).getDescription() + ": "
 
-                        szText1 = (
-                            szCommerce.upper()
-                            + szSign
-                            + str(pWonderInfo.getObsoleteSafeCommerceChange(k))
-                        )
+                        szText1 = szSign + str(pWonderInfo.getObsoleteSafeCommerceChange(k))  # HHG: value and icon only (the German words overflowed the box)
                         szText2 = szText1 + (u"%c" % (gc.getCommerceInfo(k).getChar()))
                         szStatsText += szText2 + "\n"
 
                 if pWonderInfo.getHappiness() > 0:
-                    szText = text("TXT_KEY_PEDIA_HAPPY", pWonderInfo.getHappiness())
+                    szText = u"+%d" % pWonderInfo.getHappiness()  # HHG: value and icon only (the German words overflowed the box)
                     szStatsText += (
                         szText + (u"%c" % CyGame().getSymbolID(FontSymbols.HAPPY_CHAR)) + "\n"
                     )
 
                 elif pWonderInfo.getHappiness() < 0:
-                    szText = text("TXT_KEY_PEDIA_UNHAPPY", -pWonderInfo.getHappiness())
+                    szText = u"+%d" % -pWonderInfo.getHappiness()  # HHG: value and icon only (the German words overflowed the box)
                     szStatsText += (
                         szText + (u"%c" % CyGame().getSymbolID(FontSymbols.UNHAPPY_CHAR)) + "\n"
                     )
 
                 if pWonderInfo.getHealth() > 0:
-                    szText = text("TXT_KEY_PEDIA_HEALTHY", pWonderInfo.getHealth())
+                    szText = u"+%d" % pWonderInfo.getHealth()  # HHG: value and icon only (the German words overflowed the box)
                     szStatsText += (
                         szText + (u"%c" % CyGame().getSymbolID(FontSymbols.HEALTHY_CHAR)) + "\n"
                     )
 
                 elif pWonderInfo.getHealth() < 0:
-                    szText = text("TXT_KEY_PEDIA_UNHEALTHY", -pWonderInfo.getHealth())
+                    szText = u"+%d" % -pWonderInfo.getHealth()  # HHG: value and icon only (the German words overflowed the box)
                     szStatsText += (
                         szText + (u"%c" % CyGame().getSymbolID(FontSymbols.UNHEALTHY_CHAR)) + "\n"
                     )
 
                 if pWonderInfo.getGreatPeopleRateChange() != 0:
-                    szText = text(
-                        "TXT_KEY_PEDIA_GREAT_PEOPLE", pWonderInfo.getGreatPeopleRateChange()
-                    )
+                    szText = u"%+d" % pWonderInfo.getGreatPeopleRateChange()  # HHG: value and icon only (the German words overflowed the box)
                     szStatsText += (
                         szText
                         + (u"%c" % CyGame().getSymbolID(FontSymbols.GREAT_PEOPLE_CHAR))

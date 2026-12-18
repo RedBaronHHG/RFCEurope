@@ -11,7 +11,7 @@
 		<Tag>TXT_KEY_CITY_BAR_CTRL_BASE_VALUES</Tag>
 		<English>[NEWLINE]Hold &#60;CTRL&#62; to see base values.</English>
 		<French>[NEWLINE]Hold &#60;CTRL&#62; to see base values.</French>
-		<German>[NEWLINE][BOLD]&#60;STRG&#62;[\BOLD] dr&#195;&#188;cken, um die Basiswerte zu sehen</German>
+		<German>[NEWLINE][BOLD]&#60;STRG&#62;[\BOLD] dr&#252;cken, um die Basiswerte zu sehen</German>
 		<Italian>[NEWLINE]Tieni premuto &#60;CTRL&#62; per visualizzare i valori base.</Italian>
 		<Spanish>[NEWLINE]Hold &#60;CTRL&#62; to see base values.</Spanish>
 	</TEXT>
@@ -37,7 +37,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_CITY_BAR_FOOD_SHRINK</Tag>
 		<English>[NEWLINE]%d1 [ICON_BAD_FOOD]/Turn[NEWLINE][COLOR_YELLOW]Shrinking: %d2/%d3 [ICON_FOOD] (%d4 [NUM4:Turn:Turns])[COLOR_REVERT]</English>
-		<French>[NEWLINE]%d1 [ICON_BAD_FOOD]/tour[NEWLINE][COLOR_YELLOW]R&#195;&#169;tr&#195;&#169;cissement : %d2/%d3 [ICON_FOOD] (%d4 [NUM4:tour:tours])[COLOR_REVERT]</French>
+		<French>[NEWLINE]%d1 [ICON_BAD_FOOD]/tour[NEWLINE][COLOR_YELLOW]R&#233;tr&#233;cissement : %d2/%d3 [ICON_FOOD] (%d4 [NUM4:tour:tours])[COLOR_REVERT]</French>
 		<German>[NEWLINE]%d1 [ICON_BAD_FOOD]/Runde[NEWLINE][COLOR_YELLOW]Schrumpfung: %d2/%d3 [ICON_FOOD] (%d4 [NUM4:Runde:Runden])[COLOR_REVERT]</German>
 		<Italian>[NEWLINE]%d1 [ICON_BAD_FOOD]/Turno[NEWLINE][COLOR_YELLOW]Crescita: %d2/%d3 [ICON_FOOD] (%d4 [NUM4:turno:turni])[COLOR_REVERT]</Italian>
 		<Spanish>[NEWLINE]%d1 [ICON_BAD_FOOD]/turno[NEWLINE][COLOR_YELLOW]Crecimiento: %d2/%d3 [ICON_FOOD] (%d4 [NUM4:turno:turnos])[COLOR_REVERT]</Spanish>
@@ -103,7 +103,7 @@
 		<Tag>TXT_KEY_BUG_FINANCIAL_ADVISOR_DOMESTIC_TRADE</Tag>
 		<English>The Total Commerce from Domestic Trade Routes</English>
 		<French>The Total Commerce from Domestic Trade Routes</French>
-		<German>Gesamteinkommen durch inl&#195;&#164;ndische Handelsverbindungen</German>
+		<German>Gesamteinkommen durch inl&#228;ndische Handelsverbindungen</German>
 		<Italian>Commercio totale dalle rotte commerciali interne</Italian>
 		<Spanish>The Total Commerce from Domestic Trade Routes</Spanish>
 	</TEXT>
@@ -111,7 +111,7 @@
 		<Tag>TXT_KEY_BUG_FINANCIAL_ADVISOR_FOREIGN_TRADE</Tag>
 		<English>The Total Commerce from Foreign Trade Routes</English>
 		<French>The Total Commerce from Foreign Trade Routes</French>
-		<German>Gesamteinkommen durch ausl&#195;&#164;ndische Handelsverbindungen</German>
+		<German>Gesamteinkommen durch ausl&#228;ndische Handelsverbindungen</German>
 		<Italian>Commercio totale dalle rotte commerciali estere</Italian>
 		<Spanish>The Total Commerce from Foreign Trade Routes</Spanish>
 	</TEXT>
@@ -148,7 +148,7 @@
 		<English>[COLOR_NEGATIVE_TEXT]Will lose %d1[ICON_PRODUCTION] this turn[COLOR_REVERT]</English>
 		<French>[COLOR_NEGATIVE_TEXT]Will lose %d1[ICON_PRODUCTION] this turn[COLOR_REVERT]</French>
 		<German>[COLOR_NEGATIVE_TEXT]%d1[ICON_PRODUCTION] gehen in dieser Runde verloren[COLOR_REVERT]</German>
-		<Italian>[COLOR_NEGATIVE_TEXT]Perder&#195;&#160; %d1[ICON_PRODUCTION] questo turno[COLOR_REVERT]</Italian>
+		<Italian>[COLOR_NEGATIVE_TEXT]Perder&#224; %d1[ICON_PRODUCTION] questo turno[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_NEGATIVE_TEXT]Will lose %d1[ICON_PRODUCTION] this turn[COLOR_REVERT]</Spanish>
 	</TEXT>
 	<TEXT>
@@ -156,7 +156,7 @@
 		<English>[COLOR_WARNING_TEXT]Will lose %d1[ICON_PRODUCTION] if not produced this turn[COLOR_REVERT]</English>
 		<French>[COLOR_WARNING_TEXT]Will lose %d1[ICON_PRODUCTION] if not produced this turn[COLOR_REVERT]</French>
 		<German>[COLOR_WARNING_TEXT]%d1[ICON_PRODUCTION] gehen verloren, falls nicht in dieser Runde produziert wird[COLOR_REVERT]</German>
-		<Italian>[COLOR_WARNING_TEXT]Perder&#195;&#160; %d1[ICON_PRODUCTION] se non viene prodotto questo turno [COLOR_REVERT]</Italian>
+		<Italian>[COLOR_WARNING_TEXT]Perder&#224; %d1[ICON_PRODUCTION] se non viene prodotto questo turno [COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WARNING_TEXT]Will lose %d1[ICON_PRODUCTION] if not produced this turn[COLOR_REVERT]</Spanish>
 	</TEXT>
 	<TEXT>
@@ -164,15 +164,15 @@
 		<English>[COLOR_NEGATIVE_TEXT]Will lose %d1[ICON_PRODUCTION] in %d2 [NUM2:turn:turns][COLOR_REVERT]</English>
 		<French>[COLOR_NEGATIVE_TEXT]Will lose %d1[ICON_PRODUCTION] in %d2 [NUM2:turn:turns][COLOR_REVERT]</French>
 		<German>[COLOR_NEGATIVE_TEXT]%d1[ICON_PRODUCTION] gehen in %d2 [NUM2:Runde:Runden] verloren[COLOR_REVERT]</German>
-		<Italian>[COLOR_NEGATIVE_TEXT]Perder&#195;&#160; %d1[ICON_PRODUCTION] in %d2 [NUM2:turno:turni][COLOR_REVERT]</Italian>
+		<Italian>[COLOR_NEGATIVE_TEXT]Perder&#224; %d1[ICON_PRODUCTION] in %d2 [NUM2:turno:turni][COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_NEGATIVE_TEXT]Will lose %d1[ICON_PRODUCTION] in %d2 [NUM2:turn:turns][COLOR_REVERT]</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PRODUCTION_DECAY_TURNS_PRODUCING</Tag>
 		<English>[COLOR_WARNING_TEXT]Will lose %d1[ICON_PRODUCTION] if not produced for %d2 [NUM2:turn:turns][COLOR_REVERT]</English>
 		<French>[COLOR_WARNING_TEXT]Will lose %d1[ICON_PRODUCTION] if not produced for %d2 [NUM2:turn:turns][COLOR_REVERT]</French>
-		<German>[COLOR_WARNING_TEXT]%d1[ICON_PRODUCTION] gehen verloren, falls f&#195;&#188;r %d2 [NUM2:Runde:Runden] nicht produziert wird[COLOR_REVERT]</German>
-		<Italian>[COLOR_WARNING_TEXT]Perder&#195;&#160;  %d1[ICON_PRODUCTION] se non viene prodotto per %d2 [NUM2:turno:turni][COLOR_REVERT]</Italian>
+		<German>[COLOR_WARNING_TEXT]%d1[ICON_PRODUCTION] gehen verloren, falls f&#252;r %d2 [NUM2:Runde:Runden] nicht produziert wird[COLOR_REVERT]</German>
+		<Italian>[COLOR_WARNING_TEXT]Perder&#224;  %d1[ICON_PRODUCTION] se non viene prodotto per %d2 [NUM2:turno:turni][COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WARNING_TEXT]Will lose %d1[ICON_PRODUCTION] if not produced for %d2 [NUM2:turn:turns][COLOR_REVERT]</Spanish>
 	</TEXT>
 
@@ -189,10 +189,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_AT_WAR_WITH_YOU</Tag>
 		<English>[ICON_BULLET][COLOR_YELLOW]You are at war![COLOR_REVERT]</English>
-		<French>[ICON_BULLET][COLOR_YELLOW]Vous &#195;&#170;tes en guerre![COLOR_REVERT]</French>
+		<French>[ICON_BULLET][COLOR_YELLOW]Vous &#234;tes en guerre![COLOR_REVERT]</French>
 		<German>[ICON_BULLET][COLOR_YELLOW]Im Krieg mit Euch![COLOR_REVERT]</German>
-		<Italian>[ICON_BULLET][COLOR_YELLOW]Si &#195;&#168; in guerra![COLOR_REVERT]</Italian>
-		<Spanish>[ICON_BULLET][COLOR_YELLOW]Usted est&#195;&#161; en guerra![COLOR_REVERT]</Spanish>
+		<Italian>[ICON_BULLET][COLOR_YELLOW]Si &#232; in guerra![COLOR_REVERT]</Italian>
+		<Spanish>[ICON_BULLET][COLOR_YELLOW]Usted est&#225; en guerra![COLOR_REVERT]</Spanish>
 	</TEXT>
 
 	<TEXT>
@@ -225,13 +225,13 @@
 		<English>[ICON_BULLET][COLOR_YELLOW]%s1_player is Worst Enemy[COLOR_REVERT]</English>
 		<French>[ICON_BULLET][COLOR_YELLOW]%s1_player est pire ennemi[COLOR_REVERT]</French>
 		<German>[ICON_BULLET][COLOR_YELLOW]Erzfeind: %s1_player[COLOR_REVERT]</German>
-		<Italian>[ICON_BULLET][COLOR_YELLOW]%s1_player &#195;&#168; peggiore ostile[COLOR_REVERT]</Italian>
+		<Italian>[ICON_BULLET][COLOR_YELLOW]%s1_player &#232; peggiore ostile[COLOR_REVERT]</Italian>
 		<Spanish>[ICON_BULLET][COLOR_YELLOW]%s1_player es peor enemigo[COLOR_REVERT]</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_WORST_ENEMY_IS_YOU</Tag>
 		<English>[ICON_BULLET][COLOR_YELLOW]You are Worst Enemy[COLOR_REVERT]</English>
-		<French>[ICON_BULLET][COLOR_YELLOW]Vous &#195;&#170;tes pire ennemi[COLOR_REVERT]</French>
+		<French>[ICON_BULLET][COLOR_YELLOW]Vous &#234;tes pire ennemi[COLOR_REVERT]</French>
 		<German>[ICON_BULLET][COLOR_YELLOW]Euer Erzfeind[COLOR_REVERT]</German>
 		<Italian>[ICON_BULLET][COLOR_YELLOW]Tu sei peggiore ostile[COLOR_REVERT]</Italian>
 		<Spanish>[ICON_BULLET][COLOR_YELLOW]Usted es peor enemigo[COLOR_REVERT]</Spanish>
@@ -240,16 +240,16 @@
 	<TEXT>
 		<Tag>TXT_KEY_DEFENSIVE_PACT_WITH</Tag>
 		<English>[ICON_BULLET][COLOR_BLUE]Defensive Pact with %s1_player[COLOR_REVERT]</English>
-		<French>[ICON_BULLET][COLOR_BLUE]D&#195;&#169;fensive pacte avec %s1_player[COLOR_REVERT]</French>
-		<German>[ICON_BULLET][COLOR_BLUE]Verteidigungsb&#195;&#188;ndnis mit %s1_player[COLOR_REVERT]</German>
+		<French>[ICON_BULLET][COLOR_BLUE]D&#233;fensive pacte avec %s1_player[COLOR_REVERT]</French>
+		<German>[ICON_BULLET][COLOR_BLUE]Verteidigungsb&#252;ndnis mit %s1_player[COLOR_REVERT]</German>
 		<Italian>[ICON_BULLET][COLOR_BLUE]Difensive patto con %s1_player[COLOR_REVERT]</Italian>
 		<Spanish>[ICON_BULLET][COLOR_BLUE]Pacto defensivo con %s1_player[COLOR_REVERT]</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DEFENSIVE_PACT_WITH_YOU</Tag>
 		<English>[ICON_BULLET][COLOR_BLUE]You have a Defensive Pact[COLOR_REVERT]</English>
-		<French>[ICON_BULLET][COLOR_BLUE]Vous disposez d'un pacte d&#195;&#169;fensif[COLOR_REVERT]</French>
-		<German>[ICON_BULLET][COLOR_BLUE]Verteidigungsb&#195;&#188;ndnis mit Euch[COLOR_REVERT]</German>
+		<French>[ICON_BULLET][COLOR_BLUE]Vous disposez d'un pacte d&#233;fensif[COLOR_REVERT]</French>
+		<German>[ICON_BULLET][COLOR_BLUE]Verteidigungsb&#252;ndnis mit Euch[COLOR_REVERT]</German>
 		<Italian>[ICON_BULLET][COLOR_BLUE]Si dispone di un patto di difesa[COLOR_REVERT]</Italian>
 		<Spanish>[ICON_BULLET][COLOR_BLUE]Ustedes tiene un pacto defensivo[COLOR_REVERT]</Spanish>
 	</TEXT>
@@ -259,7 +259,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_MISC_SPEEDS_UP</Tag>
 		<English>[NEWLINE][ICON_BULLET]Speeds up[SPACE]</English>
-		<French>[NEWLINE][ICON_BULLET]Acc&#195;&#169;l&#195;&#168;re[SPACE]</French>
+		<French>[NEWLINE][ICON_BULLET]Acc&#233;l&#232;re[SPACE]</French>
 		<German>[NEWLINE][ICON_BULLET]Beschleunigt[SPACE]</German>
 		<Italian>[NEWLINE][ICON_BULLET]Accelera[SPACE]</Italian>
 		<Spanish>[NEWLINE][ICON_BULLET]Acelera[SPACE]</Spanish>
@@ -267,7 +267,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_MISC_SPED_UP_BY</Tag>
 		<English>[NEWLINE][ICON_BULLET]Sped up by[SPACE]</English>
-		<French>[NEWLINE][ICON_BULLET]Acc&#195;&#169;l&#195;&#169;r&#195;&#169;e par[SPACE]</French>
+		<French>[NEWLINE][ICON_BULLET]Acc&#233;l&#233;r&#233;e par[SPACE]</French>
 		<German>[NEWLINE][ICON_BULLET]Beschleunigt durch[SPACE]</German>
 		<Italian>[NEWLINE][ICON_BULLET]Accelerato da[SPACE]</Italian>
 		<Spanish>[NEWLINE][ICON_BULLET]Acelerado por[SPACE]</Spanish>
@@ -290,7 +290,7 @@
 		<Tag>TXT_KEY_MISC_SET_RATE</Tag>
 		<English>Set %s1_CmrcType Rate to %d2_Value%%</English>
 		<French>Augmente la production (Taux : %s1_CmrcType) de %d2_Value%%</French>
-		<German>Anteil f&#195;&#188;r %s1_CmrcType auf %d2_Value%% &#195;&#164;ndern</German>
+		<German>Anteil f&#252;r %s1_CmrcType auf %d2_Value%% &#228;ndern</German>
 		<Italian>Aumenta il %s1_CmrcType del %d2_Value%%</Italian>
 		<Spanish>Aumentar ritmo de %s1_CmrcType a %d2_Value%%</Spanish>
 	</TEXT>
@@ -345,8 +345,8 @@
 	<TEXT>
 		<Tag>TXT_KEY_MISC_HELP_WORKED_TILES_YIELD</Tag>
 		<English>[ICON_BULLET]%D1%F2 from Worked Tiles</English>
-		<French>[ICON_BULLET]%D1%F2 en raison des Cases Travaill&#195;&#169;es</French>
-		<German>[ICON_BULLET]%D1%F2 durch bearbeitete Gel&#195;&#164;ndefelder</German>
+		<French>[ICON_BULLET]%D1%F2 en raison des Cases Travaill&#233;es</French>
+		<German>[ICON_BULLET]%D1%F2 durch bearbeitete Gel&#228;ndefelder</German>
 		<Italian>[ICON_BULLET]%D1%F2 dalle caselle lavorate</Italian>
 		<Spanish>[ICON_BULLET]%D1 %F2 por Azulejos Trabajados</Spanish>
 	</TEXT>
@@ -365,7 +365,7 @@
 		<Tag>TXT_KEY_MISC_HELP_EATEN_FOOD</Tag>
 		<English>[ICON_BULLET]%D1[ICON_EATENFOOD] for Population</English>
 		<French>[ICON_BULLET]%D1[ICON_EATENFOOD] pour la population</French>
-		<German>[ICON_BULLET]%D1[ICON_EATENFOOD] f&#195;&#188;r Bev&#195;&#182;lkerung</German>
+		<German>[ICON_BULLET]%D1[ICON_EATENFOOD] f&#252;r Bev&#246;lkerung</German>
 		<Italian>[ICON_BULLET]%D1[ICON_EATENFOOD] per la popolazione</Italian>
 		<Spanish>[ICON_BULLET]%D1[ICON_EATENFOOD] Por poblaci&#243;n</Spanish>
 	</TEXT>
@@ -373,7 +373,7 @@
 		<Tag>TXT_KEY_MISC_HELP_SPOILED_FOOD</Tag>
 		<English>[ICON_BULLET]%D1[ICON_EATENFOOD] for Health</English>
 		<French>[ICON_BULLET]%D1[ICON_EATENFOOD] pour la Sant&#233;</French>
-		<German>[ICON_BULLET]%D1[ICON_EATENFOOD] f&#195;&#188;r Gesundheit</German>
+		<German>[ICON_BULLET]%D1[ICON_EATENFOOD] f&#252;r Gesundheit</German>
 		<Italian>[ICON_BULLET]%D1[ICON_EATENFOOD] per la salute</Italian>
 		<Spanish>[ICON_BULLET]%D1[ICON_EATENFOOD] Por salud</Spanish>
 	</TEXT>
@@ -397,7 +397,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_MISC_HELP_TOTAL_FOOD_CONSUMED</Tag>
 		<English>-----------------------[NEWLINE]Total Food Consumed: %d1[ICON_EATENFOOD]</English>
-		<French>-----------------------[NEWLINE]Nourriture totale consomm&#195;&#169; : %d1[ICON_EATENFOOD]</French>
+		<French>-----------------------[NEWLINE]Nourriture totale consomm&#233; : %d1[ICON_EATENFOOD]</French>
 		<German>-----------------------[NEWLINE]Insgesamt verbrauchte Nahrung: %d1[ICON_EATENFOOD]</German>
 		<Italian>-----------------------[NEWLINE]Cibo totale consumato: %d1[ICON_EATENFOOD]</Italian>
 		<Spanish>-----------------------[NEWLINE]Alimento total consumido: %d1[ICON_EATENFOOD]</Spanish>
@@ -431,7 +431,7 @@
 		<Tag>TXT_KEY_MISC_HELP_NET_FOOD_PRODUCTION</Tag>
 		<English>Net Food: %D1[ICON_FOOD] for %s2_production_type</English>
 		<French>Nourriture nette : %D1[ICON_FOOD] pour %s2_production_type</French>
-		<German>Nettoertrag Nahrung: %D1[ICON_FOOD] f&#195;&#188;r %s2_production_type</German>
+		<German>Nettoertrag Nahrung: %D1[ICON_FOOD] f&#252;r %s2_production_type</German>
 		<Italian>Cibo netto: %D1[ICON_FOOD] per %s2_production_type</Italian>
 		<Spanish>Alimento neto: %D1[ICON_FOOD] por %s2_production_type</Spanish>
 	</TEXT>
@@ -469,7 +469,7 @@
 		<Tag>TXT_KEY_MISC_HELP_BUILDING_DEFENSE</Tag>
 		<English>[ICON_BULLET]%D1%%[ICON_DEFENSE] from Buildings</English>
 		<French>[ICON_BULLET]%D1%%[ICON_DEFENSE] en raison des b&#226;timents</French>
-		<German>[ICON_BULLET]%D1%%[ICON_DEFENSE] durch Geb&#195;&#164;ude</German>
+		<German>[ICON_BULLET]%D1%%[ICON_DEFENSE] durch Geb&#228;ude</German>
 		<Italian>[ICON_BULLET]%D1%%[ICON_DEFENSE] dagli edifici</Italian>
 		<Spanish>[ICON_BULLET]%D1%%[ICON_DEFENSE] por edificios</Spanish>
 	</TEXT>
@@ -537,7 +537,7 @@
 		<Tag>TXT_KEY_MISC_HURRY_OVERFLOW</Tag>
 		<English>[ICON_BULLET]%s1 Overflow</English>
 		<French>[ICON_BULLET]%s1 Exc&#233;dent</French>
-		<German>[ICON_BULLET]%s1 &#195;&#156;berschuss</German>
+		<German>[ICON_BULLET]%s1 &#220;berschuss</German>
 		<Italian>[ICON_BULLET]%s1 Eccedenza</Italian>
 		<Spanish>[ICON_BULLET]%s1 Exceso</Spanish>
 	</TEXT>
@@ -558,7 +558,7 @@
 		<French>Commerce Domestique</French>
 		<German>Binnenhandel</German>
 		<Italian>Commercio Domestico</Italian>
-		<Spanish>Comercio Dom&#195;&#169;stico</Spanish>
+		<Spanish>Comercio Dom&#233;stico</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BUG_FOREIGN_TRADE_HEADING</Tag>
@@ -574,7 +574,7 @@
 		<French>Pas de Commerce avec %%s1_PlyrName of %s2_CivName</French>
 		<German>Kein Handel mit %%s1_PlyrName (%s2_CivName)</German>
 		<Italian>Nessun commercio con %%s1_PlyrName (%s2_CivName)</Italian>
-		<Spanish>Ning&#195;&#186;n Comercio con %%s1_PlyrName of %s2_CivName</Spanish>
+		<Spanish>Ning&#250;n Comercio con %%s1_PlyrName of %s2_CivName</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BUG_TOTAL_TRADE_YIELD</Tag>
@@ -605,7 +605,7 @@
 		<Tag>TXT_KEY_BUG_CANNOT_TRADE_DEAD</Tag>
 		<English>[NEWLINE][ICON_BULLET]They are dead</English>
 		<French>[NEWLINE][ICON_BULLET]They are dead</French>
-		<German>[NEWLINE][ICON_BULLET]Zivilisation ist ausgel&#195;&#182;scht</German>
+		<German>[NEWLINE][ICON_BULLET]Zivilisation ist ausgel&#246;scht</German>
 		<Italian>[NEWLINE][ICON_BULLET]Scomparsi</Italian>
 		<Spanish>[NEWLINE][ICON_BULLET]They are dead</Spanish>
 	</TEXT>
@@ -621,7 +621,7 @@
 		<Tag>TXT_KEY_BUG_CANNOT_TRADE_CLOSED_BORDERS</Tag>
 		<English>[NEWLINE][ICON_BULLET]You have not signed an Open Borders agreement</English>
 		<French>[NEWLINE][ICON_BULLET]You have not signed an Open Borders agreement</French>
-		<German>[NEWLINE][ICON_BULLET]Kein Abkommen &#195;&#188;ber "Offene Grenzen"</German>
+		<German>[NEWLINE][ICON_BULLET]Kein Abkommen &#252;ber "Offene Grenzen"</German>
 		<Italian>[NEWLINE][ICON_BULLET]Non avete siglato un Accordo di Libero Scambio</Italian>
 		<Spanish>[NEWLINE][ICON_BULLET]You have not signed an Open Borders agreement</Spanish>
 	</TEXT>
@@ -629,7 +629,7 @@
 		<Tag>TXT_KEY_BUG_CANNOT_TRADE_FOREIGN_YOU</Tag>
 		<English>[NEWLINE][ICON_BULLET]Your Civics don't allow Foreign Trade</English>
 		<French>[NEWLINE][ICON_BULLET]Your Civics don't allow Foreign Trade</French>
-		<German>[NEWLINE][ICON_BULLET]Eure Gesellschaftsform erlaubt keinen Au&#195;&#159;enhandel</German>
+		<German>[NEWLINE][ICON_BULLET]Eure Gesellschaftsform erlaubt keinen Au&#223;enhandel</German>
 		<Italian>[NEWLINE][ICON_BULLET]La tua Forma di Governo non consente il Commercio Estero</Italian>
 		<Spanish>[NEWLINE][ICON_BULLET]Your civics don't allow Foreign Trade</Spanish>
 	</TEXT>
@@ -637,7 +637,7 @@
 		<Tag>TXT_KEY_BUG_CANNOT_TRADE_FOREIGN_THEM</Tag>
 		<English>[NEWLINE][ICON_BULLET]Their Civics don't allow Foreign Trade</English>
 		<French>[NEWLINE][ICON_BULLET]Their Civics don't allow Foreign Trade</French>
-		<German>[NEWLINE][ICON_BULLET]Deren Gesellschaftsform erlaubt keinen Au&#195;&#159;enhandel</German>
+		<German>[NEWLINE][ICON_BULLET]Deren Gesellschaftsform erlaubt keinen Au&#223;enhandel</German>
 		<Italian>[NEWLINE][ICON_BULLET]La loro Forma di Governo non consente il Commercio Estero</Italian>
 		<Spanish>[NEWLINE][ICON_BULLET]Their Civics don't allow Foreign Trade</Spanish>
 	</TEXT>
@@ -732,7 +732,7 @@
 		<Tag>TXT_KEY_MISC_CONSCRIPT_UNITS_LEFT</Tag>
 		<English>You can draft %d1 [NUM1:unit:units] this turn</English>
 		<French>You can draft %d1 [NUM1:unit:units] this turn</French>
-		<German>Ihr k&#195;&#182;nnt in dieser Runde noch %d1 [NUM1:Einheit:Einheiten] rekrutieren</German>
+		<German>Ihr k&#246;nnt in dieser Runde noch %d1 [NUM1:Einheit:Einheiten] rekrutieren</German>
 		<Italian>You can draft %d1 [NUM1:unit:units] this turn</Italian>
 		<Spanish>You can draft %d1 [NUM1:unit:units] this turn</Spanish>
 	</TEXT>
@@ -740,7 +740,7 @@
 		<Tag>TXT_KEY_MISC_NO_CONSCRIPT_UNITS_LEFT</Tag>
 		<English>[COLOR_NEGATIVE_TEXT]You cannot draft any more units this turn[COLOR_REVERT]</English>
 		<French>[COLOR_NEGATIVE_TEXT]You cannot draft any more units this turn[COLOR_REVERT]</French>
-		<German>[COLOR_NEGATIVE_TEXT]Ihr k&#195;&#182;nnt in dieser Runde keine weitere Einheit rekrutieren[COLOR_REVERT]</German>
+		<German>[COLOR_NEGATIVE_TEXT]Ihr k&#246;nnt in dieser Runde keine weitere Einheit rekrutieren[COLOR_REVERT]</German>
 		<Italian>[COLOR_NEGATIVE_TEXT]You cannot draft any more units this turn[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_NEGATIVE_TEXT]You cannot draft any more units this turn[COLOR_REVERT]</Spanish>
 	</TEXT>
@@ -751,9 +751,9 @@
 		<Tag>TXT_KEY_BUG_PRECLEARING_FEATURE_BONUS</Tag>
 		<English>Clearing a %s1_FeatName will create %d2_Num [ICON_PRODUCTION] for %s3_CityName.</English>
 		<French>Le d&#233;frichage de %s1_FeatName fera rapport %d2_Num [ICON_PRODUCTION] &#224; %s3_CityName.</French>
-		<German>Bei Entfernung der Gel&#195;&#164;ndeart %s1_FeatName wird die Stadt %s3_CityName %d2_Num [ICON_PRODUCTION] erhalten.</German>
-		<Italian>Sgombrando una casella di %s1_FeatName si &#232; creer&#195;&#160; %d2_Num [ICON_PRODUCTION] per %s3_CityName.</Italian>
-		<Spanish>Despejar [NUM1:el:la:los:las] %s1_FeatName generar&#195;&#161; %d2_Num [ICON_PRODUCTION] para %s3_CityName.</Spanish>
+		<German>Bei Entfernung der Gel&#228;ndeart %s1_FeatName wird die Stadt %s3_CityName %d2_Num [ICON_PRODUCTION] erhalten.</German>
+		<Italian>Sgombrando una casella di %s1_FeatName si &#232; creer&#224; %d2_Num [ICON_PRODUCTION] per %s3_CityName.</Italian>
+		<Spanish>Despejar [NUM1:el:la:los:las] %s1_FeatName generar&#225; %d2_Num [ICON_PRODUCTION] para %s3_CityName.</Spanish>
 	</TEXT>
 
 <!-- Delete/Fortify/Sleep All Units Actions -->
@@ -762,8 +762,8 @@
 		<Tag>TXT_KEY_SAME_UNITS_TYPE</Tag>
 		<English>[SPACE](&#60;ALT&#62; for All Units of the active unit's type)</English>
 		<French>[SPACE](&#60;ALT&#62; for All Units of the active unit's type)</French>
-		<German>[SPACE](&#60;ALT&#62; f&#195;&#188;r alle Einheiten des aktiven Einheitentyps)</German>
-		<Italian>[SPACE](&#60;ALT&#62; per tutte le Unit&#195;&#160; del tipo dell'Unit&#195;&#160; attiva)</Italian>
+		<German>[SPACE](&#60;ALT&#62; f&#252;r alle Einheiten des aktiven Einheitentyps)</German>
+		<Italian>[SPACE](&#60;ALT&#62; per tutte le Unit&#224; del tipo dell'Unit&#224; attiva)</Italian>
 		<Spanish>[SPACE](&#60;ALT&#62; para todas las unidades del mismo tipo que la unidad activa)</Spanish>
 	</TEXT>
 
@@ -785,7 +785,7 @@
 		<Tag>TXT_KEY_CHEATERS_NEVER_PROSPER</Tag>
 		<English>[COLOR_NEGATIVE_TEXT]You have already chosen your free tech(s)[COLOR_REVERT]</English>
 		<French>[COLOR_NEGATIVE_TEXT]You have already chosen your free tech(s)[COLOR_REVERT]</French>
-		<German>[COLOR_NEGATIVE_TEXT]Freie Technologie(n) schon gew&#195;&#164;hlt[COLOR_REVERT]</German>
+		<German>[COLOR_NEGATIVE_TEXT]Freie Technologie(n) schon gew&#228;hlt[COLOR_REVERT]</German>
 		<Italian>[COLOR_NEGATIVE_TEXT]You have already chosen your free tech(s)[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_NEGATIVE_TEXT]You have already chosen your free tech(s)[COLOR_REVERT]</Spanish>
 	</TEXT>
@@ -796,7 +796,7 @@
 		<Tag>TXT_KEY_MOD_FRACTRADE</Tag>
 		<English>Fractional Trade Routes</English>
 		<French>Fractional Trade Routes</French>
-		<German>Gest&#195;&#188;ckelte Handelsverbindungen</German>
+		<German>Gest&#252;ckelte Handelsverbindungen</German>
 		<Italian>Fractional Trade Routes</Italian>
 		<Spanish>Fractional Trade Routes</Spanish>
 	</TEXT>
@@ -828,7 +828,7 @@
 		<Tag>TXT_KEY_MOD_GWARM</Tag>
 		<English>Global Warming</English>
 		<French>Global Warming</French>
-		<German>Globale Erw&#195;&#164;rmung</German>
+		<German>Globale Erw&#228;rmung</German>
 		<Italian>Global Warming</Italian>
 		<Spanish>Global Warming</Spanish>
 	</TEXT>

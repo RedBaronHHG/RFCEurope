@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 //Rhye
 #ifndef CVRHYES_H
 #define CVRHYES_H
@@ -228,7 +229,7 @@ enum RfceTechs
 extern int INDEP_START;
 extern int INDEP_END;
 extern int BARBARIAN;
-extern bool *AI_INDEP_HUNT;
+// HHG: extern bool *AI_INDEP_HUNT removed (local array in CvUnitAI::AI_attackCityMove)
 
 extern int UNIT_PROSECUTOR;
 extern int UNIT_PROSECUTOR_CLASS;
@@ -258,7 +259,7 @@ extern int MAX_NUM_TECHS;
 extern int NUM_BUILDINGS; // Plague is the last "building"
 #define BUILDING_PLAGUE (NUM_BUILDINGS - 1)
 
-extern int *turnPlayed;      // 3Miro: overkill but leave it
+// HHG: extern int *turnPlayed removed (now CvPlayer::m_bTurnPlayed, saved)
 extern int *civSpreadFactor; // 3Miro: includes major players, minor players, indeps and barbs
 
 extern int
@@ -370,13 +371,10 @@ extern int timelineTechBuffCap;
 
 // 3MiroProvinces: province map and other things
 extern int *provinceMap;
+void initProvinceMap(); // HHG: provinceMap and the plot lists from Maps/CIV4MapInfos.xml (needs setSizeNPlayers and the XML)
 extern int *provinceSizeList; // those are for cross reference purposes
 extern int **provinceTileList;
-extern int iNumProvinceTypes;              // how many type of provinces are there
-extern int *iSettlerValuesPerProvinceType; // how do settlers value tiles from the specific province (AI purposes)
-extern int *iWarValuesPerProvinceType;     // how do you consider attacking a specific province (AI purposes)
-extern int *iModCultureTop;                // how do you modify culture for the specific province
-extern int *iModCultureBottom;             // Culture * Top / Bottom
+// HHG 2026-12-14: province level globals removed - see CIV4ProvinceLevelInfos.xml
 extern int *iCultureImmune;          // locks a province so that only the player in exception can put culture in it
 extern int *iCultureImmuneException; // the only player that can put culture on the tiles of this province
 //extern int provinceToColor; //Absinthe: moved to python

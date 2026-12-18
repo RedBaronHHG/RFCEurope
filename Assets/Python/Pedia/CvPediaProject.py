@@ -24,9 +24,15 @@ class CvPediaProject:
         self.iProject = -1
         self.top = main
 
-        self.X_MAIN_PANE = self.top.X_PEDIA_PAGE + 20
-        self.Y_MAIN_PANE = 63
-        self.W_MAIN_PANE = 370
+        # HHG - start: common page layout (picture + cost / effects / requires / Civilopedia text; was requires beside the 370 wide top block), every block as wide as the page
+        X0 = self.top.X_PEDIA_PAGE + 20
+        R = self.top.W_SCREEN - 24
+        GAP = 5
+        HALF = (R - X0 - GAP) / 2
+
+        self.X_MAIN_PANE = X0
+        self.Y_MAIN_PANE = 55
+        self.W_MAIN_PANE = R - X0
         self.H_MAIN_PANE = 116
 
         self.X_ICON = self.X_MAIN_PANE + 8
@@ -35,27 +41,32 @@ class CvPediaProject:
         self.H_ICON = 100
         self.ICON_SIZE = 64
 
-        self.ICON_SIZE = 64
+        self.X_STATS_PANE = self.X_ICON + self.W_ICON + 10
+        self.Y_STATS_PANE = self.Y_MAIN_PANE + 20
+        self.W_STATS_PANE = R - 10 - self.X_STATS_PANE
+        self.H_STATS_PANE = 90
 
-        self.X_STATS_PANE = self.X_ICON + self.W_ICON
-        self.Y_STATS_PANE = 93
-        self.W_STATS_PANE = 300
-        self.H_STATS_PANE = 200
+        self.X_SPECIAL = X0
+        self.Y_SPECIAL = self.Y_MAIN_PANE + self.H_MAIN_PANE + GAP
+        self.W_SPECIAL = R - X0
+        self.H_SPECIAL = 200
 
-        self.X_REQUIRES = self.X_MAIN_PANE + self.W_MAIN_PANE + 10
-        self.Y_REQUIRES = 63
-        self.W_REQUIRES = 1000 - self.X_REQUIRES
-        self.H_REQUIRES = 116
+        # HHG: requires left | allows (resources it gives, projects needing it) right
+        self.X_REQUIRES = X0
+        self.Y_REQUIRES = self.Y_SPECIAL + self.H_SPECIAL + GAP
+        self.W_REQUIRES = HALF
+        self.H_REQUIRES = 110
 
-        self.X_SPECIAL = self.X_MAIN_PANE
-        self.Y_SPECIAL = self.Y_MAIN_PANE + self.H_MAIN_PANE + 10
-        self.W_SPECIAL = 1000 - self.X_SPECIAL
-        self.H_SPECIAL = 230
+        self.X_ALLOWS = X0 + HALF + GAP
+        self.Y_ALLOWS = self.Y_REQUIRES
+        self.W_ALLOWS = R - self.X_ALLOWS
+        self.H_ALLOWS = self.H_REQUIRES
 
-        self.X_TEXT = self.X_MAIN_PANE
-        self.Y_TEXT = self.Y_SPECIAL + self.H_SPECIAL + 20
-        self.W_TEXT = 1000 - self.X_MAIN_PANE
+        self.X_TEXT = X0
+        self.Y_TEXT = self.Y_REQUIRES + self.H_REQUIRES + GAP
+        self.W_TEXT = R - X0
         self.H_TEXT = 700 - self.Y_TEXT
+        # HHG - end
 
     # Screen construction function
     def interfaceScreen(self, iProject):
@@ -100,7 +111,8 @@ class CvPediaProject:
             0,
             FontTypes.TITLE_FONT,
             WidgetTypes.WIDGET_PEDIA_MAIN,
-            CivilopediaPageTypes.CIVILOPEDIA_PAGE_PROJECT,
+            (gc.getProjectInfo(self.iProject).getMaxTeamInstances() > 0 and 19)
+            or CivilopediaPageTypes.CIVILOPEDIA_PAGE_PROJECT,  # HHG: a national project's category (CATEGORY_NATIONAL)
             -1,
         )
 
@@ -149,6 +161,7 @@ class CvPediaProject:
 
         self.placeStats()
         self.placeRequires()
+        self.placeAllows()
         self.placeSpecial()
         self.placeText()
 
@@ -256,16 +269,62 @@ class CvPediaProject:
         # add tech buttons
         iPrereq = gc.getProjectInfo(self.iProject).getTechPrereq()
         if iPrereq >= 0:
-            screen.attachImageButton(
-                panelName,
-                "",
-                gc.getTechInfo(iPrereq).getButton(),
-                GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                WidgetTypes.WIDGET_PEDIA_JUMP_TO_TECH,
-                iPrereq,
-                1,
-                False,
-            )
+            self.top.attachRequirement(panelName, gc.getTechInfo(iPrereq).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_TECH, iPrereq, 1)
+
+        # HHG - start: required projects (e.g. the trading company of a colony) and the required resource
+        info = gc.getProjectInfo(self.iProject)
+        for iLoop in range(gc.getNumProjectInfos()):
+            if info.getProjectsNeeded(iLoop) > 0 or info.getPrereqProject(ProjectTypes(iLoop)) > 0:  # HHG: the export takes the enum, not an int
+                self.top.attachRequirement(panelName, gc.getProjectInfo(iLoop).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_PROJECT, iLoop, 1)
+        iBonus = info.getPrereqBonus()
+        if iBonus >= 0:
+            self.top.attachRequirement(panelName, gc.getBonusInfo(iBonus).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_BONUS, iBonus, -1)
+
+    # resources the project gives and projects that need it
+    def placeAllows(self):
+        screen = self.top.getScreen()
+        panelName = self.top.getNextWidgetName()
+        screen.addPanel(
+            panelName,
+            text("TXT_KEY_PEDIA_ALLOWS"),
+            "",
+            False,
+            True,
+            self.X_ALLOWS,
+            self.Y_ALLOWS,
+            self.W_ALLOWS,
+            self.H_ALLOWS,
+            PanelStyles.PANEL_STYLE_BLUE50,
+        )
+        screen.attachLabel(panelName, "", "  ")
+        info = gc.getProjectInfo(self.iProject)
+        for iBonus in range(gc.getNumBonusInfos()):
+            if info.getFreeBonus(BonusTypes(iBonus)) > 0:  # HHG: enum argument
+                screen.attachImageButton(
+                    panelName,
+                    "",
+                    gc.getBonusInfo(iBonus).getButton(),
+                    GenericButtonSizes.BUTTON_SIZE_CUSTOM,
+                    WidgetTypes.WIDGET_PEDIA_JUMP_TO_BONUS,
+                    iBonus,
+                    -1,
+                    False,
+                )
+        for iLoop in range(gc.getNumProjectInfos()):
+            loop = gc.getProjectInfo(iLoop)
+            if loop.getProjectsNeeded(self.iProject) > 0 or loop.getPrereqProject(ProjectTypes(self.iProject)) > 0:  # HHG: enum argument
+                screen.attachImageButton(
+                    panelName,
+                    "",
+                    loop.getButton(),
+                    GenericButtonSizes.BUTTON_SIZE_CUSTOM,
+                    WidgetTypes.WIDGET_PEDIA_JUMP_TO_PROJECT,
+                    iLoop,
+                    1,
+                    False,
+                )
+
+    # HHG - end
 
     # Place Special abilities
     def placeSpecial(self):
@@ -309,7 +368,7 @@ class CvPediaProject:
         panelName = self.top.getNextWidgetName()
         screen.addPanel(
             panelName,
-            "",
+            text("TXT_KEY_CIVILOPEDIA_HISTORY"),  # HHG: block title (was untitled)
             "",
             True,
             True,
@@ -328,7 +387,10 @@ class CvPediaProject:
     def placeLinks(self):
 
         self.top.placeLinks()
-        self.top.placeProjects()
+        if gc.getProjectInfo(self.iProject).getMaxTeamInstances() > 0:
+            self.top.placeNationalProjects()  # HHG: once-per-civ projects
+        else:
+            self.top.placeProjects()
 
     def getProjectType(self, iProject):
         if isWorldProject(iProject):

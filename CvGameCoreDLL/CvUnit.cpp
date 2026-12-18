@@ -1608,14 +1608,15 @@ void CvUnit::updateCombat(bool bQuick)
         GET_TEAM(pDefender->getTeam()).AI_changeWarSuccess(getTeam(), GC.getDefineINT("WAR_SUCCESS_DEFENDING"));
       }
 
-      szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_UNIT_DIED_ATTACKING", getNameKey(), pDefender->getNameKey());
+      szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_UNIT_DIED_ATTACKING", getNameKey(), pDefender->getMessageNameKey(),
+                               pDefender->getGroupSuffix().GetCString()); // HHG: barbarian group name
       gDLL->getInterfaceIFace()->addHumanMessage(
           getOwnerINLINE(), true, GC.getEVENT_MESSAGE_TIME(), szBuffer,
           GC.getEraInfo(GC.getGameINLINE().getCurrentEra()).getAudioUnitDefeatScript(), MESSAGE_TYPE_INFO, NULL,
           (ColorTypes)GC.getInfoTypeForString("COLOR_RED"), pPlot->getX_INLINE(), pPlot->getY_INLINE());
       //szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_KILLED_ENEMY_UNIT", pDefender->getNameKey(), getNameKey(), GET_PLAYER(getVisualOwner(pDefender->getTeam())).getCivilizationAdjectiveKey()); //Rhye - to change back to v9?
-      szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_KILLED_ENEMY_UNIT", pDefender->getNameKey(), getNameKey(),
-                               getVisualCivAdjective(pDefender->getTeam()));
+      szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_KILLED_ENEMY_UNIT", pDefender->getNameKey(), getMessageNameKey(),
+                               getVisualCivAdjective(pDefender->getTeam()), getGroupSuffix().GetCString()); // HHG: barbarian group name
       gDLL->getInterfaceIFace()->addHumanMessage(
           pDefender->getOwnerINLINE(), true, GC.getEVENT_MESSAGE_TIME(), szBuffer,
           GC.getEraInfo(GC.getGameINLINE().getCurrentEra()).getAudioUnitVictoryScript(), MESSAGE_TYPE_INFO, NULL,
@@ -1640,7 +1641,8 @@ void CvUnit::updateCombat(bool bQuick)
         GET_TEAM(getTeam()).AI_changeWarSuccess(pDefender->getTeam(), GC.getDefineINT("WAR_SUCCESS_ATTACKING"));
       }
 
-      szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_UNIT_DESTROYED_ENEMY", getNameKey(), pDefender->getNameKey());
+      szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_UNIT_DESTROYED_ENEMY", getNameKey(), pDefender->getMessageNameKey(),
+                               pDefender->getGroupSuffix().GetCString()); // HHG: barbarian group name
       gDLL->getInterfaceIFace()->addHumanMessage(
           getOwnerINLINE(), true, GC.getEVENT_MESSAGE_TIME(), szBuffer,
           GC.getEraInfo(GC.getGameINLINE().getCurrentEra()).getAudioUnitVictoryScript(), MESSAGE_TYPE_INFO, NULL,
@@ -1648,12 +1650,13 @@ void CvUnit::updateCombat(bool bQuick)
       //szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_UNIT_WAS_DESTROYED", pDefender->getNameKey(), getNameKey(), GET_PLAYER(getVisualOwner(pDefender->getTeam())).getCivilizationAdjectiveKey()); //Rhye - to change back to v9?
       if (getVisualOwner(pDefender->getTeam()) != getOwnerINLINE())
       {
-        szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_UNIT_WAS_DESTROYED_UNKNOWN", pDefender->getNameKey(), getNameKey());
+        szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_UNIT_WAS_DESTROYED_UNKNOWN", pDefender->getNameKey(), getMessageNameKey(),
+                                 getGroupSuffix().GetCString()); // HHG: barbarian group name
       }
       else
       {
-        szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_UNIT_WAS_DESTROYED", pDefender->getNameKey(), getNameKey(),
-                                 getVisualCivAdjective(pDefender->getTeam()));
+        szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_UNIT_WAS_DESTROYED", pDefender->getNameKey(), getMessageNameKey(),
+                                 getVisualCivAdjective(pDefender->getTeam()), getGroupSuffix().GetCString()); // HHG: barbarian group name
       }
       gDLL->getInterfaceIFace()->addHumanMessage(
           pDefender->getOwnerINLINE(), true, GC.getEVENT_MESSAGE_TIME(), szBuffer,
@@ -1705,11 +1708,13 @@ void CvUnit::updateCombat(bool bQuick)
     }
     else
     {
-      szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_UNIT_WITHDRAW", getNameKey(), pDefender->getNameKey());
+      szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_UNIT_WITHDRAW", getNameKey(), pDefender->getMessageNameKey(),
+                               pDefender->getGroupSuffix().GetCString()); // HHG: barbarian group name
       gDLL->getInterfaceIFace()->addHumanMessage(
           getOwnerINLINE(), true, GC.getEVENT_MESSAGE_TIME(), szBuffer, "AS2D_OUR_WITHDRAWL", MESSAGE_TYPE_INFO, NULL,
           (ColorTypes)GC.getInfoTypeForString("COLOR_GREEN"), pPlot->getX_INLINE(), pPlot->getY_INLINE());
-      szBuffer = gDLL->getText("TXT_KEY_MISC_ENEMY_UNIT_WITHDRAW", getNameKey(), pDefender->getNameKey());
+      szBuffer = gDLL->getText("TXT_KEY_MISC_ENEMY_UNIT_WITHDRAW", getMessageNameKey(), pDefender->getNameKey(),
+                               getGroupSuffix().GetCString()); // HHG: barbarian group name
       gDLL->getInterfaceIFace()->addHumanMessage(pDefender->getOwnerINLINE(), true, GC.getEVENT_MESSAGE_TIME(),
                                                  szBuffer, "AS2D_THEIR_WITHDRAWL", MESSAGE_TYPE_INFO, NULL,
                                                  (ColorTypes)GC.getInfoTypeForString("COLOR_RED"), pPlot->getX_INLINE(),
@@ -3298,6 +3303,13 @@ bool CvUnit::canGift(bool bTestVisible, bool bTestTransport)
 {
   CvPlot *pPlot = plot();
   CvUnit *pTransport = getTransportUnit();
+
+  // HHG: a hired mercenary cannot be gifted; the gift copied it with its MercID while Python released the contract,
+  // so the receiver paid no upkeep and the same mercenary could be hired again (crusaders have MercID <= -5)
+  if (getMercID() > -1)
+  {
+    return false;
+  }
 
   if (!(pPlot->isOwned()))
   {
@@ -11560,6 +11572,28 @@ const wchar *CvUnit::getNameKey() const
   }
 }
 
+// HHG - start: barbarian units carry a group name ("Germanic Tribes", set by Barbs.py) without grammar forms;
+// combat messages use the unit type (article and endings) plus " of the <group>" / " der <Gruppe>"
+const wchar *CvUnit::getMessageNameKey() const
+{
+  if (!m_szName.empty() && getOwnerINLINE() == BARBARIAN)
+  {
+    return m_pUnitInfo->getTextKeyWide();
+  }
+  return getNameKey();
+}
+
+CvWString CvUnit::getGroupSuffix() const
+{
+  if (!m_szName.empty() && getOwnerINLINE() == BARBARIAN)
+  {
+    // HHG: the XML loader drops leading spaces of a text, so the separating space is added here
+    return CvWString(L" ") + gDLL->getText("TXT_KEY_UNIT_GROUP_OF", m_szName.GetCString());
+  }
+  return CvWString();
+}
+// HHG - end
+
 const CvWString &CvUnit::getNameNoDesc() const
 {
   return m_szName;
@@ -12438,14 +12472,15 @@ void CvUnit::flankingStrikeCombat(const CvPlot *pPlot, int iAttackerStrength, in
     pUnit->setDamage(iDamage, getOwnerINLINE());
     if (pUnit->isDead())
     {
-      CvWString szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_KILLED_UNIT_BY_FLANKING", getNameKey(), pUnit->getNameKey(),
-                                         pUnit->getVisualCivAdjective(getTeam()));
+      CvWString szBuffer = gDLL->getText("TXT_KEY_MISC_YOU_KILLED_UNIT_BY_FLANKING", getNameKey(), pUnit->getMessageNameKey(),
+                                         pUnit->getVisualCivAdjective(getTeam()),
+                                         pUnit->getGroupSuffix().GetCString()); // HHG: barbarian group name
       gDLL->getInterfaceIFace()->addHumanMessage(
           getOwnerINLINE(), false, GC.getEVENT_MESSAGE_TIME(), szBuffer,
           GC.getEraInfo(GC.getGameINLINE().getCurrentEra()).getAudioUnitVictoryScript(), MESSAGE_TYPE_INFO, NULL,
           (ColorTypes)GC.getInfoTypeForString("COLOR_GREEN"), pPlot->getX_INLINE(), pPlot->getY_INLINE());
-      szBuffer = gDLL->getText("TXT_KEY_MISC_YOUR_UNIT_DIED_BY_FLANKING", pUnit->getNameKey(), getNameKey(),
-                               getVisualCivAdjective(pUnit->getTeam()));
+      szBuffer = gDLL->getText("TXT_KEY_MISC_YOUR_UNIT_DIED_BY_FLANKING", pUnit->getNameKey(), getMessageNameKey(),
+                               getVisualCivAdjective(pUnit->getTeam()), getGroupSuffix().GetCString()); // HHG: barbarian group name
       gDLL->getInterfaceIFace()->addHumanMessage(
           pUnit->getOwnerINLINE(), false, GC.getEVENT_MESSAGE_TIME(), szBuffer,
           GC.getEraInfo(GC.getGameINLINE().getCurrentEra()).getAudioUnitDefeatScript(), MESSAGE_TYPE_INFO, NULL,

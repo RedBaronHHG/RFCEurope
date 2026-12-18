@@ -1,4 +1,4 @@
-import random
+# HHG: import random removed (all draws use the synced PyUtils helpers)
 from CvPythonExtensions import *
 from Core import (
     city,
@@ -24,7 +24,7 @@ from CoreTypes import (
     Unit,
     Wonder,
 )
-from PyUtils import choice, percentage_chance, rand
+from PyUtils import choice, percentage_chance, rand, shuffle  # HHG: + shuffle
 from RFCUtils import getBaseUnit, getUniqueBuilding, getUniqueUnit
 from Events import handler
 from StoredData import data
@@ -172,7 +172,7 @@ def bibliothecas_corviniana_effect(city, building_type):
             lUniquePotentialTechs = list(set(lPotentialTechs))
 
             # randomizing the order of the techs
-            random.shuffle(lPotentialTechs)
+            shuffle(lPotentialTechs)  # HHG: synced random, was random.shuffle
 
             # adding the techs, with message for the human player
             if len(lUniquePotentialTechs) == 1:
@@ -187,7 +187,15 @@ def bibliothecas_corviniana_effect(city, building_type):
                     message(iPlayer, sText, force=True, color=MessageData.LIGHT_BLUE)
             elif len(lUniquePotentialTechs) > 1:
                 # add two different random techs, with message for the human player
-                for tech in random.sample(lPotentialTechs, 2):
+                # HHG: the first tech of the shuffled list and the first different one after it (the list holds one
+                # entry per civ knowing the tech, so better-known techs stay more likely); random.sample could pick
+                # the same tech twice
+                lChosenTechs = [lPotentialTechs[0]]
+                for iTech in lPotentialTechs:
+                    if iTech != lChosenTechs[0]:
+                        lChosenTechs.append(iTech)
+                        break
+                for tech in lChosenTechs:
                     pTeam.setHasTech(tech, True, iPlayer, False, True)
                     if iPlayer == human():
                         sText = text(
@@ -334,7 +342,7 @@ def remove_al_azhar_university_effect_on_city_razed(city, iPlayer):
                     pTeam.changeResearchProgress(
                         iTech,
                         max(
-                            -pPreviousTeam.getResearchProgress(iTech),  # type: ignore
+                            -pTeam.getResearchProgress(iTech),  # HHG: was pPreviousTeam (undefined here: NameError)
                             -pTeam.getResearchCost(iTech) / 5,
                         ),
                         iPlayer,
@@ -630,6 +638,37 @@ def onProjectBuilt(pCity, iProjectType):
 
 
 @handler("unitBuilt")
+def brandenburg_gate_effect(city, unit):
+    iPlayer = unit.getOwner()
+    pPlayer = gc.getPlayer(iPlayer)
+    if unit.getUnitCombatType() != -1:
+        if pPlayer.countNumBuildings(Wonder.BRANDENBURG_GATE) > 0:
+            unit.changeExperience(
+                (
+                    2
+                    * city.getAddedFreeSpecialistCount(
+                        gc.getInfoTypeForString("SPECIALIST_GREAT_GENERAL")
+                    )
+                ),
+                999,
+                False,
+                False,
+                False,
+            )
+
+
+@handler("unitBuilt")
+def selimiye_mosque_effect(city, unit):
+    iPlayer = unit.getOwner()
+    pPlayer = gc.getPlayer(iPlayer)
+    if pPlayer.countNumBuildings(Wonder.SELIMIYE_MOSQUE) > 0:
+        if pPlayer.isGoldenAge():
+            unit.changeExperience(unit.getExperience(), 999, False, False, False)
+
+
+# HHG: Topkapi handler moved below the Brandenburg Gate and Selimiye handlers: it converts the new unit, and the
+# experience they add went to the old unit, which is deleted (handlers run in definition order)
+@handler("unitBuilt")
 def topkapi_palace_effect(city, unit):
     iPlayer = unit.getOwner()
     pPlayer = gc.getPlayer(iPlayer)
@@ -678,35 +717,6 @@ def topkapi_palace_effect(city, unit):
                         color=MessageData.LIGHT_BLUE,
                         location=city,
                     )
-
-
-@handler("unitBuilt")
-def brandenburg_gate_effect(city, unit):
-    iPlayer = unit.getOwner()
-    pPlayer = gc.getPlayer(iPlayer)
-    if unit.getUnitCombatType() != -1:
-        if pPlayer.countNumBuildings(Wonder.BRANDENBURG_GATE) > 0:
-            unit.changeExperience(
-                (
-                    2
-                    * city.getAddedFreeSpecialistCount(
-                        gc.getInfoTypeForString("SPECIALIST_GREAT_GENERAL")
-                    )
-                ),
-                999,
-                False,
-                False,
-                False,
-            )
-
-
-@handler("unitBuilt")
-def selimiye_mosque_effect(city, unit):
-    iPlayer = unit.getOwner()
-    pPlayer = gc.getPlayer(iPlayer)
-    if pPlayer.countNumBuildings(Wonder.SELIMIYE_MOSQUE) > 0:
-        if pPlayer.isGoldenAge():
-            unit.changeExperience(unit.getExperience(), 999, False, False, False)
 
 
 @handler("greatPersonBorn")

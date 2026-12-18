@@ -76,10 +76,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_MISC_ATTITUDE_PERSECUTION</Tag>
 		<English>%D1: "We cannot forget the persecution of our brothers in faith!"</English>
-		<French>%D1: "We cannot forget the persecution of our brothers in faith!"</French>
-		<German>%D1: "We cannot forget the persecution of our brothers in faith!"</German>
-		<Italian>%D1: "We cannot forget the persecution of our brothers in faith!"</Italian>
-		<Spanish>%D1: "We cannot forget the persecution of our brothers in faith!"</Spanish>
+		<French>%D1 : &#171; Nous ne pouvons oublier la pers&#233;cution de nos fr&#232;res dans la foi ! &#187;</French>
+		<German>%D1: "Wir k&#246;nnen die Verfolgung unserer Glaubensbr&#252;der nicht vergessen!"</German>
+		<Italian>%D1: "Non possiamo dimenticare la persecuzione dei nostri fratelli di fede!"</Italian>
+		<Spanish>%D1: "&#161;No podemos olvidar la persecuci&#243;n de nuestros hermanos en la fe!"</Spanish>
 		<Portuguese>%D1: "N&#243;s n&#227;o podemos esquecer a persegui&#231;&#227;o de nossos irm&#227;os em f&#233;!"</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -95,7 +95,7 @@
 		<Tag>TXT_KEY_MEMORY_RAZED_CITY</Tag>
 		<English>"You razed our cities!"</English>
 		<French>"Vous avez ras&#233; l'une de nos villes !"</French>
-		<German>"Ihr habt eine unserer St&#228;dte vernichtet!"</German>
+		<German>"Ihr habt unsere St&#228;dte geschleift!"</German>
 		<Italian>"Hai razziato una delle nostre citt&#224;!"</Italian>
 		<Spanish>"&#161;Arrasasteis una de nuestras ciudades!"</Spanish>
 		<Portuguese>"Voc&#234; destruiu nossas cidades!"</Portuguese>

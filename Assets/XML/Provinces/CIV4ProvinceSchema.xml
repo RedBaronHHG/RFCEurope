@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+<!-- HHG: province model schema (2026-11-17) -->
+<Schema xmlns="urn:schemas-microsoft-com:xml-data" xmlns:dt="urn:schemas-microsoft-com:datatypes">
+	<ElementType name="Type" content="textOnly"/>
+	<ElementType name="Description" content="textOnly"/>
+	<ElementType name="iMapID" content="textOnly" dt:type="int"/>
+	<ElementType name="bWater" content="textOnly" dt:type="boolean"/>
+	<ElementType name="bBarbarian" content="textOnly" dt:type="boolean"/>
+	<ElementType name="ProvinceInfo" content="eltOnly">
+		<element type="Type"/>
+		<element type="Description"/>
+		<element type="iMapID"/>
+		<element type="bWater" minOccurs="0"/>
+		<element type="bBarbarian" minOccurs="0"/>
+	</ElementType>
+	<ElementType name="ProvinceInfos" content="eltOnly">
+		<element type="ProvinceInfo" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="Civ4ProvinceInfos" content="eltOnly">
+		<element type="ProvinceInfos"/>
+	</ElementType>
+	<!-- HHG 2026-12-14: province levels (CIV4ProvinceLevelInfos.xml) -->
+	<ElementType name="Color" content="textOnly"/>
+	<ElementType name="iCultureNumerator" content="textOnly" dt:type="int"/>
+	<ElementType name="iCultureDenominator" content="textOnly" dt:type="int"/>
+	<ElementType name="iFoundingStability" content="textOnly" dt:type="int"/>
+	<ElementType name="iCityStability" content="textOnly" dt:type="int"/>
+	<ElementType name="iForeignCityStability" content="textOnly" dt:type="int"/>
+	<ElementType name="iCityLostStability" content="textOnly" dt:type="int"/>
+	<ElementType name="iCityLostSwing" content="textOnly" dt:type="int"/>
+	<ElementType name="iCityConqueredStability" content="textOnly" dt:type="int"/>
+	<ElementType name="iCityConqueredSwing" content="textOnly" dt:type="int"/>
+	<ElementType name="ProvinceLevelInfo" content="eltOnly">
+		<element type="Type"/>
+		<element type="Description"/>
+		<element type="Color"/>
+		<element type="iCultureNumerator"/>
+		<element type="iCultureDenominator"/>
+		<element type="iFoundingStability"/>
+		<element type="iCityStability"/>
+		<element type="iForeignCityStability"/>
+		<element type="iCityLostStability"/>
+		<element type="iCityLostSwing"/>
+		<element type="iCityConqueredStability"/>
+		<element type="iCityConqueredSwing"/>
+	</ElementType>
+	<ElementType name="ProvinceLevelInfos" content="eltOnly">
+		<element type="ProvinceLevelInfo" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="Civ4ProvinceLevelInfos" content="eltOnly">
+		<element type="ProvinceLevelInfos"/>
+	</ElementType>
+	<!-- HHG: RFCE goal regions (2026-12-10): named province lists (CIV4RegionInfos.xml) -->
+	<ElementType name="ProvinceType" content="textOnly"/>
+	<ElementType name="Provinces" content="eltOnly">
+		<element type="ProvinceType" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="TextKey" content="textOnly"/>
+	<ElementType name="TextKeys" content="eltOnly">
+		<element type="TextKey" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="RegionInfo" content="eltOnly">
+		<element type="Type"/>
+		<element type="Description" minOccurs="0"/>
+		<element type="Provinces"/>
+		<element type="TextKeys" minOccurs="0"/>
+	</ElementType>
+	<ElementType name="RegionInfos" content="eltOnly">
+		<element type="RegionInfo" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="Civ4RegionInfos" content="eltOnly">
+		<element type="RegionInfos"/>
+	</ElementType>
+</Schema>

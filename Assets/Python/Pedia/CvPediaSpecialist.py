@@ -25,26 +25,33 @@ class CvPediaSpecialist:
         self.iSpecialist = -1
         self.top = main
 
-        self.X_MAIN_PANEL = self.top.X_PEDIA_PAGE + 40
-        self.Y_MAIN_PANEL = self.top.Y_PEDIA_PAGE + 25
-        self.W_MAIN_PANEL = 250
-        self.H_MAIN_PANEL = 250
+        # HHG - start: common page layout (picture / effects / Civilopedia text; was a 250 x 250 picture block with the effects beside it), every block as wide as the page
+        X0 = self.top.X_PEDIA_PAGE + 20
+        R = self.top.W_SCREEN - 24
+        GAP = 5
+        HALF = (R - X0 - GAP) / 2
 
-        self.W_ICON = 150
-        self.H_ICON = 150
-        self.X_ICON = self.X_MAIN_PANEL + (self.W_MAIN_PANEL - self.W_ICON) / 2
-        self.Y_ICON = self.Y_MAIN_PANEL + (self.H_MAIN_PANEL - self.H_ICON) / 2
+        self.X_MAIN_PANEL = X0
+        self.Y_MAIN_PANEL = self.top.Y_PEDIA_PAGE + 4
+        self.W_MAIN_PANEL = R - X0
+        self.H_MAIN_PANEL = 116
+
+        self.W_ICON = 100
+        self.H_ICON = 100
+        self.X_ICON = self.X_MAIN_PANEL + 8
+        self.Y_ICON = self.Y_MAIN_PANEL + 8
         self.ICON_SIZE = 64
 
-        self.X_SPECIAL = self.X_MAIN_PANEL + self.W_MAIN_PANEL + 10
-        self.Y_SPECIAL = self.Y_MAIN_PANEL
-        self.W_SPECIAL = 1024 - (self.X_MAIN_PANEL + self.W_MAIN_PANEL + 10) - 30
-        self.H_SPECIAL = self.H_MAIN_PANEL
+        self.X_SPECIAL = X0
+        self.Y_SPECIAL = self.Y_MAIN_PANEL + self.H_MAIN_PANEL + GAP
+        self.W_SPECIAL = R - X0
+        self.H_SPECIAL = 160
 
-        self.X_TEXT = self.X_MAIN_PANEL
-        self.Y_TEXT = self.Y_MAIN_PANEL + self.H_MAIN_PANEL + 20
-        self.W_TEXT = 1024 - self.X_MAIN_PANEL - 30
-        self.H_TEXT = 330
+        self.X_TEXT = X0
+        self.Y_TEXT = self.Y_SPECIAL + self.H_SPECIAL + GAP
+        self.W_TEXT = R - X0
+        self.H_TEXT = 700 - self.Y_TEXT
+        # HHG - end
 
     # Screen construction function
     def interfaceScreen(self, iSpecialist):
@@ -181,7 +188,7 @@ class CvPediaSpecialist:
         panelName = self.top.getNextWidgetName()
         screen.addPanel(
             panelName,
-            "",
+            text("TXT_KEY_PEDIA_DESCRIPTION"),  # HHG: block title (was untitled)
             "",
             True,
             True,

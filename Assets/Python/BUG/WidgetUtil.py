@@ -144,6 +144,41 @@ def getWidgetHelp(argsList):
         return text("TXT_KEY_MERCENARY_HELP")
     elif iData1 == 1920:
         return text("TXT_KEY_BARBONLY_HELP")
+    # HHG - start: Victory screen (CvVictoryScreen): share bar 7801 (every share), goal heading 7802 (the goal's hint)
+    elif eWidgetType == WidgetTypes.WIDGET_GENERAL and iData1 in (7801, 7802):
+        import Victory
+
+        if iData1 == 7801:
+            lHelp = getattr(Victory, "lShareBarHelp", [])
+        else:
+            lHelp = getattr(Victory, "lHeadingHelp", [])
+        if 0 <= iData2 < len(lHelp):
+            return lHelp[iData2]
+    # HHG 2026-12-18: Victory screen goal city icon 7800 (foreign and named cities): name (owner), size, province
+    elif eWidgetType == WidgetTypes.WIDGET_GENERAL and iData1 == 7800:
+        import Victory
+
+        lJumps = getattr(Victory, "lCityJumps", [])
+        if 0 <= iData2 < len(lJumps):
+            x, y = lJumps[iData2]
+            pPlot = CyMap().plot(x, y)
+            if pPlot.isCity():
+                pCity = pPlot.getPlotCity()
+                iProv = pPlot.getProvinceID()
+                sProv = u""
+                if iProv >= 0:
+                    sProv = text("TXT_KEY_PROVINCE_NAME_%d" % iProv)
+                return text(
+                    "TXT_KEY_UHV_CITY_TOOLTIP", pCity.getName(),
+                    gc.getPlayer(pCity.getOwner()).getCivilizationShortDescription(0), pCity.getPopulation(), sProv,
+                )
+    # HHG 2026-12-14: Finance advisor (F2) stability title 7810, category panels 7811-7814, swing 7815
+    elif eWidgetType == WidgetTypes.WIDGET_GENERAL and 7810 <= iData1 <= 7815:
+        import Stability
+
+        if iData2 >= 0:
+            return Stability.getStabilityWidgetHelp(iData1, iData2)
+    # HHG - end
 
     ## Platy WorldBuilder ##
     elif eWidgetType == WidgetTypes.WIDGET_PYTHON:

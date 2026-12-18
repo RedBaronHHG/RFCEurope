@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 #pragma once
 
 #ifndef CyGlobalContext_h
@@ -907,6 +908,7 @@ public:
   int countOwnedCities(int iCiv, int BLx, int BLy, int TRx, int TRy);
   int countCitiesLostTo(int iCiv, int iNewOwner);
   bool safeMotherland(int iCiv);
+  void updateWithinSpawnDate(); // HHG: recompute the birth culture switch after a load
   bool canSeeAllTerrain(int iCiv, int iTerrain);
   bool controlMostTeritory(int iCiv, int BLx, int BLy, int TRx, int TRy);
 
@@ -993,15 +995,19 @@ public:
 
   void setCultureImmume(int iProvince, int iPlayerException,
                         int iNumTurns); // make a province immune to culture not comming from iPlayerException
-  void setProvinceTypeNumber(int iNum); // set the number of province types
-  void setProvinceTypeParams(int iType, int iSettlerValue, int iWarValue, int iCultureTop,
-                             int iCultureBottom); // set the number of province types
+  // HHG 2026-12-14: setProvinceLevelNumber/setProvinceLevelParams removed
 
-  void setVassalagaeCondition(int iPlayer, int iWhoTo, int iCondition, int iProvinceType);
-  // there is only one iProvinceType, even though it is being set every time (only the last one counts).
-  // If iCondition is 1, iProvinceType still needs to be set
+  void setVassalagaeCondition(int iPlayer, int iWhoTo, int iCondition, int iProvinceLevel);
+  // there is only one iProvinceLevel, even though it is being set every time (only the last one counts).
+  // If iCondition is 1, iProvinceLevel still needs to be set
 
   int getNumProvinceTiles(int iProvince);
+  int getNumProvinceInfos(); // HHG: provinces in Provinces/CIV4ProvinceInfos.xml
+  int getNumRegionInfos();                       // HHG: regions in Provinces/CIV4RegionInfos.xml
+  int getRegionNumProvinces(int iRegion);        // HHG
+  int getRegionProvince(int iRegion, int iIndex); // HHG
+  int getNumProvinceLevelInfos();                  // HHG: province levels (CIV4ProvinceLevelInfos.xml)
+  CvProvinceLevelInfo *getProvinceLevelInfo(int iLevel) const; // HHG: replaces getProvinceLevelColor
   int getProvinceX(int iProvince, int iIndex);
   int getProvinceY(int iProvince, int iIndex);
 

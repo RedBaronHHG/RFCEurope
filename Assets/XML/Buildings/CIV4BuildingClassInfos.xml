@@ -1701,7 +1701,7 @@
 		<!--******************* CORPORATIONS START *******************-->
 		<BuildingClassInfo>
 			<Type>BUILDINGCLASS_CORPORATION_1</Type>
-			<Description>TXT_KEY_CORPORATION_1</Description>
+			<Description>TXT_KEY_KNIGHTS_HOSPITALLER</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>
@@ -1713,7 +1713,7 @@
 		</BuildingClassInfo>
 		<BuildingClassInfo>
 			<Type>BUILDINGCLASS_CORPORATION_2</Type>
-			<Description>CHANGED_TXT_KEY_CORPORATION_2</Description>
+			<Description>TXT_KEY_KNIGHTS_TEMPLAR</Description>
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>
@@ -1725,7 +1725,7 @@
 		</BuildingClassInfo>
 		<BuildingClassInfo>
 			<Type>BUILDINGCLASS_CORPORATION_3</Type>
-			<Description>TXT_KEY_CORPORATION_3</Description>
+			<Description>TXT_KEY_TEUTONIC_KNIGHTS</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>
@@ -1737,7 +1737,7 @@
 		</BuildingClassInfo>
 		<BuildingClassInfo>
 			<Type>BUILDINGCLASS_CORPORATION_4</Type>
-			<Description>TXT_KEY_CORPORATION_4</Description>
+			<Description>TXT_KEY_HANSEATIC_LEAGUE</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>
@@ -1749,7 +1749,7 @@
 		</BuildingClassInfo>
 		<BuildingClassInfo>
 			<Type>BUILDINGCLASS_CORPORATION_5</Type>
-			<Description>TXT_KEY_CORPORATION_5</Description>
+			<Description>TXT_KEY_MEDICI_BANKS</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>
@@ -1761,7 +1761,7 @@
 		</BuildingClassInfo>
 		<BuildingClassInfo>
 			<Type>BUILDINGCLASS_CORPORATION_6</Type>
-			<Description>TXT_KEY_CORPORATION_6</Description>
+			<Description>TXT_KEY_AUGSBURG_FAMILIES</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>
@@ -1773,7 +1773,7 @@
 		</BuildingClassInfo>
 		<BuildingClassInfo>
 			<Type>BUILDINGCLASS_CORPORATION_7</Type>
-			<Description>TXT_KEY_CORPORATION_7</Description>
+			<Description>TXT_KEY_BANK_OF_ST_GEORGE</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>
@@ -1785,7 +1785,7 @@
 		</BuildingClassInfo>
 		<BuildingClassInfo>
 			<Type>BUILDINGCLASS_CORPORATION_8</Type>
-			<Description>TXT_KEY_CORPORATION_8</Description>
+			<Description>TXT_KEY_ORDER_OF_DRAGON</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>
@@ -1797,7 +1797,7 @@
 		</BuildingClassInfo>
 		<BuildingClassInfo>
 			<Type>BUILDINGCLASS_CORPORATION_9</Type>
-			<Description>TXT_KEY_CORPORATION_9</Description>
+			<Description>TXT_KEY_ORDER_OF_CALATRAVA</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>

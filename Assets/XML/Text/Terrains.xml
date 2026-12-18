@@ -13,7 +13,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_MOORLAND</Tag>
 		<English>Moorland</English>
-		<French>Terre Maure</French>
+		<French>Lande</French>
 		<German>Moor</German>
 		<Italian>Brughiera</Italian>
 		<Spanish>P&#225;ramo</Spanish>
@@ -22,10 +22,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_SEMIDESERT</Tag>
 		<English>Semidesert</English>
-		<French>Semidesert</French>
-		<German>Semidesert</German>
-		<Italian>Semidesert</Italian>
-		<Spanish>Semidesert</Spanish>
+		<French>Semi-d&#233;sert</French>
+		<German>Halbw&#252;ste</German>
+		<Italian>Semideserto</Italian>
+		<Spanish>Semidesierto</Spanish>
 		<Portuguese>Semidesert</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -40,181 +40,181 @@
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_FRESHLAKE</Tag>
 		<English>Freshwater Lake</English>
-		<French>Lac sal&#233;</French>
-		<German>Salzsee</German>
-		<Italian>Lago salato</Italian>
-		<Spanish>Lago salado</Spanish>
+		<French>Lac d'eau douce</French>
+		<German>S&#252;&#223;wassersee</German>
+		<Italian>Lago d'acqua dolce</Italian>
+		<Spanish>Lago de agua dulce</Spanish>
 		<Portuguese>Freshwater Lake</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_WETLAND</Tag>
 		<English>Wetland</English>
-		<French>Wetland</French>
+		<French>Zone humide</French>
 		<German>Feuchtgebiet</German>
-		<Italian>Zone Umide</Italian>
-		<Spanish>Wetland</Spanish>
+		<Italian>Zona umida</Italian>
+		<Spanish>Humedal</Spanish>
 		<Portuguese>Zona &#218;mida</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_SNOW</Tag>
 		<English>Permanent Snow</English>
-		<French>Permanent Snow</French>
-		<German>Permanent Snow</German>
-		<Italian>Permanent Snow</Italian>
-		<Spanish>Permanent Snow</Spanish>
+		<French>Neiges &#233;ternelles</French>
+		<German>Ewiger Schnee</German>
+		<Italian>Nevi perenni</Italian>
+		<Spanish>Nieves perpetuas</Spanish>
 		<Portuguese>Permanent Snow</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_GRASS_PEDIA</Tag>
 		<English>[TAB]Grasslands are areas where the vegetation is dominated by grasses and other herbaceous plants. Grasslands occur naturally on all continents except Antarctica. In temperate latitudes native grasslands are dominated by perennial bunch grass species, whereas in warmer climates annual species form a greater component of the vegetation.</English>
-		<French>Grasslands</French>
-		<German>Grasslands</German>
-		<Italian>Grasslands</Italian>
-		<Spanish>Grasslands</Spanish>
+		<French>[TAB]Les prairies sont des &#233;tendues o&#249; la v&#233;g&#233;tation se compose surtout de gramin&#233;es et d'autres plantes herbac&#233;es. Elles existent &#224; l'&#233;tat naturel sur tous les continents sauf l'Antarctique. Sous les latitudes temp&#233;r&#233;es, les prairies naturelles sont domin&#233;es par des gramin&#233;es vivaces en touffes, tandis que dans les climats plus chauds les esp&#232;ces annuelles occupent une plus grande part de la v&#233;g&#233;tation.</French>
+		<German>[TAB]Im Gr&#252;nland bestimmen Gr&#228;ser und andere krautige Pflanzen den Bewuchs. Es kommt von Natur aus auf allen Kontinenten au&#223;er der Antarktis vor. In den gem&#228;&#223;igten Breiten herrschen ausdauernde Horstgr&#228;ser vor, in w&#228;rmeren Gegenden machen einj&#228;hrige Arten einen gr&#246;&#223;eren Teil der Pflanzendecke aus.</German>
+		<Italian>[TAB]Le praterie sono aree in cui la vegetazione &#232; dominata da graminacee e altre piante erbacee. Si trovano in natura in tutti i continenti tranne l'Antartide. Alle latitudini temperate le praterie naturali sono dominate da graminacee perenni a cespo, mentre nei climi pi&#249; caldi le specie annuali hanno una parte maggiore nella vegetazione.</Italian>
+		<Spanish>[TAB]Las praderas son zonas cuya vegetaci&#243;n est&#225; dominada por gram&#237;neas y otras plantas herb&#225;ceas. Existen de forma natural en todos los continentes excepto la Ant&#225;rtida. En las latitudes templadas, las praderas naturales est&#225;n dominadas por gram&#237;neas perennes que crecen en macollas, mientras que en los climas m&#225;s c&#225;lidos las especies anuales forman una parte mayor de la vegetaci&#243;n.</Spanish>
 		<Portuguese>Grasslands</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_PLAINS_PEDIA</Tag>
-		<English>[TAB]Plains are a big flat areas of land with little to no forestation, and often characterized by a semi-arid continental climate. Steppes and prairies are varieties of plains.</English>
-		<French>Plains</French>
-		<German>Plains</German>
-		<Italian>Plains</Italian>
-		<Spanish>Plains</Spanish>
-		<Portuguese>Plains</Portuguese>
+		<English>[TAB]Plains are large, flat areas of land with few or no trees, often with a semi-arid continental climate. Steppes and prairies are kinds of plains.</English>
+		<French>[TAB]Les plaines sont de vastes &#233;tendues plates avec peu ou pas d'arbres, souvent au climat continental semi-aride. Les steppes et les prairies sont des sortes de plaines.</French>
+		<German>[TAB]Steppen sind weite, flache Landstriche mit wenig oder gar keinem Wald, oft mit einem halbtrockenen Kontinentalklima. Auch die Pr&#228;rien Nordamerikas geh&#246;ren dazu.</German>
+		<Italian>[TAB]Le pianure sono vaste distese piatte con pochi alberi o nessuno, spesso con un clima continentale semiarido. Steppe e praterie sono tipi di pianura.</Italian>
+		<Spanish>[TAB]Las llanuras son grandes extensiones planas con pocos &#225;rboles o ninguno, a menudo con un clima continental semi&#225;rido. Las estepas y las praderas son tipos de llanura.</Spanish>
+		<Portuguese>[TAB]Plains are large, flat areas of land with few or no trees, often with a semi-arid continental climate. Steppes and prairies are kinds of plains.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_DESERT_PEDIA</Tag>
 		<English>[TAB]A desert is a landscape or region that receives an extremely low amount of precipitation, less than enough to support growth of most plants. Deserts are often composed of sand and rocky surfaces. Sand dunes called ergs and stony surfaces called hamada compose a minority of desert surfaces. Exposures of rocky terrain are typical, and reflect minimal soil development and sparseness of vegetation. Deserts take up about 20% of the Earth's land surface.</English>
-		<French>Desert</French>
-		<German>Desert</German>
-		<Italian>Desert</Italian>
-		<Spanish>Desert</Spanish>
+		<French>[TAB]Un d&#233;sert est un paysage ou une r&#233;gion qui re&#231;oit extr&#234;mement peu de pr&#233;cipitations, trop peu pour permettre la croissance de la plupart des plantes. Les d&#233;serts se composent souvent de sable et de surfaces rocheuses. Les dunes de sable, appel&#233;es ergs, et les plateaux pierreux, appel&#233;s hamadas, n'en couvrent qu'une minorit&#233;. Les affleurements rocheux y sont typiques et t&#233;moignent d'un sol &#224; peine form&#233; et d'une v&#233;g&#233;tation clairsem&#233;e. Les d&#233;serts occupent environ 20% des terres &#233;merg&#233;es.</French>
+		<German>[TAB]In einer W&#252;ste f&#228;llt so wenig Niederschlag, dass die meisten Pflanzen dort nicht wachsen k&#246;nnen. W&#252;sten bestehen oft aus Sand und Fels; Sandd&#252;nen, die man Erg nennt, und Steinfl&#228;chen, die Hamada, machen dabei nur einen kleineren Teil aus. Typisch ist nackter Fels: Der Boden ist kaum entwickelt, und Pflanzen wachsen nur vereinzelt. W&#252;sten bedecken etwa ein F&#252;nftel der Landfl&#228;che der Erde.</German>
+		<Italian>[TAB]Un deserto &#232; un paesaggio o una regione che riceve pochissime precipitazioni, troppo poche per permettere la crescita della maggior parte delle piante. I deserti sono spesso formati da sabbia e superfici rocciose. Le dune di sabbia, dette erg, e le distese pietrose, dette hamada, ne coprono solo una parte minore. Gli affioramenti rocciosi sono tipici e rivelano un suolo poco sviluppato e una vegetazione scarsa. I deserti occupano circa il 20% delle terre emerse.</Italian>
+		<Spanish>[TAB]Un desierto es un paisaje o una regi&#243;n que recibe muy pocas precipitaciones, demasiado pocas para que crezcan la mayor&#237;a de las plantas. Los desiertos suelen estar formados por arena y superficies rocosas. Las dunas de arena, llamadas ergs, y las llanuras pedregosas, llamadas hamadas, cubren solo una parte menor. Los afloramientos rocosos son t&#237;picos y reflejan un suelo apenas desarrollado y una vegetaci&#243;n escasa. Los desiertos ocupan cerca del 20% de la superficie terrestre.</Spanish>
 		<Portuguese>Desert</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_TUNDRA_PEDIA</Tag>
 		<English>[TAB]Tundra is a terrain where the tree growth is hindered by low temperatures, short growing seasons, and sometimes permafrost subsoil. Vegetation is sparse and composed of dwarf shrubs, sedges and grasses, mosses, and lichens. Scattered trees grow in some tundra. The boundary between tundra and forest is known as the tree line.</English>
-		<French>Tundra</French>
-		<German>Tundra</German>
-		<Italian>Tundra</Italian>
-		<Spanish>Tundra</Spanish>
+		<French>[TAB]La toundra est un terrain o&#249; les arbres poussent mal &#224; cause des basses temp&#233;ratures, de la bri&#232;vet&#233; de la saison de croissance et parfois d'un sous-sol gel&#233; en permanence (perg&#233;lisol). La v&#233;g&#233;tation y est clairsem&#233;e et se compose d'arbustes nains, de la&#238;ches et de gramin&#233;es, de mousses et de lichens. Quelques arbres isol&#233;s poussent dans certaines toundras. La limite entre la toundra et la for&#234;t s'appelle la limite des arbres.</French>
+		<German>[TAB]In der Tundra k&#246;nnen B&#228;ume kaum wachsen: Es ist kalt, der Sommer ist kurz, und mancherorts ist der Untergrund dauerhaft gefroren. Die sp&#228;rliche Pflanzendecke besteht aus Zwergstr&#228;uchern, Seggen, Gr&#228;sern, Moosen und Flechten; nur hier und da steht ein Baum. Die Grenze zwischen Tundra und Wald hei&#223;t Baumgrenze.</German>
+		<Italian>[TAB]La tundra &#232; un terreno in cui la crescita degli alberi &#232; ostacolata dalle basse temperature, dalla brevit&#224; della stagione vegetativa e talvolta da un sottosuolo perennemente gelato (permafrost). La vegetazione &#232; scarsa ed &#232; formata da arbusti nani, carici ed erbe, muschi e licheni. In alcune tundre crescono alberi sparsi. Il confine tra la tundra e la foresta si chiama limite degli alberi.</Italian>
+		<Spanish>[TAB]La tundra es un terreno donde el crecimiento de los &#225;rboles se ve frenado por las bajas temperaturas, la brevedad de la estaci&#243;n de crecimiento y a veces por un subsuelo helado de forma permanente (permafrost). La vegetaci&#243;n es escasa y se compone de arbustos enanos, juncias y gram&#237;neas, musgos y l&#237;quenes. En algunas tundras crecen &#225;rboles aislados. El l&#237;mite entre la tundra y el bosque se llama l&#237;mite arb&#243;reo.</Spanish>
 		<Portuguese>Tundra</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_PEAK_PEDIA</Tag>
 		<English>[TAB]A mountain is a large landform that stretches above the surrounding land in a limited area, usually in the form of a peak. They are usually formed by movement and intersection of tectonic plates. Tall mountains reach into the colder layers of the atmosphere where they are subject to glaciation and erosion through frost action. They have different climatic conditions at the top than at the base, meaning different life zones at different altitudes.</English>
-		<French>Mountain</French>
-		<German>Mountain</German>
-		<Italian>Mountain</Italian>
-		<Spanish>Mountain</Spanish>
+		<French>[TAB]Une montagne est un grand relief qui s'&#233;l&#232;ve au-dessus des terres environnantes sur une surface limit&#233;e, le plus souvent en forme de pic. Les montagnes naissent g&#233;n&#233;ralement du mouvement et de la rencontre des plaques tectoniques. Les plus hautes atteignent les couches froides de l'atmosph&#232;re, o&#249; elles sont expos&#233;es aux glaciers et &#224; l'&#233;rosion par le gel. Le climat y est diff&#233;rent au sommet et &#224; la base, si bien que l'on y trouve des milieux de vie diff&#233;rents selon l'altitude.</French>
+		<German>[TAB]Ein Gebirge ragt auf begrenzter Fl&#228;che hoch &#252;ber das umliegende Land hinaus, meist mit deutlichen Gipfeln. Gebirge entstehen in der Regel dort, wo Erdplatten sich gegeneinander bewegen und aufeinandertreffen. Hohe Berge reichen in kalte Luftschichten, in denen Gletscher und Frost das Gestein abtragen. Am Gipfel herrscht ein anderes Klima als am Fu&#223;, und so &#228;ndern sich mit der H&#246;he auch Pflanzen- und Tierwelt.</German>
+		<Italian>[TAB]Una montagna &#232; un grande rilievo che si innalza sopra le terre circostanti su un'area limitata, di solito a forma di picco. Le montagne si formano in genere per il movimento e lo scontro delle placche tettoniche. Le pi&#249; alte raggiungono gli strati pi&#249; freddi dell'atmosfera, dove sono soggette ai ghiacciai e all'erosione del gelo. In cima il clima &#232; diverso da quello alla base, perci&#242; ad altitudini diverse si trovano ambienti di vita diversi.</Italian>
+		<Spanish>[TAB]Una monta&#241;a es un gran relieve que se eleva sobre el terreno circundante en un &#225;rea limitada, normalmente en forma de pico. Las monta&#241;as suelen formarse por el movimiento y el choque de las placas tect&#243;nicas. Las m&#225;s altas llegan a las capas m&#225;s fr&#237;as de la atm&#243;sfera, donde quedan expuestas a los glaciares y a la erosi&#243;n por el hielo. El clima en la cima es distinto del de la base, por lo que a distintas altitudes hay distintos ambientes de vida.</Spanish>
 		<Portuguese>Mountain</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_HILL_PEDIA</Tag>
 		<English>[TAB]A hill is a landform that extends above the surrounding terrain, with or without a distinct summit. Hills may form through a number of geomorphic phenomena: faulting, erosion of larger landforms such as mountains, and the deposition of sediment by glaciers. The distinction between a hill and a mountain is unclear and largely subjective, but a hill is generally somewhat lower and less steep than a mountain.</English>
-		<French>Hill</French>
-		<German>Hill</German>
-		<Italian>Hill</Italian>
-		<Spanish>Hill</Spanish>
+		<French>[TAB]Une colline est un relief qui s'&#233;l&#232;ve au-dessus du terrain environnant, avec ou sans sommet marqu&#233;. Les collines peuvent na&#238;tre de plusieurs ph&#233;nom&#232;nes g&#233;omorphologiques : failles, &#233;rosion de reliefs plus grands comme les montagnes, ou d&#233;p&#244;t de s&#233;diments par les glaciers. La diff&#233;rence entre colline et montagne est floue et largement subjective, mais une colline est en g&#233;n&#233;ral un peu plus basse et moins escarp&#233;e qu'une montagne.</French>
+		<German>[TAB]Ein H&#252;gel erhebt sich &#252;ber das umliegende Gel&#228;nde, mit oder ohne deutlichen Gipfel. H&#252;gel entstehen auf verschiedene Weise: durch Verwerfungen, durch die Abtragung gr&#246;&#223;erer Erhebungen wie Berge oder durch Ablagerungen von Gletschern. Wo der H&#252;gel aufh&#246;rt und der Berg beginnt, l&#228;sst sich nicht genau sagen; meist ist ein H&#252;gel etwas niedriger und weniger steil.</German>
+		<Italian>[TAB]Una collina &#232; un rilievo che si innalza sul terreno circostante, con o senza una cima ben distinta. Le colline possono formarsi per diversi fenomeni geomorfologici: faglie, erosione di rilievi pi&#249; grandi come le montagne e deposito di sedimenti da parte dei ghiacciai. La differenza tra collina e montagna &#232; poco chiara e in gran parte soggettiva, ma di solito una collina &#232; un po' pi&#249; bassa e meno ripida di una montagna.</Italian>
+		<Spanish>[TAB]Una colina es un relieve que se eleva sobre el terreno circundante, con o sin una cima marcada. Las colinas pueden formarse por varios fen&#243;menos geomorfol&#243;gicos: fallas, erosi&#243;n de relieves mayores como las monta&#241;as y dep&#243;sito de sedimentos por los glaciares. La diferencia entre colina y monta&#241;a es poco clara y en gran parte subjetiva, pero una colina suele ser algo m&#225;s baja y menos empinada que una monta&#241;a.</Spanish>
 		<Portuguese>Hill</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_COAST_PEDIA</Tag>
 		<English>[TAB]The coastline is where the land meets the sea or ocean. A precise line that can be called a coastline cannot be determined due to the dynamic nature of tides. The term "coastal zone" can be used instead, which is a spatial zone where interaction of the sea and land processes occurs.</English>
-		<French>Coast</French>
-		<German>Coast</German>
-		<Italian>Coast</Italian>
-		<Spanish>Coast</Spanish>
+		<French>[TAB]La c&#244;te est l'endroit o&#249; la terre rencontre la mer ou l'oc&#233;an. &#192; cause du mouvement des mar&#233;es, on ne peut pas tracer une ligne de c&#244;te pr&#233;cise. On peut parler &#224; la place de &#171; zone c&#244;ti&#232;re &#187;, un espace o&#249; les processus de la mer et ceux de la terre agissent les uns sur les autres.</French>
+		<German>[TAB]An der K&#252;ste trifft das Land auf das Meer. Eine genaue K&#252;stenlinie l&#228;sst sich nicht ziehen, weil die Gezeiten sie st&#228;ndig verschieben. Man spricht daher auch von der K&#252;stenzone, dem Streifen, in dem Meer und Land aufeinander einwirken.</German>
+		<Italian>[TAB]La costa &#232; il luogo in cui la terra incontra il mare o l'oceano. A causa del moto delle maree non si pu&#242; tracciare una linea costiera precisa. Si pu&#242; parlare invece di "zona costiera", uno spazio in cui i processi del mare e quelli della terra interagiscono.</Italian>
+		<Spanish>[TAB]La costa es el lugar donde la tierra se encuentra con el mar o el oc&#233;ano. Debido al movimiento de las mareas, no se puede trazar una l&#237;nea de costa precisa. En su lugar puede hablarse de "zona costera", un espacio donde interact&#250;an los procesos del mar y los de la tierra.</Spanish>
 		<Portuguese>Coast</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_OCEAN_PEDIA</Tag>
 		<English>[TAB]An ocean is a major body of saline water, and a principal component of the hydrosphere. Approximately 71% of the Earth's surface is covered by ocean, a continuous body of water that is customarily divided into several principal oceans and smaller seas.</English>
-		<French>Ocean</French>
-		<German>Ocean</German>
-		<Italian>Ocean</Italian>
-		<Spanish>Ocean</Spanish>
+		<French>[TAB]Un oc&#233;an est une vaste &#233;tendue d'eau sal&#233;e et l'une des principales parties de l'hydrosph&#232;re. Environ 71% de la surface de la Terre est couverte par l'oc&#233;an, une &#233;tendue d'eau continue que l'on divise habituellement en plusieurs grands oc&#233;ans et en mers plus petites.</French>
+		<German>[TAB]Ein Ozean ist eine gro&#223;e Salzwassermasse und der wichtigste Teil der Wasserh&#252;lle der Erde. Rund 71 Prozent der Erdoberfl&#228;che sind von diesem zusammenh&#228;ngenden Weltmeer bedeckt, das man &#252;blicherweise in mehrere Ozeane und kleinere Meere gliedert.</German>
+		<Italian>[TAB]Un oceano &#232; una grande massa di acqua salata e una delle parti principali dell'idrosfera. Circa il 71% della superficie terrestre &#232; coperto dall'oceano, una massa d'acqua continua che di solito si divide in diversi oceani principali e in mari pi&#249; piccoli.</Italian>
+		<Spanish>[TAB]Un oc&#233;ano es una gran masa de agua salada y una de las partes principales de la hidrosfera. Cerca del 71% de la superficie de la Tierra est&#225; cubierto por el oc&#233;ano, una masa de agua continua que suele dividirse en varios oc&#233;anos principales y en mares m&#225;s peque&#241;os.</Spanish>
 		<Portuguese>Ocean</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_FRESHLAKE_PEDIA</Tag>
 		<English>[TAB]A lake is an area filled with water, localized in a basin, surrounded by land, apart from any river or other outlet that serves to feed or drain the lake. Lakes lie on land and are not part of the ocean, and therefore are distinct from lagoons, and are also larger and deeper than ponds, though there are no official or scientific definitions. Lakes can be contrasted with rivers or streams, which are usually flowing. Most lakes are fed and drained by rivers and streams.</English>
-		<French>Freshwater Lake</French>
-		<German>Freshwater Lake</German>
-		<Italian>Freshwater Lake</Italian>
-		<Spanish>Freshwater Lake</Spanish>
+		<French>[TAB]Un lac est une &#233;tendue d'eau situ&#233;e dans une cuvette et entour&#233;e de terre, mis &#224; part les rivi&#232;res ou autres cours d'eau qui l'alimentent ou le vident. Les lacs se trouvent &#224; l'int&#233;rieur des terres et ne font pas partie de l'oc&#233;an, ce qui les distingue des lagunes ; ils sont aussi plus grands et plus profonds que les &#233;tangs, m&#234;me s'il n'existe aucune d&#233;finition officielle ou scientifique. Contrairement aux rivi&#232;res et aux ruisseaux, qui s'&#233;coulent, les lacs sont des eaux dormantes. La plupart des lacs sont aliment&#233;s et vid&#233;s par des rivi&#232;res et des ruisseaux.</French>
+		<German>[TAB]Ein See ist eine mit Wasser gef&#252;llte Senke, ringsum von Land umgeben - abgesehen von den Fl&#252;ssen, die ihn speisen oder entw&#228;ssern. Seen liegen auf dem Festland und geh&#246;ren nicht zum Meer; darin unterscheiden sie sich von Lagunen. Von Teichen unterscheidet sie ihre Gr&#246;&#223;e und Tiefe, auch wenn es daf&#252;r keine feste Grenze gibt. Anders als in Fl&#252;ssen und B&#228;chen steht ihr Wasser meist still. Die meisten Seen werden von Fl&#252;ssen und B&#228;chen gespeist und entw&#228;ssert.</German>
+		<Italian>[TAB]Un lago &#232; una distesa d'acqua raccolta in una conca e circondata dalla terra, a parte i fiumi o gli altri corsi d'acqua che lo alimentano o lo svuotano. I laghi si trovano sulla terraferma e non fanno parte dell'oceano, perci&#242; si distinguono dalle lagune; sono anche pi&#249; grandi e profondi degli stagni, anche se non esistono definizioni ufficiali o scientifiche. A differenza dei fiumi e dei torrenti, che di solito scorrono, i laghi sono acque ferme. La maggior parte dei laghi &#232; alimentata e svuotata da fiumi e torrenti.</Italian>
+		<Spanish>[TAB]Un lago es una masa de agua situada en una cuenca y rodeada de tierra, salvo los r&#237;os u otros cauces que lo alimentan o lo desaguan. Los lagos est&#225;n en tierra firme y no forman parte del oc&#233;ano, por lo que se distinguen de las lagunas costeras; tambi&#233;n son m&#225;s grandes y profundos que los estanques, aunque no existe una definici&#243;n oficial ni cient&#237;fica. A diferencia de los r&#237;os y arroyos, que suelen fluir, los lagos son aguas quietas. La mayor&#237;a de los lagos se alimentan y desaguan a trav&#233;s de r&#237;os y arroyos.</Spanish>
 		<Portuguese>Freshwater Lake</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_SALTLAKE_PEDIA</Tag>
 		<English>[TAB]A salt lake or saline lake is a landlocked body of water that has a concentration of salts (typically sodium chloride) and other dissolved minerals significantly higher than most lakes (often defined as at least three grams of salt per litre). In some cases, salt lakes have a higher concentration of salt than sea water; such lakes can also be termed hypersaline lakes. An alkalic salt lake that has a high content of carbonate is sometimes termed a soda lake.</English>
-		<French>Salt Lake</French>
-		<German>Salt Lake</German>
-		<Italian>Salt Lake</Italian>
-		<Spanish>Salt Lake</Spanish>
+		<French>[TAB]Un lac sal&#233; est une &#233;tendue d'eau ferm&#233;e dont la teneur en sels (en g&#233;n&#233;ral du chlorure de sodium) et en autres min&#233;raux dissous est nettement plus &#233;lev&#233;e que celle de la plupart des lacs (souvent au moins trois grammes de sel par litre). Certains lacs sal&#233;s sont plus sal&#233;s que l'eau de mer ; on les appelle aussi lacs hypersal&#233;s. Un lac sal&#233; alcalin riche en carbonates est parfois appel&#233; lac de soude.</French>
+		<German>[TAB]Ein Salzsee ist ein Binnengew&#228;sser, dessen Wasser deutlich mehr Salze - meist Kochsalz - und andere gel&#246;ste Mineralien enth&#228;lt als die meisten Seen, oft mindestens drei Gramm Salz pro Liter. Manche Salzseen sind salziger als das Meer; man nennt sie auch hypersaline Seen. Ein alkalischer Salzsee mit viel Karbonat hei&#223;t Sodasee.</German>
+		<Italian>[TAB]Un lago salato &#232; una massa d'acqua chiusa che contiene sali (di solito cloruro di sodio) e altri minerali disciolti in concentrazione molto pi&#249; alta della maggior parte dei laghi (spesso almeno tre grammi di sale per litro). Alcuni laghi salati sono pi&#249; salati dell'acqua di mare; si chiamano anche laghi ipersalini. Un lago salato alcalino ricco di carbonati &#232; detto talvolta lago di soda.</Italian>
+		<Spanish>[TAB]Un lago salado es una masa de agua cerrada con una concentraci&#243;n de sales (normalmente cloruro de sodio) y otros minerales disueltos mucho mayor que la de la mayor&#237;a de los lagos (a menudo al menos tres gramos de sal por litro). Algunos lagos salados tienen m&#225;s sal que el agua del mar; se llaman tambi&#233;n lagos hipersalinos. Un lago salado alcalino rico en carbonatos se llama a veces lago de sosa.</Spanish>
 		<Portuguese>Salt Lake</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_MOORLAND_PEDIA</Tag>
 		<English>[TAB]Moorland or moor is a type of habitat found in upland areas in temperate grasslands, savannas, and shrublands and montane grasslands and shrublands biomes, characterised by low-growing vegetation on acidic soils. Moorland, nowadays, generally means uncultivated hill land (such as Dartmoor in South West England). It is closely related to heath, but generally, moor refers to highland and high rainfall zones whereas heath refers to lowland zones which are more likely to be the result of human activity. Moorland also bears a relationship to tundra, with their boundary constantly shifting with climatic change.</English>
-		<French>Moorland</French>
-		<German>Moorland</German>
-		<Italian>Moorland</Italian>
-		<Spanish>Moorland</Spanish>
+		<French>[TAB]La lande d'altitude est un milieu des hautes terres, dans les prairies, savanes et broussailles temp&#233;r&#233;es comme dans celles des montagnes, marqu&#233; par une v&#233;g&#233;tation basse sur des sols acides. Aujourd'hui, on d&#233;signe surtout ainsi les collines non cultiv&#233;es (comme le Dartmoor, dans le sud-ouest de l'Angleterre). Elle est proche de la lande de plaine, mais la premi&#232;re se trouve dans les hautes terres tr&#232;s arros&#233;es, tandis que la seconde occupe les basses terres et r&#233;sulte plus souvent de l'activit&#233; humaine. La lande d'altitude est aussi apparent&#233;e &#224; la toundra, leur limite se d&#233;pla&#231;ant sans cesse avec les changements du climat.</French>
+		<German>[TAB]Moorland nennt man offene Landschaften im H&#252;gel- und Bergland gem&#228;&#223;igter Breiten, in denen auf saurem Boden nur niedrige Pflanzen wachsen. Heute meint man damit meist unbebautes H&#252;gelland wie das Dartmoor im S&#252;dwesten Englands. Es ist eng mit der Heide verwandt; doch w&#228;hrend das Moorland in regenreichen H&#246;henlagen liegt, findet man Heide eher im Tiefland, wo sie oft erst durch den Menschen entstanden ist. Auch zur Tundra besteht eine Verwandtschaft - die Grenze zwischen beiden verschiebt sich mit dem Klima.</German>
+		<Italian>[TAB]La brughiera &#232; un ambiente degli altipiani, nelle praterie, savane e boscaglie temperate e in quelle di montagna, caratterizzato da una vegetazione bassa su suoli acidi. Oggi con questo nome si indicano soprattutto le colline incolte (come il Dartmoor, nell'Inghilterra sud-occidentale). &#200; affine alla landa, ma in genere la brughiera si trova sugli altipiani molto piovosi, mentre la landa occupa le pianure ed &#232; pi&#249; spesso il risultato dell'attivit&#224; umana. La brughiera &#232; affine anche alla tundra, e il loro confine si sposta di continuo con i cambiamenti del clima.</Italian>
+		<Spanish>[TAB]El p&#225;ramo es un h&#225;bitat de las tierras altas, en las praderas, sabanas y matorrales templados y en los de monta&#241;a, caracterizado por una vegetaci&#243;n baja sobre suelos &#225;cidos. Hoy se llama as&#237; sobre todo a las colinas sin cultivar (como Dartmoor, en el suroeste de Inglaterra). Est&#225; emparentado con el brezal, pero el p&#225;ramo se encuentra en tierras altas y lluviosas, mientras que el brezal ocupa tierras bajas y es m&#225;s a menudo resultado de la actividad humana. El p&#225;ramo tambi&#233;n guarda relaci&#243;n con la tundra, y su l&#237;mite se desplaza constantemente con los cambios del clima.</Spanish>
 		<Portuguese>Moorland</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_SNOW_PEDIA</Tag>
 		<English>[TAB]Snow is precipitation that forms when water vapor freezes. Because snow is so reflective, it plays an important role in regulating climate: it reflects incoming sunlight back into space, cooling the planet. Snow also supports life. Melting of seasonal snow (as well as glaciers) provides water for drinking and irrigating crops in many parts of the world. In some areas the terrain is almost always snow-covered, and the entire soil is permafrost.</English>
-		<French>Permanent Snow</French>
-		<German>Permanent Snow</German>
-		<Italian>Permanent Snow</Italian>
-		<Spanish>Permanent Snow</Spanish>
+		<French>[TAB]La neige est une pr&#233;cipitation qui se forme quand la vapeur d'eau g&#232;le. Comme elle r&#233;fl&#233;chit beaucoup la lumi&#232;re, elle joue un r&#244;le important dans la r&#233;gulation du climat : elle renvoie la lumi&#232;re du soleil vers l'espace et refroidit ainsi la plan&#232;te. La neige entretient aussi la vie : dans bien des r&#233;gions du monde, la fonte des neiges saisonni&#232;res (et des glaciers) fournit l'eau potable et l'eau d'irrigation des cultures. Dans certaines r&#233;gions, le terrain est presque toujours enneig&#233; et tout le sol est gel&#233; en permanence.</French>
+		<German>[TAB]Schnee ist Niederschlag, der entsteht, wenn Wasserdampf gefriert. Weil er das Sonnenlicht stark zur&#252;ckwirft, beeinflusst er das Klima: Er strahlt einfallendes Licht in den Weltraum zur&#252;ck und k&#252;hlt so die Erde. Zugleich erm&#246;glicht er Leben - schmelzender Schnee und Gletscher liefern in vielen Teilen der Welt Trinkwasser und Wasser f&#252;r die Felder. In manchen Gegenden liegt fast immer Schnee, und der ganze Boden ist dauerhaft gefroren.</German>
+		<Italian>[TAB]La neve &#232; una precipitazione che si forma quando il vapore acqueo gela. Poich&#233; riflette molto la luce, ha un ruolo importante nella regolazione del clima: rimanda la luce del sole nello spazio e cos&#236; raffredda il pianeta. La neve sostiene anche la vita: in molte parti del mondo lo scioglimento delle nevi stagionali (e dei ghiacciai) fornisce acqua da bere e per irrigare i campi. In alcune zone il terreno &#232; quasi sempre coperto di neve e tutto il suolo &#232; perennemente gelato.</Italian>
+		<Spanish>[TAB]La nieve es una precipitaci&#243;n que se forma cuando el vapor de agua se congela. Como refleja mucho la luz, desempe&#241;a un papel importante en la regulaci&#243;n del clima: devuelve la luz del sol al espacio y as&#237; enfr&#237;a el planeta. La nieve tambi&#233;n sostiene la vida: en muchas partes del mundo, el deshielo de la nieve estacional (y de los glaciares) proporciona agua para beber y para regar los cultivos. En algunas zonas el terreno est&#225; casi siempre cubierto de nieve y todo el suelo est&#225; helado de forma permanente.</Spanish>
 		<Portuguese>Permanent Snow</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_SEMIDESERT_PEDIA</Tag>
 		<English>[TAB]Semidesert is an arid or semiarid area that has some of the characteristics of a desert (characterized by sparse vegetation). It has greater annual precipitation than deserts, but still below potential evapotranspiration. It is often located between a desert and a grassland or woodland.</English>
-		<French>Semidesert</French>
-		<German>Semidesert</German>
-		<Italian>Semidesert</Italian>
-		<Spanish>Semidesert</Spanish>
+		<French>[TAB]Le semi-d&#233;sert est une r&#233;gion aride ou semi-aride qui pr&#233;sente certains traits du d&#233;sert, en particulier une v&#233;g&#233;tation clairsem&#233;e. Il re&#231;oit plus de pr&#233;cipitations annuelles qu'un d&#233;sert, mais toujours moins que ce que l'&#233;vaporation et les plantes pourraient restituer &#224; l'atmosph&#232;re. Il se trouve souvent entre un d&#233;sert et une prairie ou une r&#233;gion bois&#233;e.</French>
+		<German>[TAB]Eine Halbw&#252;ste ist ein trockenes oder halbtrockenes Gebiet mit manchen Merkmalen einer W&#252;ste, vor allem dem sp&#228;rlichen Bewuchs. Es f&#228;llt mehr Regen als in der W&#252;ste, aber immer noch weniger, als verdunsten k&#246;nnte. Halbw&#252;sten liegen oft zwischen W&#252;sten und Grasland oder Wald.</German>
+		<Italian>[TAB]Il semideserto &#232; una zona arida o semiarida che ha alcune caratteristiche del deserto, in particolare una vegetazione scarsa. Riceve pi&#249; precipitazioni annue di un deserto, ma sempre meno di quanta acqua l'evaporazione e le piante potrebbero restituire all'atmosfera. Si trova spesso tra un deserto e una prateria o una zona boscosa.</Italian>
+		<Spanish>[TAB]El semidesierto es una zona &#225;rida o semi&#225;rida que tiene algunos rasgos del desierto, sobre todo una vegetaci&#243;n escasa. Recibe m&#225;s precipitaciones anuales que un desierto, pero siempre menos de lo que la evaporaci&#243;n y las plantas podr&#237;an devolver a la atm&#243;sfera. Suele encontrarse entre un desierto y una pradera o una zona boscosa.</Spanish>
 		<Portuguese>Semidesert</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TERRAIN_WETLAND_PEDIA</Tag>
 		<English>[TAB]A wetland is a distinct ecosystem that is flooded by water, either permanently or seasonally, where oxygen-free processes prevail. The primary factor that distinguishes wetlands from other land forms or water bodies is the characteristic vegetation of aquatic plants, adapted to the unique hydric soil. Wetlands play a number of functions, including water purification, water storage, processing of carbon and other nutrients, stabilization of shorelines, and support of plants and animals. Wetlands are also considered the most biologically diverse of all ecosystems, serving as home to a wide range of plant and animal life.</English>
-		<French>Wetland</French>
-		<German>Wetland</German>
-		<Italian>Wetland</Italian>
-		<Spanish>Wetland</Spanish>
+		<French>[TAB]Une zone humide est un &#233;cosyst&#232;me &#224; part, inond&#233; de fa&#231;on permanente ou saisonni&#232;re, o&#249; dominent les processus sans oxyg&#232;ne. Ce qui distingue avant tout les zones humides des autres terres et des &#233;tendues d'eau, c'est leur v&#233;g&#233;tation caract&#233;ristique de plantes aquatiques, adapt&#233;es &#224; un sol gorg&#233; d'eau. Elles remplissent de nombreuses fonctions : &#233;puration et stockage de l'eau, transformation du carbone et d'autres &#233;l&#233;ments nutritifs, stabilisation des rivages, et elles abritent plantes et animaux. Les zones humides passent aussi pour les plus riches de tous les &#233;cosyst&#232;mes en esp&#232;ces, car elles accueillent une tr&#232;s grande vari&#233;t&#233; de plantes et d'animaux.</French>
+		<German>[TAB]Ein Feuchtgebiet ist ein eigener Lebensraum, der dauerhaft oder zeitweise unter Wasser steht und in dem Vorg&#228;nge ohne Sauerstoff &#252;berwiegen. Kennzeichnend sind Wasserpflanzen, die an den nassen Boden angepasst sind. Feuchtgebiete reinigen und speichern Wasser, binden Kohlenstoff und andere N&#228;hrstoffe, festigen Ufer und bieten Pflanzen und Tieren Lebensraum. Sie gelten als die artenreichsten Lebensr&#228;ume &#252;berhaupt.</German>
+		<Italian>[TAB]Una zona umida &#232; un ecosistema a s&#233;, allagato in modo permanente o stagionale, in cui prevalgono i processi senza ossigeno. Ci&#242; che distingue soprattutto le zone umide dalle altre terre e dalle masse d'acqua &#232; la loro vegetazione tipica di piante acquatiche, adattate a un suolo impregnato d'acqua. Le zone umide svolgono molte funzioni: purificano e immagazzinano l'acqua, trasformano il carbonio e altre sostanze nutritive, stabilizzano le rive e ospitano piante e animali. Sono considerate anche gli ecosistemi pi&#249; ricchi di specie, perch&#233; accolgono una grande variet&#224; di piante e animali.</Italian>
+		<Spanish>[TAB]Un humedal es un ecosistema propio, inundado de forma permanente o estacional, donde predominan los procesos sin ox&#237;geno. Lo que distingue sobre todo a los humedales de otras tierras y masas de agua es su vegetaci&#243;n caracter&#237;stica de plantas acu&#225;ticas, adaptadas a un suelo empapado. Los humedales cumplen muchas funciones: depuran y almacenan agua, transforman el carbono y otros nutrientes, estabilizan las orillas y sustentan plantas y animales. Tambi&#233;n se consideran los ecosistemas con mayor diversidad biol&#243;gica, pues albergan una gran variedad de plantas y animales.</Spanish>
 		<Portuguese>Wetland</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_JUNGLE_PEDIA</Tag>
 		<English>[TAB]A jungle is an area of land in the tropics overgrown with dense vegetation. The undergrowth in a rainforest is restricted in many areas by the poor penetration of sunlight to ground level. This makes it easy to walk through undisturbed, mature rainforest. If the leaf canopy is destroyed or thinned, the ground beneath is soon colonized by a dense, tangled growth of vines, shrubs and small trees, called a jungle. There are two types of rainforest, tropical rainforest and temperate rainforest.</English>
-		<French>Jungle</French>
-		<German>Jungle</German>
-		<Italian>Jungle</Italian>
-		<Spanish>Jungle</Spanish>
+		<French>[TAB]Une jungle est une r&#233;gion tropicale envahie par une v&#233;g&#233;tation dense. Dans une for&#234;t tropicale humide, le sous-bois est souvent maigre, car la lumi&#232;re du soleil atteint mal le sol ; on traverse donc facilement une for&#234;t m&#251;re et intacte. Mais si la vo&#251;te des feuilles est d&#233;truite ou &#233;claircie, le sol est vite colonis&#233; par un fouillis &#233;pais de lianes, d'arbustes et de petits arbres : c'est la jungle. Il existe deux types de for&#234;ts humides, la for&#234;t tropicale humide et la for&#234;t temp&#233;r&#233;e humide.</French>
+		<German>[TAB]Als Dschungel bezeichnet man ein Gebiet in den Tropen, das von dichtem Pflanzenwuchs &#252;berwuchert ist. Im ungest&#246;rten, alten Regenwald dringt kaum Sonnenlicht bis zum Boden, sodass dort wenig Unterholz w&#228;chst und man recht leicht vorankommt. Wird das Bl&#228;tterdach aber zerst&#246;rt oder gelichtet, &#252;berzieht bald ein dichtes, verschlungenes Gewirr aus Lianen, Str&#228;uchern und jungen B&#228;umen den Boden - das ist der eigentliche Dschungel. Man unterscheidet tropischen und gem&#228;&#223;igten Regenwald.</German>
+		<Italian>[TAB]Una giungla &#232; una zona dei tropici ricoperta da una vegetazione fitta. In una foresta pluviale il sottobosco &#232; spesso scarso, perch&#233; la luce del sole raggiunge a fatica il suolo; per questo si attraversa facilmente una foresta matura e intatta. Ma se la volta delle foglie viene distrutta o diradata, il terreno sottostante &#232; presto invaso da un groviglio fitto di liane, arbusti e piccoli alberi: la giungla. Esistono due tipi di foresta pluviale, quella tropicale e quella temperata.</Italian>
+		<Spanish>[TAB]Una selva es una zona de los tr&#243;picos cubierta de vegetaci&#243;n densa. En un bosque lluvioso el sotobosque es a menudo escaso, porque la luz del sol apenas llega al suelo; por eso es f&#225;cil atravesar un bosque maduro e intacto. Pero si el dosel de hojas se destruye o se aclara, el suelo pronto queda cubierto por una mara&#241;a espesa de lianas, arbustos y &#225;rboles peque&#241;os: la selva. Hay dos tipos de bosque lluvioso, el tropical y el templado.</Spanish>
 		<Portuguese>Jungle</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_FLOOD_PLAINS_PEDIA</Tag>
 		<English>[TAB]A floodplain, or flood plain, is a flat or nearly flat land adjacent to a stream or river that stretches from the banks of its channel to the base of the enclosing valley walls and experiences flooding during periods of high discharge. It includes the floodway, which consists of the stream channel and adjacent areas that carry flood flows, and the flood fringe, which are areas covered by the flood, but which do not experience a strong current.</English>
-		<French>Flood plain</French>
-		<German>Flood plain</German>
-		<Italian>Flood plain</Italian>
-		<Spanish>Flood plain</Spanish>
+		<French>[TAB]Une plaine inondable est une terre plate ou presque plate qui borde un cours d'eau ou un fleuve, s'&#233;tend des berges du lit jusqu'au pied des versants de la vall&#233;e et est inond&#233;e lors des crues. Elle comprend le lit d'&#233;coulement des crues, form&#233; du lit du cours d'eau et des terrains voisins qui emportent les eaux de crue, et la zone d'expansion des crues, inond&#233;e elle aussi mais sans courant fort.</French>
+		<German>[TAB]Eine Flussaue ist flaches oder fast flaches Land beiderseits eines Flusses, das vom Ufer bis an den Rand des Tals reicht und bei Hochwasser &#252;berschwemmt wird. Zu ihr geh&#246;ren das Abflussbett, also das Flussbett mit den angrenzenden Fl&#228;chen, durch die das Hochwasser str&#246;mt, und die Randbereiche, die zwar &#252;berflutet werden, in denen aber kaum Str&#246;mung herrscht.</German>
+		<Italian>[TAB]Un terreno allagato, o pianura alluvionale, &#232; una terra piana o quasi piana lungo un torrente o un fiume, che va dalle sponde del suo alveo fino ai piedi dei versanti della valle e viene inondata durante le piene. Comprende l'alveo di piena, formato dal letto del fiume e dalle aree vicine che portano via l'acqua della piena, e la fascia di esondazione, che viene allagata ma non &#232; attraversata da una corrente forte.</Italian>
+		<Spanish>[TAB]Un terreno de aluvi&#243;n, o llanura de inundaci&#243;n, es una tierra llana o casi llana junto a un arroyo o un r&#237;o, que va desde las orillas de su cauce hasta el pie de las laderas del valle y se inunda en las crecidas. Comprende el cauce de avenidas, formado por el lecho del r&#237;o y las zonas vecinas por donde corre el agua de la crecida, y la franja inundable, que se cubre de agua pero sin una corriente fuerte.</Spanish>
 		<Portuguese>Flood plain</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_OASIS_PEDIA</Tag>
 		<English>[TAB]An oasis is an isolated area of vegetation in a desert, typically surrounding a spring or similar water source. Oases also provide habitat for animals and even humans if the area is big enough. The location of oases has been of critical importance for trade and transportation routes in desert areas. Caravans must travel via oases so that supplies of water and food can be replenished. Thus, political or military control of an oasis has in many cases meant control of trade on a particular route.</English>
-		<French>Oasis</French>
-		<German>Oasis</German>
-		<Italian>Oasis</Italian>
-		<Spanish>Oasis</Spanish>
+		<French>[TAB]Une oasis est une zone de v&#233;g&#233;tation isol&#233;e dans le d&#233;sert, en g&#233;n&#233;ral autour d'une source ou d'un point d'eau semblable. Les oasis offrent aussi un habitat aux animaux, et m&#234;me aux hommes si elles sont assez grandes. Leur emplacement a jou&#233; un r&#244;le capital pour les routes commerciales et les voies de transport dans les r&#233;gions d&#233;sertiques. Les caravanes devaient passer par les oasis pour refaire leurs provisions d'eau et de nourriture. C'est pourquoi le contr&#244;le politique ou militaire d'une oasis a bien souvent signifi&#233; le contr&#244;le du commerce sur une route enti&#232;re.</French>
+		<German>[TAB]Eine Oase ist ein abgeschiedenes gr&#252;nes Fleckchen in der W&#252;ste, meist rund um eine Quelle oder eine andere Wasserstelle. Ist sie gro&#223; genug, bietet sie Tieren und sogar Menschen einen Lebensraum. F&#252;r Handel und Verkehr in der W&#252;ste war die Lage der Oasen entscheidend: Karawanen mussten von Oase zu Oase ziehen, um Wasser und Nahrung aufzuf&#252;llen. Wer eine Oase politisch oder milit&#228;risch beherrschte, kontrollierte daher oft den Handel auf einer ganzen Route.</German>
+		<Italian>[TAB]Un'oasi &#232; una zona isolata di vegetazione nel deserto, di solito intorno a una sorgente o a una fonte d'acqua simile. Le oasi offrono un habitat anche agli animali, e perfino all'uomo se sono abbastanza grandi. La posizione delle oasi &#232; stata di importanza decisiva per le vie commerciali e di trasporto nelle zone desertiche. Le carovane dovevano passare per le oasi per rifornirsi di acqua e di cibo. Per questo il controllo politico o militare di un'oasi ha spesso significato il controllo del commercio lungo un'intera via.</Italian>
+		<Spanish>[TAB]Un oasis es una zona aislada de vegetaci&#243;n en el desierto, normalmente alrededor de un manantial u otra fuente de agua similar. Los oasis tambi&#233;n dan h&#225;bitat a los animales, e incluso a las personas si son lo bastante grandes. Su ubicaci&#243;n ha tenido una importancia crucial para las rutas comerciales y de transporte en las zonas des&#233;rticas. Las caravanas deb&#237;an pasar por los oasis para reponer agua y alimentos. Por eso, el control pol&#237;tico o militar de un oasis ha significado muchas veces el control del comercio en toda una ruta.</Spanish>
 		<Portuguese>Oasis</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -229,29 +229,29 @@
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_MARSH_PEDIA</Tag>
 		<English>[TAB]In low-lying terrain, where water is plentiful and the water table lies close to the surface, it is common for the land to be muddy and heavily overgrown with vegetation. This type of terrain can be known as a swamp, bog, fen, marsh, or wetlands.[PARAGRAPH:1]Human interaction with swamps is complex. Swampy ground is difficult and dangerous to move through, often riddled with quicksand and bodies of water that make land vehicles useless, movement on foot difficult, and even small boat traffic a challenge. It is usually unsafe to build on wet ground, as heavy buildings will simply sink into the mud, never to be seen again. Construction on such unstable terrain requires the use of piles sunk deep into the swamp, and even then is often uneconomical for use on a large scale. Wetlands also serve as breeding grounds for insects that can carry diseases such as malaria.[PARAGRAPH:1]For all these reasons, many civilizations have attempted to drain the wetlands around them of water, so that the land can be used for other purposes. This often causes environmental damage and can destroy the livelihood of the inhabitants.</English>
-		<French>Mar&#233;cage</French>
-		<German>Sumpf</German>
-		<Italian>Palude</Italian>
-		<Spanish>Ci&#233;naga</Spanish>
+		<French>[TAB]Dans les terres basses, o&#249; l'eau abonde et o&#249; la nappe phr&#233;atique affleure presque, le sol est souvent boueux et couvert d'une v&#233;g&#233;tation &#233;paisse. On appelle ce type de terrain mar&#233;cage, tourbi&#232;re, bas-marais, marais ou zone humide.[PARAGRAPH:1]Les rapports entre l'homme et les mar&#233;cages sont complexes. Un sol mar&#233;cageux est difficile et dangereux &#224; traverser : sables mouvants et plans d'eau y rendent les v&#233;hicules terrestres inutiles, la marche p&#233;nible et m&#234;me la navigation en petite barque d&#233;licate. Il est en g&#233;n&#233;ral risqu&#233; de b&#226;tir sur un sol d&#233;tremp&#233;, car les b&#226;timents lourds s'enfoncent tout simplement dans la boue pour ne jamais repara&#238;tre. Construire sur un terrain aussi instable exige d'enfoncer des pieux profond&#233;ment dans le mar&#233;cage, et m&#234;me ainsi c'est rarement rentable &#224; grande &#233;chelle. Les zones humides sont aussi des lieux de reproduction pour des insectes porteurs de maladies comme le paludisme.[PARAGRAPH:1]Pour toutes ces raisons, bien des civilisations ont tent&#233; d'ass&#233;cher les zones humides voisines pour utiliser la terre &#224; d'autres fins. Cela cause souvent des d&#233;g&#226;ts &#224; l'environnement et peut d&#233;truire les moyens de subsistance des habitants.</French>
+		<German>[TAB]In tief gelegenem Land mit reichlich Wasser, in dem das Grundwasser dicht unter der Oberfl&#228;che steht, ist der Boden meist schlammig und dicht bewachsen. Solche Landschaften nennt man Sumpf, Moor, Bruch oder Feuchtgebiet.[PARAGRAPH:1]Der Mensch hat es mit dem Sumpf nicht leicht. Sumpfiger Boden ist schwer und gef&#228;hrlich zu begehen, oft durchsetzt von Treibsand und offenen Wasserfl&#228;chen: Wagen bleiben stecken, zu Fu&#223; kommt man kaum voran, und selbst kleine Boote haben es schwer. Auf nassem Grund l&#228;sst sich kaum bauen: Schwere Geb&#228;ude versinken einfach im Schlamm. Wer dennoch bauen will, muss Pf&#228;hle tief in den Sumpf treiben, und selbst dann lohnt es sich im gro&#223;en Ma&#223;stab selten. Zudem br&#252;ten in Feuchtgebieten Insekten, die Krankheiten wie die Malaria &#252;bertragen.[PARAGRAPH:1]Aus all diesen Gr&#252;nden haben viele V&#246;lker versucht, die S&#252;mpfe in ihrer Umgebung trockenzulegen, um das Land anders zu nutzen. Das schadet oft der Natur und kann den Menschen, die dort leben, die Lebensgrundlage nehmen.</German>
+		<Italian>[TAB]Nei terreni bassi, dove l'acqua abbonda e la falda &#232; vicina alla superficie, il suolo &#232; spesso fangoso e coperto da una vegetazione fitta. Questo tipo di terreno si chiama palude, torbiera, acquitrino, pantano o zona umida.[PARAGRAPH:1]Il rapporto tra l'uomo e le paludi &#232; complesso. Un terreno paludoso &#232; difficile e pericoloso da attraversare: sabbie mobili e specchi d'acqua rendono inutili i veicoli terrestri, faticoso il cammino a piedi e difficile perfino la navigazione con piccole barche. Di solito &#232; rischioso costruire sul terreno bagnato, perch&#233; gli edifici pesanti affondano semplicemente nel fango senza riapparire mai pi&#249;. Costruire su un terreno cos&#236; instabile richiede pali piantati in profondit&#224; nella palude, e anche cos&#236; spesso non conviene su larga scala. Le zone umide sono anche luoghi di riproduzione per insetti che possono trasmettere malattie come la malaria.[PARAGRAPH:1]Per tutte queste ragioni molte civilt&#224; hanno cercato di prosciugare le zone umide intorno a s&#233;, per usare la terra per altri scopi. Questo causa spesso danni all'ambiente e pu&#242; distruggere i mezzi di sussistenza degli abitanti.</Italian>
+		<Spanish>[TAB]En los terrenos bajos, donde abunda el agua y el nivel fre&#225;tico est&#225; cerca de la superficie, es habitual que el suelo sea fangoso y est&#233; cubierto de vegetaci&#243;n espesa. Este tipo de terreno se conoce como ci&#233;naga, turbera, pantano, marisma o humedal.[PARAGRAPH:1]La relaci&#243;n del hombre con las ci&#233;nagas es compleja. Un suelo pantanoso es dif&#237;cil y peligroso de atravesar: las arenas movedizas y las masas de agua inutilizan los veh&#237;culos terrestres, dificultan la marcha a pie y hacen complicada incluso la navegaci&#243;n en barcas peque&#241;as. Suele ser arriesgado construir sobre suelo mojado, porque los edificios pesados se hunden en el barro y no vuelven a verse. Construir sobre un terreno tan inestable exige clavar pilotes a gran profundidad en la ci&#233;naga, y aun as&#237; rara vez resulta rentable a gran escala. Los humedales son adem&#225;s criaderos de insectos que pueden transmitir enfermedades como la malaria.[PARAGRAPH:1]Por todas estas razones, muchas civilizaciones han intentado desecar los humedales de su entorno para usar la tierra con otros fines. Esto causa a menudo da&#241;os al medio ambiente y puede destruir el sustento de sus habitantes.</Spanish>
 		<Portuguese>Marisma</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_ICE</Tag>
 		<English>Sea Ice</English>
-		<French>Sea Ice</French>
-		<German>Sea Ice</German>
-		<Italian>Sea Ice</Italian>
-		<Spanish>Sea Ice</Spanish>
+		<French>Banquise</French>
+		<German>Meereis</German>
+		<Italian>Banchisa</Italian>
+		<Spanish>Banquisa</Spanish>
 		<Portuguese>Sea Ice</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_ICE_PEDIA</Tag>
-		<English>[TAB]Ice sheets are masses of glacial ice that cover land in Earth's polar regions. They currently exist in just Antarctica and Greenland and hold over 90% of all fresh water on Earth. Even larger ice sheets existed in the geological past, covering much of Europe and the Americas.</English>
-		<French>Ice</French>
-		<German>Ice</German>
-		<Italian>Ice</Italian>
-		<Spanish>Ice</Spanish>
-		<Portuguese>Ice</Portuguese>
+		<English>[TAB]Sea ice forms when the surface of the sea freezes. In the polar seas it covers vast areas all year round, while in colder northern waters such as the Gulf of Bothnia and the White Sea it forms every winter and melts again in spring. Pack ice blocks harbours and shipping lanes and can crush wooden ships caught in it; only the warmer months open the northern seas to trade and fishing.</English>
+		<French>[TAB]La banquise se forme quand la surface de la mer g&#232;le. Dans les mers polaires, elle couvre de vastes &#233;tendues toute l'ann&#233;e, tandis que dans les eaux plus froides du nord, comme le golfe de Botnie et la mer Blanche, elle se forme chaque hiver et fond de nouveau au printemps. Les glaces bloquent les ports et les routes maritimes et peuvent broyer les navires de bois qu'elles emprisonnent ; seuls les mois les plus chauds ouvrent les mers du nord au commerce et &#224; la p&#234;che.</French>
+		<German>[TAB]Meereis entsteht, wenn die Oberfl&#228;che des Meeres gefriert. In den Polarmeeren bedeckt es das ganze Jahr &#252;ber riesige Fl&#228;chen; in k&#228;lteren n&#246;rdlichen Gew&#228;ssern wie dem Bottnischen Meerbusen oder dem Wei&#223;en Meer bildet es sich jeden Winter und taut im Fr&#252;hjahr wieder. Packeis versperrt H&#228;fen und Seewege und kann Holzschiffe zermalmen, die darin eingeschlossen sind. Erst die w&#228;rmeren Monate &#246;ffnen die n&#246;rdlichen Meere f&#252;r Handel und Fischfang.</German>
+		<Italian>[TAB]La banchisa si forma quando la superficie del mare gela. Nei mari polari copre vaste distese tutto l'anno, mentre nelle acque pi&#249; fredde del nord, come il golfo di Botnia e il mar Bianco, si forma ogni inverno e si scioglie di nuovo in primavera. Il ghiaccio blocca porti e rotte marittime e pu&#242; stritolare le navi di legno che imprigiona; solo i mesi pi&#249; caldi aprono i mari del nord al commercio e alla pesca.</Italian>
+		<Spanish>[TAB]La banquisa se forma cuando la superficie del mar se congela. En los mares polares cubre enormes extensiones todo el a&#241;o, mientras que en las aguas m&#225;s fr&#237;as del norte, como el golfo de Botnia y el mar Blanco, se forma cada invierno y vuelve a fundirse en primavera. El hielo bloquea puertos y rutas mar&#237;timas y puede aplastar los barcos de madera que atrapa; solo los meses m&#225;s c&#225;lidos abren los mares del norte al comercio y a la pesca.</Spanish>
+		<Portuguese>[TAB]Sea ice forms when the surface of the sea freezes. In the polar seas it covers vast areas all year round, while in colder northern waters such as the Gulf of Bothnia and the White Sea it forms every winter and melts again in spring. Pack ice blocks harbours and shipping lanes and can crush wooden ships caught in it; only the warmer months open the northern seas to trade and fishing.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_FOREST</Tag>
@@ -268,80 +268,80 @@
 		<French>For&#234;t Dense</French>
 		<German>Dichter Wald</German>
 		<Italian>Foresta Fitta</Italian>
-		<Spanish>Bosque</Spanish>
+		<Spanish>Bosque denso</Spanish>
 		<Portuguese>Floresta Densa</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_PALM_FOREST</Tag>
 		<English>Palm Forest</English>
-		<French>Palm Forest</French>
+		<French>Palmeraie</French>
 		<German>Palmenwald</German>
-		<Italian>Foresta di Palme</Italian>
-		<Spanish>Palm Forest</Spanish>
+		<Italian>Palmeto</Italian>
+		<Spanish>Palmeral</Spanish>
 		<Portuguese>Palmeiral</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_FOREST_PEDIA</Tag>
 		<English>[TAB]A forest is an area with a high density of trees. There are many definitions for forest, based on the various criteria. These plant communities cover approximately 9.4% of the Earth's surface (or 30% of total land area), though they once covered much more (about 50% of total land area), in many different regions and function as habitats for organisms, hydrologic flow modulators, and soil conservers, constituting one of the most important aspects of the Earth's biosphere. Although a forest is classified primarily by trees a forest ecosystem is defined intrinsically with additional species such as fungi.</English>
-		<French>Forest</French>
-		<German>Forest</German>
-		<Italian>Forest</Italian>
-		<Spanish>Forest</Spanish>
+		<French>[TAB]Une for&#234;t est une &#233;tendue couverte d'arbres serr&#233;s. Il en existe de nombreuses d&#233;finitions, selon les crit&#232;res retenus. Ces communaut&#233;s v&#233;g&#233;tales couvrent environ 9,4% de la surface de la Terre (soit 30% des terres &#233;merg&#233;es), alors qu'elles en couvraient autrefois bien davantage (environ 50% des terres). Pr&#233;sentes dans des r&#233;gions tr&#232;s diverses, elles servent d'habitat aux &#234;tres vivants, r&#233;gulent l'&#233;coulement des eaux et prot&#232;gent les sols, ce qui en fait l'une des parties les plus importantes de la biosph&#232;re. Si une for&#234;t se d&#233;finit d'abord par ses arbres, l'&#233;cosyst&#232;me forestier comprend aussi d'autres esp&#232;ces, comme les champignons.</French>
+		<German>[TAB]Ein Wald ist ein Gebiet, auf dem B&#228;ume dicht beieinanderstehen. Was genau als Wald gilt, wird nach ganz unterschiedlichen Ma&#223;st&#228;ben bestimmt. W&#228;lder bedecken heute etwa 9,4 Prozent der Erdoberfl&#228;che oder 30 Prozent der Landfl&#228;che; einst war es rund die H&#228;lfte des Landes. In vielen Regionen der Welt bieten sie Lebewesen eine Heimat, regeln den Wasserhaushalt und sch&#252;tzen den Boden - sie geh&#246;ren zu den wichtigsten Teilen der Biosph&#228;re. Auch wenn man einen Wald vor allem an seinen B&#228;umen erkennt, geh&#246;ren zu ihm noch viele andere Arten, etwa Pilze.</German>
+		<Italian>[TAB]Una foresta &#232; un'area con una grande densit&#224; di alberi. Ne esistono molte definizioni, secondo i criteri scelti. Queste comunit&#224; vegetali coprono circa il 9,4% della superficie terrestre (cio&#232; il 30% delle terre emerse), mentre un tempo ne coprivano molto di pi&#249; (circa il 50% delle terre). Diffuse in regioni molto diverse, offrono un habitat agli esseri viventi, regolano il deflusso delle acque e proteggono il suolo, e sono quindi una delle parti pi&#249; importanti della biosfera. Anche se una foresta si definisce soprattutto per i suoi alberi, l'ecosistema forestale comprende anche altre specie, come i funghi.</Italian>
+		<Spanish>[TAB]Un bosque es una zona con una gran densidad de &#225;rboles. Existen muchas definiciones de bosque, seg&#250;n los criterios que se apliquen. Estas comunidades vegetales cubren cerca del 9,4% de la superficie de la Tierra (o el 30% de la superficie terrestre), aunque antes cubr&#237;an mucho m&#225;s (cerca del 50% de las tierras). Presentes en regiones muy distintas, sirven de h&#225;bitat a los seres vivos, regulan el curso del agua y conservan el suelo, por lo que son una de las partes m&#225;s importantes de la biosfera. Aunque un bosque se define sobre todo por sus &#225;rboles, el ecosistema forestal incluye tambi&#233;n otras especies, como los hongos.</Spanish>
 		<Portuguese>Forest</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_REEF</Tag>
 		<English>Reef</English>
-		<French>Reef</French>
-		<German>Reef</German>
-		<Italian>Reef</Italian>
-		<Spanish>Reef</Spanish>
+		<French>R&#233;cif</French>
+		<German>Riff</German>
+		<Italian>Scogliera</Italian>
+		<Spanish>Arrecife</Spanish>
 		<Portuguese>Reef</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_REEF_PEDIA</Tag>
 		<English>[TAB]Not all ocean waters make for smooth sailing. Wherever there is an island chain, there will be seamounts and rises that only *almost* break the surface of the water, creating patches of extremely shallow seabed studded with rocks that can tear out the bottom of even the sturdiest ships. Reefs are hazardous for navigation, especially in ships designed for deep water sailing. Travel through reefs requires a skillful steersman and good charts - and even then, the patterns of sandbanks and coral formations in shoal waters can change unpredictably.[PARAGRAPH:1]In nautical terminology, a reef is a rock, sandbar, or other feature lying beneath the surface of the water (six fathoms or less beneath low water).[PARAGRAPH:1]Many reefs result from abiotic processes-deposition of sand, wave erosion planning down rock outcrops, and other natural processes-but the best-known reefs are the coral reefs of tropical waters developed through biotic processes dominated by corals and calcareous algae. Artificial reefs such as shipwrecks are sometimes created to enhance physical complexity on generally featureless sand bottoms in order to attract a diverse assemblage of organisms, especially fish.</English>
-		<French>Reef</French>
-		<German>Reef</German>
-		<Italian>Reef</Italian>
-		<Spanish>Reef</Spanish>
+		<French>[TAB]Toutes les eaux de l'oc&#233;an ne se pr&#234;tent pas &#224; une navigation tranquille. Partout o&#249; se trouve un chapelet d'&#238;les, il y a des monts et des hauts-fonds sous-marins qui affleurent presque &#224; la surface, formant des zones de fond tr&#232;s peu profond, parsem&#233;es de rochers capables d'&#233;ventrer la coque des navires les plus solides. Les r&#233;cifs sont dangereux pour la navigation, surtout pour les navires con&#231;us pour la haute mer. Les franchir exige un timonier habile et de bonnes cartes - et m&#234;me alors, la disposition des bancs de sable et des formations coralliennes dans les hauts-fonds peut changer de fa&#231;on impr&#233;visible.[PARAGRAPH:1]En langage nautique, un r&#233;cif est un rocher, un banc de sable ou un autre relief situ&#233; sous la surface de l'eau (&#224; six brasses ou moins sous le niveau des basses eaux).[PARAGRAPH:1]Beaucoup de r&#233;cifs naissent de processus non biologiques - d&#233;p&#244;t de sable, &#233;rosion des affleurements rocheux par les vagues et autres ph&#233;nom&#232;nes naturels -, mais les plus connus sont les r&#233;cifs coralliens des eaux tropicales, form&#233;s par des processus biologiques o&#249; dominent les coraux et les algues calcaires. On cr&#233;e parfois des r&#233;cifs artificiels, par exemple avec des &#233;paves, pour donner du relief &#224; des fonds de sable plats et attirer une grande vari&#233;t&#233; d'organismes, surtout des poissons.</French>
+		<German>[TAB]Nicht jedes Gew&#228;sser l&#228;sst sich gefahrlos befahren. Wo Inselketten liegen, gibt es auch Untiefen und Erhebungen, die beinahe die Wasseroberfl&#228;che erreichen: flache Stellen voller Felsen, die selbst den stabilsten Schiffen den Rumpf aufrei&#223;en k&#246;nnen. Riffe sind f&#252;r die Seefahrt gef&#228;hrlich, besonders f&#252;r Schiffe, die f&#252;r tiefes Wasser gebaut sind. Wer sie durchqueren will, braucht einen erfahrenen Steuermann und gute Karten - und selbst dann k&#246;nnen sich Sandb&#228;nke und Korallen im seichten Wasser unvorhersehbar ver&#228;ndern.[PARAGRAPH:1]In der Seemannssprache ist ein Riff ein Felsen, eine Sandbank oder ein anderes Hindernis unter der Wasseroberfl&#228;che, h&#246;chstens sechs Faden (etwa elf Meter) unter dem Niedrigwasser.[PARAGRAPH:1]Viele Riffe entstehen ohne Zutun von Lebewesen, etwa durch Sandablagerungen oder Wellen, die Felsvorspr&#252;nge abschleifen. Die bekanntesten Riffe aber sind die Korallenriffe der tropischen Meere, die von Korallen und Kalkalgen aufgebaut werden. Manchmal schafft man auch k&#252;nstliche Riffe, etwa aus Schiffswracks, um auf kahlem Sandgrund Fische und andere Lebewesen anzusiedeln.</German>
+		<Italian>[TAB]Non tutte le acque dell'oceano permettono una navigazione tranquilla. Ovunque ci sia una catena di isole si trovano monti e rilievi sottomarini che arrivano quasi a sfiorare la superficie, creando tratti di fondale bassissimo disseminati di rocce capaci di squarciare la chiglia anche delle navi pi&#249; robuste. Le scogliere sono pericolose per la navigazione, soprattutto per le navi costruite per il mare aperto. Attraversarle richiede un timoniere abile e buone carte nautiche - e anche cos&#236; la disposizione dei banchi di sabbia e delle formazioni coralline nei bassi fondali pu&#242; cambiare in modo imprevedibile.[PARAGRAPH:1]Nel linguaggio nautico una scogliera &#232; una roccia, un banco di sabbia o un altro rilievo che si trova sotto la superficie dell'acqua (a sei braccia o meno sotto il livello della bassa marea).[PARAGRAPH:1]Molte scogliere nascono da processi non biologici - deposito di sabbia, erosione degli affioramenti rocciosi da parte delle onde e altri fenomeni naturali -, ma le pi&#249; note sono le barriere coralline delle acque tropicali, formate da processi biologici dominati da coralli e alghe calcaree. A volte si creano scogliere artificiali, per esempio con relitti di navi, per dare rilievo a fondali sabbiosi piatti e attirare una grande variet&#224; di organismi, soprattutto pesci.</Italian>
+		<Spanish>[TAB]No todas las aguas del oc&#233;ano permiten una navegaci&#243;n tranquila. All&#237; donde hay una cadena de islas hay montes y elevaciones submarinas que casi llegan a la superficie, creando zonas de fondo muy poco profundo, sembradas de rocas capaces de abrir el casco incluso de los barcos m&#225;s s&#243;lidos. Los arrecifes son peligrosos para la navegaci&#243;n, sobre todo para los barcos construidos para alta mar. Atravesarlos exige un timonel h&#225;bil y buenas cartas n&#225;uticas - y aun as&#237; la disposici&#243;n de los bancos de arena y de las formaciones de coral en los baj&#237;os puede cambiar de forma imprevisible.[PARAGRAPH:1]En el lenguaje n&#225;utico, un arrecife es una roca, un banco de arena u otro relieve situado bajo la superficie del agua (a seis brazas o menos por debajo de la bajamar).[PARAGRAPH:1]Muchos arrecifes nacen de procesos no biol&#243;gicos - dep&#243;sito de arena, erosi&#243;n de los afloramientos rocosos por las olas y otros fen&#243;menos naturales -, pero los m&#225;s conocidos son los arrecifes de coral de las aguas tropicales, formados por procesos biol&#243;gicos dominados por corales y algas calc&#225;reas. A veces se crean arrecifes artificiales, por ejemplo con pecios, para dar relieve a fondos arenosos llanos y atraer una gran variedad de organismos, sobre todo peces.</Spanish>
 		<Portuguese>Reef</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_ISLAND</Tag>
 		<English>Islands</English>
-		<French>Islands</French>
-		<German>Islands</German>
-		<Italian>Islands</Italian>
-		<Spanish>Islands</Spanish>
+		<French>&#206;les</French>
+		<German>Inseln</German>
+		<Italian>Isole</Italian>
+		<Spanish>Islas</Spanish>
 		<Portuguese>Islands</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_ISLAND_PEDIA</Tag>
 		<English>[TAB]An island is any piece of sub-continental land that is surrounded by water. Very small islands such as emergent land features on atolls can be called islets, cays or keys. A grouping of geographically or geologically related islands is called an archipelago.</English>
-		<French>Islands</French>
-		<German>Islands</German>
-		<Italian>Islands</Italian>
-		<Spanish>Islands</Spanish>
+		<French>[TAB]Une &#238;le est une terre plus petite qu'un continent et entour&#233;e d'eau. Les toutes petites &#238;les, comme les terres &#233;merg&#233;es des atolls, peuvent s'appeler &#238;lots ou cayes. Un groupe d'&#238;les li&#233;es par la g&#233;ographie ou la g&#233;ologie s'appelle un archipel.</French>
+		<German>[TAB]Eine Insel ist ein St&#252;ck Land, kleiner als ein Kontinent, das ringsum von Wasser umgeben ist. Sehr kleine Inseln, etwa auf Atollen, nennt man auch Eilande oder Kays. Eine Gruppe von Inseln, die geografisch oder geologisch zusammengeh&#246;ren, hei&#223;t Archipel.</German>
+		<Italian>[TAB]Un'isola &#232; una terra pi&#249; piccola di un continente e circondata dall'acqua. Le isole molto piccole, come le terre emerse degli atolli, si possono chiamare isolotti o cayo. Un gruppo di isole legate dalla geografia o dalla geologia si chiama arcipelago.</Italian>
+		<Spanish>[TAB]Una isla es una tierra m&#225;s peque&#241;a que un continente y rodeada de agua. Las islas muy peque&#241;as, como las tierras que emergen en los atolones, pueden llamarse islotes o cayos. Un grupo de islas unidas por la geograf&#237;a o la geolog&#237;a se llama archipi&#233;lago.</Spanish>
 		<Portuguese>Islands</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_WONDER_PYRAMIDS</Tag>
 		<English>Pyramids of Giza</English>
-		<French>Pyramids of Giza</French>
-		<German>Pyramids of Giza</German>
-		<Italian>Pyramids of Giza</Italian>
-		<Spanish>Pyramids of Giza</Spanish>
+		<French>Pyramides de Gizeh</French>
+		<German>Pyramiden von Gizeh</German>
+		<Italian>Piramidi di Giza</Italian>
+		<Spanish>Pir&#225;mides de Guiza</Spanish>
 		<Portuguese>Pyramids of Giza</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FEATURE_WONDER_PYRAMIDS_PEDIA</Tag>
 		<English>[TAB]Remnants of a long gone age, the Great Pyramids are truly spectacular. They might give inspiration to your population in the neighboring cities!</English>
-		<French>[TAB]Remnants of a long gone age, these Pyramids are truly spectacular. They might give inspiration to your population in the neighboring cities!</French>
-		<German>[TAB]Remnants of a long gone age, these Pyramids are truly spectacular. They might give inspiration to your population in the neighboring cities!</German>
-		<Italian>[TAB]Remnants of a long gone age, these Pyramids are truly spectacular. They might give inspiration to your population in the neighboring cities!</Italian>
-		<Spanish>[TAB]Remnants of a long gone age, these Pyramids are truly spectacular. They might give inspiration to your population in the neighboring cities!</Spanish>
-		<Portuguese>[TAB]Remnants of a long gone age, these Pyramids are truly spectacular. They might give inspiration to your population in the neighboring cities!</Portuguese>
+		<French>[TAB]Vestiges d'une &#233;poque depuis longtemps r&#233;volue, les grandes pyramides sont vraiment spectaculaires. Elles pourraient inspirer la population des villes voisines !</French>
+		<German>[TAB]Die Pyramiden sind Zeugen eines l&#228;ngst vergangenen Zeitalters und ein wahrhaft gewaltiger Anblick. Vielleicht befl&#252;geln sie auch die Bewohner der St&#228;dte in ihrer N&#228;he!</German>
+		<Italian>[TAB]Resti di un'epoca da tempo scomparsa, le grandi piramidi sono davvero spettacolari. Potrebbero ispirare la popolazione delle citt&#224; vicine!</Italian>
+		<Spanish>[TAB]Restos de una &#233;poca desaparecida hace mucho, las grandes pir&#225;mides son realmente espectaculares. &#161;Podr&#237;an inspirar a la poblaci&#243;n de las ciudades vecinas!</Spanish>
+		<Portuguese>[TAB]Remnants of a long gone age, the Great Pyramids are truly spectacular. They might give inspiration to your population in the neighboring cities!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_IMPROVEMENT_APIARY</Tag>
@@ -428,36 +428,54 @@
 		<Tag>TXT_KEY_RESOURCE_DISCOVERED</Tag>
 		<English>You have discovered a source of %s1_BonusName near %s2_CityName!</English>
 		<French>Vous avez d&#233;couvert une source de [COLOR_HIGHLIGHT_TEXT]%s1_BonusName[COLOR_REVERT] pr&#232;s de %s2_CityName !</French>
-		<German>Ihr habt in der N&#228;he der Stadt %s2_CityName ein Vorkommen des Bonusguts [COLOR_HIGHLIGHT_TEXT]%s1_BonusName[COLOR_REVERT] entdeckt!</German>
+		<German>Ihr habt in der N&#228;he von %s2_CityName ein Vorkommen von %s1_BonusName entdeckt!</German>
 		<Italian>Hai scoperto una risorsa di [COLOR_HIGHLIGHT_TEXT]%s1_BonusName[COLOR_REVERT] vicino a %s2_CityName!</Italian>
 		<Spanish>Hab&#233;is descubierto una fuente de [COLOR_HIGHLIGHT_TEXT]%s1_BonusName[COLOR_REVERT] cerca de %s2_CityName.</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>You have discovered a source of %s1_BonusName near %s2_CityName!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_RESOURCE_EXHAUSTED</Tag>
 		<English>A source of %s1_resource near %s2_CityName has been exhausted!</English>
 		<French>Notre source [NUM1:de:d'] [COLOR_HIGHLIGHT_TEXT]%s1_resource[COLOR_REVERT] est perdue.</French>
-		<German>Verlust der Ressource [COLOR_HIGHLIGHT_TEXT]%s1_resource[COLOR_REVERT].</German>
+		<German>Ein Vorkommen von %s1_resource in der N&#228;he von %s2_CityName ist ersch&#246;pft!</German>
 		<Italian>[COLOR_HIGHLIGHT_TEXT]%s1_resource[COLOR_REVERT] [NUM1:finito:finita].</Italian>
 		<Spanish>[NUM1:Se ha perdido el:Se ha perdido la:Se han perdido los:Se han perdido las] [COLOR_HIGHLIGHT_TEXT]%s1_resource[COLOR_REVERT].</Spanish>
-		<Portuguese></Portuguese>
+		<Portuguese>A source of %s1_resource near %s2_CityName has been exhausted!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_NO_FOREST_NO_RESOURCE</Tag>
 		<English>With the removal of the forest, the source of %s1_resource has been exhausted!</English>
-		<French>With the removal of the forest, the source of %s1_resource has been exhausted!</French>
-		<German>With the removal of the forest, the source of %s1_resource has been exhausted!</German>
-		<Italian>With the removal of the forest, the source of %s1_resource has been exhausted!</Italian>
-		<Spanish>With the removal of the forest, the source of %s1_resource has been exhausted!</Spanish>
+		<French>Avec la disparition de la for&#234;t, la source de %s1_resource s'est tarie !</French>
+		<German>Mit der Rodung des Waldes ist die Quelle von %s1_resource versiegt!</German>
+		<Italian>Con la scomparsa della foresta, la fonte di %s1_resource si &#232; esaurita!</Italian>
+		<Spanish>&#161;Con la desaparici&#243;n del bosque, la fuente de %s1_resource se ha agotado!</Spanish>
 		<Portuguese>With the removal of the forest, the source of %s1_resource has been exhausted!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_DESCRIPTION</Tag>
 		<English>Description</English>
 		<French>Description</French>
-		<German>Description</German>
-		<Italian>Description</Italian>
-		<Spanish>Description</Spanish>
+		<German>Beschreibung</German>
+		<Italian>Descrizione</Italian>
+		<Spanish>Descripci&#243;n</Spanish>
 		<Portuguese>Description</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_DENSE_FOREST_PEDIA</Tag>
+		<English>[TAB]Dense forest is old, untouched woodland with tall trees, thick undergrowth and fallen timber. In medieval Europe great stretches of such forest still covered the land, from the Ardennes and the Black Forest to the endless woods of Lithuania and Russia. Armies avoided them where they could: roads were few, ambushes easy, and the forest itself could swallow whole legions, as the Romans had learned in the Teutoburg Forest.</English>
+		<French>[TAB]La for&#234;t dense est une for&#234;t ancienne et intacte, aux arbres hauts, au sous-bois &#233;pais et pleine de bois mort. Dans l'Europe m&#233;di&#233;vale, de grandes &#233;tendues de cette for&#234;t couvraient encore le pays, des Ardennes et de la For&#234;t-Noire aux bois sans fin de Lituanie et de Russie. Les arm&#233;es les &#233;vitaient quand elles le pouvaient : les routes &#233;taient rares, les embuscades faciles, et la for&#234;t elle-m&#234;me pouvait engloutir des l&#233;gions enti&#232;res, comme les Romains l'avaient appris dans la for&#234;t de Teutobourg.</French>
+		<German>[TAB]Dichter Wald ist alter, unber&#252;hrter Wald mit hohen B&#228;umen, dichtem Unterholz und umgest&#252;rzten St&#228;mmen. Im mittelalterlichen Europa bedeckten solche W&#228;lder noch weite Landstriche, von den Ardennen und dem Schwarzwald bis zu den endlosen W&#228;ldern Litauens und Russlands. Heere mieden sie, wo sie nur konnten: Es gab kaum Wege, Hinterhalte waren leicht zu legen, und der Wald selbst konnte ganze Legionen verschlingen - das hatten schon die R&#246;mer im Teutoburger Wald erfahren.</German>
+		<Italian>[TAB]La foresta fitta &#232; un bosco antico e intatto, con alberi alti, sottobosco denso e tronchi caduti. Nell'Europa medievale grandi distese di questa foresta coprivano ancora il paese, dalle Ardenne e dalla Foresta Nera agli sterminati boschi della Lituania e della Russia. Gli eserciti le evitavano quando potevano: le strade erano poche, le imboscate facili, e la foresta stessa poteva inghiottire intere legioni, come i Romani avevano imparato nella selva di Teutoburgo.</Italian>
+		<Spanish>[TAB]El bosque denso es un bosque antiguo e intacto, con &#225;rboles altos, sotobosque espeso y troncos ca&#237;dos. En la Europa medieval grandes extensiones de este bosque cubr&#237;an a&#250;n el pa&#237;s, desde las Ardenas y la Selva Negra hasta los interminables bosques de Lituania y Rusia. Los ej&#233;rcitos los evitaban cuando pod&#237;an: los caminos eran pocos, las emboscadas f&#225;ciles, y el propio bosque pod&#237;a tragarse legiones enteras, como los romanos aprendieron en el bosque de Teutoburgo.</Spanish>
+		<Portuguese>[TAB]Dense forest is old, untouched woodland with tall trees, thick undergrowth and fallen timber. In medieval Europe great stretches of such forest still covered the land, from the Ardennes and the Black Forest to the endless woods of Lithuania and Russia. Armies avoided them where they could: roads were few, ambushes easy, and the forest itself could swallow whole legions, as the Romans had learned in the Teutoburg Forest.</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_PALM_FOREST_PEDIA</Tag>
+		<English>[TAB]Palm groves grow on the warm, dry coasts and in the river valleys of the south, from Andalusia and North Africa to the Levant. Date palms in particular were planted wherever there was water; their fruit fed travellers and caravans, and their trunks and leaves served as building material. Unlike the forests of the north, palm groves are open and easy to cross.</English>
+		<French>[TAB]Les palmeraies poussent sur les c&#244;tes chaudes et s&#232;ches et dans les vall&#233;es fluviales du sud, de l'Andalousie et de l'Afrique du Nord jusqu'au Levant. Les palmiers dattiers surtout &#233;taient plant&#233;s partout o&#249; il y avait de l'eau ; leurs fruits nourrissaient voyageurs et caravanes, et leurs troncs et leurs feuilles servaient de mat&#233;riaux de construction. Contrairement aux for&#234;ts du nord, les palmeraies sont ouvertes et faciles &#224; traverser.</French>
+		<German>[TAB]Palmenhaine wachsen an den warmen, trockenen K&#252;sten und in den Flusst&#228;lern des S&#252;dens, von Andalusien und Nordafrika bis in die Levante. Vor allem Dattelpalmen pflanzte man &#252;berall dort, wo es Wasser gab; ihre Fr&#252;chte ern&#228;hrten Reisende und Karawanen, St&#228;mme und Bl&#228;tter dienten als Baumaterial. Anders als die W&#228;lder des Nordens sind Palmenhaine licht und leicht zu durchqueren.</German>
+		<Italian>[TAB]I palmeti crescono sulle coste calde e secche e nelle valli fluviali del sud, dall'Andalusia e dall'Africa settentrionale fino al Levante. Le palme da dattero in particolare erano piantate ovunque ci fosse acqua; i loro frutti nutrivano viaggiatori e carovane, e tronchi e foglie servivano da materiale da costruzione. A differenza delle foreste del nord, i palmeti sono aperti e facili da attraversare.</Italian>
+		<Spanish>[TAB]Los palmerales crecen en las costas c&#225;lidas y secas y en los valles fluviales del sur, desde Andaluc&#237;a y el norte de &#193;frica hasta el Levante. Las palmeras datileras en particular se plantaban dondequiera que hubiera agua; sus frutos alimentaban a viajeros y caravanas, y sus troncos y hojas serv&#237;an de material de construcci&#243;n. A diferencia de los bosques del norte, los palmerales son abiertos y f&#225;ciles de atravesar.</Spanish>
+		<Portuguese>[TAB]Palm groves grow on the warm, dry coasts and in the river valleys of the south, from Andalusia and North Africa to the Levant. Date palms in particular were planted wherever there was water; their fruit fed travellers and caravans, and their trunks and leaves served as building material. Unlike the forests of the north, palm groves are open and easy to cross.</Portuguese>
 	</TEXT>
 </Civ4GameText>

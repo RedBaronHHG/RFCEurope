@@ -52,6 +52,8 @@ def ottoman_up_2(iGameTurn, iPlayer):
         iTotalPoints = iOldPoints + iNewPoints
         while iTotalPoints >= iNextJanissary:
             pCity = cities.owner(iPlayer).random_entry()
+            if pCity is None:
+                break  # HHG: no city - the loop never ended (game hang)
             if pCity is not None:
                 iTotalPoints -= iNextJanissary
                 make_unit(iPlayer, Unit.JANISSARY, pCity)
@@ -224,6 +226,22 @@ def getNumForeignCitiesOnBaltic(iPlayer, bVassal=False):
             if not bVassal or city.getOwner() != getMaster(city.getOwner()) != iPlayer:
                 iCities += 1
     return iCities
+
+
+# HHG: the foreign coastal cities on the Baltic themselves (same rule as the count above), for the Victory screen
+def getForeignCitiesOnBaltic(iPlayer, bVassal=False):
+    lBalticRects = [
+        ((56, 52), (70, 57)),
+        ((62, 58), (74, 62)),
+        ((64, 63), (79, 66)),
+        ((64, 67), (71, 72)),
+    ]
+    lCities = []
+    for start, end in lBalticRects:
+        for city in plots.rectangle(start, end).cities().coastal(5).not_owner(iPlayer).entities():
+            if not bVassal or city.getOwner() != getMaster(city.getOwner()) != iPlayer:
+                lCities.append(city)
+    return lCities
 
 
 # Absinthe: Aragonese UP

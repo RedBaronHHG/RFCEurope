@@ -1758,6 +1758,8 @@ public:
   int getProductionTraits(int i) const;          // Exposed to Python
   int getHappinessTraits(int i) const;           // Exposed to Python
   int getBuildingHappinessChanges(int i) const;  // Exposed to Python
+  int getBuildingCostModifier(int i) const;      // HHG: cost modifier (%) for the owner's buildings of class i (wonder effect)
+  int getCapitalBuildingCostModifier() const;    // HHG: cost modifier (%) in the owner's other cities for buildings the capital has
   int getPrereqNumOfBuildingClass(int i) const;  // Exposed to Python
   int getFlavorValue(int i) const;               // Exposed to Python
   int getImprovementFreeSpecialist(int i) const; // Exposed to Python
@@ -1987,6 +1989,8 @@ protected:
   //BCM: Added 21.9.09
   int **m_ppaiBonusCommerceModifier;
   //BCM: End
+  int *m_piBuildingCostModifier;      // HHG: wonder cost discounts (Borgund), by building class
+  int m_iCapitalBuildingCostModifier; // HHG: wonder cost discount (Blue Mosque)
 };
 
 //++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
@@ -2342,6 +2346,7 @@ public:
   int getDCNCondConqProvinceOfTypeNum(int iIndex) const;
   bool getDCNCondHasRespawned(int iIndex) const;
   int getDCNCondCondSpecificProvince(int iIndex) const;
+  int getProvinceLevel(int iProvince) const; // HHG: start province level of the civ (<ProvinceLevels>), 0 = none
 
   //---------------------------------------PROTECTED MEMBER VARIABLES---------------------------------
 
@@ -2416,6 +2421,7 @@ protected:
 
   mutable std::vector<CvWString> m_aszShortDescription;
   mutable std::vector<CvWString> m_aszAdjective;
+  int *m_piProvinceLevels; // HHG: per province (CIV4ProvinceInfos.xml index), PROVINCELEVEL index
 };
 
 //++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
@@ -6458,4 +6464,121 @@ protected:
   std::string m_szLoading;
   std::string m_szLoadingSlideshow;
 };
+// HHG - start: province model (2026-12-10, as RFCCW; civ province lists not read: RFCE keeps them in Python)
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//
+//  class : CvProvinceInfo
+//
+//  DESC:   a province (Provinces/CIV4ProvinceInfos.xml); iMapID = number in the province map (= Python Province id)
+//
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+class CvProvinceInfo : public CvInfoBase
+{
+public:
+  CvProvinceInfo();
+  virtual ~CvProvinceInfo();
+
+  int getMapID() const;
+  bool isWater() const;
+  bool isBarbarian() const;
+
+  bool read(CvXMLLoadUtility *pXML);
+
+protected:
+  int m_iMapID;
+  bool m_bWater;
+  bool m_bBarbarian;
+};
+
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//
+//  class : CvProvinceMapInfo
+//
+//  DESC:   the province of every plot (Maps/CIV4MapInfos.xml); rows from north to south, -1 = no province
+//
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+class CvProvinceMapInfo : public CvInfoBase
+{
+public:
+  CvProvinceMapInfo();
+  virtual ~CvProvinceMapInfo();
+
+  int getWidth() const;
+  int getHeight() const;
+  int getPlotMapID(int iX, int iY) const;
+
+  bool read(CvXMLLoadUtility *pXML);
+
+protected:
+  int m_iWidth;
+  int m_iHeight;
+  int *m_piPlotMapID; // index iY * m_iWidth + iX
+};
+
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//
+//  class : CvRegionInfo
+//
+//  DESC:   a named list of provinces (Provinces/CIV4RegionInfos.xml), e.g. the provinces of a UHV goal
+//
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+class CvRegionInfo : public CvInfoBase
+{
+public:
+  CvRegionInfo();
+  virtual ~CvRegionInfo();
+
+  int getNumProvinces() const;
+  int getProvince(int iIndex) const; // province id (CIV4ProvinceInfos.xml index)
+  int getNumTextKeys() const;        // goal texts whose %s placeholder is this list
+  const CvWString &getTextKey(int iIndex) const;
+  CvWString getProvinceList() const; // "A, B and C" with the province names of the current language
+
+  bool read(CvXMLLoadUtility *pXML);
+
+protected:
+  std::vector<int> m_aiProvinces;
+  std::vector<CvWString> m_aszTextKeys;
+};
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//
+//  class : CvProvinceLevelInfo
+//
+//  DESC:   a province level (Provinces/CIV4ProvinceLevelInfos.xml), ranked by index: NONE lowest, CORE highest
+//
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+class CvProvinceLevelInfo : public CvInfoBase
+{
+public:
+  CvProvinceLevelInfo();
+  virtual ~CvProvinceLevelInfo();
+
+  const char *getColor() const;     // overlay colour type (COLOR_...)
+  int getCultureNumerator() const;   // culture spread on a plot of this level: change * numerator / denominator
+  int getCultureDenominator() const;
+  // stability per level (HHG 2026-12-14, formerly Stability.py)
+  int getFoundingStability() const;
+  int getCityStability() const;
+  int getForeignCityStability() const;
+  int getCityLostStability() const;
+  int getCityLostSwing() const;
+  int getCityConqueredStability() const;
+  int getCityConqueredSwing() const;
+
+  bool read(CvXMLLoadUtility *pXML);
+
+protected:
+  CvString m_szColor;
+  int m_iCultureNumerator;
+  int m_iCultureDenominator;
+  int m_iFoundingStability;
+  int m_iCityStability;
+  int m_iForeignCityStability;
+  int m_iCityLostStability;
+  int m_iCityLostSwing;
+  int m_iCityConqueredStability;
+  int m_iCityConqueredSwing;
+};
+// HHG - end
+
 #endif

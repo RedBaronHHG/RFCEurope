@@ -18,31 +18,38 @@ class CvPediaCorporation:
         self.iCorporation = -1
         self.top = main
 
-        self.X_MAIN_PANE = self.top.X_PEDIA_PAGE + 20
-        self.Y_MAIN_PANE = 55
-        self.W_MAIN_PANE = 250
-        self.H_MAIN_PANE = 260
+        # HHG - start: common page layout (picture / effects / enables / Civilopedia text; was a 250 x 260 picture block with enables and effects beside it), every block as wide as the page
+        X0 = self.top.X_PEDIA_PAGE + 20
+        R = self.top.W_SCREEN - 24
+        GAP = 5
+        HALF = (R - X0 - GAP) / 2
 
-        self.W_ICON = 150
-        self.H_ICON = 150
-        self.X_ICON = self.X_MAIN_PANE + (self.W_MAIN_PANE - self.W_ICON) / 2
-        self.Y_ICON = self.Y_MAIN_PANE + (self.H_MAIN_PANE - self.H_ICON) / 2
+        self.X_MAIN_PANE = X0
+        self.Y_MAIN_PANE = 55
+        self.W_MAIN_PANE = R - X0
+        self.H_MAIN_PANE = 116
+
+        self.X_ICON = self.X_MAIN_PANE + 8
+        self.Y_ICON = self.Y_MAIN_PANE + 8
+        self.W_ICON = 100
+        self.H_ICON = 100
         self.ICON_SIZE = 64
 
-        self.X_ENABLES = self.X_MAIN_PANE + self.W_MAIN_PANE + 10
-        self.Y_ENABLES = 55
-        self.W_ENABLES = 1024 - (self.X_ENABLES) - 24
+        self.X_SPECIAL = X0
+        self.Y_SPECIAL = self.Y_MAIN_PANE + self.H_MAIN_PANE + GAP
+        self.W_SPECIAL = R - X0
+        self.H_SPECIAL = 160
+
+        self.X_ENABLES = X0
+        self.Y_ENABLES = self.Y_SPECIAL + self.H_SPECIAL + GAP
+        self.W_ENABLES = R - X0
         self.H_ENABLES = 110
 
-        self.X_SPECIAL = self.X_MAIN_PANE + self.W_MAIN_PANE + 10
-        self.Y_SPECIAL = self.Y_ENABLES + self.H_ENABLES
-        self.W_SPECIAL = 1024 - (self.X_MAIN_PANE + self.W_MAIN_PANE + 10) - 24
-        self.H_SPECIAL = self.Y_MAIN_PANE + self.H_MAIN_PANE - self.Y_SPECIAL
-
-        self.X_TEXT = self.X_MAIN_PANE
-        self.Y_TEXT = self.Y_MAIN_PANE + self.H_MAIN_PANE + 20
-        self.W_TEXT = 1024 - (self.X_MAIN_PANE) - 24
-        self.H_TEXT = 705 - self.Y_TEXT
+        self.X_TEXT = X0
+        self.Y_TEXT = self.Y_ENABLES + self.H_ENABLES + GAP
+        self.W_TEXT = R - X0
+        self.H_TEXT = 700 - self.Y_TEXT
+        # HHG - end
 
     # Screen construction function
     def interfaceScreen(self, iCorporation):
@@ -147,7 +154,7 @@ class CvPediaCorporation:
         panelName = self.top.getNextWidgetName()
         screen.addPanel(
             panelName,
-            text("TXT_KEY_PEDIA_BONUS_TRADE"),
+            text("TXT_KEY_PEDIA_ALLOWS"),  # HHG: buildings and units the company allows (was the resource-trade title "Enables" / "Handel durch")
             "",
             False,
             True,
@@ -222,7 +229,7 @@ class CvPediaCorporation:
         panelName = self.top.getNextWidgetName()
         screen.addPanel(
             panelName,
-            "",
+            text("TXT_KEY_CIVILOPEDIA_HISTORY"),  # HHG: block title (was untitled)
             "",
             True,
             True,

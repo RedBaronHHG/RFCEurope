@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 #include "CvGameCoreDLL.h"
 #include "CyPlayer.h"
 #include "CyUnit.h"
@@ -48,12 +49,13 @@ void CyPlayerPythonInterface2(python::class_<CyPlayer> &x)
       .def("setUHV2of3", &CyPlayer::setUHV2of3, "void ( bool bNewValue )")
       .def("getUHV2of3", &CyPlayer::getUHV2of3, "bool getUHV2of3()")
       .def("getUHVDescription", &CyPlayer::getUHVDescription, "str ( int )")
+      .def("getUHVText", &CyPlayer::getUHVText, "str ( int )") // HHG: goal text with its province lists
 
-      .def("setProvinceType", &CyPlayer::setProvinceType, "void ( int, int )")
-      .def("getProvinceType", &CyPlayer::getProvinceType, "int ( int )")
+      .def("setProvinceLevel", &CyPlayer::setProvinceLevel, "void ( int, int )")
+      .def("getProvinceLevel", &CyPlayer::getProvinceLevel, "int ( int )")
       .def("getProvinceCurrentState", &CyPlayer::getProvinceCurrentState, "int ( int )")
       .def("getProvinceCityCount", &CyPlayer::getProvinceCityCount, "int ( int )")
-      .def("getForeignCitiesInMyProvinceType", &CyPlayer::getForeignCitiesInMyProvinceType, "int ( int )")
+      .def("getForeignCitiesInMyProvinceLevel", &CyPlayer::getForeignCitiesInMyProvinceLevel, "int ( int )")
 
       // 3MiroStability
       .def("getStabilityBase", &CyPlayer::getStabilityBase, "int ( int )")

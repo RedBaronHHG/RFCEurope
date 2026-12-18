@@ -30,7 +30,7 @@ class CvPediaHistory:
         self.X_TEXT = self.top.X_PEDIA_PAGE + 20
         self.Y_TEXT = 95
         self.H_TEXT = 700 - self.Y_TEXT
-        self.W_TEXT = 970 - self.X_TEXT
+        self.W_TEXT = (self.top.W_SCREEN - 54) - self.X_TEXT  # HHG: right edge follows the Civilopedia width (was 970 - self.X_TEXT)
 
     # Screen construction function
     def interfaceScreen(self, iEntryId):

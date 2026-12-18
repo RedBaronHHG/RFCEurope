@@ -210,7 +210,7 @@ class CvTechChooser:
         screen.setText(
             "TechExit",
             "Background",
-            u"<font=4>EXIT</font>",
+            u"<font=4>" + text("TXT_KEY_PEDIA_SCREEN_EXIT").upper() + u"</font>",  # HHG: text key (was an English literal)
             CvUtil.FONT_RIGHT_JUSTIFY,
             self.X_EXIT,
             self.Y_EXIT,

@@ -14,6 +14,67 @@ You can find more details in the Manual and Reference folders in the mod. A copy
 
 Changes for RFCE enhancements:
 
+v1.7.0: This release fixes many defects, speeds up the turns, gives the 1200AD scenario its own goals and reworks the interface and all texts.
+
+Saves and crashes
+- Saves of 1.6.6 load in 1.7.0; saves made with 1.7.0 do not load in 1.6.6 (new data in the save)
+- Fixed a crash at launch when an XML file had a size of exactly a multiple of 4096 bytes
+- Fixed crashes when a civilization collapsed while its ships carried units, when barbarians were involved in a collapse, and when the plague hit a loaded ship
+- Reloading the autosave no longer skips the turn of the players before you (no more free re-rolls, AI production no longer lost)
+- Questions asked during the turn (city flip, religion choices, resurrection payments ...) are kept when the autosave is reloaded
+- All random decisions of the Python code use the game's random generator (reloading no longer re-rolls them)
+- Long civilization names follow the game language after loading a save
+- The WorldBuilder quick save no longer fails on signs with accented letters
+
+Gameplay fixes
+- Wonder goals of Kiev, Poland, Cordoba and the Ottomans are judged correctly (they were unwinnable or failed at once)
+- The goals of Moscow and the Dutch are checked in the 1200AD scenario
+- Portugal UHV2 checks Portugal's wars (was Bulgaria's); Prussia UHV2 counts only conquests; Poland UHV3 Kazimierz path needs 3 Orthodox buildings; Germany UHV2 stability bonus only while possible
+- Resurrection works when all the civilization's former cities are independent or barbarian; the respawn capital and its units go to the right city
+- Crusades: the army reduction factors work again (integer division), Pope voting power, favourite and counters fixed, the units sent are chosen correctly
+- Mercenaries: a gifted mercenary is no longer duplicated, AI upkeep loop cannot hang, mercenaries desert one by one until upkeep is affordable
+- Minor nations revolt in the 1200AD scenario too; barbarian revolt odds restored; Serbian revolt of 508 removed (no city could exist)
+- AI inquisitors act again; refugees go to the two most tolerant civilizations; the Counter-Reformation includes the Dutch
+- Birth culture protection works (start borders of a newborn civilization are kept) and no longer wipes scenario borders in a second game of the same session
+- A human city with an empty build queue keeps its production as overflow
+- Human war weariness no longer costs stability at peace; secession weighting of low-culture cities fixed
+- Land units on board a ship no longer defect alone in a flip or betrayal
+- Many smaller fixes (Kairouan reduction, Janissaries, Topkapi, Al-Azhar, plague spread, AI attack choice, DLL memory and bounds checks)
+
+1200AD scenario
+- Civilizations whose 500AD goals lie in the past get goals of their own era: Byzantium, France, Arabia, Bulgaria, Venice, Germany, Norway, Denmark and Kiev
+- Progress counters start with what the civilization achieved before 1200 (Scotland, Poland, Kiev)
+- Every new goal is designed to be reachable on Emperor
+- Byzantium starts with Michael VIII Palaiologos
+
+Provinces, regions and stability
+- Provinces, the province map, named regions and the province levels (core, historical, potential, contested, foreign) are XML data read by the DLL
+- Goal texts name their areas in the game language; the Victory screen lists the provinces that count
+- Province names: Sudovia, Halych; Germany UHV3 includes Carinthia; Venice UHV2 includes Constantinople
+- Shift + hover lists every civilization whose spawn zone holds the tile, with its birth year
+- The stability values of the province levels are XML data; the stability advisor (F2) explains every category in its tooltips
+- The building discounts of the Borgund Stave Church and the Blue Mosque work again (XML data)
+
+Speed
+- About 11% faster turns: unused building cost callback switched off, path finding reuses its own results, AI site evaluation skips impossible sites first
+- PythonDbg.log shows one line per turn with its duration
+
+Interface
+- Victory screen rebuilt: one block per goal with turns left, progress bars, icons, rankings, city tables and a link that shows the provinces on the map; clicking a city opens it
+- Civics screen and Civilopedia adapt their size to the screen resolution; all Civilopedia pages share one layout
+- Civilopedia: national buildings, national projects, world wonders and world projects as separate categories; every requirement is clickable; unique units and buildings on the civilization pages
+- Strategy tips of units, buildings and techs are shown again (and with Shift in the city screen)
+- Dawn of Man screen centred, camera starts on the capital
+- Civilization selection tooltip: start year, unique unit and building, unique power and goals laid out clearly
+- Optional: interface font Tahoma for better readability (see README)
+
+Texts
+- English Civilopedia pages rewritten in clear chronological order, factual errors corrected; history ends around 1800
+- Complete German translation; French, Italian and Spanish translated anew (feedback from native speakers welcome)
+- Historical period names: Franks, West Francia, France; East Francia, Roman Empire, Holy Roman Empire; Leon, Castile, Spain
+- Leader names without accented letters so that save file names work
+- Only characters the game can display (Latin-1)
+
 v1.6.6:
 
 - Can't trade city with plague

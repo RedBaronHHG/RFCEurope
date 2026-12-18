@@ -1207,6 +1207,76 @@ CvCivilizationInfo &CvGlobals::getCivilizationInfo(CivilizationTypes eCivilizati
   return *(m_paCivilizationInfo[eCivilizationNum]);
 }
 
+// HHG - start: province model (2026-12-10, as RFCCW)
+int CvGlobals::getNumProvinceInfos()
+{
+  return (int)m_paProvinceInfo.size();
+}
+
+std::vector<CvProvinceInfo *> &CvGlobals::getProvinceInfo()
+{
+  return m_paProvinceInfo;
+}
+
+CvProvinceInfo &CvGlobals::getProvinceInfo(ProvinceTypes eProvince)
+{
+  FAssert(eProvince > -1);
+  FAssert(eProvince < GC.getNumProvinceInfos());
+  return *(m_paProvinceInfo[eProvince]);
+}
+
+int CvGlobals::getNumProvinceMapInfos()
+{
+  return (int)m_paProvinceMapInfo.size();
+}
+
+std::vector<CvProvinceMapInfo *> &CvGlobals::getProvinceMapInfo()
+{
+  return m_paProvinceMapInfo;
+}
+
+CvProvinceMapInfo &CvGlobals::getProvinceMapInfo(ProvinceMapTypes eProvinceMap)
+{
+  FAssert(eProvinceMap > -1);
+  FAssert(eProvinceMap < GC.getNumProvinceMapInfos());
+  return *(m_paProvinceMapInfo[eProvinceMap]);
+}
+
+int CvGlobals::getNumRegionInfos()
+{
+  return (int)m_paRegionInfo.size();
+}
+
+std::vector<CvRegionInfo *> &CvGlobals::getRegionInfo()
+{
+  return m_paRegionInfo;
+}
+
+CvRegionInfo &CvGlobals::getRegionInfo(int iRegion)
+{
+  FAssert(iRegion > -1);
+  FAssert(iRegion < GC.getNumRegionInfos());
+  return *(m_paRegionInfo[iRegion]);
+}
+
+int CvGlobals::getNumProvinceLevelInfos()
+{ // HHG 2026-12-14: province levels
+  return (int)m_paProvinceLevelInfo.size();
+}
+
+std::vector<CvProvinceLevelInfo *> &CvGlobals::getProvinceLevelInfo()
+{
+  return m_paProvinceLevelInfo;
+}
+
+CvProvinceLevelInfo &CvGlobals::getProvinceLevelInfo(int iLevel)
+{
+  FAssert(iLevel > -1);
+  FAssert(iLevel < GC.getNumProvinceLevelInfos());
+  return *(m_paProvinceLevelInfo[iLevel]);
+}
+// HHG - end
+
 int CvGlobals::getNumLeaderHeadInfos()
 {
   return (int)m_paLeaderHeadInfo.size();
@@ -3485,6 +3555,10 @@ void CvGlobals::deleteInfoArrays()
   deleteInfoArray(m_paLeaderHeadInfo);
   deleteInfoArray(m_paTraitInfo);
   deleteInfoArray(m_paCivilizationInfo);
+  deleteInfoArray(m_paProvinceInfo);    // HHG: province model
+  deleteInfoArray(m_paProvinceMapInfo); // HHG
+  deleteInfoArray(m_paRegionInfo);      // HHG
+  deleteInfoArray(m_paProvinceLevelInfo); // HHG
   deleteInfoArray(m_paUnitArtStyleTypeInfo);
 
   deleteInfoArray(m_paVoteSourceInfo);

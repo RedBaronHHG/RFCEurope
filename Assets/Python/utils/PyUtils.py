@@ -1,8 +1,9 @@
 from bisect import bisect
 from itertools import repeat
 import operator
-from random import random
-from random import choice as _choice
+
+# HHG: Python's random module (unseeded, not in the save) was used for game decisions, so a reload rerolled them;
+# all random draws below use the game's synced random (getSorenRandNum via rand), which is stored in the save
 
 from Errors import NotTypeExpectedError
 
@@ -128,7 +129,7 @@ def choices(population, weights=None, cum_weights=None, k=1):
     n = len(population)
     if cum_weights is None:
         if weights is None:
-            return [_choice(population) for i in repeat(None, k)]
+            return [population[rand(n)] for i in repeat(None, k)]  # HHG: was random.choice
         try:
             cum_weights = list(accumulate(weights))
         except TypeError:
@@ -142,9 +143,32 @@ def choices(population, weights=None, cum_weights=None, k=1):
         raise ValueError("The number of weights does not match the population")
     total = cum_weights[-1] + 0.0  # convert to float
     if total <= 0.0:
-        raise ValueError("Total of weights must be greater than zero")
+        # HHG: was ValueError (aborted the turn's religion/crusade logic); all weights 0 -> even pick
+        return [population[rand(n)] for i in repeat(None, k)]
     hi = n - 1
-    return [population[bisect(cum_weights, random() * total, 0, hi)] for i in repeat(None, k)]
+    return [
+        population[bisect(cum_weights, rand(32768) / 32768.0 * total, 0, hi)] for i in repeat(None, k)
+    ]  # HHG: was random.random()
+
+
+# HHG - start: synced replacements for random.shuffle and random.sample
+def shuffle(lst):
+    """Shuffle the list in place (Fisher-Yates) with the game's synced random; returns None like random.shuffle."""
+    for i in range(len(lst) - 1, 0, -1):
+        j = rand(i + 1)
+        lst[i], lst[j] = lst[j], lst[i]
+
+
+def sample(population, k):
+    """Return k distinct elements (by position) of population, chosen with the game's synced random."""
+    if k > len(population):
+        raise ValueError("sample larger than population")
+    pool = list(population)
+    shuffle(pool)
+    return pool[:k]
+
+
+# HHG - end
 
 
 def choice(population, weights=None, cum_weights=None):

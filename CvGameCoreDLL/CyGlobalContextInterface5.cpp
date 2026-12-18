@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 //
 // published python interface for CyGlobalContext
 // Author - Mustafa Thamer
@@ -72,6 +73,7 @@ void CyGlobalContextPythonInterface5(python::class_<CyGlobalContext> &x)
            "int (int iCiv, int BLx, int BLy, int TRx, int TRy )")                                      // 3Miro
       .def("countCitiesLostTo", &CyGlobalContext::countCitiesLostTo, "int (int iCiv, int iNewOwner )") // 3Miro
       .def("safeMotherland", &CyGlobalContext::safeMotherland, "bool (int iCiv)")                      // 3Miro
+      .def("updateWithinSpawnDate", &CyGlobalContext::updateWithinSpawnDate, "void ()") // HHG
       .def("canSeeAllTerrain", &CyGlobalContext::canSeeAllTerrain, "bool (int iCiv, int iTerrain)")    // 3Miro
       .def("controlMostTeritory", &CyGlobalContext::controlMostTeritory,
            "bool ( int iCiv, int BLx, int BLy, int TRx, int TRy );") // 3Miro
@@ -171,12 +173,17 @@ void CyGlobalContextPythonInterface5(python::class_<CyGlobalContext> &x)
       .def("setProvinceToRegion", &CyGlobalContext::setProvinceToRegion, "void ( int, int )")
 
       .def("setCultureImmume", &CyGlobalContext::setCultureImmume, "void (int, int, int)")
-      .def("setProvinceTypeNumber", &CyGlobalContext::setProvinceTypeNumber, "void ( iNum )")
-      .def("setProvinceTypeParams", &CyGlobalContext::setProvinceTypeParams, "void (int, int, int, int, int)")
 
       .def("setVassalagaeCondition", &CyGlobalContext::setVassalagaeCondition, "void (int, int, int, int)")
 
       .def("getNumProvinceTiles", &CyGlobalContext::getNumProvinceTiles, "int ( int )")
+      .def("getNumProvinceInfos", &CyGlobalContext::getNumProvinceInfos, "int ()") // HHG
+      .def("getNumRegionInfos", &CyGlobalContext::getNumRegionInfos, "int ()") // HHG
+      .def("getRegionNumProvinces", &CyGlobalContext::getRegionNumProvinces, "int (int iRegion)") // HHG
+      .def("getRegionProvince", &CyGlobalContext::getRegionProvince, "int (int iRegion, int iIndex)") // HHG
+      .def("getNumProvinceLevelInfos", &CyGlobalContext::getNumProvinceLevelInfos, "int ()") // HHG
+      .def("getProvinceLevelInfo", &CyGlobalContext::getProvinceLevelInfo,
+           python::return_value_policy<python::reference_existing_object>(), "CvProvinceLevelInfo (int iLevel)") // HHG
       .def("getProvinceX", &CyGlobalContext::getProvinceX, "int (int, int )")
       .def("getProvinceY", &CyGlobalContext::getProvinceY, "int (int, int )")
 

@@ -25,31 +25,38 @@ class CvPediaTerrain:
         self.iTerrain = -1
         self.top = main
 
-        self.X_ICON_PANE = self.top.X_PEDIA_PAGE + 50
-        self.Y_ICON_PANE = self.top.Y_PEDIA_PAGE + 30
-        self.W_ICON_PANE = 433
-        self.H_ICON_PANE = 190
+        # HHG - start: common page layout (picture + yields / effects / Civilopedia text; was indented by 50 and ending 74 before the border, icon 150), every block as wide as the page
+        X0 = self.top.X_PEDIA_PAGE + 20
+        R = self.top.W_SCREEN - 24
+        GAP = 5
+        HALF = (R - X0 - GAP) / 2
+
+        self.X_ICON_PANE = X0
+        self.Y_ICON_PANE = self.top.Y_PEDIA_PAGE + 4
+        self.W_ICON_PANE = R - X0
+        self.H_ICON_PANE = 116
 
         self.X_ICON = self.X_ICON_PANE + 8
-        self.Y_ICON = self.Y_ICON_PANE + 20
-        self.W_ICON = 150
-        self.H_ICON = 150
+        self.Y_ICON = self.Y_ICON_PANE + 8
+        self.W_ICON = 100
+        self.H_ICON = 100
         self.ICON_SIZE = 64
 
-        self.X_STATS_PANE = self.X_ICON_PANE + 200
-        self.Y_STATS_PANE = self.Y_ICON_PANE + 60
-        self.W_STATS_PANE = 950 - self.X_STATS_PANE
-        self.H_STATS_PANE = 120
+        self.X_STATS_PANE = self.X_ICON + self.W_ICON + 10
+        self.Y_STATS_PANE = self.Y_ICON_PANE + 20
+        self.W_STATS_PANE = R - 10 - self.X_STATS_PANE
+        self.H_STATS_PANE = 90
 
-        self.X_SPECIAL_PANE = self.X_ICON_PANE
-        self.Y_SPECIAL_PANE = self.Y_ICON_PANE + 200
-        self.W_SPECIAL_PANE = 950 - self.X_SPECIAL_PANE
+        self.X_SPECIAL_PANE = X0
+        self.Y_SPECIAL_PANE = self.Y_ICON_PANE + self.H_ICON_PANE + GAP
+        self.W_SPECIAL_PANE = R - X0
         self.H_SPECIAL_PANE = 150
 
-        self.X_TEXT_PANE = self.X_ICON_PANE
-        self.Y_TEXT_PANE = self.Y_ICON_PANE + 360
-        self.W_TEXT_PANE = 950 - self.X_SPECIAL_PANE
-        self.H_TEXT_PANE = 230
+        self.X_TEXT_PANE = X0
+        self.Y_TEXT_PANE = self.Y_SPECIAL_PANE + self.H_SPECIAL_PANE + GAP
+        self.W_TEXT_PANE = R - X0
+        self.H_TEXT_PANE = 700 - self.Y_TEXT_PANE
+        # HHG - end
 
     # Screen construction function
     def interfaceScreen(self, iTerrain):

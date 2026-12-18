@@ -2473,6 +2473,14 @@ void CvUnitAI::AI_attackCityMove()
 {
   PROFILE_FUNC();
 
+  // HHG: per call, as Rhye's local bHuntCelts; was the global AI_INDEP_HUNT (never cleared: once any unit saw an
+  // independent city in its area, every attack unit of every player hunted independents; garbage after a load)
+  bool abIndepHunt[MAX_PLAYERS];
+  for (int iHunt = 0; iHunt < MAX_PLAYERS; iHunt++)
+  {
+    abIndepHunt[iHunt] = false;
+  }
+
   /*if ( ( getX() == 33) && ( getY() == 57) ){
 		GC.getGameINLINE().logMsg("   #### AI_attackCityMove HERE 1%d",getUnitType() ); // 3Miro
 	};*/
@@ -2638,7 +2646,7 @@ void CvUnitAI::AI_attackCityMove()
         if ((area()->getAreaAIType(getTeam()) != AREAAI_OFFENSIVE) &&
             (area()->getAreaAIType(getTeam()) != AREAAI_DEFENSIVE))
         {
-          AI_INDEP_HUNT[i - INDEP_START] = true;
+          abIndepHunt[i - INDEP_START] = true; // HHG: was AI_INDEP_HUNT
         };
       };
     };
@@ -2798,7 +2806,7 @@ void CvUnitAI::AI_attackCityMove()
     {
       for (int i = INDEP_START; i <= INDEP_END; i++)
       {
-        if (AI_INDEP_HUNT[i - INDEP_START] && AI_targetMinorCity(i))
+        if (abIndepHunt[i - INDEP_START] && AI_targetMinorCity(i)) // HHG: was AI_INDEP_HUNT
         {
           return;
         };
@@ -16019,6 +16027,14 @@ bool CvUnitAI::AI_retreatToCity(bool bPrimary, bool bAirlift, int iMaxPath)
     if (getGroup()->alwaysInvisible())
     {
       break;
+    }
+
+    // HHG: speed (behaviour-identical) - for a group that can fight, pass 1 repeats pass 0 exactly (same flags 0, same
+    // turn limit, and the acceptance test is already true in pass 0 through canFight), so it cannot find what pass 0
+    // did not: go on with pass 2
+    if (iPass == 0 && getGroup()->canFight())
+    {
+      iPass = 1;
     }
   }
 

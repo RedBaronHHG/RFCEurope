@@ -1,5 +1,6 @@
+# HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 from CvPythonExtensions import *
-from Core import civilizations, log, year
+from Core import civilizations, debug, year
 from CoreTypes import (
     Modifier,
     City,
@@ -9,7 +10,7 @@ from CoreTypes import (
     Feature,
     Promotion,
     Terrain,
-    ProvinceType,
+    ProvinceLevel,
     Religion,
     Improvement,
     Project,
@@ -34,13 +35,13 @@ gc = CyGlobalContext()
 
 @handler("GameStart")
 def setup_gamestart():
-    log("GameStart")
+    debug("game", "Modifiers: game start")
     setup()
 
 
 @handler("OnLoad")
 def setup_on_load():
-    log("OnLoad")
+    debug("game", "Modifiers: game load")
     setup()
 
 
@@ -57,7 +58,7 @@ def setup():
     set_religion_benefit()
     set_historical_enemies()
     set_other_parameters()
-    log("Modifiers.setup()")
+    debug("game", "Modifiers.setup()")
 
 
 def set_modifiers():
@@ -439,8 +440,8 @@ def set_other_parameters():
     # 	if the third parameter is -1: cannot Vassalize, 0: has to satisfy a condition (default), 1 can Vassalize without conditions
     # 	the condition is that either one of the players needs to have a city in a province that the other players considers >= the last parameter
     # 	the default for the last parameter is 0, we should call this at least once to set the parameter (it is the same for all players)
-    gc.setVassalagaeCondition(Civ.CORDOBA, Civ.ARABIA, 1, ProvinceType.CONTESTED)
-    gc.setVassalagaeCondition(Civ.ARABIA, Civ.CORDOBA, 1, ProvinceType.CONTESTED)
+    gc.setVassalagaeCondition(Civ.CORDOBA, Civ.ARABIA, 1, ProvinceLevel.CONTESTED)
+    gc.setVassalagaeCondition(Civ.ARABIA, Civ.CORDOBA, 1, ProvinceLevel.CONTESTED)
 
     # block foundation of Protestantism except by a Catholic player
     gc.setParentSchismReligions(Religion.CATHOLICISM, Religion.PROTESTANTISM)

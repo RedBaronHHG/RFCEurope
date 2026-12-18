@@ -11,6 +11,7 @@ from Core import (
     turn,
     year,
     cities,
+    plots,  # HHG
 )
 from CoreTypes import (
     Building,
@@ -19,19 +20,34 @@ from CoreTypes import (
     Colony,
     Company,
     Project,
+    ProvinceLevel,  # HHG
     ProvinceStatus,
     Religion,
     Specialist,
     Improvement,
     Bonus,
     Province,
+    Technology,  # HHG
+    Civic,  # HHG
+    Wonder,  # HHG
+    Modifier,  # HHG: Morocco UHV2 culture per turn
 )
 import CvUtil
+import traceback  # HHG
+import re  # HHG
 from LocationsData import CITIES, COLONY_LOCATIONS
 import PyHelpers
 from RFCUtils import getNumberCargoShips, getMostAdvancedCiv
 import Victory
 import UniquePowers
+
+
+# HHG - start: name keys with German case forms ("Osmanen:Die Osmanen:...") show all forms through text(); take the first
+def nameText(key):
+    return text(key).split(":")[0]
+
+
+# HHG - end
 
 PyPlayer = PyHelpers.PyPlayer
 
@@ -44,6 +60,30 @@ UN_RESOLUTION_SCREEN = 2
 UN_MEMBERS_SCREEN = 3
 COLONY_SCREEN = 4
 
+
+
+# HHG: province colours of the goal lists and the map (held / partly held / foreign / no city)
+STATE_HELD = 0
+STATE_PART = 1
+STATE_FOREIGN = 2
+STATE_EMPTY = 3
+CITY_JUMP = 7800  # HHG: widget data of a goal city icon (data2 = index into lCityJumps)
+PROVINCE_JUMP = 7803  # HHG: widget data of a clickable province name (data2 = province id)
+HEADING_HELP = 7802  # HHG: widget data of a goal hint on a row label / the turn counter (data2 = index into Victory.lHeadingHelp)
+SHARE_HELP = 7801  # HHG: widget data of a share bar (data2 = index into Victory.lShareBarHelp; CvGameUtils.getWidgetHelp)
+STATE_RGB = {STATE_HELD: u"0,255,0", STATE_PART: u"255,215,0", STATE_FOREIGN: u"255,54,6", STATE_EMPTY: u"160,160,160"}
+OWN_RGB = u"255,255,0"  # HHG: your own city / civ in ranking lines and value lists (COLOR_YELLOW, user 2026-12-11)
+RANK_SEP = u" %c " % 183  # HHG: separator between the entries of a ranking line (Latin-1 middle dot)
+STATE_MAP_COLOR = {STATE_HELD: "COLOR_GREEN", STATE_PART: "COLOR_YELLOW", STATE_FOREIGN: "COLOR_RED", STATE_EMPTY: "COLOR_GREY"}
+# HHG: religion colours of the split bars (-1 = no religion / pagan)
+RELIGION_RGB = {
+    Religion.PROTESTANTISM: (60, 110, 230),
+    Religion.ISLAM: (40, 170, 60),
+    Religion.CATHOLICISM: (235, 200, 50),
+    Religion.ORTHODOXY: (160, 80, 200),
+    Religion.JUDAISM: (90, 200, 230),
+    -1: (150, 150, 150),
+}
 
 class CvVictoryScreen:
     "Keeps track of victory conditions"
@@ -107,13 +147,40 @@ class CvVictoryScreen:
         self.SETTINGS_PANEL_HEIGHT = 500
 
         self.nWidgetCount = 0
+        # HHG: goal blocks (2026-12-11): heading above a blue box; in the box the state symbol as bullet and one text
+        # block (list, progress, other texts, grey help last); see layoutGoals / drawCleanerVictoryConditions
+        self.H_GOAL_ROW = 44  # HHG: was 50 (user 2026-12-18: room for a two-line province list, POL2)
+        self.W_GOAL_BAR = 500
+        self.H_GOAL_BAR = 27  # HHG: as RFC (was 24)
+        self.GOAL_BUTTON_SIZE = 40  # HHG: was 46
+        self.W_GOAL_BUTTON_STEP = 44  # HHG: one icon of the goal row incl. its gap (was 50)
+        self.GOAL_CHAIN_SEP = u"<font=3>%c</font>" % 187  # HHG: separator in an icon chain (Latin-1 "double angle")
+        self.W_GOAL_CHAIN_SEP = 24  # HHG: room for the separator
+        self.X_GOAL_TEXT = 56  # HHG: text block of a goal box (right of the bullet)
+        self.H_GOAL_LINE = 22  # HHG: one text line (game font ~20-22 px; was 18)
+        self.H_PROV_LINE_STEP = 18  # HHG (user 2026-12-18): from one province list line to the wrapped next one
+        self.Y_GOAL_BOX_PAD = 10  # HHG: margin above and below the lines of a goal box (was 6)
+        self.H_GOAL_HEADING = 48  # HHG: heading panel: margin 2 + goal sentence 2 lines 44 + margin 2
+        self.H_GOAL_GREY_LINE = 17  # HHG: one grey help line in the box (small font)
+        self.X_COL2 = 220  # HHG: x of column 2 (sub-goals) in the box, set per language in layoutGoals
+        self.H_GOAL_BOX = 114  # HHG: every goal box (user 2026-12-11): margin 10 + icon row 44 (was 50) + 2 text lines 44 + margin 10
+        self.X_GOAL_BAR = 300  # HHG: every bar starts here in its box, as in RFC
+        self.H_GOAL_GAP = 2  # HHG: between two goal blocks (was 6; user 2026-12-18: smaller with the title inside the box)
+        self.W_GOAL_BAR2 = 340  # HHG: width of each bar when several stand side by side (two fit from x 300)
+        self.H_AREA_VC_MIN = 60  # HHG: lowest victory condition table below the goal blocks (it must end above the bottom bar)
+        self.Y_GOALS_TOP = 60  # HHG: below the top bar (0-55)
+        self.H_UHV_TITLE = 26  # HHG (user 2026-12-18): title line of the historical victory above the goal blocks
+        self.lGoalLayout = []
+        self.dExtras = {}
+        self.lCityJumps = []  # HHG
+        self.lHelpTexts = ["", "", ""]
         self.iActivePlayer = -1
         self.bVoteTab = False
 
         self.iScreen = VICTORY_CONDITION_SCREEN
 
         self.X_UHV1 = 8
-        self.Y_UHV1 = 334
+        self.Y_UHV1 = self.Y_AREA - 15  # HHG: UHV panels first, as in RFC and the other mods (was 334, below the table)
         self.W_UHV1 = 1010
         self.H_UHV1 = 129
 
@@ -126,6 +193,11 @@ class CvVictoryScreen:
         self.Y_UHV3 = self.Y_UHV2 + 127
         self.W_UHV3 = self.W_UHV1
         self.H_UHV3 = self.H_UHV1
+
+        # HHG: victory condition table below the UHV panels (was at Y_AREA, above them); same height, same bottom edge
+        self.Y_AREA_VC = self.Y_UHV3 + self.H_UHV3 + 2 + 15
+        self.Y_TABLE_BOTTOM = self.Y_AREA_VC + self.H_AREA  # HHG: the table ends here; its top follows the goal blocks
+        self.H_AREA_VC = self.H_AREA
 
     def getScreen(self):
         return CyGInterfaceScreen(self.SCREEN_NAME, self.screenId)
@@ -142,6 +214,7 @@ class CvVictoryScreen:
             return
         screen.setRenderInterfaceOnly(True)
         screen.showScreen(PopupStates.POPUPSTATE_IMMEDIATE, False)
+        Victory.clearGoalProvinces()  # HHG: opening the screen removes a goal's map colouring
 
         self.iActivePlayer = CyGame().getActivePlayer()
         if self.iScreen == -1:
@@ -265,7 +338,7 @@ class CvVictoryScreen:
             screen.setText(
                 self.COLONY_TAB_ID,
                 "",
-                font_text(text("Colonies").upper(), fontsize=4),
+                font_text(text("TXT_KEY_UHV_COLONIES").upper(), fontsize=4),  # HHG: was the literal "Colonies"
                 CvUtil.FONT_CENTER_JUSTIFY,
                 xLink,
                 self.Y_LINK,
@@ -279,7 +352,7 @@ class CvVictoryScreen:
             screen.setText(
                 self.COLONY_TAB_ID,
                 "",
-                font_text(colortext("Colonies", "COLOR_YELLOW").upper(), fontsize=4),
+                font_text(colortext("TXT_KEY_UHV_COLONIES", "COLOR_YELLOW").upper(), fontsize=4),  # HHG: was the literal "Colonies"
                 CvUtil.FONT_CENTER_JUSTIFY,
                 xLink,
                 self.Y_LINK,
@@ -1311,6 +1384,7 @@ class CvVictoryScreen:
 
         self.deleteAllWidgets()
         screen = self.getScreen()
+        self.layoutGoals()  # HHG: the goal blocks first; the table starts below the last one
 
         # Start filling in the table below
         screen.addPanel(
@@ -1320,9 +1394,9 @@ class CvVictoryScreen:
             False,
             False,
             self.X_AREA - 8,
-            self.Y_AREA - 15,
+            self.Y_AREA_VC - 15,  # HHG: was self.Y_AREA - 15
             self.W_AREA + 20,
-            self.H_AREA + 22,
+            self.H_AREA_VC + 22,  # HHG: was self.H_AREA + 22
             PanelStyles.PANEL_STYLE_BLUE50,
         )
         szTable = self.getNextWidgetName()
@@ -1330,9 +1404,9 @@ class CvVictoryScreen:
             szTable,
             6,
             self.X_AREA,
-            self.Y_AREA,
+            self.Y_AREA_VC,  # HHG: was self.Y_AREA
             self.W_AREA,
-            self.H_AREA,
+            self.H_AREA_VC,  # HHG: was self.H_AREA
             False,
             False,
             32,
@@ -2358,10 +2432,27 @@ class CvVictoryScreen:
             i -= 1
 
         self.nWidgetCount = 0
+        for iGoal in range(3):  # HHG: the named map links of the goal panels
+            screen.deleteWidget("UHVMapLink%d" % iGoal)
 
     # handle the input for this screen...
+    # HHG: a goal city clicked (icon, 3D view, table cell): F10 closes; an own city opens its city screen (closing it
+    # returns to the map, as the other screens do - user 2026-12-17), a foreign city centres the map
+    def jumpToCity(self, iIndex):
+        x, y = self.lCityJumps[iIndex]
+        self.getScreen().hideScreen()
+        pPlot = CyMap().plot(x, y)
+        if pPlot.isCity() and pPlot.getPlotCity().getOwner() == self.iActivePlayer:
+            CyInterface().selectCity(pPlot.getPlotCity(), True)  # CyCity
+        else:
+            CyCamera().JustLookAtPlot(pPlot)
+        return 1
+
     def handleInput(self, inputClass):
         if inputClass.getNotifyCode() == NotifyCode.NOTIFY_LISTBOX_ITEM_SELECTED:
+            # HHG: a cell of a goal city table (the table reports a selection, not a click)
+            if inputClass.getData1() == CITY_JUMP and 0 <= inputClass.getData2() < len(self.lCityJumps):
+                return self.jumpToCity(inputClass.getData2())
             if inputClass.getFunctionName() == self.DEBUG_DROPDOWN_ID:
                 szName = self.DEBUG_DROPDOWN_ID
                 iIndex = self.getScreen().getSelectedPullDownID(szName)
@@ -2369,6 +2460,31 @@ class CvVictoryScreen:
                 self.iScreen = VICTORY_CONDITION_SCREEN
                 self.showVictoryConditionScreen()
         elif inputClass.getNotifyCode() == NotifyCode.NOTIFY_CLICKED:
+            # HHG: goal city icon or 3D view
+            if inputClass.getData1() == CITY_JUMP and 0 <= inputClass.getData2() < len(self.lCityJumps):
+                return self.jumpToCity(inputClass.getData2())
+            # HHG: a province name (user 2026-12-11): close the screen and centre the map on the province
+            if inputClass.getData1() == PROVINCE_JUMP:
+                iProv = inputClass.getData2()
+                pPlot = self.getProvinceCentre(iProv)
+                if pPlot is not None:
+                    self.getScreen().hideScreen()
+                    CyCamera().JustLookAtPlot(pPlot)
+                    # (user 2026-12-11) the province coloured in its goal state colour; removed when F10 opens again
+                    # or at the next turn start
+                    szColor = "COLOR_YELLOW"
+                    for dGoal in self.dExtras.values():
+                        for iLoop, szLoop in dGoal["provinces"]:
+                            if iLoop == iProv:
+                                szColor = szLoop
+                    Victory.showGoalOverlay([(iProv, szColor)], [])
+                return 1
+            # HHG: "show on map" of a goal: close the screen and colour the goal's provinces / plots on the map
+            if inputClass.getFunctionName() == "UHVMapLink" and self.dExtras.has_key(inputClass.getID()):
+                dExtras = self.dExtras[inputClass.getID()]
+                self.getScreen().hideScreen()
+                Victory.showGoalOverlay(dExtras["provinces"], dExtras["plots"])
+                return 1
             if inputClass.getFunctionName() == self.VC_TAB_ID:
                 self.iScreen = VICTORY_CONDITION_SCREEN
                 self.showVictoryConditionScreen()
@@ -2401,400 +2517,349 @@ class CvVictoryScreen:
         return
 
     def getCivHelpsTexts(self):
+        # HHG: only the active civ's function is called (was: all 28 built every time); it also fills self.dExtras
+        self.resetExtras()
         dCivs = {
-            Civ.BYZANTIUM: self.getByzantiumText(),
-            Civ.FRANCE: self.getFrankiaText(),
-            Civ.ARABIA: self.getArabiaText(),
-            Civ.BULGARIA: self.getBulgariaText(),
-            Civ.CORDOBA: self.getCordobaText(),
-            Civ.VENECIA: self.getVeneciaText(),
-            Civ.BURGUNDY: self.getBurgundyText(),
-            Civ.GERMANY: self.getGermanyText(),
-            Civ.NOVGOROD: self.getNovgorodText(),
-            Civ.NORWAY: self.getNorwayText(),
-            Civ.KIEV: self.getKievText(),
-            Civ.HUNGARY: self.getHungaryText(),
-            Civ.CASTILE: self.getSpainText(),
-            Civ.DENMARK: self.getDenmarkText(),
-            Civ.SCOTLAND: self.getScotlandText(),
-            Civ.POLAND: self.getPolandText(),
-            Civ.GENOA: self.getGenoaText(),
-            Civ.MOROCCO: self.getMoroccoText(),
-            Civ.ENGLAND: self.getEnglandText(),
-            Civ.PORTUGAL: self.getPortugalText(),
-            Civ.ARAGON: self.getAragonText(),
-            Civ.SWEDEN: self.getSwedenText(),
-            Civ.PRUSSIA: self.getPrussiaText(),
-            Civ.LITHUANIA: self.getLithuaniaText(),
-            Civ.AUSTRIA: self.getAustriaText(),
-            Civ.OTTOMAN: self.getTurkeyText(),
-            Civ.MOSCOW: self.getMoscowText(),
-            Civ.DUTCH: self.getDutchText(),
+            Civ.BYZANTIUM: self.getByzantiumText,
+            Civ.FRANCE: self.getFrankiaText,
+            Civ.ARABIA: self.getArabiaText,
+            Civ.BULGARIA: self.getBulgariaText,
+            Civ.CORDOBA: self.getCordobaText,
+            Civ.VENECIA: self.getVeneciaText,
+            Civ.BURGUNDY: self.getBurgundyText,
+            Civ.GERMANY: self.getGermanyText,
+            Civ.NOVGOROD: self.getNovgorodText,
+            Civ.NORWAY: self.getNorwayText,
+            Civ.KIEV: self.getKievText,
+            Civ.HUNGARY: self.getHungaryText,
+            Civ.CASTILE: self.getSpainText,
+            Civ.DENMARK: self.getDenmarkText,
+            Civ.SCOTLAND: self.getScotlandText,
+            Civ.POLAND: self.getPolandText,
+            Civ.GENOA: self.getGenoaText,
+            Civ.MOROCCO: self.getMoroccoText,
+            Civ.ENGLAND: self.getEnglandText,
+            Civ.PORTUGAL: self.getPortugalText,
+            Civ.ARAGON: self.getAragonText,
+            Civ.SWEDEN: self.getSwedenText,
+            Civ.PRUSSIA: self.getPrussiaText,
+            Civ.LITHUANIA: self.getLithuaniaText,
+            Civ.AUSTRIA: self.getAustriaText,
+            Civ.OTTOMAN: self.getTurkeyText,
+            Civ.MOSCOW: self.getMoscowText,
+            Civ.DUTCH: self.getDutchText,
         }
-        lHelpTexts = dCivs[self.iActivePlayer]
-        return lHelpTexts
+        try:
+            return dCivs[self.iActivePlayer]()
+        except:
+            # a display error must not break the screen: the goal panels then show their goal text only
+            traceback.print_exc()
+            self.resetExtras()
+            return self.getEmptyTexts()
+
+    def getHelpLine(self, sKey):
+        return u"<font=2><color=142,148,124>" + text(sKey) + u"</color></font>\n"  # HHG: small font for the grey help line
+
+    def getBarCityCulture(self, city):
+        return city.getCulture(city.getOwner())
 
     def getByzantiumText(self):
         iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        tProvsToCheck = Victory.tByzantiumControl
-        iNumCities = 0
-        for iProv in tProvsToCheck:
-            iNumCities += pPlayer.getProvinceCityCount(iProv)
-        sText1 += (
-            text("TXT_KEY_UHV_CITIES_CONTROLLED")
-            + " "
-            + self.determineColor(iNumCities >= 6, str(iNumCities))
-        )
-        # UHV2
-        sText2 += self.getProvinceString(Victory.tByzantiumControlII)
-        # UHV3
-        tConstantinople = civilization(iPlayer).location.capital
-        pConstantinople = gc.getMap().plot(tConstantinople[0], tConstantinople[1]).getPlotCity()
-        sConstantinopleName = text("TXT_KEY_CITY_NAME_CONSTANTINOPLE")
-        if self.checkCity(tConstantinople, iPlayer, sConstantinopleName) == -1:
-            # size
-            sLargest = sConstantinopleName + " " + text("TXT_KEY_UHV_IS_LARGEST")
-            sNotLargest = sConstantinopleName + " " + text("TXT_KEY_UHV_IS_NOT_LARGEST")
-            bIsLargest = gc.isLargestCity(tConstantinople[0], tConstantinople[1])
-            sText3 += self.determineColor(bIsLargest, sLargest, sNotLargest)
-            iTopCompetitorData = gc.getLargestOtherCity(tConstantinople[0], tConstantinople[1])
-            if iTopCompetitorData > -1:
-                pTopCompetitorCity = (
-                    gc.getMap()
-                    .plot((iTopCompetitorData / 10000) % 100, (iTopCompetitorData / 100) % 100)
-                    .getPlotCity()
-                )
-                iTopCompetitorPop = iTopCompetitorData % 100
-                sTopCompetitorName = pTopCompetitorCity.getName()
-                sText3 += (
-                    ""
-                    + "   (Top competitor: "
-                    + sTopCompetitorName
-                    + ", size "
-                    + self.determineColor(bIsLargest, iTopCompetitorPop)
-                    + ")"
-                )
-            # culture
-            sCultural = sConstantinopleName + " " + text("TXT_KEY_UHV_IS_CULTURAL")
-            sNotCultural = sConstantinopleName + " " + text("TXT_KEY_UHV_IS_NOT_CULTURAL")
-            bIsTopCulture = gc.isTopCultureCity(tConstantinople[0], tConstantinople[1])
-            sText3 += "\n" + self.determineColor(bIsTopCulture, sCultural, sNotCultural)
-            iTopCompetitorData = gc.getTopCultureOtherCity(tConstantinople[0], tConstantinople[1])
-            if iTopCompetitorData > -1:
-                pTopCompetitorCity = (
-                    gc.getMap()
-                    .plot((iTopCompetitorData / 100) % 1000, iTopCompetitorData % 100)
-                    .getPlotCity()
-                )
-                iTopCompetitorCulture = iTopCompetitorData / 100000
-                sTopCompetitorName = pTopCompetitorCity.getName()
-                sText3 += (
-                    ""
-                    + "   (Top competitor: "
-                    + sTopCompetitorName
-                    + ", culture "
-                    + self.determineColor(bIsTopCulture, iTopCompetitorCulture)
-                    + ")"
-                )
+        # UHV1: 6 cities in the listed provinces (1200AD start: a golden age by 1347 - Great People of different types)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            pPlayer = gc.getPlayer(iPlayer)
+            # the Great People symbol as the bar's label (user 2026-12-12: any kind counts)
+            self.addBar(
+                0, pPlayer.unitsGoldenAgeReady(), pPlayer.unitsRequiredForGoldenAge(), u"", None, self.measureIcon("greatpeople")
+            )
         else:
-            sText3 += self.checkCity(tConstantinople, iPlayer, sConstantinopleName)
-        # gold
-        sText3 += "\n" + self.RichestString()
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+            sText1 += self.getCityProvinceString(Victory.tByzantiumControl, 0, 6)
+        # UHV2
+        sText2 += self.getProvinceString(Victory.getByzantiumControlII(), 1)  # HHG: 1200AD list where it applies
+        # UHV3: Constantinople largest and most cultured city, richest civ
+        # HHG (goal kind 7): 3D view of the city, one ranking line per measure (own capital: no owner line)
+        tConstantinople = civilization(iPlayer).location.capital
+        self.setCityView(2, tConstantinople)
+        sText3 += self.getCityRankingString(text("TXT_KEY_UHV_RANK_SIZE"), tConstantinople, lambda city: city.getPopulation())
+        sText3 += "\n" + self.getCityRankingString(
+            text("TXT_KEY_UHV_RANK_CULTURE"), tConstantinople, self.getBarCityCulture, self.measureIcon("culture")
+        )
+        sText3 += "\n" + self.getCivRankingString(
+            text("TXT_KEY_UHV_GOLD"), lambda i: gc.getPlayer(i).getGold(), None, None, self.measureIcon("gold")
+        )
+        return [sText1, sText2, sText3]
 
     def getFrankiaText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        sText1 += self.getProvinceString(Victory.tFrankControl)
+        # UHV1 (1200AD start: The Hundred Years' War)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            sText1 += self.getProvinceString(Victory.tFranceControl1200AD, 0)
+        else:
+            sText1 += self.getProvinceString(Victory.tFrankControl, 0)
         # UHV2
         tPlot = CITIES[City.JERUSALEM]
-        sText2 += self.checkCity(tPlot, iPlayer, text("TXT_KEY_UHV_JERUSALEM"), True)
-        # UHV3
-        sText3 += self.getNumColoniesString(5)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        self.setCityView(1, tPlot)  # HHG: goal kind 6
+        sText2 += self.getOwnerLine(tPlot)
+        # UHV3: 5 colonies
+        self.addColonySlots(2, 5)
+        return [sText1, sText2, sText3]
 
     def getArabiaText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        sText1 += self.getProvinceString(Victory.tArabiaControlI)
-        # sText1 += self.getMultiProvinceString([(vic.tArabiaControlI, year(955)), (vic.tArabiaControlII, year(1291))])
-        # UHV2
-        iMostAdvancedCiv = getMostAdvancedCiv()
-        if iMostAdvancedCiv != -1:
-            pMostAdvancedCiv = gc.getPlayer(iMostAdvancedCiv)
-            sCivShortName = str(pMostAdvancedCiv.getCivilizationShortDescriptionKey())
-            sText2 += (
-                text("TXT_KEY_UHV_MOST_ADVANCED_CIV")
-                + ": "
-                + self.determineColor(iMostAdvancedCiv == iPlayer, text(sCivShortName))
-            )
+        # UHV1 (1200AD start: The Jihad - 25 units of Christian civilizations destroyed)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            self.addBar(0, gc.getPlayer(self.iActivePlayer).getUHVCounter(0), 25, text("TXT_KEY_UHV_BAR_UNITS_DESTROYED"))
         else:
-            sText2 += (
-                text("TXT_KEY_UHV_MOST_ADVANCED_CIV")
-                + ": "
-                + u"<color=255,54,6>%s</color>" % (text("TXT_KEY_UHV_NO_MOST_ADVANCED_CIV"))
-            )
-        sText2 += "\n" + self.getProvinceString(Victory.tArabiaControlII)
-        # UHV3
-        iPerc = gc.getGame().calculateReligionPercent(Religion.ISLAM)
-        sPerc = str(iPerc) + "%"
-        sText3 += text("TXT_KEY_UHV_ISLAM") + ": " + self.determineColor(iPerc > 35, sPerc)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+            sText1 += self.getProvinceString(Victory.tArabiaControlI, 0)
+        # UHV2: provinces + most advanced civilization
+        sText2 += self.getProvinceString(Victory.tArabiaControlII, 1)
+        sText2 += "\n" + self.getCivRankingString(text("TXT_KEY_UHV_RANK_TECHS"), self.getNumTechs, civilizations().main().ids())
+        # UHV3: Islam in 35% of Europe's population
+        dShares = {}
+        for iReligion in range(gc.getNumReligionInfos()):
+            dShares[iReligion] = gc.getGame().calculateReligionPercent(iReligion)
+        self.addShareBar(2, dShares, Religion.ISLAM, text("TXT_KEY_UHV_SEG_POPULATION", u"").strip(), u" / 35%")  # HHG
+        return [sText1, sText2, sText3]
+
+    def getNumTechs(self, iCiv):
+        pTeam = gc.getTeam(gc.getPlayer(iCiv).getTeam())
+        iCount = 0
+        for iTech in range(gc.getNumTechInfos()):
+            if pTeam.isHasTech(iTech):
+                iCount += 1
+        return iCount
 
     def getBulgariaText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
+        pPlayer = gc.getPlayer(self.iActivePlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        sText1 += self.getProvinceString(Victory.tBulgariaControl)
-        # UHV2
-        iFaith = pPlayer.getFaith()
-        sText2 += (
-            text("TXT_KEY_UHV_FAITH_POINTS")
-            + ": "
-            + self.determineColor(iFaith >= 100, str(iFaith))
-        )
-        # UHV3
-        sText3 = (
-            "\n"
-            + u"<color=142,148,124>"
-            + text("TXT_KEY_UHV_BUL3_HELP")
-            + u"</color>"
-            + u"<font=1>\n\n</font>"
-        )
-        iGoal = pPlayer.getUHV(2)
-        sText3 += self.determineColor(iGoal != 0, text("TXT_KEY_UHV_NO_CITIES_LOST"))
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        # UHV1 (1200AD start: Lord of Thrace - Thrace by 1304)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            sText1 += self.getProvinceString(Victory.tBulgariaControl1200AD, 0)
+        else:
+            sText1 += self.getProvinceString(Victory.tBulgariaControl, 0)
+        # UHV2: 100 Orthodox faith points (1200AD start: The Tarnovo School - Tarnovo + the cathedral icon)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            self.addCityButton(1, Victory.tTarnovo)
+            iHave = 0
+            if Victory.hasTarnovoCathedral():
+                iHave = 1
+            self.addBuildingSlots(1, Building.ORTHODOX_CATHEDRAL, 1, iHave)
+        else:
+            self.addBar(1, pPlayer.getFaith(), Victory.getBulgariaFaithTarget(), u"", None, self.measureIcon("faith"))
+        # UHV3: lose no city
+        sText3 = self.getHelpLine("TXT_KEY_UHV_BUL3_HELP")  # HHG (goal kind 13a): only the turns left
+        return [sText1, sText2, sText3]
 
     def getCordobaText(self):
         iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
+        # UHV1: Cordoba the largest city
         tCordoba = civilization(iPlayer).location.capital
-        pCordoba = gc.getMap().plot(tCordoba[0], tCordoba[1]).getPlotCity()
-        sCordobaName = text("TXT_KEY_CITY_NAME_CORDOBA")
-        if self.checkCity(tCordoba, iPlayer, sCordobaName) == -1:
-            sLargest = sCordobaName + " " + text("TXT_KEY_UHV_IS_LARGEST")
-            sNotLargest = sCordobaName + " " + text("TXT_KEY_UHV_IS_NOT_LARGEST")
-            bIsLargest = gc.isLargestCity(tCordoba[0], tCordoba[1])
-            sText1 += self.determineColor(bIsLargest, sLargest, sNotLargest)
-            iTopCompetitorData = gc.getLargestOtherCity(tCordoba[0], tCordoba[1])
-            if iTopCompetitorData > -1:
-                pTopCompetitorCity = (
-                    gc.getMap()
-                    .plot((iTopCompetitorData / 10000) % 100, (iTopCompetitorData / 100) % 100)
-                    .getPlotCity()
-                )
-                iTopCompetitorPop = iTopCompetitorData % 100
-                sTopCompetitorName = pTopCompetitorCity.getName()
-                # sText1 += "\n" + "Top competitor: " + sTopCompetitorName + " (size %i)" %(iTopCompetitorPop)
-                sText1 += (
-                    "\n"
-                    + "Top competitor: "
-                    + sTopCompetitorName
-                    + ", size "
-                    + self.determineColor(bIsLargest, iTopCompetitorPop)
-                )
-        else:
-            sText1 += self.checkCity(tCordoba, iPlayer, sCordobaName)
-        # UHV2
-        sText2 += self.getWonderString(Victory.tCordobaWonders)
+        self.setCityView(0, tCordoba)  # HHG: goal kind 7
+        sText1 += self.getCityRankingString(text("TXT_KEY_UHV_RANK_SIZE"), tCordoba, lambda city: city.getPopulation())
+        # UHV2: three named wonders
+        for iWonder in Victory.tCordobaWonders:
+            self.addBuildingSlots(1, iWonder, 1)
         # UHV3
-        sText3 += self.getReligionProvinceString(Victory.tCordobaIslamize, Religion.ISLAM, 1)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        sText3 += self.addReligionCityTable(2, Victory.tCordobaIslamize, Religion.ISLAM, False)  # HHG: goal kind 5
+        return [sText1, sText2, sText3]
 
     def getVeneciaText(self):
         iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        sText1 += self.getProvinceString(Victory.tVenetianControl)
-        # UHV2
-        tConstantinople = civilization(Civ.BYZANTIUM).location.capital
-        sText2 += self.checkCity(
-            tConstantinople, iPlayer, text("TXT_KEY_CITY_NAME_CONSTANTINOPLE"), True
-        )
-        sText2 += "\n" + self.getProvinceString(Victory.tVenetianControlII)
-        # UHV3
-        sText3 = (
-            "\n"
-            + u"<color=142,148,124>"
-            + text("TXT_KEY_UHV_VEN3_HELP")
-            + u"</color>"
-            + u"<font=1>\n\n</font>"
-        )
-        iGoal = pPlayer.getUHV(2)
-        sText3 += self.determineColor(iGoal == -1, text("TXT_KEY_UHV_NO_COLONIES_YET"))
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        # UHV1 (1200AD start: The Return to Dalmatia - Dalmatia by 1420)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            sText1 += self.getProvinceString(Victory.tVenetianControl1200AD, 0)
+        else:
+            sText1 += self.getProvinceString(Victory.tVenetianControl, 0)
+        # UHV2: Constantinople + provinces (1200AD start: only Morea and Crete by 1261)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            sText2 += self.getProvinceString(Victory.tVenetianControlII1200AD, 1)
+        else:
+            tConstantinople = civilization(Civ.BYZANTIUM).location.capital
+            sText2 += self.checkCity(tConstantinople, iPlayer, text("TXT_KEY_CITY_NAME_CONSTANTINOPLE"), True)
+            self.addCityButton(1, tConstantinople)
+            sText2 += "\n" + self.getProvinceString(Victory.tVenetianControlII, 1)
+        # UHV3 (goal kind 12): Atlantic Access >> the colonies (Vinland is Norway's)
+        self.addColonyChain(2)
+        return [sText1, sText2, sText3]
 
     def getBurgundyText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
+        pPlayer = gc.getPlayer(self.iActivePlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        iCulture = pPlayer.getUHVCounter(0)
-        sText1 += (
-            text("TXT_KEY_UHV_CULTURE")
-            + ": "
-            + self.determineColor(iCulture >= 12000, str(iCulture))
-        )
+        # UHV1: 12000 culture
+        self.addBar(0, pPlayer.getUHVCounter(0), 12000, u"", pPlayer.countCultureProduced(), self.measureIcon("culture"))
         # UHV2
-        sText2 += self.getProvinceString(Victory.tBurgundyControl)
-        # UHV3
-        sText3 += self.checkScores(Victory.tBurgundyOutrank)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        sText2 += self.getProvinceString(Victory.tBurgundyControl, 1)
+        # UHV3: higher score than France, England and the Holy Roman Empire
+        lCivs = [self.iActivePlayer] + list(Victory.tBurgundyOutrank)
+        sText3 += self.getGroupRankingString(text("TXT_KEY_UHV_RANK_SCORE"), self.getScore, lCivs)  # HHG
+        return [sText1, sText2, sText3]
+
+    def getScore(self, iCiv):
+        return gc.getGame().getPlayerScore(iCiv)
 
     def getGermanyText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        sText1 += self.getProvinceString(Victory.tGermanyControl)
-        # UHV2
-        iGoal = pPlayer.getUHV(1)
-        sTextGood = text("TXT_KEY_UHV_NOT_FOUND_YET")
-        sText2 += self.determineColor(
-            iGoal != 0,
-            gc.getReligionInfo(Religion.PROTESTANTISM).getDescription() + " " + sTextGood,
+        # UHV1 (1200AD start: The Imperial Diet - the wonder, or its missing tech, as one icon)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            self.addBuildingSlots(0, Wonder.IMPERIAL_DIET, 1)
+        else:
+            sText1 += self.getProvinceString(Victory.tGermanyControl, 0)
+        # UHV2: found Protestantism - chain of icons: Catholic state religion >> Printing Press >> Protestantism (HHG)
+        # HHG: no hint (user 2026-12-11: the icon chain shows the rule)
+        self.addChain(
+            1,
+            [
+                self.getReligionChainEntry(Religion.CATHOLICISM, False),
+                self.getTechChainEntry(Technology.PRINTING_PRESS),
+                self.getReligionChainEntry(Religion.PROTESTANTISM, True),
+            ],
         )
+        self.dExtras[1]["rowlabel"] = text("TXT_KEY_CIVIC_STATE_RELIGION") + u":"  # HHG: "Staatsreligion:" before the chain
         # UHV3
-        sText3 += self.getProvinceString(Victory.tGermanyControlII)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        sText3 += self.getProvinceString(Victory.tGermanyControlII, 2)
+        return [sText1, sText2, sText3]
 
     def getNovgorodText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
+        pPlayer = gc.getPlayer(self.iActivePlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
         # UHV1
-        sText1 += self.getProvinceString(Victory.tNovgorodControl)
-        # UHV2
-        sText2 = (
-            "\n"
-            + u"<color=142,148,124>"
-            + text("TXT_KEY_UHV_NOV2_HELP")
-            + u"</color>"
-            + u"<font=1>\n\n</font>"
-        )
+        sText1 += self.getProvinceString(Victory.tNovgorodControl, 0)
+        # UHV2: 11 furs inside the borders (traded furs do not count)
+        sText2 = self.getHelpLine("TXT_KEY_UHV_NOV2_HELP")
         iNumFurs = pPlayer.countCultBorderBonuses(Bonus.FUR)
-        sText2 += self.getCounterString(iNumFurs, 11)
-        # UHV3
-        sText3 += self.ConquerOrVassal([[Civ.MOSCOW, Province.MOSCOW]])
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        self.addCountSlots(
+            1, gc.getBonusInfo(Bonus.FUR).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_BONUS, Bonus.FUR, iNumFurs, 11
+        )
+        iMyTeam = pPlayer.getTeam()
+        for pPlot in plots.all().entities():
+            if pPlot.getBonusType(iMyTeam) == Bonus.FUR:
+                if pPlot.getOwner() == self.iActivePlayer:
+                    self.dExtras[1]["plots"].append((pPlot.getX(), pPlot.getY(), "COLOR_GREEN"))
+                elif pPlot.isRevealed(iMyTeam, False):
+                    self.dExtras[1]["plots"].append((pPlot.getX(), pPlot.getY(), "COLOR_RED"))
+        # UHV3: the province of Moscow or Muscovy as vassal - Muscovy as civ target (13b), the province as a clickable
+        # province list (user 2026-12-11: single provinces clickable too)
+        self.addCivTargets(2, [Civ.MOSCOW])
+        sText3 += self.getProvinceString((Province.MOSCOW,), 2)
+        return [sText1, sText2, sText3]
 
     def getNorwayText(self):
         iPlayer = self.iActivePlayer
         pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        sText1 = (
-            "\n"
-            + u"<color=142,148,124>"
-            + text("TXT_KEY_UHV_NOR1_HELP")
-            + u"</color>"
-            + u"<font=1>\n\n</font>"
-        )
-        iCount = pPlayer.getUHVCounter(0)
-        sText1 += self.getCounterString(iCount, 100)
-        sText1 += (
-            "\n"
-            + text("TXT_KEY_PROJECT_VINLAND")
-            + ": "
-            + self.determineColor(
-                gc.getTeam(iPlayer).getProjectCount(Colony.VINLAND) >= 1,
-                text("TXT_KEY_UHV_EXPLORED"),
-                text("TXT_KEY_UHV_NOT_EXPLORED"),
-            )
-        )
-        # UHV2
-        sText2 += self.getProvinceString(Victory.tNorwayControl)
-        # UHV3
-        sText3 += self.checkScores(Victory.tNorwayOutrank)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        # UHV1: 100 Viking points and Vinland (1200AD start: The Old Covenant - Iceland by 1262)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            sText1 += self.getProvinceString(Victory.tNorwayControl1200AD, 0)
+        else:
+            sText1 = self.getHelpLine("TXT_KEY_UHV_NOR1_HELP")
+            self.addBar(0, pPlayer.getUHVCounter(0), 100, text("TXT_KEY_UHV_BAR_VIKING"))
+            self.addProjectButton(0, Colony.VINLAND)
+        # UHV2 (1200AD start: The Double Kingdom - Sweden as vassal, no deadline: green vassal, red independent, grey unborn)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            self.addCivTargets(1, [Civ.SWEDEN])  # HHG: goal kind 13b
+        else:
+            sText2 += self.getProvinceString(Victory.tNorwayControl, 1)
+        # UHV3: higher score than the listed civs
+        lCivs = [iPlayer] + list(Victory.tNorwayOutrank)
+        sText3 += self.getGroupRankingString(text("TXT_KEY_UHV_RANK_SCORE"), self.getScore, lCivs)  # HHG
+        return [sText1, sText2, sText3]
 
     def getKievText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
+        pPlayer = gc.getPlayer(self.iActivePlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        iKievCath = pPlayer.countNumBuildings(Building.ORTHODOX_CATHEDRAL)
-        iKievMona = pPlayer.countNumBuildings(Building.ORTHODOX_MONASTERY)
-        sKievCath = text("TXT_KEY_BUILDING_ORTHODOX_CATHEDRAL") + ": "
-        sKievMona = text("TXT_KEY_BUILDING_ORTHODOX_MONASTERY") + ": "
-        sText1 += sKievCath + self.determineColor(iKievCath >= 2, str(iKievCath))
-        sText1 += "\n" + sKievMona + self.determineColor(iKievMona >= 8, str(iKievMona))
-        # UHV2
-        sText2 += self.getProvinceString(Victory.tKievControl, (True, 10))
-        # UHV3
-        iFood = pPlayer.getUHVCounter(2)
-        sText3 += self.getCounterString(iFood, 25000)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        # UHV1: 2 Orthodox cathedrals, 8 Orthodox monasteries (1200AD start: 2 Great Theologians settled in Kyiv)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            self.addCityButton(0, civilization(Civ.KIEV).location.capital)
+            self.addCountSlots(
+                0,
+                gc.getSpecialistInfo(Specialist.GREAT_PROPHET).getButton(),
+                WidgetTypes.WIDGET_PEDIA_JUMP_TO_SPECIALIST,
+                Specialist.GREAT_PROPHET,
+                Victory.getNumSettledTheologiansInKyiv(),
+                2,
+            )
+        else:
+            for iBuilding, iRequired in ((Building.ORTHODOX_CATHEDRAL, 2), (Building.ORTHODOX_MONASTERY, 8)):
+                self.addBuildingSlots(0, iBuilding, iRequired)
+        # UHV2: 10 of the listed provinces (1200AD start: 6 provinces controlled in 1362)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            self.addBar(1, Victory.getNumControlledProvinces(Civ.KIEV), 6, text("TXT_KEY_UHV_PROVINCES"))
+        else:
+            sText2 += self.getProvinceString(Victory.tKievControl, 1, 10)
+        # UHV3: 25000 food
+        self.addBar(
+            2, pPlayer.getUHVCounter(2), 25000, text("TXT_KEY_UHV_BAR_FOOD"), pPlayer.calculateTotalYield(YieldTypes.YIELD_FOOD),
+            self.measureIcon("food"),
+        )
+        return [sText1, sText2, sText3]
 
     def getHungaryText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
+        pPlayer = gc.getPlayer(self.iActivePlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
         # UHV1
-        sText1 += self.getProvinceString(Victory.tHungaryControl)
-        # UHV2
-        sEnemyString = "The Ottomans"
-        sText2 += self.getNotCivProvinceString(
-            Civ.OTTOMAN, sEnemyString, Victory.tHungaryControlII
-        )
-        # UHV3
-        iGoal = pPlayer.getUHV(2)
-        sText3 += self.determineColor(iGoal != 0, text("TXT_KEY_UHV_NO_ADOPTION_YET"))
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        sText1 += self.getProvinceString(Victory.tHungaryControl, 0)
+        # UHV2: no Ottoman cities - the Ottoman cities you have seen there by name, on the map too (as SWE3)
+        iTeam = pPlayer.getTeam()
+        lOttoman = []
+        if gc.getPlayer(Civ.OTTOMAN).isAlive():
+            for city in cities.owner(Civ.OTTOMAN).entities():
+                if city.getProvinceID() in Victory.tHungaryControlII and city.isRevealed(iTeam, False):
+                    lOttoman.append(city)
+        # HHG (goal kind 4): table - the Ottoman cities red, then the independent / barbarian cities there yellow
+        lAtRisk = []
+        for iMinor in [Civ.INDEPENDENT, Civ.INDEPENDENT_2, Civ.INDEPENDENT_3, Civ.INDEPENDENT_4, Civ.BARBARIAN]:
+            if not gc.getPlayer(iMinor).isAlive():
+                continue
+            for city in cities.owner(iMinor).entities():
+                if city.getProvinceID() in Victory.tHungaryControlII and city.isRevealed(iTeam, False):
+                    lAtRisk.append(city)
+        if turn() <= year(civilization(Civ.OTTOMAN).date.birth):
+            # (user 2026-12-11) the Ottomans not born yet: only their greyed civ button - its own hover (the civ help)
+            # names the start year
+            iCivType = gc.getPlayer(Civ.OTTOMAN).getCivilizationType()
+            self.addButton(
+                1, gc.getCivilizationInfo(iCivType).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_CIV, iCivType, -1, "missing"
+            )
+        else:
+            if lOttoman or lAtRisk:
+                self.addCityTable(
+                    1, lOttoman, STATE_RGB[STATE_FOREIGN], lAtRisk, STATE_RGB[STATE_PART], Victory.tHungaryControlII
+                )
+            if not lOttoman:
+                sText2 += self.colored(text("TXT_KEY_UHV_NO_OTTOMAN_CITIES"), STATE_RGB[STATE_HELD])
+        # UHV3: first to adopt Religious Tolerance
+        # HHG (goal kind 12): the civic's tech while missing >> the civic (greyed until it can be adopted)
+        iCivic = Civic.FREE_RELIGION
+        iTech = gc.getCivicInfo(iCivic).getTechPrereq()
+        szCivic = gc.getCivicInfo(iCivic).getButton()
+        if iTech >= 0 and not gc.getTeam(iTeam).isHasTech(iTech):
+            self.addTechButton(2, iTech)
+            self.addButton(2, None, WidgetTypes.WIDGET_GENERAL, -1, -1, "sep")
+        if pPlayer.canDoCivics(iCivic):
+            self.addButton(2, szCivic, WidgetTypes.WIDGET_PEDIA_JUMP_TO_CIVIC, iCivic, -1, "open")
+        else:
+            self.addButton(2, szCivic, WidgetTypes.WIDGET_PEDIA_JUMP_TO_CIVIC, iCivic, -1, "missing")
+        return [sText1, sText2, sText3]
 
     def getSpainText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
         # UHV1
-        sText1 += self.getReligionProvinceString(Victory.tSpainConvert, Religion.CATHOLICISM, 2)
-        # UHV2
-        iSpainColonies = Victory.getNumRealColonies(iPlayer)
-        iOtherColonies = 0
-        iColonyPlayer = -1
-        for iCiv in civilizations().majors().ids():
-            if iCiv == iPlayer:
-                continue
-            if gc.getPlayer(iCiv).isAlive():
-                iTempNumColonies = Victory.getNumRealColonies(iCiv)
-                if iTempNumColonies > iOtherColonies:
-                    iOtherColonies = iTempNumColonies
-                    iColonyPlayer = iCiv
-        sText = text("TXT_KEY_UHV_COLONIES")
-        sUnit = ""
-        sText2 += self.getCompetition(
-            iSpainColonies, iOtherColonies, iColonyPlayer, sText, sUnit, 3
-        )
-        # UHV3
-        sText3 = (
-            "\n"
-            + u"<color=142,148,124>"
-            + text("TXT_KEY_UHV_SPN3_HELP")
-            + u"</color>"
-            + u"<font=1>\n\n</font>"
+        # HHG: no grey hint (user 2026-12-11: missionaries / Inquisitors are common play, the table shows what to do)
+        sText1 += self.addReligionCityTable(0, Victory.tSpainConvert, Religion.CATHOLICISM, True)  # HHG: goal kind 5
+        # UHV2: at least 3 colonies and more than anyone else
+        self.addColonySlots(1, 3)
+        sText2 += self.getCivRankingString(text("TXT_KEY_UHV_COLONIES"), Victory.getNumRealColonies)
+        # UHV3: be Catholic (own row), Catholic nations with most land and population (two bar rows)
+        sText3 = self.getHelpLine("TXT_KEY_UHV_SPN3_HELP")
+        # the state religion first, as in the goal sentence (user 2026-12-11)
+        self.dExtras[2]["toplines"].append(
+            text("TXT_KEY_CIVIC_STATE_RELIGION") + u":  " + self.determineColor(
+                gc.getPlayer(self.iActivePlayer).getStateReligion() == Religion.CATHOLICISM,
+                self.religionName(Religion.CATHOLICISM),
+            )
         )
         lLand = [0, 0, 0, 0, 0, 0]  # Prot, Islam, Cath, Orth, Jew, Pagan
         lPop = [0, 0, 0, 0, 0, 0]
@@ -2807,16 +2872,10 @@ class CvVictoryScreen:
             else:
                 lLand[5] += pLoopPlayer.getTotalLand()
                 lPop[5] += pLoopPlayer.getTotalPopulation()
-        # The Barbarian civ counts as Pagan, Independent cities are included separately, based on the religion of the population
         pBarbarian = gc.getPlayer(Civ.BARBARIAN)
         lLand[5] += pBarbarian.getTotalLand()
         lPop[5] += pBarbarian.getTotalPopulation()
-        for iIndyCiv in [
-            Civ.INDEPENDENT,
-            Civ.INDEPENDENT_2,
-            Civ.INDEPENDENT_3,
-            Civ.INDEPENDENT_4,
-        ]:
+        for iIndyCiv in [Civ.INDEPENDENT, Civ.INDEPENDENT_2, Civ.INDEPENDENT_3, Civ.INDEPENDENT_4]:
             for pCity in cities.owner(iIndyCiv).entities():
                 pIndyCiv = gc.getPlayer(iIndyCiv)
                 iAverageCityLand = pIndyCiv.getTotalLand() / pIndyCiv.getNumCities()
@@ -2828,171 +2887,100 @@ class CvVictoryScreen:
                         if pCity.isHasReligion(iReligion):
                             lLand[iReligion] += iAverageCityLand / pCity.getReligionCount()
                             lPop[iReligion] += pCity.getPopulation() / pCity.getReligionCount()
-        # Check the biggest religion
-        iBestLand = Religion.CATHOLICISM
-        iBestPop = Religion.CATHOLICISM
-        for iReligion in range(len(Religion) + 1):
-            if iReligion != Religion.CATHOLICISM:
-                if lLand[iReligion] >= lLand[iBestLand]:
-                    iBestLand = iReligion
-                if lPop[iReligion] >= lPop[iBestPop]:
-                    iBestPop = iReligion
-        if iBestLand == 5:
-            sBestR = text("TXT_KEY_UHV_PAGAN")
-        else:
-            sBestR = text(gc.getReligionInfo(iBestLand).getText().encode("ascii", "replace"))
-        sText3 += (
-            text("TXT_KEY_UHV_MOST_LAND")
-            + " "
-            + self.determineColor(iBestLand == Religion.CATHOLICISM, sBestR)
-        )
-        if iBestPop == 5:
-            sBestR = text("TXT_KEY_UHV_PAGAN")
-        else:
-            sBestR = text(gc.getReligionInfo(iBestPop).getText().encode("ascii", "replace"))
-        sText3 += (
-            "\n"
-            + text("TXT_KEY_UHV_MOST_POPULATION")
-            + " "
-            + self.determineColor(iBestPop == Religion.CATHOLICISM, sBestR)
-        )
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        # HHG: two bars split by religion (land, population) in the religion colours, the leader in the label
+        for lValues, sKey in ((lLand, "TXT_KEY_UHV_SEG_LAND"), (lPop, "TXT_KEY_UHV_SEG_POPULATION")):  # HHG: short labels
+            iTotal = 0
+            for iValue in lValues:
+                iTotal += iValue
+            dShares = {}
+            for iReligion in range(len(lValues)):
+                iKey = iReligion
+                if iReligion == 5:
+                    iKey = -1
+                dShares[iKey] = 0
+                if iTotal > 0:
+                    dShares[iKey] = lValues[iReligion] * 100 / iTotal
+            self.addShareBar(2, dShares, Religion.CATHOLICISM, text(sKey, u"").strip())  # HHG: share bar (user 2026-12-11)
+        return [sText1, sText2, sText3]
 
     def getDenmarkText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        sText1 += self.getProvinceString(Victory.tDenmarkControlI)
-        # UHV2
-        sText2 += self.getProvinceString(Victory.tDenmarkControlIII)
-        # UHV3
-        sText3 += self.getNumColoniesString(3, True)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        # UHV1, UHV2 (1200AD start UHV1: The Treaty of Ribe - Holstein in 1460)
+        if Victory.get_scenario() == Victory.Scenario.i1200AD:
+            sText1 += self.getProvinceString(Victory.tDenmarkControl1200AD, 0)
+        else:
+            sText1 += self.getProvinceString(Victory.tDenmarkControlI, 0)
+        sText2 += self.getProvinceString(Victory.tDenmarkControlIII, 1)
+        # UHV3: 3 colonies and both trading companies
+        sText3 += self.getCompanyGoal(2, 3)
+        return [sText1, sText2, sText3]
+
+    def getCompanyGoal(self, iGoal, iColonies):
+        self.addColonySlots(iGoal, iColonies)
+        for iProject in (Project.WEST_INDIA_COMPANY, Project.EAST_INDIA_COMPANY):
+            self.addProjectButton(iGoal, iProject)
+        return ""
 
     def getScotlandText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
+        pPlayer = gc.getPlayer(self.iActivePlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        iScotlandFort = gc.getPlayer(Civ.SCOTLAND).getImprovementCount(Improvement.FORT)
-        iScotlandCastle = gc.getPlayer(Civ.SCOTLAND).countNumBuildings(Building.CASTLE)
-        sScotlandFort = text("TXT_KEY_IMPROVEMENT_FORT") + ": "
-        sScotlandCastle = text("TXT_KEY_BUILDING_CASTLE") + ": "
-        sText1 += sScotlandFort + self.determineColor(iScotlandFort >= 10, str(iScotlandFort))
-        sText1 += (
-            "\n"
-            + sScotlandCastle
-            + self.determineColor(iScotlandCastle >= 4, str(iScotlandCastle))
+        # UHV1: 10 forts, 4 castles
+        self.addCountSlots(
+            0,
+            gc.getImprovementInfo(Improvement.FORT).getButton(),
+            WidgetTypes.WIDGET_PEDIA_JUMP_TO_IMPROVEMENT,
+            Improvement.FORT,
+            pPlayer.getImprovementCount(Improvement.FORT),
+            10,
         )
-        # UHV2
-        sText2 = (
-            "\n"
-            + u"<color=142,148,124>"
-            + text("TXT_KEY_UHV_SCO2_HELP")
-            + u"</color>"
-            + u"<font=1>\n\n</font>"
-        )
-        iScore = pPlayer.getUHVCounter(1)
-        sText2 += self.getCounterString(iScore, 1500)
+        self.addBuildingSlots(0, Building.CASTLE, 4)
+        # UHV2: 1500 attitude points with France
+        sText2 = self.getHelpLine("TXT_KEY_UHV_SCO2_HELP")
+        self.addBar(1, pPlayer.getUHVCounter(1), 1500, text("TXT_KEY_UHV_BAR_ATTITUDE"), Victory.getScotlandAttitudeGain())
         # UHV3
-        sText3 += self.getProvinceString(Victory.tScotlandControl)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        sText3 += self.getProvinceString(Victory.tScotlandControl, 2)
+        return [sText1, sText2, sText3]
 
     def getPolandText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
+        pPlayer = gc.getPlayer(self.iActivePlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        if turn() < year(1500):
-            sText1 += text("TXT_KEY_UHV_TOO_EARLY") + "\n"
-        iPolandFood = pPlayer.calculateTotalYield(YieldTypes.YIELD_FOOD)
-        iOtherFood = 0
-        iFoodPlayer = -1
-        for iLoopPlayer in civilizations().majors().ids():
-            if iLoopPlayer == iPlayer:
-                continue
-            pLoopPlayer = gc.getPlayer(iLoopPlayer)
-            if pLoopPlayer.isAlive():
-                iTempFood = pLoopPlayer.calculateTotalYield(YieldTypes.YIELD_FOOD)
-                if iTempFood > iOtherFood:
-                    iOtherFood = iTempFood
-                    iFoodPlayer = iLoopPlayer
-        sText = text("TXT_KEY_UHV_FOOD_PRODUCTION")
-        sUnit = "%s" % (u"<font=5>%c</font>" % (gc.getYieldInfo(YieldTypes.YIELD_FOOD).getChar()))
-        sText1 += self.getCompetition(iPolandFood, iOtherFood, iFoodPlayer, sText, sUnit)
-        # UHV2
-        tProvsToCheck = Victory.tPolishControl
-        iNumCities = 0
-        for iProv in tProvsToCheck:
-            iNumCities += pPlayer.getProvinceCityCount(iProv)
-        sText2 += (
-            text("TXT_KEY_UHV_CITIES_CONTROLLED")
-            + " "
-            + self.determineColor(iNumCities >= 12, str(iNumCities))
+        # UHV1: most food in one year between 1500 and 1520
+        # (user 2026-12-11) before 1500: the counter counts to the start year, a row "... bis zum Startjahr 1500 n.Chr.";
+        # the ranking stays below as preparation help
+        self.setUntilStart(0, 1500)
+        sText1 += self.getCivRankingString(
+            text("TXT_KEY_UHV_FOOD_PRODUCTION"),
+            lambda i: gc.getPlayer(i).calculateTotalYield(YieldTypes.YIELD_FOOD),
+            None,
+            None,
+            self.measureIcon("food"),
         )
-        # UHV3
+        # UHV2: 12 cities in the listed provinces
+        sText2 += self.getCityProvinceString(Victory.tPolishControl, 1, 12)
+        # UHV3: 3 Catholic, 3 Orthodox, 2 Protestant cathedrals, 2 Jewish quarters (counted when built)
         iCounter = pPlayer.getUHVCounter(2)
-        iCathCath = (iCounter / 10000) % 10
-        iOrthCath = (iCounter / 1000) % 10
-        iProtCath = (iCounter / 100) % 10
-        iJewishQu = iCounter % 100
-        sCathCath = text("TXT_KEY_BUILDING_CATHOLIC_CATHEDRAL") + ": "
-        sOrthCath = text("TXT_KEY_BUILDING_ORTHODOX_CATHEDRAL") + ": "
-        sProtCath = text("TXT_KEY_BUILDING_PROTESTANT_CATHEDRAL") + ": "
-        sJewishQu = text("TXT_KEY_BUILDING_JEWISH_QUARTER") + ": "
-        sCathCath += self.determineColor(iCathCath >= 3, str(iCathCath))
-        sOrthCath += self.determineColor(iOrthCath >= 3, str(iOrthCath))
-        sProtCath += self.determineColor(iProtCath >= 2, str(iProtCath))
-        if iJewishQu == 99:
-            sKazimierzWonder = text("TXT_KEY_BUILDING_KAZIMIERZ")
-            sJewishQu += u" <color=0,255,0>%s</color>" % (sKazimierzWonder)
-        else:
-            sJewishQu += self.determineColor(iJewishQu >= 2, str(iJewishQu))
-        sText3 += sCathCath + "   " + sOrthCath + "   " + sProtCath + "   " + sJewishQu
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        iJewish = iCounter % 100
+        if iJewish == 99:  # Kazimierz built
+            iJewish = 2
+        for iBuilding, iRequired, iHave in (
+            (Building.CATHOLIC_CATHEDRAL, 3, (iCounter / 10000) % 10),
+            (Building.ORTHODOX_CATHEDRAL, 3, (iCounter / 1000) % 10),
+            (Building.PROTESTANT_CATHEDRAL, 2, (iCounter / 100) % 10),
+            (Building.JEWISH_QUARTER, 2, iJewish),
+        ):
+            self.addBuildingSlots(2, iBuilding, iRequired, iHave)
+        return [sText1, sText2, sText3]
 
     def getGenoaText(self):
         iPlayer = self.iActivePlayer
         pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
         # UHV1
-        sText1 += self.getProvinceString(Victory.tGenoaControl)
-        # UHV2
-        sText2 = (
-            "\n"
-            + u"<color=142,148,124>"
-            + text("TXT_KEY_UHV_GEN2_HELP")
-            + u"</color>"
-            + u"<font=1>\n\n</font>"
-        )
-        iGenoaTrade = pPlayer.calculateTotalImports(
-            YieldTypes.YIELD_COMMERCE
-        ) + pPlayer.calculateTotalExports(YieldTypes.YIELD_COMMERCE)
-        iOtherTrade = 0
-        iBiggestTrader = -1
-        for iLoopPlayer in civilizations().majors().ids():
-            if iLoopPlayer == iPlayer:
-                continue
-            pLoopPlayer = gc.getPlayer(iLoopPlayer)
-            if not pLoopPlayer.isAlive():
-                continue
-            iTrade = pLoopPlayer.calculateTotalImports(
-                YieldTypes.YIELD_COMMERCE
-            ) + pLoopPlayer.calculateTotalExports(YieldTypes.YIELD_COMMERCE)
-            if iTrade > iOtherTrade:
-                iOtherTrade = iTrade
-                iBiggestTrader = iLoopPlayer
-        sTextTmp = text("TXT_KEY_UHV_IMPORT_EXPORT")
-        sUnit = "%s" % (
-            u"<font=5>%c</font>" % (gc.getYieldInfo(YieldTypes.YIELD_COMMERCE).getChar())
-        )
-        sText2 += self.getCompetition(iGenoaTrade, iOtherTrade, iBiggestTrader, sTextTmp, sUnit)
-        # UHV3
+        sText1 += self.getProvinceString(Victory.tGenoaControl, 0)
+        # UHV2: largest foreign trade
+        sText2 = self.getHelpLine("TXT_KEY_UHV_GEN2_HELP")
+        sText2 += self.getCivRankingString(text("TXT_KEY_UHV_IMPORT_EXPORT"), self.getTrade, None, None, self.measureIcon("trade"))
+        # UHV3: 8 banks and all Bank of St. George cities
         iBankCount = 0
         for city in cities.owner(iPlayer).entities():
             if (
@@ -3001,472 +2989,1699 @@ class CvVictoryScreen:
                 or city.getNumRealBuilding(Building.ENGLISH_ROYAL_EXCHANGE) > 0
             ):
                 iBankCount += 1
+        self.addBuildingSlots(2, Building.GENOA_BANK, 8, iBankCount)
         iCompanyCities = pPlayer.countCorporations(Company.ST_GEORGE)
         sText3 += (
-            text("TXT_KEY_UHV_BANKS")
+            text("TXT_KEY_UHV_COMPANIES")
             + ": "
-            + self.determineColor(iBankCount >= 8, str(iBankCount))
+            + self.determineColor(iCompanyCities == companies[Company.ST_GEORGE].limit, str(iCompanyCities))
         )
-        sText3 += (
-            "\n"
-            + text("TXT_KEY_UHV_COMPANIES")
-            + ": "
-            + self.determineColor(
-                iCompanyCities == companies[Company.ST_GEORGE].limit, str(iCompanyCities)
-            )
+        return [sText1, sText2, sText3]
+
+    def getTrade(self, iCiv):
+        pCiv = gc.getPlayer(iCiv)
+        return pCiv.calculateTotalImports(YieldTypes.YIELD_COMMERCE) + pCiv.calculateTotalExports(
+            YieldTypes.YIELD_COMMERCE
         )
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
 
     def getMoroccoText(self):
         iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
         # UHV1
-        sText1 += self.getProvinceString(Victory.tMoroccoControl)
-        # UHV2
+        sText1 += self.getProvinceString(Victory.tMoroccoControl, 0)
+        # UHV2: three cities with 5000 culture
         victory = gc.getVictoryInfo(4)  # Cultural victory
-        ourBestCities = self.getListCultureCities(self.iActivePlayer)[
-            0 : victory.getNumCultureCities()
-        ]
-        sText2 += text("TXT_KEY_UHV_CITIES_HIGH_CULTURE") + "\n"
+        ourBestCities = self.getListCultureCities(iPlayer)[0 : victory.getNumCultureCities()]
+        # HHG (notes row 206): one row - per city its icon and a small culture bar (turns from its culture per turn),
+        # missing cities as greyed icons at the normal icon spacing (no second text line: no scroll bar)
         for i in range(3):
             if len(ourBestCities) > i:
-                sText2 += (
-                    "  "
-                    + ourBestCities[i][1].getName()
-                    + ": "
-                    + self.determineColor(ourBestCities[i][0] >= 5000, ourBestCities[i][0])
-                )
-        # UHV3
-        sText3 += self.CollapseOrVassal([Civ.CASTILE, Civ.PORTUGAL, Civ.ARAGON])
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+                pCity = ourBestCities[i][1].GetCy()  # HHG: PyCity wrapper -> CyCity (getCommerceRateTimes100)
+                self.addCityBar(1, (pCity.getX(), pCity.getY()), ourBestCities[i][0], 5000, self.getCityCultureGain(pCity))
+            else:
+                self.addCityBar(1, None, 0, 5000, None)
+        # UHV3: destroy or vassalize Castile, Portugal and Aragon
+        self.addCivTargets(2, [Civ.CASTILE, Civ.PORTUGAL, Civ.ARAGON])  # HHG: goal kind 13b
+        return [sText1, sText2, sText3]
 
     def getEnglandText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
         # UHV1
-        sText1 += self.getProvinceString(Victory.tEnglandControl)
-        # UHV2
-        sText2 += self.getNumColoniesString(7)
-        # UHV3
-        iGoal = pPlayer.getUHV(2)
-        sText3 += self.determineColor(iGoal != 0, text("TXT_KEY_UHV_NO_INDUSTRIAL"))
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        sText1 += self.getProvinceString(Victory.tEnglandControl, 0)
+        # UHV2: 7 colonies
+        self.addColonySlots(1, 7)
+        # UHV3 (goal kind 12): the techs of the cheapest way you can research now >> the target, "noch N Technologien"
+        iTarget = Technology.INDUSTRIAL_TECH
+        tPath = self.getTechPath([iTarget])
+        lNow = []
+        if tPath is not None:
+            lNow = [iTech for iTech in tPath[0] if iTech != iTarget]
+        for iTech in lNow:
+            self.addTechButton(2, iTech)
+        if lNow:
+            self.addButton(2, None, WidgetTypes.WIDGET_GENERAL, -1, -1, "sep")
+        self.addTechButton(2, iTarget)
+        if tPath is not None and tPath[1] > 0:
+            sText3 += text("TXT_KEY_UHV_TECHS_LEFT", tPath[1])
+        return [sText1, sText2, sText3]
 
     def getPortugalText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
+        pPlayer = gc.getPlayer(self.iActivePlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
+        # UHV1: 3 cities settled on the islands, 2 in Morocco/Tetouan/Oran (counted when founded)
         iCounter = pPlayer.getUHVCounter(0)
         iIslands = iCounter % 100
         iAfrica = iCounter / 100
-        sText1 += (
-            text("TXT_KEY_UHV_CITIES_IN_ISLANDS")
-            + ": "
-            + self.determineColor(iIslands >= 3, str(iIslands))
-        )
-        sText1 += (
-            "\n"
-            + text("TXT_KEY_UHV_CITIES_IN_AFRICA")
-            + ": "
-            + self.determineColor(iAfrica >= 2, str(iAfrica))
-        )
-        # UHV2
-        sText2 = (
-            "\n"
-            + u"<color=142,148,124>"
-            + text("TXT_KEY_UHV_POR2_HELP")
-            + u"</color>"
-            + u"<font=1>\n\n</font>"
-        )
-        iGoal = pPlayer.getUHV(1)
-        sText2 += self.determineColor(iGoal != 0, text("TXT_KEY_UHV_NO_CITIES_LOST"))
-        # UHV3
-        sText3 += self.getNumColoniesString(5)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        sText1 += self.getCityProvinceString(Victory.tPortugalControlI, 0, 3, iIslands, text("TXT_KEY_UHV_CITIES_IN_ISLANDS"))
+        sText1 += "\n" + self.getCityProvinceString(Victory.tPortugalControlII, 0, 2, iAfrica, text("TXT_KEY_UHV_CITIES_IN_AFRICA"))
+        # UHV2: lose no city
+        sText2 = self.getHelpLine("TXT_KEY_UHV_POR2_HELP")  # HHG (goal kind 13a): only the turns left
+        # UHV3: 5 colonies
+        self.addColonySlots(2, 5)
+        return [sText1, sText2, sText3]
 
     def getAragonText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
         # UHV1
-        sText1 += self.getProvinceString(Victory.tAragonControlI)
-        # UHV2
-        sText2 = (
-            "\n"
-            + u"<color=142,148,124>"
-            + text("TXT_KEY_UHV_ARG2_HELP")
-            + u"</color>"
-            + u"<font=1>\n\n</font>"
-        )
-        iSeaports = pPlayer.countNumBuildings(Building.ARAGON_SEAPORT)
-        iCargoShips = getNumberCargoShips(Civ.ARAGON)
-        sText2 += (
-            text("TXT_KEY_UHV_CURRENTLY")
-            + ": "
-            + self.determineColor(iSeaports >= 12, str(iSeaports))
-            + " "
-            + text("TXT_KEY_UHV_SEAPORTS")
-            + ", "
-        )
-        sText2 += (
-            self.determineColor(iCargoShips >= 30, str(iCargoShips))
-            + " "
-            + text("TXT_KEY_UHV_TRADE_SHIPS")
-        )
+        sText1 += self.getProvinceString(Victory.tAragonControlI, 0)
+        # UHV2: 12 Consulates of the Sea, 30 trade ships
+        sText2 = self.getHelpLine("TXT_KEY_UHV_ARG2_HELP")
+        self.addBuildingSlots(1, Building.ARAGON_SEAPORT, 12)
+        self.addBar(1, getNumberCargoShips(Civ.ARAGON), 30, text("TXT_KEY_UHV_TRADE_SHIPS"))
         # UHV3
-        sText3 += self.getProvinceString(Victory.tAragonControlII)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        sText3 += self.getProvinceString(Victory.tAragonControlII, 2)
+        return [sText1, sText2, sText3]
 
     def getSwedenText(self):
         iPlayer = self.iActivePlayer
         pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        iCounter = 0
-        for iProv in Victory.tSwedenControl:
-            iCounter += pPlayer.getProvinceCityCount(iProv)
-        sText1 += self.getCounterString(iCounter, 6)
-        # UHV2
-        iCounter = pPlayer.getUHVCounter(1)
-        sText2 += self.getCounterString(iCounter, 5)
-        # UHV3
-        iCounter = UniquePowers.getNumForeignCitiesOnBaltic(iPlayer, True)
-        sText3 += self.getCounterString(iCounter, 0, True)
-        sText3 += " " + text("TXT_KEY_UHV_BALTIC_CITIES")
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        # UHV1: 6 cities in Norrland, Osterland and Karelia
+        sText1 += self.getCityProvinceString(Victory.tSwedenControl, 0, 6)
+        # UHV2: raze 5 Catholic cities
+        szCity = ArtFileMgr.getInterfaceArtInfo("INTERFACE_BUTTONS_CITYSELECTION").getPath()
+        self.addCountSlots(1, szCity, WidgetTypes.WIDGET_GENERAL, -1, pPlayer.getUHVCounter(1), 5)
+        # UHV3: every coastal city on the Baltic - the foreign ones by name, on the map too
+        lForeign = UniquePowers.getForeignCitiesOnBaltic(iPlayer, True)
+        if lForeign:
+            sText3 += text("TXT_KEY_UHV_BALTIC_FOREIGN") + ":"
+            for city in lForeign:
+                sText3 += "  " + self.colored(
+                    city.getName() + " (" + gc.getPlayer(city.getOwner()).getCivilizationShortDescription(0) + ")",
+                    STATE_RGB[STATE_FOREIGN],
+                )
+                self.dExtras[2]["plots"].append((city.getX(), city.getY(), "COLOR_RED"))
+        else:
+            sText3 += self.colored(text("TXT_KEY_UHV_BALTIC_ALL_OWN"), STATE_RGB[STATE_HELD])
+        return [sText1, sText2, sText3]
 
     def getPrussiaText(self):
         iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
         # UHV1
-        sText1 += self.getProvinceString(Victory.tPrussiaControlI)
-        # UHV2
-        if turn() >= year(1650):
-            iConqRaw = gc.getPlayer(Civ.PRUSSIA).getUHVCounter(1)
-            for iI in range(len(Victory.tPrussiaDefeat)):
-                iNumConq = (iConqRaw / pow(10, iI)) % 10
-                pVictim = gc.getPlayer(Victory.tPrussiaDefeat[iI])
-                if iNumConq < 9:
-                    szNumConq = " %d" % iNumConq
-                else:
-                    szNumConq = ">8"
-                sText2 += "  " + self.determineColor(
-                    not (iNumConq < 2 and pVictim.isAlive()),
-                    text(str(pVictim.getCivilizationShortDescriptionKey())) + ":" + szNumConq,
-                )
-        else:
-            sText2 += text("TXT_KEY_UHV_TOO_EARLY")
-        # UHV3
-        sText3 = (
-            "\n"
-            + u"<color=142,148,124>"
-            + text("TXT_KEY_UHV_PRU3_HELP")
-            + u"</color>"
-            + u"<font=1>\n\n</font>"
-        )
+        sText1 += self.getProvinceString(Victory.tPrussiaControlI, 0)
+        # UHV2: two cities from each listed civ (a dead civ is no longer required)
+        # HHG (goal kind 13c): one icon per civ - 0 greyed, 1 pulsing, 2 normal; a destroyed civ as its flag
+        iConqRaw = gc.getPlayer(Civ.PRUSSIA).getUHVCounter(1)
+        lCounts = []
+        for iI in range(len(Victory.tPrussiaDefeat)):
+            lCounts.append((iConqRaw / pow(10, iI)) % 10)
+        # (user 2026-12-11) before 1650: only the counter to the start year and "... bis zum Startjahr 1650 n.Chr."
+        if not self.setUntilStart(1, 1650):
+            self.addCivCityCounts(1, list(Victory.tPrussiaDefeat), lCounts, 2)
+        # UHV3: 15 Great People settled in the capital
+        sText3 = self.getHelpLine("TXT_KEY_UHV_PRU3_HELP")
         pCapital = gc.getPlayer(iPlayer).getCapitalCity()
-        iGPStart = CvUtil.findInfoTypeNum(
-            gc.getSpecialistInfo, gc.getNumSpecialistInfos(), "SPECIALIST_GREAT_PRIEST"
-        )
-        iGPEnd = CvUtil.findInfoTypeNum(
-            gc.getSpecialistInfo, gc.getNumSpecialistInfos(), "SPECIALIST_GREAT_SPY"
-        )
+        iGPStart = CvUtil.findInfoTypeNum(gc.getSpecialistInfo, gc.getNumSpecialistInfos(), "SPECIALIST_GREAT_PRIEST")
+        iGPEnd = CvUtil.findInfoTypeNum(gc.getSpecialistInfo, gc.getNumSpecialistInfos(), "SPECIALIST_GREAT_SPY")
+        # (user 2026-12-11) one icon per settled Great Person in its own type, then empty slots up to 15 - any type counts
         iCounter = 0
-        for iType in range(iGPStart, iGPEnd + 1):
-            iCounter += pCapital.getFreeSpecialistCount(iType)
-        if iCounter < 0:
-            iCounter = 0
-        sText3 += self.getCounterString(iCounter, 15)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        if not pCapital.isNone():
+            for iType in range(iGPStart, iGPEnd + 1):
+                for i in range(pCapital.getFreeSpecialistCount(iType)):
+                    if iCounter < 15:
+                        self.addButton(
+                            2, gc.getSpecialistInfo(iType).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_SPECIALIST, iType,
+                            -1, "done",
+                        )
+                    iCounter += 1
+        szEmpty = ArtFileMgr.getInterfaceArtInfo("INTERFACE_BUTTONS_EMPTY").getPath()
+        for i in range(max(0, 15 - iCounter)):
+            self.addButton(2, szEmpty, WidgetTypes.WIDGET_GENERAL, -1, -1, "missing")
+        self.dExtras[2]["rowlabel"] = self.measureIcon("greatpeople")  # the Great People symbol as row label (user 2026-12-12)
+        return [sText1, sText2, sText3]
 
     def getLithuaniaText(self):
         iPlayer = self.iActivePlayer
         pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        iCulture = pPlayer.getUHVCounter(0)
-        sText1 += self.getCounterString(iCulture, 2500)
-        # UHV2
-        iCount, iTotal = Victory.getTerritoryPercentEurope(iPlayer, True)
-        iOtherCount = 0
-        iMostPlayer = -1
-        for iLoopPlayer in civilizations().majors().ids():
-            if iLoopPlayer == iPlayer:
-                continue
-            pLoopPlayer = gc.getPlayer(iLoopPlayer)
-            if pLoopPlayer.isAlive():
-                iTempCount = Victory.getTerritoryPercentEurope(iLoopPlayer)
-                if iTempCount > iOtherCount:
-                    iOtherCount = iTempCount
-                    iMostPlayer = iLoopPlayer
-        if iCount > 0:
-            landPercent = (iCount * 100.0) / iTotal
-        else:
-            landPercent = 0.0
-        if iOtherCount > 0:
-            otherlandPercent = (iOtherCount * 100.0) / iTotal
-        else:
-            otherlandPercent = 0.0
-        sText = text("TXT_KEY_UHV_CONTROL_TERRITORY")
-        sText2 += self.getLandCompetition(landPercent, otherlandPercent, iMostPlayer, sText)
+        # UHV1: 2500 culture without a state religion
+        self.addBar(0, pPlayer.getUHVCounter(0), 2500, u"", pPlayer.countCultureProduced(), self.measureIcon("culture"))
+        # UHV2: most territory in Europe
+        sText2 += self.getCivRankingString(
+            text("TXT_KEY_UHV_CONTROL_TERRITORY"), self.getTerritoryPermille, None, self.permilleText
+        )
         # UHV3
-        sText3 += self.CollapseOrVassal([Civ.MOSCOW, Civ.NOVGOROD, Civ.PRUSSIA])
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        self.addCivTargets(2, [Civ.MOSCOW, Civ.NOVGOROD, Civ.PRUSSIA])  # HHG: goal kind 13b
+        return [sText1, sText2, sText3]
+
+    def permilleText(self, iValue):
+        return u"%d.%d%%" % (iValue / 10, iValue % 10)
+
+    def getTerritoryPermille(self, iCiv):
+        iCount, iTotal = Victory.getTerritoryPercentEurope(iCiv, True)
+        if iTotal <= 0:
+            return 0
+        return iCount * 1000 / iTotal
 
     def getAustriaText(self):
         iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
         # UHV1
-        sText1 += self.getProvinceString(Victory.tAustriaControl)
-        # UHV2
+        sText1 += self.getProvinceString(Victory.tAustriaControl, 0)
+        # UHV2: 3 vassals - their leaders as buttons, then empty slots
         iCount = 0
         for iLoopPlayer in civilizations().majors().ids():
             pLoopPlayer = gc.getPlayer(iLoopPlayer)
             if iLoopPlayer != iPlayer and pLoopPlayer.isAlive():
                 if gc.getTeam(pLoopPlayer.getTeam()).isVassal(iPlayer):
                     iCount += 1
-        sText2 += self.getCounterString(iCount, 3)
-        # UHV3
-        iBestCiv = gc.getGame().getRankPlayer(0)
-        pBestCiv = gc.getPlayer(iBestCiv)
-        sCivShortName = str(pBestCiv.getCivilizationShortDescriptionKey())
-        sText3 += (
-            text("TXT_KEY_UHV_HIGHEST_SCORE")
-            + ": "
-            + self.determineColor(iBestCiv == iPlayer, text(sCivShortName))
-        )
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+                    self.addButton(
+                        1,
+                        gc.getLeaderHeadInfo(pLoopPlayer.getLeaderType()).getButton(),
+                        WidgetTypes.WIDGET_LEADERHEAD,  # HHG: the game's leader hover
+                        iLoopPlayer,
+                        -1,
+                        "done",
+                    )
+        szEmpty = ArtFileMgr.getInterfaceArtInfo("INTERFACE_BUTTONS_EMPTY").getPath()
+        for i in range(3 - iCount):
+            self.addButton(1, szEmpty, WidgetTypes.WIDGET_GENERAL, -1, -1, "missing")
+        # UHV3: highest score
+        sText3 += self.getCivRankingString(text("TXT_KEY_UHV_RANK_SCORE"), self.getScore)
+        return [sText1, sText2, sText3]
 
     def getTurkeyText(self):
-        iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
         # UHV1
-        sText1 += self.getProvinceString(Victory.tOttomanControlI)
-        # UHV2
-        sText2 += self.getWonderString(Victory.tOttomanWonders)
+        sText1 += self.getProvinceString(Victory.tOttomanControlI, 0)
+        # UHV2: four named wonders
+        for iWonder in Victory.tOttomanWonders:
+            self.addBuildingSlots(1, iWonder, 1)
         # UHV3
-        sText3 += self.getProvinceString(Victory.tOttomanControlII)
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        sText3 += self.getProvinceString(Victory.tOttomanControlII, 2)
+        return [sText1, sText2, sText3]
 
     def getMoscowText(self):
         iPlayer = self.iActivePlayer
         pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
-        sEnemyString = "Barbarians"
-        sText1 += self.getNotCivProvinceString(Civ.BARBARIAN, sEnemyString, Victory.tMoscowControl)
-        # UHV2
-        totalLand = gc.getMap().getLandPlots()
-        RussianLand = pPlayer.getTotalLand()
-        if totalLand > 0:
-            landPercent = (RussianLand * 100.0) / totalLand
+        # UHV1: no barbarian cities in Russia and Ukraine
+        # HHG (goal kind 4): the barbarian cities you have seen there as a table; none: the green list
+        iTeam = pPlayer.getTeam()
+        lBarb = []
+        for city in cities.owner(Civ.BARBARIAN).entities():
+            if city.getProvinceID() in Victory.tMoscowControl and city.isRevealed(iTeam, False):
+                lBarb.append(city)
+        if lBarb:
+            self.addCityTable(0, lBarb, STATE_RGB[STATE_FOREIGN], [], u"", Victory.tMoscowControl)
         else:
-            landPercent = 0.0
-        sText2 += self.getCounterString(landPercent, 25, False, True, True)
-        # UHV3
-        sText3 = (
-            "\n"
-            + u"<color=142,148,124>"
-            + text("TXT_KEY_UHV_MOS3_HELP")
-            + u"</color>"
-            + u"<font=1>\n\n</font>"
-        )
-        bColor = False
+            sText1 += self.getNotCivProvinceString(Civ.BARBARIAN, "TXT_KEY_CONCEPT_BARBARIANS", Victory.tMoscowControl, 0)
+        # UHV2: 25% of Europe
+        iTotalLand = gc.getMap().getLandPlots()
+        iPercent = 0
+        if iTotalLand > 0:
+            iPercent = pPlayer.getTotalLand() * 100 / iTotalLand
+        self.addBar(1, iPercent, 25, text("TXT_KEY_UHV_BAR_LAND"), None, u"%")
+        # UHV3: Constantinople or an Atlantic Access resource
+        sText3 = self.getHelpLine("TXT_KEY_UHV_MOS3_HELP")
         iNumAccess = pPlayer.countCultBorderBonuses(Bonus.ACCESS)
         tConstantinople = civilization(Civ.BYZANTIUM).location.capital
-        iConstantinopleOwner = (
-            gc.getMap().plot(tConstantinople[0], tConstantinople[1]).getPlotCity().getOwner()
+        # HHG (goal kind 6, an "or" goal): 3D view of Constantinople, "oder", the Atlantic Access icon; owner line
+        self.setCityView(2, tConstantinople)
+        self.addButton(
+            2, gc.getBonusInfo(Bonus.ACCESS).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_BONUS, Bonus.ACCESS, -1,
+            (iNumAccess > 0 and "done") or "missing",
         )
-        if iNumAccess > 0 or iConstantinopleOwner == iPlayer:
-            bColor = True
-        sText3 += (
-            text("TXT_KEY_BONUS_ACCESS") + ": " + self.determineColor(bColor, str(iNumAccess))
-        )
-        if (
-            self.checkCity(
-                tConstantinople,
-                Civ.MOSCOW,
-                text("TXT_KEY_CITY_NAME_CONSTANTINOPLE"),
-                True,
-                True,
-            )
-            == -1
-        ):
-            sText3 += (
-                "\n"
-                + text("TXT_KEY_UHV_CONTROLLER_OF")
-                + " "
-                + text("TXT_KEY_CITY_NAME_CONSTANTINOPLE")
-                + ": "
-                + self.determineColor(
-                    bColor, gc.getPlayer(iConstantinopleOwner).getCivilizationShortDescription(0)
-                )
-            )
-        else:
-            sText3 += self.checkCity(
-                tConstantinople,
-                Civ.MOSCOW,
-                text("TXT_KEY_CITY_NAME_CONSTANTINOPLE"),
-                True,
-                True,
-            )
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+        sText3 += self.getOwnerLine(tConstantinople)
+        return [sText1, sText2, sText3]
 
     def getDutchText(self):
         iPlayer = self.iActivePlayer
-        pPlayer = gc.getPlayer(iPlayer)
         sText1, sText2, sText3 = self.getEmptyTexts()
-        # UHV1
+        # UHV1: 5 Great Merchants settled in Amsterdam
         tAmsterdam = civilization(iPlayer).location.capital
         pPlot = gc.getMap().plot(tAmsterdam[0], tAmsterdam[1])
-        if self.checkCity(tAmsterdam, iPlayer, text("TXT_KEY_CITY_NAME_AMSTERDAM")) == -1:
+        self.addCityButton(0, tAmsterdam)
+        sResult = self.checkCity(tAmsterdam, iPlayer, text("TXT_KEY_CITY_NAME_AMSTERDAM"))
+        if sResult == -1:
             iNumMerchants = pPlot.getPlotCity().getFreeSpecialistCount(Specialist.GREAT_MERCHANT)
-            sText1 += self.getCounterString(iNumMerchants, 5)
+            self.addCountSlots(
+                0,
+                gc.getSpecialistInfo(Specialist.GREAT_MERCHANT).getButton(),
+                WidgetTypes.WIDGET_PEDIA_JUMP_TO_SPECIALIST,
+                Specialist.GREAT_MERCHANT,
+                iNumMerchants,
+                5,
+            )
         else:
-            sText1 += self.checkCity(tAmsterdam, iPlayer, text("TXT_KEY_CITY_NAME_AMSTERDAM"))
-        # UHV2
-        sText2 += self.getNumColoniesString(3, True)
-        # UHV3
-        sText3 += self.RichestString()
-        lHelpTexts = [sText1, sText2, sText3]
-        return lHelpTexts
+            sText1 += sResult
+        # UHV2: 3 colonies and both trading companies
+        sText2 += self.getCompanyGoal(1, 3)
+        # UHV3: richest
+        sText3 += self.getCivRankingString(
+            text("TXT_KEY_UHV_GOLD"), lambda i: gc.getPlayer(i).getGold(), None, None, self.measureIcon("gold")
+        )
+        return [sText1, sText2, sText3]
 
-    def getBaseString(self, iUHV):
-        pPlayer = gc.getPlayer(self.iActivePlayer)
-        iGoal = pPlayer.getUHV(iUHV)
-        # 3Miro: I don't understand how strings in C++ and Python work. For some reason, I managed to get C++ to return a unicode string # type: ignore
-        #     just as it would on another alphabet. I had to "Typecast" the string to ASCII to get it to register in the text manager
+    # HHG - start: goal blocks (layout 2026-12-11, after the user's RFC screen): the goal sentence as heading on the
+    # screen background, below it a blue box with the state symbol as bullet (left, centred) and one text block in a
+    # fixed order: 1 the list ("Provinzen: ..." / city line, "show on map" at its end), 2 the progress ("(noch N
+    # Runden)", then icons or bars of fixed width), 3 other texts, 4 grey help lines last. The box is as high as its
+    # lines; the victory condition table below starts after the last block.
+    def getGoalTitle(self, iUHV):
+        # HHG: the full goal sentence (1200AD variant included); its coloured title (the first <color> part) in bold
+        # (user 2026-12-18; the game font has bold only for sizes 3 and 4, the sentence uses 3)
+        sTitle = Victory.getUHVText(self.iActivePlayer, iUHV)
+        return re.sub(u"(<color=[^>]*>.*?</color>)", u"<font=3b>\\1</font>", sTitle, 1)
+
+    def getGoalSymbol(self, iUHV):
+        iGoal = gc.getPlayer(self.iActivePlayer).getUHV(iUHV)
         if iGoal == 1:
-            sString = (
-                u"<font=5>%c</font>" % (CyGame().getSymbolID(FontSymbols.HAPPY_CHAR))
-            ) + text(pPlayer.getUHVDescription(iUHV).encode("ascii", "replace"))
-            sString += (
-                u"<font=1>"
-                + "\n\n"
-                + u"</font>"
-                + u"<color=0,255,0>%s</color>" % (text("TXT_KEY_VICTORY_SCREEN_ACCOMPLISHED"))
-            )
-        elif iGoal == 0:
-            sString = (
-                u"<font=5>%c</font>" % (CyGame().getSymbolID(FontSymbols.UNHAPPY_CHAR))
-            ) + text(pPlayer.getUHVDescription(iUHV).encode("ascii", "replace"))
-            sString += (
-                u"<font=1>"
-                + "\n\n"
-                + u"</font>"
-                + u"<color=255,54,6>%s</color>" % (text("TXT_KEY_VICTORY_SCREEN_FAILED"))
-            )
-        else:
-            sString = (
-                u"<font=5>%c</font>" % (CyGame().getSymbolID(FontSymbols.SILVER_STAR_CHAR))
-            ) + text(pPlayer.getUHVDescription(iUHV).encode("ascii", "replace"))
-            sString += self.getCivHelpsTexts()[iUHV]
-        return sString
+            return u"<font=5>%c</font>" % CyGame().getSymbolID(FontSymbols.HAPPY_CHAR)
+        if iGoal == 0:
+            return u"<font=5>%c</font>" % CyGame().getSymbolID(FontSymbols.UNHAPPY_CHAR)
+        return u"<font=5>%c</font>" % CyGame().getSymbolID(FontSymbols.SILVER_STAR_CHAR)
+
+    def isGreyLine(self, sLine):
+        return sLine.startswith(u"<font=2><color=142,148,124>")
+
+    def layoutGoals(self):
+        # HHG: fixed layout (user 2026-12-11): every goal block = heading (2 lines) + box with 3 fixed slots
+        # (list | progress | other texts + grey help); only the texts and extras of the active civ are prepared here
+        pPlayer = gc.getPlayer(self.iActivePlayer)
+        self.lCityJumps = []  # HHG: city tiles of the goal city icons
+        Victory.lCityJumps = self.lCityJumps  # HHG: the tooltips of the goal city icons read it (BUG/WidgetUtil.py)
+        self.lHelpTexts = self.getCivHelpsTexts()
+        self.lGoalLayout = []
+        # blocks one below the other: heading + box + gap; the box height is fixed per goal kind
+        iY = self.Y_GOALS_TOP + self.H_UHV_TITLE  # HHG: below the title line "HISTORICAL"
+        for iUHV in range(3):
+            d = {"title": self.getGoalTitle(iUHV), "state": pPlayer.getUHV(iUHV), "other": [], "grey": [],
+                 "turns": Victory.getUHVTurnsLeft(self.iActivePlayer, iUHV),
+                 "turnsoverride": self.dExtras[iUHV]["turnsoverride"],
+                 "y": iY}
+            if d["state"] == -1:
+                for sLine in self.lHelpTexts[iUHV].split(u"\n"):
+                    sLine = sLine.strip()
+                    if not sLine:
+                        continue
+                    if self.isGreyLine(sLine):
+                        d["grey"].append(sLine)
+                    else:
+                        d["other"].append(sLine)
+            d["boxH"] = self.H_GOAL_BOX  # one height for every box (user 2026-12-11: 114 for all)
+            if d["turnsoverride"] >= 0:
+                d["turns"] = d["turnsoverride"]  # before a start year: the turns until the start
+            # heading (measure A, user 2026-12-11, confirmed in game): the measured width against the text box minus 10 px
+            iTitleW = self.textWidth(d["title"])
+            mBold = re.search(u"<font=3b>(.*?)</font>", d["title"])
+            if mBold:
+                iTitleW += self.textWidth(mBold.group(1)) / 10  # HHG: the bold title is about 10% wider (estimate)
+            iLimit = self.W_UHV1 - 20 - 10
+            iTitleLines = 1
+            if iTitleW > iLimit:
+                iTitleLines = 2
+            d["titleH"] = iTitleLines * self.H_GOAL_LINE + 4
+            self.lGoalLayout.append(d)
+            iY += d["titleH"] + d["boxH"] + self.H_GOAL_GAP  # real heading height (user 2026-12-11)
+        self.X_COL2 = self.X_GOAL_TEXT + self.textWidth(text("TXT_KEY_UHV_TURNS_LEFT", 999)) + 20  # column 2
+        self.Y_AREA_VC = iY + 11
+        self.H_AREA_VC = max(self.H_AREA_VC_MIN, self.Y_TABLE_BOTTOM - self.Y_AREA_VC)
 
     def drawCleanerVictoryConditions(self):
+        Victory.lShareBarHelp = []
+        # HHG: tree layout (user 2026-12-11): column 0 the star (the goal), column 1 the deadline ("(noch N Runden)",
+        # empty without a deadline), column 2 the sub-goals, one row each; every level centred on the level after it,
+        # the whole tree centred in the box (114 px); grey hints are the hover text of the heading
         screen = self.getScreen()
+        iX = self.X_UHV1
+        iW = self.W_UHV1
+        Victory.lHeadingHelp = []
+        # HHG (user 2026-12-18): one title line for the historical victory, as the table has one per victory type
+        iHistorical = gc.getInfoTypeForString("VICTORY_HISTORICAL")
+        if iHistorical >= 0:
+            screen.setLabel(
+                self.getNextWidgetName(), "Background",
+                u"<font=4b>" + gc.getVictoryInfo(iHistorical).getDescription().upper() + u"</font>",
+                CvUtil.FONT_LEFT_JUSTIFY, iX + 10, self.Y_GOALS_TOP, -0.1, FontTypes.GAME_FONT,
+                WidgetTypes.WIDGET_GENERAL, -1, -1,
+            )
+        for iUHV in range(3):
+            d = self.lGoalLayout[iUHV]
+            # HHG (user 2026-12-18): one box per goal - the goal sentence at its top (12 px below the edge), the 114 px area
+            # of the rows below it; same overall height as the former heading panel + box
+            iTitleH = d["titleH"]
+            d["help"] = -1
+            if d["grey"]:
+                Victory.lHeadingHelp.append(re.sub(u"<[^>]*>", u"", u"\n".join(d["grey"])))
+                d["help"] = len(Victory.lHeadingHelp) - 1
+            iBoxY = d["y"] + iTitleH
+            iBoxH = d["boxH"]
+            szPanel = self.getNextWidgetName()
+            screen.addPanel(szPanel, "", "", True, True, iX, d["y"], iW, iTitleH + iBoxH, PanelStyles.PANEL_STYLE_MAIN)
+            screen.addMultilineText(
+                self.getNextWidgetName(), d["title"], iX + 10, d["y"] + 12, iW - 20, iTitleH,
+                WidgetTypes.WIDGET_GENERAL, -1, -1, CvUtil.FONT_LEFT_JUSTIFY,
+            )
+            try:
+                self.drawGoalTree(screen, iUHV, d, szPanel, iX, iW, iBoxY)
+            except:
+                traceback.print_exc()
 
-        # Panels
-        szUHV1Area = self.getNextWidgetName()
-        screen.addPanel(
-            szUHV1Area,
-            "",
-            "",
-            True,
-            True,
-            self.X_UHV1,
-            self.Y_UHV1,
-            self.W_UHV1,
-            self.H_UHV1,
-            PanelStyles.PANEL_STYLE_MAIN,
-        )
-        szUHV2Area = self.getNextWidgetName()
-        screen.addPanel(
-            szUHV2Area,
-            "",
-            "",
-            True,
-            True,
-            self.X_UHV2,
-            self.Y_UHV2,
-            self.W_UHV2,
-            self.H_UHV2,
-            PanelStyles.PANEL_STYLE_MAIN,
-        )
-        szUHV3Area = self.getNextWidgetName()
-        screen.addPanel(
-            szUHV3Area,
-            "",
-            "",
-            True,
-            True,
-            self.X_UHV3,
-            self.Y_UHV3,
-            self.W_UHV3,
-            self.H_UHV3,
-            PanelStyles.PANEL_STYLE_MAIN,
+    # HHG - start: the rows of a goal (sub-goals) from what the civ function prepared: icon row, bars, share bars,
+    # table, city view, then the text lines (province list, ranking lines, other lines)
+    def getGoalRows(self, iUHV, d):
+        dExtras = self.dExtras[iUHV]
+        iTextW = self.W_UHV1 - self.X_COL2 - 12
+        lRows = []
+        if dExtras["cityview"]:
+            return [{"type": "view", "h": 74}]
+        # text rows that come first (a goal's first condition, e.g. SPN3 the state religion)
+        for sLine in dExtras["toplines"]:
+            lRows.append({"type": "text", "h": self.H_GOAL_LINE, "text": sLine})
+        if dExtras["grid"]:
+            # a table of up to 4 visible rows (about 24 px each)
+            iLines = min(4, len(dExtras["grid"]))
+            lRows.append({"type": "grid", "h": iLines * 24 + 4})
+        if dExtras["buttons"]:
+            sLabel = dExtras["rowlabel"]
+            if sLabel and not sLabel.endswith(u":") and len(re.sub(u"<[^>]*>", u"", sLabel)) > 1:
+                sLabel += u":"  # a text label gets a colon, an icon label not
+            lRows.append({"type": "icons", "h": self.H_GOAL_ROW, "label": sLabel})
+        if dExtras["citybars"]:
+            lRows.append({"type": "citybars", "h": self.H_GOAL_ROW})
+        for tBar in dExtras["bars"]:
+            sLabel = tBar[2]
+            if sLabel and not sLabel.endswith(u":"):
+                sLabel += u":"
+            if not sLabel and len(tBar) > 4 and tBar[4]:
+                sLabel = tBar[4]  # the icon as the label (user 2026-12-11: one icon per line)
+            lRows.append({"type": "bar", "h": self.H_GOAL_BAR + 4, "label": sLabel, "bar": tBar})
+        for tBar in dExtras["sharebars"]:
+            sLabel = tBar[1]
+            if sLabel and not sLabel.endswith(u":"):
+                sLabel += u":"
+            lRows.append({"type": "share", "h": self.H_GOAL_BAR + 4, "label": sLabel, "bar": tBar})
+        for tList in dExtras["provlists"]:
+            iLines = min(2, len(self.layoutProvinceList(tList[0], tList[1], iTextW)))
+            lRows.append({"type": "provlist", "h": self.H_GOAL_LINE + (iLines - 1) * self.H_PROV_LINE_STEP, "provlist": tList})
+        lLines = []
+        if dExtras["list"]:
+            lLines.append(dExtras["list"])
+        lLines.extend(d["other"])
+        for sLine in lLines:
+            if u"\t" in sLine:
+                lRows.append({"type": "ranking", "h": self.H_GOAL_LINE, "parts": sLine.split(u"\t")})
+                continue
+            iLines = min(2, self.textLines(sLine, iTextW))
+            lRows.append({"type": "text", "h": iLines * self.H_GOAL_LINE, "text": sLine})
+        return lRows
+
+    def drawGoalTree(self, screen, iUHV, d, szPanel, iX, iW, iBoxY):
+        iBoxH = d["boxH"]
+        iRight = iX + iW - 12
+        xCol1 = iX + self.X_GOAL_TEXT
+        xCol2 = iX + self.X_COL2
+        # a finished goal: the state symbol and "Erfuellt" / "Fehlgeschlagen" in column 1, column 2 empty
+        if d["state"] != -1:
+            iCentre = iBoxY + iBoxH / 2
+            self.drawStar(screen, iUHV, iX, iCentre)
+            if d["state"] == 1:
+                sState = u"<color=0,255,0>%s</color>" % text("TXT_KEY_VICTORY_SCREEN_ACCOMPLISHED")
+            else:
+                sState = u"<color=255,54,6>%s</color>" % text("TXT_KEY_VICTORY_SCREEN_FAILED")
+            self.rowLabel(screen, szPanel, iX, iBoxY, sState, xCol1, iCentre - self.H_GOAL_LINE / 2)
+            return
+        dExtras = self.dExtras[iUHV]
+        lRows = self.getGoalRows(iUHV, d)
+        # height of the tree: the rows one under the other, 4 px apart; centred in the box (at least the top margin)
+        iTreeH = 0
+        for dRow in lRows:
+            iTreeH += dRow["h"]
+        if lRows:
+            iTreeH += (len(lRows) - 1) * 4
+        iTop = max(iBoxY + 2, iBoxY + (iBoxH - iTreeH) / 2)
+        iCentre = iTop + iTreeH / 2
+        if not lRows:
+            iCentre = iBoxY + iBoxH / 2
+        # the goal's hint (user 2026-12-11): on the label of the first row that has one, else on the turn counter, else
+        # on the star - a small widget, so the tooltip appears next to the mouse
+        iHelp = d.get("help", -1)
+        iHintRow = -1
+        if iHelp >= 0:
+            for i in range(len(lRows)):
+                if lRows[i].get("label") or (lRows[i]["type"] == "ranking" and lRows[i]["parts"][0]):
+                    iHintRow = i
+                    break
+        iCounterHelp = -1
+        iStarHelp = -1
+        if iHelp >= 0 and iHintRow < 0:
+            if d["turns"] >= 0:
+                iCounterHelp = iHelp
+            else:
+                iStarHelp = iHelp
+        # column 0: the star, centred on the whole tree; column 1: the deadline, centred on its rows
+        self.drawStar(screen, iUHV, iX, iCentre, iStarHelp)
+        if d["turns"] >= 0:
+            self.rowLabel(
+                screen, szPanel, iX, iBoxY, text("TXT_KEY_UHV_TURNS_LEFT", d["turns"]), xCol1, iCentre - self.H_GOAL_LINE / 2,
+                iCounterHelp,
+            )
+        # column 2: labels first, icons and bars of the box start at one edge after the longest label
+        iLabelW = 0
+        for dRow in lRows:
+            if dRow.get("label"):
+                iLabelW = max(iLabelW, self.textWidth(dRow["label"]))
+            if dRow["type"] == "ranking" and dRow["parts"][0]:
+                iLabelW = max(iLabelW, self.textWidth(dRow["parts"][0]))
+        xContent = xCol2
+        if iLabelW > 0:
+            xContent = xCol2 + iLabelW + 12
+        lRankCols = self.getRankingColumns([dRow["parts"] for dRow in lRows if dRow["type"] == "ranking"], iLabelW)
+        y = iTop
+        for iRow in range(len(lRows)):
+            dRow = lRows[iRow]
+            sType = dRow["type"]
+            iH = dRow["h"]
+            iRowHelp = -1
+            if iRow == iHintRow:
+                iRowHelp = iHelp
+            if dRow.get("label"):
+                self.rowLabel(screen, szPanel, iX, iBoxY, dRow["label"], xCol2, y + (iH - self.H_GOAL_LINE) / 2, iRowHelp)
+            if sType == "icons":
+                self.drawGoalButtons(
+                    screen, dExtras["buttons"], u"", xContent, y, iRight - xContent, szPanel, iX, iBoxY,
+                    y + (iH - self.H_GOAL_LINE) / 2,
+                )
+            elif sType == "citybars":
+                self.drawCityBars(screen, dExtras["citybars"], xContent, y, iRight, szPanel, iX, iBoxY)
+            elif sType == "bar":
+                tBar = dRow["bar"]
+                self.drawProgressBars(screen, [(tBar[0], tBar[1], u"", tBar[3], tBar[4])], xContent, iRight, y)
+            elif sType == "share":
+                tBar = dRow["bar"]
+                self.drawShareBars(screen, [(tBar[0], u"", tBar[2], tBar[3])], xContent, iRight, y)
+            elif sType == "ranking":
+                self.drawRankingParts(screen, szPanel, iX, iBoxY, dRow["parts"], xCol2, y, lRankCols, iRowHelp)
+            elif sType == "provlist":
+                self.drawProvinceList(screen, dRow["provlist"], xCol2, y, iRight - xCol2)
+            elif sType == "grid":
+                self.drawCityGrid(screen, dExtras["grid"], xCol2, y, iRight - xCol2, iH)
+            elif sType == "view":
+                self.drawCityViewRow(screen, d, dExtras, szPanel, iX, iBoxY, xCol2, y, iRight)
+            elif sType == "text":
+                self.flowText(screen, dRow["text"], xCol2, y, iRight - xCol2, y + iH - self.Y_GOAL_BOX_PAD)
+            y += iH + 4
+
+    # HHG (user 2026-12-11): a province list as single text pieces - the label, then every name (clickable) with its
+    # comma - wrapped by hand into lines of the given width; returns [[(x, text, iProv or -1)]] per line
+    def layoutProvinceList(self, sLabel, lNames, iWidth):
+        lLines = [[]]
+        x = 0
+        lPieces = [(sLabel + u" ", -1)]
+        for i in range(len(lNames)):
+            iProv, sName = lNames[i]
+            lPieces.append((sName, iProv))
+            if i < len(lNames) - 1:
+                lPieces.append((u", ", -2))  # HHG (user 2026-12-18): no comma drawn, only its width as the gap
+        for sPiece, iProv in lPieces:
+            iPieceW = self.textWidth(sPiece)
+            if x > 0 and x + iPieceW > iWidth and iProv >= 0:
+                lLines.append([])
+                x = 0
+            lLines[-1].append((x, sPiece, iProv))
+            x += iPieceW
+        return lLines
+
+    def drawProvinceList(self, screen, tList, iX, iY, iWidth):
+        sLabel, lNames = tList
+        # the pieces are single text widgets, which start one space further left than the multi-line text boxes of the
+        # other lines (user 2026-12-17, ARA2): shift them by the width of a space
+        iInset = CyInterface().determineWidth(u"a a") - CyInterface().determineWidth(u"aa")
+        iX += iInset
+        iWidth -= iInset
+        lLines = self.layoutProvinceList(sLabel, lNames, iWidth)
+        for iLine in range(min(2, len(lLines))):
+            for x, sPiece, iProv in lLines[iLine]:
+                if iProv == -2:
+                    continue
+                if iProv >= 0:
+                    screen.setText(
+                        self.getNextWidgetName(), "Background", sPiece, CvUtil.FONT_LEFT_JUSTIFY, iX + x,
+                        iY + iLine * self.H_PROV_LINE_STEP, -0.1, FontTypes.GAME_FONT, WidgetTypes.WIDGET_GENERAL,
+                        PROVINCE_JUMP, iProv,
+                    )
+                else:
+                    # HHG: label and commas as multi-line text boxes like rowLabel (a setText piece lights up on hover as
+                    # if clickable, a setLabel sits higher than the text pieces); the boxes start one space further right
+                    # than the text pieces, so they get no inset
+                    screen.addMultilineText(
+                        self.getNextWidgetName(), sPiece, iX - iInset + x, iY + iLine * self.H_PROV_LINE_STEP,
+                        self.textWidth(sPiece) + 12, self.H_GOAL_LINE + 4, WidgetTypes.WIDGET_GENERAL, -1, -1,
+                        CvUtil.FONT_LEFT_JUSTIFY,
+                    )
+
+    # HHG: the province tile nearest the middle of all its tiles (always inside the province)
+    def getProvinceCentre(self, iProv):
+        lPlots = []
+        pMap = gc.getMap()
+        for i in range(pMap.numPlots()):
+            pPlot = pMap.plotByIndex(i)
+            if pPlot.getProvinceID() == iProv:
+                lPlots.append(pPlot)
+        if not lPlots:
+            return None
+        iSumX = 0
+        iSumY = 0
+        for pPlot in lPlots:
+            iSumX += pPlot.getX()
+            iSumY += pPlot.getY()
+        fX = float(iSumX) / len(lPlots)
+        fY = float(iSumY) / len(lPlots)
+        pBest = lPlots[0]
+        fBest = -1.0
+        for pPlot in lPlots:
+            fDist = (pPlot.getX() - fX) * (pPlot.getX() - fX) + (pPlot.getY() - fY) * (pPlot.getY() - fY)
+            if fBest < 0 or fDist < fBest:
+                pBest = pPlot
+                fBest = fDist
+        return pBest
+
+    # HHG (user 2026-12-11): ranking lines of a box in aligned columns - the label column and the 1st column as wide
+    # as their widest entry; returns the x offsets of the columns
+    def getRankingColumns(self, lPartLists, iMinLabelW=0):
+        # iMinLabelW: the labels of the other rows of the box, so the 1st column starts where their icons/bars start
+        lWidths = [iMinLabelW, 0]
+        for lParts in lPartLists:
+            for i in range(min(2, len(lParts))):
+                lWidths[i] = max(lWidths[i], self.textWidth(lParts[i]))
+        lCols = [0]
+        x = 0
+        for iWidth in lWidths:
+            if iWidth > 0:
+                x += iWidth + 12
+            lCols.append(x)
+        return lCols
+
+    def drawRankingParts(self, screen, szPanel, iX, iBoxY, lParts, x0, y, lCols, iHelp=-1):
+        for i in range(len(lParts)):
+            if lParts[i]:
+                iPartHelp = -1
+                if i == 0:
+                    iPartHelp = iHelp  # the goal's hint on the label (user 2026-12-11)
+                self.rowLabel(screen, szPanel, iX, iBoxY, lParts[i], x0 + lCols[min(i, len(lCols) - 1)], y, iPartHelp)
+
+    def drawStar(self, screen, iUHV, iX, iCentre, iHelp=-1):
+        # the state symbol (font 5), its glyph centre on iCentre (3 px lower than the text box centre)
+        screen.addMultilineText(
+            self.getNextWidgetName(), self.getGoalSymbol(iUHV), iX + 16, iCentre - 13, 40, 36,
+            WidgetTypes.WIDGET_GENERAL, (iHelp >= 0 and HEADING_HELP) or -1, iHelp, CvUtil.FONT_LEFT_JUSTIFY,
         )
 
-        # Texts
-        szUHV1Table = self.getNextWidgetName()
-        sString = self.getBaseString(0)
+    # HHG - end
+
+    def flowText(self, screen, sText, x, y, w, iBottom):
+        # returns the widget name (u"" if there was no room)
+        if y >= iBottom:
+            return u""
+        szName = self.getNextWidgetName()
         screen.addMultilineText(
-            szUHV1Table,
-            sString,
-            self.X_UHV1 + 8,
-            self.Y_UHV1 + 12,
-            self.W_UHV1 - 16,
-            self.H_UHV1 - 22,
-            WidgetTypes.WIDGET_GENERAL,
-            -1,
-            -1,
-            CvUtil.FONT_LEFT_JUSTIFY,
+            szName, sText, x, y, w, iBottom - y + self.Y_GOAL_BOX_PAD,
+            WidgetTypes.WIDGET_GENERAL, -1, -1, CvUtil.FONT_LEFT_JUSTIFY,
         )
-        szUHV2Table = self.getNextWidgetName()
-        sString = self.getBaseString(1)
+        return szName
+
+    def textLines(self, sText, iWidth, bSmall=False):
+        # lines a text needs at this width - a careful estimate: the text box loses about 20 px to its inner margin and
+        # the measured width is about 10% short of the shown one (GER3 list wrapped where one line was estimated)
+        iTextW = self.textWidth(sText) * 11 / 10
+        if bSmall:
+            iTextW = iTextW * 5 / 6
+        return iTextW / max(1, iWidth - 20) + 1
+
+    # HHG: a single-line text of the goal box as in the user's RFC screen: label in the game font, placed relative to
+    # the goal panel (x, y given as screen positions)
+    def rowLabel(self, screen, szPanel, iPanelX, iPanelY, sText, iTextX, iTextY, iHelp=-1):
+        # HHG: one line of text at (iTextX, iTextY = top of the line) as a multi-line text box - the same widget type as
+        # the text block, so every line of the box starts at the same left edge and line position (a label had a
+        # different inset); szPanel / iPanelX / iPanelY are kept for the callers
         screen.addMultilineText(
-            szUHV2Table,
-            sString,
-            self.X_UHV2 + 8,
-            self.Y_UHV2 + 12,
-            self.W_UHV2 - 16,
-            self.H_UHV2 - 22,
-            WidgetTypes.WIDGET_GENERAL,
-            -1,
-            -1,
-            CvUtil.FONT_LEFT_JUSTIFY,
+            self.getNextWidgetName(), sText, iTextX, iTextY, self.textWidth(sText) + 24, self.H_GOAL_LINE + 4,
+            WidgetTypes.WIDGET_GENERAL, (iHelp >= 0 and HEADING_HELP) or -1, iHelp, CvUtil.FONT_LEFT_JUSTIFY,
         )
-        szUHV3Table = self.getNextWidgetName()
-        sString = self.getBaseString(2)
-        screen.addMultilineText(
-            szUHV3Table,
-            sString,
-            self.X_UHV3 + 8,
-            self.Y_UHV3 + 12,
-            self.W_UHV3 - 16,
-            self.H_UHV3 - 22,
-            WidgetTypes.WIDGET_GENERAL,
-            -1,
-            -1,
-            CvUtil.FONT_LEFT_JUSTIFY,
+
+    # HHG: width of a text as shown, without its <color>/<font>/<link> tags (they would count as characters)
+    def textWidth(self, sText):
+        return CyInterface().determineWidth(re.sub(u"<[^>]*>", u"", sText))
+
+    def drawGoalButtons(self, screen, lButtons, sLabel, iRowX, iRowY, iRowW, szPanel, iPanelX, iPanelY, iLabelY):
+        # one row of big icons as in RFC: done normal, working pulsing, the rest greyed out; a label (e.g. "Kolonien")
+        # in front, on the line of the turns left; an entry with sState "sep" draws a small separator between the icon
+        # groups (a chain such as state religion >> tech >> religion); returns the x after the last icon
+        iListX = iRowX
+        if sLabel:
+            self.rowLabel(screen, szPanel, iPanelX, iPanelY, sLabel, iRowX, iLabelY)
+            iListX += self.textWidth(sLabel) + 12
+        lGroups = [[]]
+        lGaps = []
+        for tButton in lButtons:
+            if tButton[4] == "sep":
+                lGroups.append([])
+                lGaps.append(tButton[0] == "gap")
+            else:
+                lGroups[-1].append(tButton)
+        iRight = iRowX + iRowW
+        for iGroup in range(len(lGroups)):
+            lGroup = lGroups[iGroup]
+            if iGroup > 0 and lGaps[iGroup - 1]:
+                iListX += 16
+            elif iGroup > 0:
+                self.rowLabel(screen, szPanel, iPanelX, iPanelY, self.GOAL_CHAIN_SEP, iListX, iLabelY)
+                iListX += self.W_GOAL_CHAIN_SEP
+            if not lGroup:
+                continue
+            iListW = min(len(lGroup) * self.W_GOAL_BUTTON_STEP + 8, iRight - iListX)
+            szList = self.getNextWidgetName()
+            screen.addMultiListControlGFC(
+                szList, u"", iListX, iRowY + 2, iListW, self.H_GOAL_ROW - 2, 1,
+                self.GOAL_BUTTON_SIZE, self.GOAL_BUTTON_SIZE, TableStyles.TABLE_STYLE_STANDARD,
+            )
+            for i in range(len(lGroup)):
+                szArt, eWidget, iData1, iData2, sState = lGroup[i]
+                screen.appendMultiListButton(szList, szArt, 0, eWidget, iData1, iData2, False)
+            for i in range(len(lGroup)):
+                szArt, eWidget, iData1, iData2, sState = lGroup[i]
+                if sState == "working":
+                    screen.enableMultiListPulse(szList, True, 0, i)
+                elif sState in ("missing", "pending"):
+                    screen.disableMultiListButton(szList, 0, i, szArt)
+            iListX += iListW
+        return iListX
+
+    # HHG (notes row 206): city icon + small bar per city in one row; the missing cities as greyed icons after the last
+    # bar, at the normal icon spacing; the bars share the room left after all icons (at most W_GOAL_BAR2 each)
+    def drawCityBars(self, screen, lEntries, iRowX, iRowY, iRight, szPanel, iPanelX, iPanelY):
+        szArt = ArtFileMgr.getInterfaceArtInfo("INTERFACE_BUTTONS_CITYSELECTION").getPath()
+        iLabelY = iRowY + (self.H_GOAL_ROW - self.H_GOAL_LINE) / 2
+        lCities = [t for t in lEntries if t[0] is not None]
+        iMissing = len(lEntries) - len(lCities)
+        iIconsW = len(lEntries) * (self.W_GOAL_BUTTON_STEP + 8)
+        iBarW = 0
+        if lCities:
+            iBarW = min(self.W_GOAL_BAR2, (iRight - iRowX - iIconsW - 12 * len(lCities)) / len(lCities))
+        x = iRowX
+        iBarY = iRowY + (self.H_GOAL_ROW - self.H_GOAL_BAR) / 2
+        for tPlot, iValue, iTarget, iRate in lCities:
+            self.lCityJumps.append(tPlot)
+            lButton = [(szArt, WidgetTypes.WIDGET_GENERAL, CITY_JUMP, len(self.lCityJumps) - 1, "done")]
+            x = self.drawGoalButtons(screen, lButton, u"", x, iRowY, iRight - x, szPanel, iPanelX, iPanelY, iLabelY)
+            x += 4
+            self.drawProgressBars(screen, [(iValue, iTarget, u"", iRate, u"")], x, x + iBarW + 16, iBarY)
+            x += iBarW + 8
+        if iMissing > 0:
+            lButtons = [(szArt, WidgetTypes.WIDGET_GENERAL, -1, -1, "missing")] * iMissing
+            self.drawGoalButtons(screen, lButtons, u"", x, iRowY, iRight - x, szPanel, iPanelX, iPanelY, iLabelY)
+
+    # HHG: a chain of conditions as icons (user 2026-12-11, GER2 test): each entry (art, widget, data, state)
+    def addChain(self, iGoal, lEntries):
+        for i in range(len(lEntries)):
+            if i > 0:
+                self.addButton(iGoal, None, WidgetTypes.WIDGET_GENERAL, -1, -1, "sep")
+            szArt, eWidget, iData, sState = lEntries[i]
+            self.addButton(iGoal, szArt, eWidget, iData, -1, sState)
+
+    def getReligionChainEntry(self, iReligion, bGoal):
+        # bGoal False = a state religion precondition: normal if it is the state religion, greyed otherwise;
+        # bGoal True = the religion to found: "not founded" button until founded, then normal if the goal is won
+        # (founded by the player), greyed if founded by someone else
+        info = gc.getReligionInfo(iReligion)
+        eWidget = WidgetTypes.WIDGET_PEDIA_JUMP_TO_RELIGION
+        if not bGoal:
+            if gc.getPlayer(self.iActivePlayer).getStateReligion() == iReligion:
+                return (info.getButton(), eWidget, iReligion, "done")
+            return (info.getButton(), eWidget, iReligion, "missing")
+        if not gc.getGame().isReligionFounded(iReligion):
+            return (info.getButtonDisabled(), eWidget, iReligion, "open")
+        pHolyCity = gc.getGame().getHolyCity(iReligion)
+        if not pHolyCity.isNone() and pHolyCity.getOriginalOwner() == self.iActivePlayer:
+            return (info.getButton(), eWidget, iReligion, "done")
+        return (info.getButton(), eWidget, iReligion, "missing")
+
+    def getTechChainEntry(self, iTech):
+        pPlayer = gc.getPlayer(self.iActivePlayer)
+        if gc.getTeam(pPlayer.getTeam()).isHasTech(iTech):
+            sState = "done"
+        elif pPlayer.getCurrentResearch() == iTech:
+            sState = "working"
+        else:
+            sState = "missing"
+        return (gc.getTechInfo(iTech).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_TECH, iTech, sState)
+
+    # HHG - end
+
+    # HHG - start: goal display helpers (Victory screen rework 2026-12-07). Display only: the goal checks in Victory.py
+    # are untouched. Every goal panel shows its text on the left and, in a column on the right, bars, buttons and a
+    # "show on map" link; the per-civ functions below fill self.dExtras[iGoal] through these helpers.
+    def newExtras(self):
+        # bars [(value, target, label)], segbars [([(r, g, b, percent)], label)], buttons, rowlabel (text before
+        # the icons), list (the coloured province list), provinces / plots for the map
+        return {"bars": [], "segbars": [], "buttons": [], "rowlabel": u"", "list": u"", "provinces": [], "plots": [],
+                "sharebars": [], "cityview": None, "grid": [], "provlists": [], "toplines": [],
+                "turnsoverride": -1, "citybars": []}
+
+    def resetExtras(self):
+        self.dExtras = {0: self.newExtras(), 1: self.newExtras(), 2: self.newExtras()}
+
+    def addBar(self, iGoal, iValue, iTarget, sLabel, iRate=None, sIcon=u""):
+        # iRate: gain per turn of a counter that grows every turn (research bar style: next turn's gain as a lighter
+        # segment, turns needed at this rate in the text); None for counters that grow by events
+        # sIcon (user 2026-12-11): the game icon of the measure after both values; an empty label = no label
+        self.dExtras[iGoal]["bars"].append((iValue, iTarget, sLabel, iRate, sIcon))
+
+    # HHG (notes row 206): a city icon with a small bar after it, in one row; tPlot None = a missing city (greyed icon)
+    def addCityBar(self, iGoal, tPlot, iValue, iTarget, iRate):
+        self.dExtras[iGoal]["citybars"].append((tPlot, iValue, iTarget, iRate))
+
+    # HHG: culture a city gains next turn, as CvCity::doCulture (the owner's culture modifier above 4 culture)
+    def getCityCultureGain(self, pCity):
+        iRate = pCity.getCommerceRateTimes100(CommerceTypes.COMMERCE_CULTURE)
+        if pCity.getCommerceRate(CommerceTypes.COMMERCE_CULTURE) > 4:
+            pOwner = gc.getPlayer(pCity.getOwner())
+            civ = civilization(pCity.getOwner())
+            if pOwner.isHuman():
+                tModifier = civ.human.modifiers.get(Modifier.GROWTH)
+            else:
+                tModifier = civ.ai.modifiers.get(Modifier.GROWTH)
+            if tModifier:
+                iRate = iRate * tModifier[1] / 100
+        return iRate / 100
+
+    def addButton(self, iGoal, szArt, eWidget, iData1, iData2, sState):
+        # sState: "done" normal, "working" pulsing, "open" normal, "missing" greyed out
+        self.dExtras[iGoal]["buttons"].append((szArt, eWidget, iData1, iData2, sState))
+
+    def colored(self, sText, sRGB):
+        return u"<color=%s>%s</color>" % (sRGB, sText)
+
+    def provinceName(self, iProv):
+        return text("TXT_KEY_PROVINCE_NAME_%i" % iProv)
+
+    def countSeenCities(self, iOwner, iProv):
+        # only the cities the player has seen count on this screen: unexplored cities are not revealed
+        iTeam = gc.getPlayer(self.iActivePlayer).getTeam()
+        iCount = 0
+        for city in cities.owner(iOwner).province(iProv).entities():
+            if iOwner == self.iActivePlayer or city.isRevealed(iTeam, False):
+                iCount += 1
+        return iCount
+
+    def getProvinceTotalCities(self, iProv):
+        iAll = 0
+        for i in range(gc.getMAX_PLAYERS()):
+            if gc.getPlayer(i).isAlive():
+                iAll += self.countSeenCities(i, iProv)
+        return iAll
+
+    def getProvinceState(self, iProv):
+        # held = what the goal checks (ProvinceStatus.CONQUER or better); vassal cities count as foreign
+        pPlayer = gc.getPlayer(self.iActivePlayer)
+        if pPlayer.getProvinceCurrentState(iProv) >= ProvinceStatus.CONQUER:
+            return STATE_HELD
+        if pPlayer.getProvinceCityCount(iProv) > 0:
+            return STATE_PART
+        if self.getProvinceTotalCities(iProv) > 0:
+            return STATE_FOREIGN
+        return STATE_EMPTY
+
+    def getProvinceListString(self, iGoal, sLabel, lEntries):
+        # lEntries: [(iProv, iState)]; one coloured list for the list line, the same colours on the map
+        if not sLabel:
+            sLabel = text("TXT_KEY_UHV_PROVINCES")  # HHG: "Provinzen:" in front of a plain province list
+        # (user 2026-12-11) every province name is its own click target: the map centres on the province
+        lNames = []
+        for iProv, iState in lEntries:
+            lNames.append((iProv, self.colored(self.provinceName(iProv), STATE_RGB[iState])))
+            self.dExtras[iGoal]["provinces"].append((iProv, STATE_MAP_COLOR[iState]))
+        self.dExtras[iGoal]["provlists"].append((sLabel + u":", lNames))
+        return u""
+
+    # control named provinces (with a bar when the goal needs N of them)
+    def getProvinceString(self, tProvsToCheck, iGoal, iTarget=0):
+        lEntries = []
+        iHeld = 0
+        for iProv in tProvsToCheck:
+            iState = self.getProvinceState(iProv)
+            if iState == STATE_HELD:
+                iHeld += 1
+            lEntries.append((iProv, iState))
+        if iTarget > 0:
+            self.addBar(iGoal, iHeld, iTarget, text("TXT_KEY_UHV_PROVINCES"))
+        return self.getProvinceListString(iGoal, None, lEntries)
+
+    # N own cities in named provinces: the city slots, the provinces coloured as for province control
+    def getCityProvinceString(self, tProvsToCheck, iGoal, iTarget, iCount=-1, sLabel=None):
+        pPlayer = gc.getPlayer(self.iActivePlayer)
+        lEntries = []
+        iOwn = 0
+        for iProv in tProvsToCheck:
+            iCities = pPlayer.getProvinceCityCount(iProv)
+            iOwn += iCities
+            # HHG (user 2026-12-18): colours as for province control - green only when every known city there is
+            # yours, yellow when shared with another civ (was: green as soon as one city was yours)
+            iKnown = self.getProvinceTotalCities(iProv)
+            if iCities > 0 and iKnown <= iCities:
+                lEntries.append((iProv, STATE_HELD))
+            elif iCities > 0:
+                lEntries.append((iProv, STATE_PART))
+            elif iKnown > 0:
+                lEntries.append((iProv, STATE_FOREIGN))
+            else:
+                lEntries.append((iProv, STATE_EMPTY))
+        if iCount < 0:
+            iCount = iOwn
+        # HHG (goal kind 3, user 2026-12-11): one city icon per required city - normal for every one you have,
+        # greyed for the missing ones (more than 15: a bar); a second group in the same goal follows after a gap
+        if iTarget > 15:
+            self.addBar(iGoal, iCount, iTarget, sLabel or text("TXT_KEY_UHV_BAR_CITIES"))
+        else:
+            if self.dExtras[iGoal]["buttons"]:
+                self.addButton(iGoal, "gap", WidgetTypes.WIDGET_GENERAL, -1, -1, "sep")
+            szCity = ArtFileMgr.getInterfaceArtInfo("INTERFACE_BUTTONS_CITYSELECTION").getPath()
+            # HHG (user 2026-12-18): the slots are linked to real cities - your cities first (normal, a click opens the
+            # city screen), then the known foreign cities still to take (pulsing, a click centres the map), the rest
+            # greyed without a click; both groups in the order of the province list
+            iTeam = pPlayer.getTeam()
+            lOwnPlots = []
+            lForeignPlots = []
+            for iProv in tProvsToCheck:
+                lOwn = []
+                lForeign = []
+                for i in range(gc.getMAX_PLAYERS()):
+                    if not gc.getPlayer(i).isAlive():
+                        continue
+                    for city in cities.owner(i).province(iProv).entities():
+                        if i == self.iActivePlayer:
+                            lOwn.append((city.getX(), city.getY(), city.getID()))
+                        elif city.isRevealed(iTeam, False):
+                            lForeign.append((city.getX(), city.getY()))
+                lOwn.sort()
+                lForeign.sort()
+                lOwnPlots.extend(lOwn)
+                lForeignPlots.extend(lForeign)
+            iDone = min(iCount, iTarget)
+            for i in range(iDone):
+                if i < len(lOwnPlots):
+                    # HHG: the F1 city widget - its tooltip (city details + province, DLL) and its click (city screen)
+                    self.addButton(iGoal, szCity, WidgetTypes.WIDGET_ZOOM_CITY, self.iActivePlayer, lOwnPlots[i][2], "done")
+                else:
+                    self.addButton(iGoal, szCity, WidgetTypes.WIDGET_GENERAL, -1, -1, "done")
+            iFree = iTarget - iDone
+            for i in range(min(iFree, len(lForeignPlots))):
+                self.lCityJumps.append(lForeignPlots[i])
+                self.addButton(iGoal, szCity, WidgetTypes.WIDGET_GENERAL, CITY_JUMP, len(self.lCityJumps) - 1, "working")
+            for i in range(iFree - min(iFree, len(lForeignPlots))):
+                self.addButton(iGoal, szCity, WidgetTypes.WIDGET_GENERAL, -1, -1, "missing")
+        return self.getProvinceListString(iGoal, sLabel, lEntries)
+
+    # a civ must not be in named provinces (green free, red occupied)
+    def getNotCivProvinceString(self, iEnemy, sEnemyString, tProvsToCheck, iGoal):
+        pEnemy = gc.getPlayer(iEnemy)
+        lEntries = []
+        for iProv in tProvsToCheck:
+            if pEnemy.isAlive() and self.countSeenCities(iEnemy, iProv) > 0:
+                lEntries.append((iProv, STATE_FOREIGN))
+            else:
+                lEntries.append((iProv, STATE_HELD))
+        sLabel = nameText(sEnemyString) + " " + text("TXT_KEY_UHV_NOT_PRESENT")
+        return self.getProvinceListString(iGoal, sLabel, lEntries)
+
+    # a named city as one icon (jumps to the city when it is yours, greyed out otherwise)
+    def addCityButton(self, iGoal, tPlot):
+        x, y = tPlot
+        szArt = ArtFileMgr.getInterfaceArtInfo("INTERFACE_BUTTONS_CITYSELECTION").getPath()
+        pPlot = gc.getMap().plot(x, y)
+        # HHG: a click centres the map on the city tile (own and foreign cities); unexplored tile: no jump
+        if not pPlot.isRevealed(gc.getPlayer(self.iActivePlayer).getTeam(), False):
+            self.addButton(iGoal, szArt, WidgetTypes.WIDGET_GENERAL, -1, -1, "missing")
+            return
+        self.lCityJumps.append((x, y))
+        if pPlot.isCity() and pPlot.getPlotCity().getOwner() == self.iActivePlayer:
+            sState = "done"
+        else:
+            sState = "missing"
+        self.addButton(iGoal, szArt, WidgetTypes.WIDGET_GENERAL, CITY_JUMP, len(self.lCityJumps) - 1, sState)
+
+    # HHG - start (user 2026-12-11): goal kinds 4 and 6
+    def addCityTable(self, iGoal, lCities1, sRGB1, lCities2, sRGB2, tProvs=()):
+        # kind 4 (user 2026-12-11: as the SPN1 table): group 1 then group 2 in the city-screen table, each group in a
+        # fixed order (the provinces in the region's order, west to east inside); owner civ button + coloured name
+        lProvs = list(tProvs)
+
+        def key(city):
+            iProv = city.getProvinceID()
+            iIndex = len(lProvs)
+            if iProv in lProvs:
+                iIndex = lProvs.index(iProv)
+            return (iIndex, city.getX(), city.getY())
+
+        lGrid = self.dExtras[iGoal]["grid"]
+        for lCities, sRGB in ((lCities1, sRGB1), (lCities2, sRGB2)):
+            lSorted = [(key(city), city) for city in lCities]
+            lSorted.sort()
+            for tEntry in lSorted:
+                city = tEntry[1]
+                self.lCityJumps.append((city.getX(), city.getY()))
+                szOwner = str(gc.getCivilizationInfo(gc.getPlayer(city.getOwner()).getCivilizationType()).getButton())
+                lGrid.append((self.colored(city.getName(), sRGB), len(self.lCityJumps) - 1, szOwner))
+
+    def setUntilStart(self, iGoal, iStartYear):
+        # a goal with a start year, before that year: the counter counts to it and the first row says so; True then
+        if turn() >= year(iStartYear):
+            return False
+        self.dExtras[iGoal]["turnsoverride"] = year(iStartYear) - turn()
+        self.dExtras[iGoal]["toplines"].append(text("TXT_KEY_UHV_UNTIL_START", text("TXT_KEY_TIME_AD", iStartYear)))
+        return True
+
+    def setCityView(self, iGoal, tPlot):
+        # kind 6 / 7: a 3D view of one named city in the goal box
+        self.dExtras[iGoal]["cityview"] = tuple(tPlot)
+
+    def getOwnerLine(self, tPlot):
+        # "Besitzer: X" - you green, others red; unknown while the tile is unexplored or the owner not met; none
+        sOwner = self.getKnownCityOwner(tPlot)
+        if sOwner is None:
+            return text("TXT_KEY_UHV_OWNER", text("TXT_KEY_UNKNOWN"))
+        if not sOwner:
+            return text("TXT_KEY_UHV_OWNER", text("TXT_KEY_UHV_OWNER_NONE"))
+        iOwner = gc.getMap().plot(tPlot[0], tPlot[1]).getPlotCity().getOwner()
+        return text("TXT_KEY_UHV_OWNER", self.determineColor(iOwner == self.iActivePlayer, sOwner))
+
+    def addColonyChain(self, iGoal):
+        # kind 12 (VEN3): Atlantic Access >> one icon per colony still free (built normal, in production pulsing,
+        # buildable normal, otherwise greyed)
+        pPlayer = gc.getPlayer(self.iActivePlayer)
+        pTeam = gc.getTeam(pPlayer.getTeam())
+        bAccess = pPlayer.countCultBorderBonuses(Bonus.ACCESS) > 0
+        self.addButton(
+            iGoal, gc.getBonusInfo(Bonus.ACCESS).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_BONUS, Bonus.ACCESS, -1,
+            (bAccess and "done") or "missing",
         )
+        self.addButton(iGoal, None, WidgetTypes.WIDGET_GENERAL, -1, -1, "sep")
+        for iColony in Colony:
+            if iColony == Colony.VINLAND:
+                continue
+            info = gc.getProjectInfo(iColony)
+            if pTeam.getProjectCount(iColony) > 0:
+                sState = "done"
+            elif gc.getGame().isProjectMaxedOut(iColony, 0):
+                continue
+            else:
+                sState = "missing"
+                for city in cities.owner(self.iActivePlayer).entities():
+                    if city.isProductionProject() and city.getProductionProject() == iColony:
+                        sState = "working"
+                        break
+                    if city.canCreate(iColony, False, False):
+                        sState = "open"
+            self.addButton(iGoal, info.getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_PROJECT, iColony, -1, sState)
+
+    def drawCityViewRow(self, screen, d, dExtras, szPanel, iX, iBoxY, x0, y0, iRight):
+        # kind 6 / 7 in column 2: the 3D view of the city (an empty frame while the tile is unexplored), alternatives
+        # of an "or" goal after "oder", then the lines (owner, rankings) beside it, centred on the view
+        W_VIEW = 100  # (user 2026-12-11: smaller, 20 px air above and below in the 114 px box)
+        H_VIEW = 74
+        iCentre = y0 + H_VIEW / 2
+        iLabelY = iCentre - self.H_GOAL_LINE / 2
+        rx = x0
+        x, y = dExtras["cityview"]
+        pPlot = gc.getMap().plot(x, y)
+        # (user 2026-12-11) the picture once the tile has ever been revealed (also under fog); the empty frame only
+        # while the tile was never revealed
+        iTeam = gc.getPlayer(self.iActivePlayer).getTeam()
+        if pPlot.isRevealed(iTeam, False):
+            self.lCityJumps.append((x, y))
+            iDistance = 200
+            if pPlot.isCity():
+                iDistance = min(350, 200 + pPlot.getPlotCity().getPopulation() * 5)
+            screen.addPlotGraphicGFC(
+                self.getNextWidgetName(), rx, y0, W_VIEW, H_VIEW, pPlot, iDistance, False,
+                WidgetTypes.WIDGET_GENERAL, CITY_JUMP, len(self.lCityJumps) - 1,
+            )
+        else:
+            screen.addPanel(self.getNextWidgetName(), u"", u"", False, False, rx, y0, W_VIEW, H_VIEW, PanelStyles.PANEL_STYLE_IN)
+        rx += W_VIEW + 16
+        if dExtras["buttons"]:
+            sOr = text("TXT_KEY_OR").strip()
+            self.rowLabel(screen, szPanel, iX, iBoxY, sOr, rx, iLabelY)
+            rx += self.textWidth(sOr) + 12
+            rx = self.drawGoalButtons(
+                screen, dExtras["buttons"], u"", rx, iCentre - self.H_GOAL_ROW / 2, iRight - rx, szPanel, iX, iBoxY, iLabelY
+            ) + 16
+        lLines = d["other"]
+        if lLines:
+            iTextY = iCentre - len(lLines) * self.H_GOAL_LINE / 2
+            lRankCols = self.getRankingColumns([sLine.split(u"\t") for sLine in lLines if u"\t" in sLine])
+            for i in range(len(lLines)):
+                if u"\t" in lLines[i]:
+                    self.drawRankingParts(
+                        screen, szPanel, iX, iBoxY, lLines[i].split(u"\t"), rx, iTextY + i * self.H_GOAL_LINE, lRankCols
+                    )
+                else:
+                    self.rowLabel(screen, szPanel, iX, iBoxY, lLines[i], rx, iTextY + i * self.H_GOAL_LINE)
+
+    # HHG - end
+
+    # HHG PROBE - end
+
+    # HHG - start: goal kind 5 (user 2026-12-11): every seen city of the area in a table (city name with the symbols of
+    # its religions; green when it fulfils the goal - bOnly: the religion and no other one -, red otherwise; click
+    # jumps to the city), in a fixed order - the provinces in the region's order, west to east inside a province; every
+    # city keeps its cell; unseen cities are not listed
+    def addReligionCityTable(self, iGoal, tProvs, iReligion, bOnly):
+        iTeam = gc.getPlayer(self.iActivePlayer).getTeam()
+        lGrid = self.dExtras[iGoal]["grid"]
+        for iProv in tProvs:
+            lCities = []
+            for i in range(gc.getMAX_PLAYERS()):
+                if not gc.getPlayer(i).isAlive():
+                    continue
+                for city in cities.owner(i).province(iProv).entities():
+                    if i != self.iActivePlayer and not city.isRevealed(iTeam, False):
+                        continue
+                    lCities.append((city.getX(), city.getY(), city))
+            lCities.sort()
+            for tEntry in lCities:
+                city = tEntry[2]
+                bDone = city.isHasReligion(iReligion) and (not bOnly or city.getReligionCount() == 1)
+                sSymbols = u""
+                for iLoop in range(gc.getNumReligionInfos()):
+                    if city.isHasReligion(iLoop):
+                        sSymbols += u"%c" % gc.getReligionInfo(iLoop).getChar()
+                sText = self.colored(city.getName(), (bDone and STATE_RGB[STATE_HELD]) or STATE_RGB[STATE_FOREIGN])
+                if sSymbols:
+                    sText += u" " + sSymbols
+                self.lCityJumps.append((city.getX(), city.getY()))
+                # the owner's civ button in the cell (user 2026-12-11: own vs. foreign cities); the icon is a char *
+                szOwner = str(gc.getCivilizationInfo(gc.getPlayer(city.getOwner()).getCivilizationType()).getButton())
+                lGrid.append((sText, len(self.lCityJumps) - 1, szOwner))
+        return u""
+
+    def drawCityGrid(self, screen, lGrid, iX, iY, iW, iH):
+        # (user 2026-12-11) a table as the city screen's building list (Table_City_Style: alternating row colours),
+        # no header, grid lines; at most 4 rows filled top-down, columns left to right (up to 5); more than 20 cities:
+        # more rows, still top-down, and the table's own vertical scroll bar
+        W_CELL = 156
+        iCount = len(lGrid)
+        iCols = min(5, max(1, (iCount + 3) / 4))
+        iRows = (iCount + iCols - 1) / iCols
+        if iCount <= 20:
+            iRows = min(4, iCount)
+            iCols = (iCount + iRows - 1) / iRows
+        szTable = self.getNextWidgetName()
+        screen.addTableControlGFC(
+            szTable, iCols, iX, iY, min(iW, iCols * W_CELL + 4), iH, False, True, 20, 20, TableStyles.TABLE_STYLE_STANDARD
+        )
+        screen.setStyle(szTable, "Table_City_Style")
+        for iCol in range(iCols):
+            screen.setTableColumnHeader(szTable, iCol, "", W_CELL)
+        for iRow in range(iRows):
+            screen.appendTableRow(szTable)
+        for i in range(iCount):
+            sText, iJump, szIcon = lGrid[i]
+            screen.setTableText(
+                szTable, i / iRows, i % iRows, sText, szIcon, WidgetTypes.WIDGET_GENERAL, CITY_JUMP, iJump,  # icon: char *
+                CvUtil.FONT_LEFT_JUSTIFY,
+            )
+
+    # HHG - end
+
+    def addCountSlots(self, iGoal, szArt, eWidget, iData, iHave, iRequired, iWorking=0):
+        iDone = min(iHave, iRequired)
+        for i in range(iDone):
+            self.addButton(iGoal, szArt, eWidget, iData, -1, "done")
+        iWork = min(iWorking, iRequired - iDone)
+        for i in range(iWork):
+            self.addButton(iGoal, szArt, eWidget, iData, -1, "working")
+        for i in range(iRequired - iDone - iWork):
+            self.addButton(iGoal, szArt, eWidget, iData, -1, "missing")
+
+    # the tech as one icon: pulsing while researched, greyed out otherwise
+    def addTechButton(self, iGoal, iTech):
+        pPlayer = gc.getPlayer(self.iActivePlayer)
+        if gc.getTeam(pPlayer.getTeam()).isHasTech(iTech):
+            sState = "done"
+        elif pPlayer.getCurrentResearch() == iTech:
+            sState = "working"
+        else:
+            sState = "missing"
+        self.addButton(iGoal, gc.getTechInfo(iTech).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_TECH, iTech, -1, sState)
+
+    # as RFC: of the techs still missing for something, the most expensive one as one icon
+    def addMissingTechButton(self, iGoal, lTechs):
+        pTeam = gc.getTeam(gc.getPlayer(self.iActivePlayer).getTeam())
+        iBest = -1
+        iBestCost = -1
+        for iTech in lTechs:
+            if iTech >= 0 and not pTeam.isHasTech(iTech):
+                iCost = gc.getTechInfo(iTech).getResearchCost()
+                if iCost > iBestCost:
+                    iBest = iTech
+                    iBestCost = iCost
+        if iBest < 0:
+            return False
+        self.addTechButton(iGoal, iBest)
+        return True
+
+    # buildings as in RFC: one icon per required copy (built normal, in production pulsing, buildable greyed out);
+    # while it cannot be built, the rest is the one tech icon still missing for it
+    def addBuildingSlots(self, iGoal, iBuilding, iRequired, iHave=-1):
+        pPlayer = gc.getPlayer(self.iActivePlayer)
+        if iHave < 0:
+            iHave = pPlayer.countNumBuildings(iBuilding)
+        iWorking = 0
+        bCanBuild = False
+        for city in cities.owner(self.iActivePlayer).entities():
+            if city.isProductionBuilding() and city.getProductionBuilding() == iBuilding:
+                iWorking += 1
+            if city.canConstruct(iBuilding, False, False, False):
+                bCanBuild = True
+        info = gc.getBuildingInfo(iBuilding)
+        eWidget = WidgetTypes.WIDGET_PEDIA_JUMP_TO_BUILDING
+        iDone = min(iHave, iRequired)
+        iWork = min(iWorking, iRequired - iDone)
+        for i in range(iDone):
+            self.addButton(iGoal, info.getButton(), eWidget, iBuilding, -1, "done")
+        for i in range(iWork):
+            self.addButton(iGoal, info.getButton(), eWidget, iBuilding, -1, "working")
+        iRest = iRequired - iDone - iWork
+        if iRest > 0 and not bCanBuild:
+            lTechs = []
+            for iTech in range(gc.getNumTechInfos()):
+                if isTechRequiredForBuilding(iTech, iBuilding):
+                    lTechs.append(iTech)
+            if self.addMissingTechButton(iGoal, lTechs):
+                return ""
+        for i in range(iRest):
+            self.addButton(iGoal, info.getButton(), eWidget, iBuilding, -1, "missing")
+        return ""
+
+    # a project as one icon: built normal, in production pulsing, buildable greyed out, else its missing tech
+    def addProjectButton(self, iGoal, iProject):
+        pTeam = gc.getTeam(gc.getPlayer(self.iActivePlayer).getTeam())
+        info = gc.getProjectInfo(iProject)
+        eWidget = WidgetTypes.WIDGET_PEDIA_JUMP_TO_PROJECT
+        if pTeam.getProjectCount(iProject) > 0:
+            self.addButton(iGoal, info.getButton(), eWidget, iProject, -1, "done")
+            return ""
+        bWorking = False
+        bCanCreate = False
+        for city in cities.owner(self.iActivePlayer).entities():
+            if city.isProductionProject() and city.getProductionProject() == iProject:
+                bWorking = True
+            if city.canCreate(iProject, False, False):
+                bCanCreate = True
+        if bWorking:
+            self.addButton(iGoal, info.getButton(), eWidget, iProject, -1, "working")
+        elif bCanCreate or not self.addMissingTechButton(iGoal, [info.getTechPrereq()]):
+            self.addButton(iGoal, info.getButton(), eWidget, iProject, -1, "missing")
+        return ""
+
+    def addColonySlots(self, iGoal, iRequired):
+        # the colonies built so far (Vinland only for Norway), then empty slots up to the required number
+        pPlayer = gc.getPlayer(self.iActivePlayer)
+        pTeam = gc.getTeam(pPlayer.getTeam())
+        iBuilt = 0
+        lOpen = []  # HHG: colonies not built yet that can still be built (not taken by another civ)
+        for iColony in Colony:
+            if iColony == Colony.VINLAND and self.iActivePlayer != Civ.NORWAY:
+                continue
+            if pTeam.getProjectCount(iColony) > 0:
+                info = gc.getProjectInfo(iColony)
+                self.addButton(iGoal, info.getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_PROJECT, iColony, -1, "done")
+                iBuilt += 1
+            elif not gc.getGame().isProjectMaxedOut(iColony, 0):
+                lOpen.append(iColony)
+        # HHG - start: the way to the next colonies - Atlantic Access (greyed while none in your borders), then the
+        # cheapest missing colony tech while fewer open colonies are reachable by tech than still needed
+        if iBuilt < iRequired:
+            bAccess = pPlayer.countCultBorderBonuses(Bonus.ACCESS) > 0
+            self.addButton(
+                iGoal, gc.getBonusInfo(Bonus.ACCESS).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_BONUS, Bonus.ACCESS,
+                -1, (bAccess and "done") or "missing",
+            )
+            iReachable = 0
+            iBestTech = -1
+            iBestCost = -1
+            for iColony in lOpen:
+                iTech = gc.getProjectInfo(iColony).getTechPrereq()
+                if iTech < 0 or pTeam.isHasTech(iTech):
+                    iReachable += 1
+                else:
+                    iCost = gc.getTechInfo(iTech).getResearchCost()
+                    if iBestTech < 0 or iCost < iBestCost:
+                        iBestTech = iTech
+                        iBestCost = iCost
+            if iReachable < iRequired - iBuilt and iBestTech >= 0:
+                self.addTechButton(iGoal, iBestTech)
+        # HHG - end
+        szEmpty = ArtFileMgr.getInterfaceArtInfo("INTERFACE_BUTTONS_EMPTY").getPath()
+        for i in range(iRequired - iBuilt):
+            self.addButton(iGoal, szEmpty, WidgetTypes.WIDGET_GENERAL, -1, -1, "missing")
+        self.dExtras[iGoal]["rowlabel"] = text("TXT_KEY_UHV_COLONIES")
+
+    # HHG - start: share bar (user 2026-12-11, as the city screen's nationality bar): segments in the religion colours,
+    # the goal religion's share with its symbol centred in the bar, every share in the hover, a label before the bar
+    def addShareBar(self, iGoal, dShares, iReligion, sLabel, sSuffix=u""):
+        lOthers = []
+        for iKey in dShares.keys():
+            if iKey != iReligion and dShares[iKey] > 0:
+                lOthers.append((-dShares[iKey], iKey))
+        lOthers.sort()
+        lSegments = [RELIGION_RGB.get(iReligion, RELIGION_RGB[-1]) + (dShares.get(iReligion, 0),)]
+        for iNeg, iKey in lOthers[:2]:
+            lSegments.append(RELIGION_RGB.get(iKey, RELIGION_RGB[-1]) + (-iNeg,))
+        iRest = 0
+        for iNeg, iKey in lOthers[2:]:
+            iRest -= iNeg
+        if iRest > 0:
+            lSegments.append(RELIGION_RGB[-1] + (iRest,))
+        sText = u"%d%% %s%s" % (dShares.get(iReligion, 0), self.religionName(iReligion, False), sSuffix)
+        lHelp = [sLabel]
+        lAll = [(-dShares.get(iReligion, 0), iReligion)] + lOthers
+        lAll.sort()
+        for iNeg, iKey in lAll:
+            lHelp.append(u"%s: %d%%" % (self.religionName(iKey), -iNeg))
+        self.dExtras[iGoal]["sharebars"].append((lSegments, sLabel, sText, u"\n".join(lHelp)))
+
+    def drawProgressBars(self, screen, lBars, iRowX, iRight, iLine1):
+        # progress bars as the research bar of the main interface (user 2026-12-11): a label before the bar as in RFC
+        # ("Staedte:"), the bar right after it, "value / target" centred in the bar; one bar at most W_GOAL_BAR wide,
+        # several share the row (at most W_GOAL_BAR2 each)
+        iLabelsW = 0
+        lLabels = []
+        for tBar in lBars:
+            sLabel = tBar[2]
+            if sLabel and not sLabel.endswith(u":"):
+                sLabel += u":"
+            lLabels.append(sLabel)
+            if sLabel:
+                iLabelsW += self.textWidth(sLabel) + 8
+            iLabelsW += 16
+        if len(lBars) == 1:
+            iMaxW = self.W_GOAL_BAR
+        else:
+            iMaxW = self.W_GOAL_BAR2
+        iBarW = min(iMaxW, (iRight - iRowX - iLabelsW) / len(lBars))
+        iBarY = iLine1
+        iLine1 = iLine1 + (self.H_GOAL_BAR - self.H_GOAL_LINE) / 2  # texts centred on the bars
+        x = iRowX
+        for i in range(len(lBars)):
+            iValue, iTarget, iRate = lBars[i][0], lBars[i][1], lBars[i][3]
+            sLabel = lLabels[i]
+            if sLabel:
+                screen.addMultilineText(
+                    self.getNextWidgetName(), sLabel, x, iLine1, self.textWidth(sLabel) + 24, self.H_GOAL_LINE + 4,
+                    WidgetTypes.WIDGET_GENERAL, -1, -1, CvUtil.FONT_LEFT_JUSTIFY,
+                )
+                x += self.textWidth(sLabel) + 8
+            szBar = self.getNextWidgetName()
+            screen.addStackedBarGFC(
+                szBar, x, iBarY, iBarW, self.H_GOAL_BAR, InfoBarTypes.NUM_INFOBAR_TYPES, WidgetTypes.WIDGET_GENERAL, -1, -1,
+            )
+            if iValue >= iTarget:
+                screen.setStackedBarColors(szBar, InfoBarTypes.INFOBAR_STORED, gc.getInfoTypeForString("COLOR_GREEN"))
+            else:
+                screen.setStackedBarColors(szBar, InfoBarTypes.INFOBAR_STORED, gc.getInfoTypeForString("COLOR_RESEARCH_STORED"))
+            screen.setStackedBarColors(szBar, InfoBarTypes.INFOBAR_RATE, gc.getInfoTypeForString("COLOR_RESEARCH_RATE"))
+            for iSlot in (InfoBarTypes.INFOBAR_RATE_EXTRA, InfoBarTypes.INFOBAR_EMPTY):
+                screen.setStackedBarColors(szBar, iSlot, gc.getInfoTypeForString("COLOR_EMPTY"))
+            fPercent = 0.0
+            if iTarget > 0:
+                fPercent = min(1.0, float(max(0, iValue)) / iTarget)
+            screen.setBarPercentage(szBar, InfoBarTypes.INFOBAR_STORED, fPercent)
+            # as the research bar: the rate segment is the share of what is still missing
+            fRate = 0.0
+            sText = u"%d / %d" % (iValue, iTarget)  # plain values: the icon stands once before the bar
+            if iRate is not None and iValue < iTarget:
+                if iRate > 0:
+                    fRate = min(1.0, float(iRate) / (iTarget - iValue))
+                    iTurns = (iTarget - iValue + iRate - 1) / iRate
+                    sText += u" " + text("INTERFACE_CITY_TURNS", iTurns)
+                else:
+                    # HHG (notes row 207): no progress - show the gain instead of a turn count
+                    sText += u" " + text("TXT_KEY_UHV_BAR_PER_TURN", u"%+d" % iRate)
+            if self.textWidth(sText) > iBarW - 8:
+                sText = u"%d / %d" % (iValue, iTarget)  # HHG: a small bar (Morocco UHV2) keeps only the values
+            screen.setBarPercentage(szBar, InfoBarTypes.INFOBAR_RATE, fRate)
+            szText = self.getNextWidgetName()
+            screen.addMultilineText(
+                szText, sText, x, iLine1, iBarW, self.H_GOAL_LINE + 4,
+                WidgetTypes.WIDGET_GENERAL, -1, -1, CvUtil.FONT_CENTER_JUSTIFY,
+            )
+            screen.setHitTest(szText, HitTestTypes.HITTEST_NOHIT)
+            x += iBarW + 16
+
+    def religionName(self, iReligion, bSymbol=True):
+        if iReligion < 0 or iReligion >= gc.getNumReligionInfos():
+            return text("TXT_KEY_UHV_PAGAN")
+        info = gc.getReligionInfo(iReligion)
+        if not bSymbol:
+            return info.getDescription()
+        return u"%c %s" % (info.getChar(), info.getDescription())
+
+    def drawShareBars(self, screen, lShareBars, iRowX, iRight, iLine1):
+        # one row: label, bar, label, bar ...; the bars share the room left after the labels (at most W_GOAL_BAR2)
+        iLabelsW = 0
+        for tBar in lShareBars:
+            if tBar[1]:
+                iLabelsW += self.textWidth(tBar[1]) + 8
+            iLabelsW += 16
+        iBarW = min(self.W_GOAL_BAR2, (iRight - iRowX - iLabelsW) / max(1, len(lShareBars)))
+        iBarY = iLine1
+        iLine1 = iLine1 + (self.H_GOAL_BAR - self.H_GOAL_LINE) / 2  # texts centred on the bars
+        x = iRowX
+        for tBar in lShareBars:
+            lSegments, sLabel, sText, sHelp = tBar
+            if sLabel:
+                screen.addMultilineText(
+                    self.getNextWidgetName(), sLabel, x, iLine1, self.textWidth(sLabel) + 24, self.H_GOAL_LINE + 4,
+                    WidgetTypes.WIDGET_GENERAL, -1, -1, CvUtil.FONT_LEFT_JUSTIFY,
+                )
+                x += self.textWidth(sLabel) + 8
+            Victory.lShareBarHelp.append(sHelp)
+            szBar = self.getNextWidgetName()
+            screen.addStackedBarGFC(
+                szBar, x, iBarY, iBarW, self.H_GOAL_BAR, InfoBarTypes.NUM_INFOBAR_TYPES,
+                WidgetTypes.WIDGET_GENERAL, SHARE_HELP, len(Victory.lShareBarHelp) - 1,
+            )
+            iRemainder = 100
+            for iSlot in range(4):
+                if iSlot < len(lSegments):
+                    r, g, b, iPercent = lSegments[iSlot]
+                    screen.setStackedBarColorsRGB(szBar, iSlot, r, g, b, 255)
+                    if iRemainder <= 0:
+                        screen.setBarPercentage(szBar, iSlot, 0.0)
+                    else:
+                        screen.setBarPercentage(szBar, iSlot, min(1.0, float(iPercent) / iRemainder))
+                    iRemainder -= iPercent
+                else:
+                    screen.setStackedBarColors(szBar, iSlot, gc.getInfoTypeForString("COLOR_EMPTY"))
+                    screen.setBarPercentage(szBar, iSlot, 0.0)
+            szText = self.getNextWidgetName()
+            screen.addMultilineText(
+                szText, sText, x, iLine1, iBarW, self.H_GOAL_LINE + 4,
+                WidgetTypes.WIDGET_GENERAL, -1, -1, CvUtil.FONT_CENTER_JUSTIFY,
+            )
+            screen.setHitTest(szText, HitTestTypes.HITTEST_NOHIT)  # the hover belongs to the bar below
+            x += iBarW + 16
+
+    # HHG - end
+
+    # tech path: cheapest set of missing techs that unlocks all targets (used to pick the cheapest colony tech)
+    def getTechPath(self, lTargets):
+        pPlayer = gc.getPlayer(self.iActivePlayer)
+        pTeam = gc.getTeam(pPlayer.getTeam())
+        dMemo = {}
+
+        def techCost(iTech):
+            return max(0, pTeam.getResearchCost(iTech) - pTeam.getResearchProgress(iTech))
+
+        def setCost(lSet):
+            iCost = 0
+            for iTech in lSet:
+                iCost += techCost(iTech)
+            return iCost
+
+        def need(iTech):
+            if pTeam.isHasTech(iTech):
+                return {}
+            if dMemo.has_key(iTech):
+                return dMemo[iTech]
+            dMemo[iTech] = None
+            if not pPlayer.canEverResearch(iTech):
+                return None
+            info = gc.getTechInfo(iTech)
+            dResult = {iTech: 1}
+            for i in range(gc.getNUM_AND_TECH_PREREQS()):
+                iPrereq = info.getPrereqAndTechs(i)
+                if iPrereq >= 0:
+                    dPrereq = need(iPrereq)
+                    if dPrereq is None:
+                        return None
+                    dResult.update(dPrereq)
+            dBest = None
+            bAnyOr = False
+            for i in range(gc.getNUM_OR_TECH_PREREQS()):
+                iPrereq = info.getPrereqOrTechs(i)
+                if iPrereq >= 0:
+                    bAnyOr = True
+                    dPrereq = need(iPrereq)
+                    if dPrereq is not None and (dBest is None or setCost(dPrereq.keys()) < setCost(dBest.keys())):
+                        dBest = dPrereq
+            if bAnyOr:
+                if dBest is None:
+                    return None
+                dResult.update(dBest)
+            dMemo[iTech] = dResult
+            return dResult
+
+        dAll = {}
+        for iTarget in lTargets:
+            dTarget = need(iTarget)
+            if dTarget is None:
+                return None
+            dAll.update(dTarget)
+        lNow = []
+        for iTech in dAll.keys():
+            if pPlayer.canResearch(iTech, False):
+                lNow.append(iTech)
+        lNow.sort()
+        return (lNow, len(dAll), setCost(dAll.keys()))
+
+    # classes 7 / 11: one ranking line in the RFCCW form - 1st with its value; if you are 1st the 2nd follows, else
+    # you with your rank; equal values share a rank; unmet civs / unseen cities are "unknown"
+    def getRankingString(self, sLabel, lEntries):
+        # lEntries: [(sName, iValue, sValue, bMe, bKnown)], ranked by iValue, highest first
+        if not lEntries:
+            return ""
+        lSorted = []
+        for tEntry in lEntries:
+            lSorted.append((-tEntry[1], not tEntry[3], tEntry))
+        lSorted.sort()
+        lRanked = []
+        iRank = 0
+        iLast = None
+        for i in range(len(lSorted)):
+            tEntry = lSorted[i][2]
+            if iLast is None or tEntry[1] != iLast:
+                iRank = i + 1
+                iLast = tEntry[1]
+            lRanked.append((iRank, tEntry))
+        iMyIndex = -1
+        for i in range(len(lRanked)):
+            if lRanked[i][1][3]:
+                iMyIndex = i
+
+
+        def entryText(iRank, tEntry):
+            # (user 2026-12-11) your own city / civ always in yellow, whatever its rank (where you are, not how well
+            # you do); a goal city you no longer own in red
+            sName, iValue, sValue, bMe, bKnown = tEntry[:5]
+            if not bKnown and not bMe:
+                sName = text("TXT_KEY_UNKNOWN")
+            sString = u"%d. %s %s" % (iRank, sName, sValue)
+            if bMe:
+                if len(tEntry) > 5 and tEntry[5]:
+                    sString = self.colored(sString, STATE_RGB[STATE_FOREIGN])
+                else:
+                    sString = self.colored(sString, OWN_RGB)
+            return sString
+
+        # parts separated by tabs: label | the 1st | the 2nd or you - drawn in aligned columns (user 2026-12-11)
+        lParts = [u""]
+        if sLabel:
+            if len(re.sub(u"<[^>]*>", u"", sLabel)) > 1:
+                lParts = [sLabel + u":"]
+            else:
+                lParts = [sLabel]  # an icon as label: no colon
+        lParts.append(entryText(lRanked[0][0], lRanked[0][1]))
+        if iMyIndex == 0:
+            if len(lRanked) > 1:
+                lParts.append(entryText(lRanked[1][0], lRanked[1][1]))
+        elif iMyIndex > 0:
+            lParts.append(entryText(lRanked[iMyIndex][0], lRanked[iMyIndex][1]))
+        return u"\t".join(lParts)
+
+    def getCivRankingString(self, sLabel, valueFunction, lCivs=None, textFunction=None, sIcon=u""):
+        # sIcon (user 2026-12-11): the game icon of the measure after every value; the label is then left out
+        iMyTeam = gc.getPlayer(self.iActivePlayer).getTeam()
+        if lCivs is None:
+            lCivs = civilizations().majors().ids()
+        lEntries = []
+        for iCiv in lCivs:
+            pCiv = gc.getPlayer(iCiv)
+            if not pCiv.isAlive():
+                continue
+            value = valueFunction(iCiv)
+            bMe = iCiv == self.iActivePlayer
+            bKnown = bMe or gc.getTeam(pCiv.getTeam()).isHasMet(iMyTeam)
+            if textFunction is None:
+                sValue = u"%d" % value
+            else:
+                sValue = textFunction(value)
+            lEntries.append((pCiv.getCivilizationShortDescription(0), value, sValue, bMe, bKnown))
+        if sIcon:
+            sLabel = sIcon  # the icon is the label (user 2026-12-11, as RFC: one icon per line)
+        return self.getRankingString(sLabel, lEntries)
+
+    # HHG (user 2026-12-11): named rivals - the best of the group (you included) and then you, or the best rival behind
+    # you when you lead the group; the ranks are the world ranks among all living civs (equal values share a rank);
+    # parts separated by tabs for the aligned ranking columns
+    def getGroupRankingString(self, sLabel, valueFunction, lGroup):
+        iMyTeam = gc.getPlayer(self.iActivePlayer).getTeam()
+        lValues = []
+        for iCiv in civilizations().majors().ids():
+            if gc.getPlayer(iCiv).isAlive():
+                lValues.append(valueFunction(iCiv))
+
+        def worldRank(iValue):
+            iRank = 1
+            for iOther in lValues:
+                if iOther > iValue:
+                    iRank += 1
+            return iRank
+
+        lEntries = []
+        for iCiv in lGroup:
+            pCiv = gc.getPlayer(iCiv)
+            if pCiv.isAlive():
+                lEntries.append((-valueFunction(iCiv), iCiv != self.iActivePlayer, iCiv))
+        if not lEntries:
+            return u""
+        lEntries.sort()
+
+        def entryText(tEntry):
+            iValue = -tEntry[0]
+            iCiv = tEntry[2]
+            pCiv = gc.getPlayer(iCiv)
+            sName = pCiv.getCivilizationShortDescription(0)
+            if iCiv != self.iActivePlayer and not gc.getTeam(pCiv.getTeam()).isHasMet(iMyTeam):
+                sName = text("TXT_KEY_UNKNOWN")
+            sEntry = u"%d. %s %d" % (worldRank(iValue), sName, iValue)
+            if iCiv == self.iActivePlayer:
+                sEntry = self.colored(sEntry, OWN_RGB)
+            return sEntry
+
+        lParts = [sLabel + u":", entryText(lEntries[0])]
+        if lEntries[0][2] == self.iActivePlayer:
+            if len(lEntries) > 1:
+                lParts.append(entryText(lEntries[1]))
+        else:
+            for tEntry in lEntries:
+                if tEntry[2] == self.iActivePlayer:
+                    lParts.append(entryText(tEntry))
+        return u"\t".join(lParts)
+
+    # HHG: game icons of the measures (user 2026-12-11: icons in values and bars where the game has one)
+    def measureIcon(self, sKind):
+        if sKind == "gold":
+            return u"%c" % gc.getCommerceInfo(CommerceTypes.COMMERCE_GOLD).getChar()
+        if sKind == "culture":
+            return u"%c" % gc.getCommerceInfo(CommerceTypes.COMMERCE_CULTURE).getChar()
+        if sKind == "food":
+            return u"%c" % gc.getYieldInfo(YieldTypes.YIELD_FOOD).getChar()
+        if sKind == "trade":
+            return u"%c" % gc.getYieldInfo(YieldTypes.YIELD_COMMERCE).getChar()
+        if sKind == "faith":
+            return u"%c" % CyGame().getSymbolID(FontSymbols.RELIGION_CHAR)
+        if sKind == "greatpeople":
+            return u"%c" % CyGame().getSymbolID(FontSymbols.GREAT_PEOPLE_CHAR)
+        return u""
+
+    def getCityRankingString(self, sLabel, tPlot, valueFunction, sIcon=u""):
+        # the goal city in yellow, in red when you no longer own it
+        iMyTeam = gc.getPlayer(self.iActivePlayer).getTeam()
+        lEntries = []
+        for i in range(gc.getMAX_PLAYERS()):
+            if not gc.getPlayer(i).isAlive():
+                continue
+            for city in cities.owner(i).entities():
+                value = valueFunction(city)
+                bMe = (city.getX(), city.getY()) == tuple(tPlot)
+                bKnown = bMe or city.isRevealed(iMyTeam, False)
+                lEntries.append((city.getName(), value, u"%d" % value, bMe, bKnown, bMe and i != self.iActivePlayer))
+        if sIcon:
+            sLabel = sIcon  # the icon is the label (user 2026-12-11, as RFC: one icon per line)
+        return self.getRankingString(sLabel, lEntries)
+
+    # class 13 (user 2026-12-11, RFC displayOwnedCivs): civs to destroy or vassalize as icons - a living civ as its
+    # leaderhead (the game's leader hover), a destroyed or unborn civ as its flag; destroyed or vassal normal, you
+    # hold cities in its core provinces but fewer than it does pulsing, else greyed
+    def addCivTargets(self, iGoal, lEnemies):
+        iMyTeam = gc.getPlayer(self.iActivePlayer).getTeam()
+        for iEnemy in lEnemies:
+            pEnemy = gc.getPlayer(iEnemy)
+            iCivType = pEnemy.getCivilizationType()
+            szFlag = gc.getCivilizationInfo(iCivType).getButton()
+            if turn() <= year(civilization(iEnemy).date.birth):
+                self.addButton(iGoal, szFlag, WidgetTypes.WIDGET_PEDIA_JUMP_TO_CIV, iCivType, -1, "missing")
+                continue
+            if not pEnemy.isAlive():
+                self.addButton(iGoal, szFlag, WidgetTypes.WIDGET_PEDIA_JUMP_TO_CIV, iCivType, -1, "done")
+                continue
+            szLeader = gc.getLeaderHeadInfo(pEnemy.getLeaderType()).getButton()
+            if gc.getTeam(pEnemy.getTeam()).isVassal(iMyTeam):
+                sState = "done"
+            else:
+                iOwn = 0
+                iTheirs = 0
+                for iProv in range(gc.getNumProvinceInfos()):
+                    if pEnemy.getProvinceLevel(iProv) == ProvinceLevel.CORE:
+                        iOwn += gc.getPlayer(self.iActivePlayer).getProvinceCityCount(iProv)
+                        iTheirs += pEnemy.getProvinceCityCount(iProv)
+                if iOwn == 0:
+                    sState = "missing"
+                elif iOwn <= iTheirs:
+                    sState = "working"
+                else:
+                    sState = "done"
+            self.addButton(iGoal, szLeader, WidgetTypes.WIDGET_LEADERHEAD, iEnemy, -1, sState)
+
+    # class 13c (PRU2): one icon per civ - 0 cities greyed, 1 pulsing, all required normal; a destroyed civ as its
+    # flag, greyed (no longer required)
+    def addCivCityCounts(self, iGoal, lCivs, lCounts, iRequired):
+        for i in range(len(lCivs)):
+            pCiv = gc.getPlayer(lCivs[i])
+            if not pCiv.isAlive():
+                iCivType = pCiv.getCivilizationType()
+                self.addButton(
+                    iGoal, gc.getCivilizationInfo(iCivType).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_CIV, iCivType,
+                    -1, (lCounts[i] >= iRequired and "done") or "missing",
+                )
+                continue
+            if lCounts[i] >= iRequired:
+                sState = "done"
+            elif lCounts[i] > 0:
+                sState = "working"
+            else:
+                sState = "missing"
+            self.addButton(
+                iGoal, gc.getLeaderHeadInfo(pCiv.getLeaderType()).getButton(), WidgetTypes.WIDGET_LEADERHEAD, lCivs[i], -1,
+                sState,
+            )
+
+    # HHG - end
 
     def getMultiProvinceString(self, lVictories):
         iGameTurn = turn()
@@ -3478,47 +4693,7 @@ class CvVictoryScreen:
             if iGameTurn > lVictories[iGoal][1]:
                 sString += text("TXT_KEY_VICTORY_SCREEN_ACCOMPLISHED")
             else:
-                sString += self.getProvinceString(lVictories[iGoal][0])
-        return sString
-
-    def getProvinceString(self, tProvsToCheck, tCount=(False, 0)):
-        sStringConq = text("TXT_KEY_UHV_CONQUERED") + ":"
-        sStringMiss = text("TXT_KEY_UHV_NOT_YET") + ":"
-        sStringConqTemp = ""
-        iCount = 0
-        pActivePlayer = gc.getPlayer(self.iActivePlayer)
-        for iProv in tProvsToCheck:
-            sProvName = "TXT_KEY_PROVINCE_NAME_%i" % iProv
-            sProvName = text(sProvName)
-            iHave = pActivePlayer.getProvinceCurrentState(iProv)
-            if iHave < ProvinceStatus.CONQUER:
-                sStringMiss += "  " + u"<color=255,54,6>%s</color>" % (sProvName)
-            else:
-                sStringConqTemp += "  " + u"<color=0,255,0>%s</color>" % (sProvName)
-                iCount += 1
-        if tCount[0]:
-            sStringConq += (
-                " "
-                + self.determineColor(iCount >= tCount[1], "(" + str(iCount) + ")")
-                + sStringConqTemp
-            )
-        else:
-            sStringConq += sStringConqTemp
-        sString = sStringConq + "\n" + sStringMiss
-        return sString
-
-    def getNotCivProvinceString(self, iEnemy, sEnemyString, tProvsToCheck):
-        sStringConq = text(sEnemyString) + " " + text("TXT_KEY_UHV_NOT_PRESENT") + ":"
-        sStringMiss = text(sEnemyString) + " " + text("TXT_KEY_UHV_PRESENT") + ":"
-        pEnemy = gc.getPlayer(iEnemy)
-        for iProv in tProvsToCheck:
-            sProvName = "TXT_KEY_PROVINCE_NAME_%i" % iProv
-            sProvName = text(sProvName)
-            if pEnemy.isAlive() and pEnemy.getProvinceCityCount(iProv) > 0:
-                sStringMiss += "  " + u"<color=255,54,6>%s</color>" % (sProvName)
-            else:
-                sStringConq += "  " + u"<color=0,255,0>%s</color>" % (sProvName)
-        sString = sStringConq + "\n" + sStringMiss
+                sString += self.getProvinceString(lVictories[iGoal][0], 0)
         return sString
 
     def getWonderString(self, tWondersToCheck):
@@ -3543,40 +4718,6 @@ class CvVictoryScreen:
             else:
                 sStringMiss += "  " + u"<color=255,54,6>%s</color>" % (sProjectName)
         sString = sStringBuild + "\n" + sStringMiss
-        return sString
-
-    def getReligionProvinceString(self, tProvsToCheck, iReligion, iFunction):
-        # iFuction == 1 = provinceIsSpreadReligion (Cordoba 3rd UHV)
-        # iFuction == 2 = provinceIsConvertReligion (Spain 1st UHV)
-        sAdjective = str(gc.getReligionInfo(iReligion).getAdjectiveKey())
-        sStringSpread = text(sAdjective) + ":"
-        sStringMiss = text("TXT_KEY_UHV_NOT_YET") + ":"
-        sStringNoCities = "Without major cities:"
-        pActivePlayer = gc.getPlayer(self.iActivePlayer)
-        for iProv in tProvsToCheck:
-            sProvName = "TXT_KEY_PROVINCE_NAME_%i" % iProv
-            sProvName = text(sProvName)
-            bProvinceHasCity = 0
-            for civ in civilizations():
-                if civ.player.getProvinceCityCount(iProv) > 0:
-                    bProvinceHasCity = 1
-                    break
-            if not bProvinceHasCity:
-                sStringNoCities = (
-                    sStringNoCities + "  " + u"<color=0,255,0>%s</color>" % (sProvName)
-                )
-            else:
-                if iFunction == 1 and pActivePlayer.provinceIsSpreadReligion(iProv, iReligion):
-                    sStringSpread = (
-                        sStringSpread + "  " + u"<color=0,255,0>%s</color>" % (sProvName)
-                    )
-                elif iFunction == 2 and pActivePlayer.provinceIsConvertReligion(iProv, iReligion):
-                    sStringSpread = (
-                        sStringSpread + "  " + u"<color=0,255,0>%s</color>" % (sProvName)
-                    )
-                else:
-                    sStringMiss = sStringMiss + "  " + u"<color=255,54,6>%s</color>" % (sProvName)
-        sString = sStringSpread + "\n" + sStringMiss + "\n" + sStringNoCities
         return sString
 
     def getCounterString(
@@ -3626,6 +4767,10 @@ class CvVictoryScreen:
 
     def checkCity(self, tPlot, iCiv, cityName, bCityUHV=False, bCustomColor=False):
         x, y = tPlot
+        # HHG: only what the player knows - unexplored tile or owner not met: "<city> ruled by unknown"
+        sOwner = self.getKnownCityOwner(tPlot)
+        if sOwner is None:
+            return text("TXT_KEY_UHV_CITY_RULER", cityName, text("TXT_KEY_UNKNOWN"))
         if not gc.getMap().plot(x, y).isCity():
             return u"<color=255,54,6>%s</color>" % (
                 cityName + " " + text("TXT_KEY_UHV_CITY_NOT_EXIST")
@@ -3638,15 +4783,30 @@ class CvVictoryScreen:
                 )
         elif not bCustomColor:
             return (
-                text("TXT_KEY_UHV_CONTROLLER_OF")
-                + " "
-                + cityName
-                + ": "
-                + self.determineColor(
-                    iOwner == iCiv, gc.getPlayer(iOwner).getCivilizationShortDescription(0)
+                text(  # HHG: one sentence key (was TXT_KEY_UHV_CONTROLLER_OF + city + ": " + civ)
+                    "TXT_KEY_UHV_CITY_RULER",
+                    cityName,
+                    self.determineColor(iOwner == iCiv, sOwner),
                 )
             )
         return -1
+
+    # HHG - start: the owner of a goal city as the player knows it: None while the tile is unexplored or the owner
+    # not met; u"" for an explored tile without a city
+    def getKnownCityOwner(self, tPlot):
+        pPlot = gc.getMap().plot(tPlot[0], tPlot[1])
+        iTeam = gc.getPlayer(self.iActivePlayer).getTeam()
+        if not pPlot.isRevealed(iTeam, False):
+            return None
+        if not pPlot.isCity():
+            return u""
+        iOwner = pPlot.getPlotCity().getOwner()
+        pOwner = gc.getPlayer(iOwner)
+        if iOwner != self.iActivePlayer and not pOwner.isBarbarian() and not gc.getTeam(iTeam).isHasMet(pOwner.getTeam()):
+            return None
+        return pOwner.getCivilizationShortDescription(0)
+
+    # HHG - end
 
     def checkScores(self, tCompetitors):
         iOwnRank = gc.getGame().getTeamRank(self.iActivePlayer)
@@ -3656,17 +4816,17 @@ class CvVictoryScreen:
         iGameTurn = turn()
         for iLoopPlayer in tCompetitors:
             pTestPlayer = gc.getPlayer(iLoopPlayer)
-            sCivShortName = str(pTestPlayer.getCivilizationShortDescriptionKey())
+            sCivShortName = pTestPlayer.getCivilizationShortDescription(0)  # HHG: was str() of the key (fails on umlauts)
             # unknown: if not yet born, or alive but no contact
             if iGameTurn <= year(civilization(iLoopPlayer).date.birth) or (
                 not gc.getPlayer(self.iActivePlayer).canContact(iLoopPlayer)
                 and pTestPlayer.isAlive()
             ):
-                sStringUnkown += "  " + u"<color=255,54,6>%s</color>" % (text(sCivShortName))
+                sStringUnkown += "  " + u"<color=255,54,6>%s</color>" % (sCivShortName)
             elif gc.getGame().getTeamRank(iLoopPlayer) < iOwnRank:
-                sStringHigher += "  " + u"<color=255,54,6>%s</color>" % (text(sCivShortName))
+                sStringHigher += "  " + u"<color=255,54,6>%s</color>" % (sCivShortName)
             else:
-                sStringLower += "  " + u"<color=0,255,0>%s</color>" % (text(sCivShortName))
+                sStringLower += "  " + u"<color=0,255,0>%s</color>" % (sCivShortName)
         sString = sStringLower + "\n" + sStringHigher + "\n" + sStringUnkown
         return sString
 
@@ -3678,13 +4838,13 @@ class CvVictoryScreen:
             teamOwn = gc.getTeam(self.iActivePlayer)
             pEnemy = gc.getPlayer(iEnemy)
             teamEnemy = gc.getTeam(iEnemy)
-            sCivShortName = str(pEnemy.getCivilizationShortDescriptionKey())
+            sCivShortName = pEnemy.getCivilizationShortDescription(0)  # HHG: was str() of the key (fails on umlauts)
             if (pEnemy.isAlive() and not teamEnemy.isVassal(teamOwn.getID())) or iGameTurn <= year(
                 civilization(iEnemy).date.birth
             ):
-                sStringMiss += "  " + u"<color=255,54,6>%s</color>" % (text(sCivShortName))
+                sStringMiss += "  " + u"<color=255,54,6>%s</color>" % (sCivShortName)
             else:
-                sStringConq += "  " + u"<color=0,255,0>%s</color>" % (text(sCivShortName))
+                sStringConq += "  " + u"<color=0,255,0>%s</color>" % (sCivShortName)
         sString = sStringConq + "\n" + sStringMiss
         return sString
 
@@ -3699,22 +4859,22 @@ class CvVictoryScreen:
             teamOwn = gc.getTeam(self.iActivePlayer)
             pEnemy = gc.getPlayer(iEnemyCiv)
             teamEnemy = gc.getTeam(iEnemyCiv)
-            sCivShortName = str(pEnemy.getCivilizationShortDescriptionKey())
+            sCivShortName = pEnemy.getCivilizationShortDescription(0)  # HHG: was str() of the key (fails on umlauts)
             if iGameTurn <= year(civilization(iEnemyCiv).date.birth):
-                sStringMiss += "  " + u"<color=255,54,6>%s</color>" % (text(sCivShortName))
+                sStringMiss += "  " + u"<color=255,54,6>%s</color>" % (sCivShortName)
             elif (
                 not pEnemy.isAlive()
                 and pActivePlayer.getProvinceCurrentState(iEnemyProvince) < ProvinceStatus.CONQUER
             ):
-                sStringMiss += "  " + u"<color=255,54,6>%s</color>" % (text(sCivShortName))
+                sStringMiss += "  " + u"<color=255,54,6>%s</color>" % (sCivShortName)
             elif (
                 pEnemy.isAlive()
                 and not teamEnemy.isVassal(teamOwn.getID())
                 and pActivePlayer.getProvinceCurrentState(iEnemyProvince) < ProvinceStatus.CONQUER
             ):
-                sStringMiss += "  " + u"<color=255,54,6>%s</color>" % (text(sCivShortName))
+                sStringMiss += "  " + u"<color=255,54,6>%s</color>" % (sCivShortName)
             else:
-                sStringConq += "  " + u"<color=0,255,0>%s</color>" % (text(sCivShortName))
+                sStringConq += "  " + u"<color=0,255,0>%s</color>" % (sCivShortName)
         sString = sStringConq + "\n" + sStringMiss
         return sString
 
@@ -3804,4 +4964,4 @@ class CvVictoryScreen:
         return sString
 
     def getEmptyTexts(self):
-        return (u"<font=1>\n\n</font>", u"<font=1>\n\n</font>", u"<font=1>\n\n</font>")
+        return (u"", u"", u"")

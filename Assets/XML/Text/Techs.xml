@@ -5,12 +5,12 @@
 		<Tag>TXT_KEY_TECH_MAP_MAKING</Tag>
 		<English>Cartography</English>
 		<French>
-			<Text>Carthographie</Text>
+			<Text>Cartographie</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
 		<German>
-			<Text>Karthografie</Text>
+			<Text>Kartografie</Text>
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</German>
@@ -31,10 +31,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_MAP_MAKING_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Cartography[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Cog[COLOR_REVERT], which carries your troops along the coasts, and the [COLOR_BUILDING_TEXT]Lighthouse[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Clockmaking[COLOR_REVERT].</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]cartographie[COLOR_REVERT] pour la [COLOR_UNIT_TEXT]cogue[COLOR_REVERT], qui transporte vos troupes le long des c&#244;tes, et pour le [COLOR_BUILDING_TEXT]phare[COLOR_REVERT] ; elle m&#232;ne &#224; l'[COLOR_TECH_TEXT]horlogerie[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Kartografie[COLOR_REVERT] f&#252;r die [COLOR_UNIT_TEXT]Kogge[COLOR_REVERT], die Eure Truppen entlang der K&#252;sten bef&#246;rdert, und den [COLOR_BUILDING_TEXT]Leuchtturm[COLOR_REVERT]; sie f&#252;hrt zur [COLOR_TECH_TEXT]Uhrmacherei[COLOR_REVERT].</German>
+		<Italian>Ricerca la [COLOR_TECH_TEXT]cartografia[COLOR_REVERT] per la [COLOR_UNIT_TEXT]cocca[COLOR_REVERT], che trasporta le tue truppe lungo le coste, e per il [COLOR_BUILDING_TEXT]faro[COLOR_REVERT]; porta all'[COLOR_TECH_TEXT]orologeria[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]cartograf&#237;a[COLOR_REVERT] para la [COLOR_UNIT_TEXT]coca[COLOR_REVERT], que transporta tus tropas a lo largo de las costas, y para el [COLOR_BUILDING_TEXT]faro[COLOR_REVERT]; conduce a la [COLOR_TECH_TEXT]relojer&#237;a[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Cartography[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Cog[COLOR_REVERT], which carries your troops along the coasts, and the [COLOR_BUILDING_TEXT]Lighthouse[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Clockmaking[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_STIRRUP</Tag>
 		<English>Stirrup</English>
 		<French>
-			<Text>Etrier</Text>
+			<Text>&#201;trier</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -58,6 +67,24 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_STIRRUP_STRATEGY</Tag>
+		<English>Research the [COLOR_TECH_TEXT]Stirrup[COLOR_REVERT] on the way to [COLOR_TECH_TEXT]Farriers[COLOR_REVERT] and the heavy cavalry; it also allows the [COLOR_BUILDING_TEXT]Boyana Church[COLOR_REVERT].</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]&#233;trier[COLOR_REVERT] sur la voie des [COLOR_TECH_TEXT]mar&#233;chaux-ferrants[COLOR_REVERT] et de la cavalerie lourde ; il permet aussi l'[COLOR_BUILDING_TEXT]&#233;glise de Boyana[COLOR_REVERT].</French>
+		<German>Erforscht den [COLOR_TECH_TEXT]Steigb&#252;gel[COLOR_REVERT] auf dem Weg zum [COLOR_TECH_TEXT]Hufschmied[COLOR_REVERT] und zur schweren Reiterei; au&#223;erdem erlaubt er die [COLOR_BUILDING_TEXT]Kirche von Bojana[COLOR_REVERT].</German>
+		<Italian>Ricerca la [COLOR_TECH_TEXT]staffa[COLOR_REVERT] sulla strada verso i [COLOR_TECH_TEXT]maniscalchi[COLOR_REVERT] e la cavalleria pesante; permette anche la [COLOR_BUILDING_TEXT]Chiesa di Bojana[COLOR_REVERT].</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]estribo[COLOR_REVERT] de camino a los [COLOR_TECH_TEXT]herradores[COLOR_REVERT] y la caballer&#237;a pesada; tambi&#233;n permite la [COLOR_BUILDING_TEXT]iglesia de Boyana[COLOR_REVERT].</Spanish>
+		<Portuguese>Research the [COLOR_TECH_TEXT]Stirrup[COLOR_REVERT] on the way to [COLOR_TECH_TEXT]Farriers[COLOR_REVERT] and the heavy cavalry; it also allows the [COLOR_BUILDING_TEXT]Boyana Church[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_VASSALAGE_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Vassalage[COLOR_REVERT] for the civics [COLOR_HIGHLIGHT_TEXT]Serfdom[COLOR_REVERT] and [COLOR_HIGHLIGHT_TEXT]Vassalage[COLOR_REVERT], for the [COLOR_UNIT_TEXT]Spy[COLOR_REVERT] and to accept other civilizations as your vassals.</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]vassalit&#233;[COLOR_REVERT] pour les r&#233;gimes [COLOR_HIGHLIGHT_TEXT]Servage[COLOR_REVERT] et [COLOR_HIGHLIGHT_TEXT]Vassalit&#233;[COLOR_REVERT], pour l'[COLOR_UNIT_TEXT]espion[COLOR_REVERT] et pour accepter d'autres civilisations comme vassales.</French>
+		<German>Erforscht das [COLOR_TECH_TEXT]Vasallentum[COLOR_REVERT] f&#252;r die Sozialformen [COLOR_HIGHLIGHT_TEXT]Leibeigenschaft[COLOR_REVERT] und [COLOR_HIGHLIGHT_TEXT]Vasallentum[COLOR_REVERT], f&#252;r den [COLOR_UNIT_TEXT]Spion[COLOR_REVERT] und um andere Zivilisationen als Vasallen aufzunehmen.</German>
+		<Italian>Ricerca il [COLOR_TECH_TEXT]vassallaggio[COLOR_REVERT] per gli ordinamenti [COLOR_HIGHLIGHT_TEXT]Servit&#249; della gleba[COLOR_REVERT] e [COLOR_HIGHLIGHT_TEXT]Vassallaggio[COLOR_REVERT], per la [COLOR_UNIT_TEXT]spia[COLOR_REVERT] e per accettare altre civilt&#224; come vassalle.</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]vasallaje[COLOR_REVERT] para los principios [COLOR_HIGHLIGHT_TEXT]Servidumbre[COLOR_REVERT] y [COLOR_HIGHLIGHT_TEXT]Vasallaje[COLOR_REVERT], para el [COLOR_UNIT_TEXT]esp&#237;a[COLOR_REVERT] y para aceptar a otras civilizaciones como vasallas.</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Vassalage[COLOR_REVERT] for the civics [COLOR_HIGHLIGHT_TEXT]Serfdom[COLOR_REVERT] and [COLOR_HIGHLIGHT_TEXT]Vassalage[COLOR_REVERT], for the [COLOR_UNIT_TEXT]Spy[COLOR_REVERT] and to accept other civilizations as your vassals.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_ASTROLABE</Tag>
@@ -89,6 +116,15 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_ASTROLABE_STRATEGY</Tag>
+		<English>Research the [COLOR_TECH_TEXT]Astrolabe[COLOR_REVERT] to use the sea: [COLOR_UNIT_TEXT]Work Boats[COLOR_REVERT] can build Fishing Boats, coastal cities can build a [COLOR_BUILDING_TEXT]Harbor[COLOR_REVERT], and you can sign Open Borders.</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]astrolabe[COLOR_REVERT] pour exploiter la mer : les [COLOR_UNIT_TEXT]bateaux-ateliers[COLOR_REVERT] peuvent construire des bateaux de p&#234;che, les villes c&#244;ti&#232;res un [COLOR_BUILDING_TEXT]port[COLOR_REVERT], et vous pouvez signer l'ouverture des fronti&#232;res.</French>
+		<German>Erforscht das [COLOR_TECH_TEXT]Astrolabium[COLOR_REVERT], um das Meer zu nutzen: [COLOR_UNIT_TEXT]Arbeitsschiffe[COLOR_REVERT] k&#246;nnen Fischerboote anlegen, K&#252;stenst&#228;dte einen [COLOR_BUILDING_TEXT]Hafen[COLOR_REVERT] bauen, und Ihr k&#246;nnt Offene Grenzen vereinbaren.</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]astrolabio[COLOR_REVERT] per sfruttare il mare: le [COLOR_UNIT_TEXT]chiatte[COLOR_REVERT] possono costruire pescherecci, le citt&#224; costiere un [COLOR_BUILDING_TEXT]porto[COLOR_REVERT], e puoi firmare le frontiere aperte.</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]astrolabio[COLOR_REVERT] para aprovechar el mar: los [COLOR_UNIT_TEXT]barcos faeneros[COLOR_REVERT] pueden construir barcos de pesca, las ciudades costeras un [COLOR_BUILDING_TEXT]puerto[COLOR_REVERT], y puedes firmar fronteras abiertas.</Spanish>
+		<Portuguese>Research the [COLOR_TECH_TEXT]Astrolabe[COLOR_REVERT] to use the sea: [COLOR_UNIT_TEXT]Work Boats[COLOR_REVERT] can build Fishing Boats, coastal cities can build a [COLOR_BUILDING_TEXT]Harbor[COLOR_REVERT], and you can sign Open Borders.</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_CLOCKMAKING</Tag>
 		<English>Clockmaking</English>
 		<French>
@@ -107,7 +143,7 @@
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Relojero</Text>
+			<Text>Relojer&#237;a</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -118,10 +154,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_CLOCKMAKING_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Clockmaking[COLOR_REVERT] for the [COLOR_BUILDING_TEXT]Wharf[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Inn[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Optics[COLOR_REVERT] and [COLOR_TECH_TEXT]Replaceable Parts[COLOR_REVERT].</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]horlogerie[COLOR_REVERT] pour le [COLOR_BUILDING_TEXT]quai[COLOR_REVERT] et l'[COLOR_BUILDING_TEXT]auberge[COLOR_REVERT] ; elle m&#232;ne &#224; l'[COLOR_TECH_TEXT]optique[COLOR_REVERT] et aux [COLOR_TECH_TEXT]pi&#232;ces de rechange[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Uhrmacherei[COLOR_REVERT] f&#252;r den [COLOR_BUILDING_TEXT]Kai[COLOR_REVERT] und das [COLOR_BUILDING_TEXT]Gasthaus[COLOR_REVERT]; sie f&#252;hrt zur [COLOR_TECH_TEXT]Optik[COLOR_REVERT] und zu den [COLOR_TECH_TEXT]Ersatzteilen[COLOR_REVERT].</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]orologeria[COLOR_REVERT] per il [COLOR_BUILDING_TEXT]molo[COLOR_REVERT] e la [COLOR_BUILDING_TEXT]locanda[COLOR_REVERT]; porta all'[COLOR_TECH_TEXT]ottica[COLOR_REVERT] e alla [COLOR_TECH_TEXT]componentistica[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]relojer&#237;a[COLOR_REVERT] para el [COLOR_BUILDING_TEXT]muelle[COLOR_REVERT] y la [COLOR_BUILDING_TEXT]posada[COLOR_REVERT]; conduce a la [COLOR_TECH_TEXT]&#243;ptica[COLOR_REVERT] y a los [COLOR_TECH_TEXT]repuestos[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Clockmaking[COLOR_REVERT] for the [COLOR_BUILDING_TEXT]Wharf[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Inn[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Optics[COLOR_REVERT] and [COLOR_TECH_TEXT]Replaceable Parts[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_ART</Tag>
 		<English>Religious Art</English>
 		<French>
-			<Text>Art Religieux</Text>
+			<Text>Art religieux</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -131,12 +176,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Arte Religiosa</Text>
+			<Text>Arte religiosa</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Arte religiosa</Text>
+			<Text>Arte religioso</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -145,6 +190,15 @@
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_ART_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Religious Art[COLOR_REVERT] as the key to the arts: it leads to [COLOR_TECH_TEXT]Gothic Architecture[COLOR_REVERT], [COLOR_TECH_TEXT]Monument Building[COLOR_REVERT], [COLOR_TECH_TEXT]Patronage[COLOR_REVERT] and [COLOR_TECH_TEXT]Renaissance Art[COLOR_REVERT] and allows the [COLOR_BUILDING_TEXT]Shrine of Uppsala[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Boyana Church[COLOR_REVERT].</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]art religieux[COLOR_REVERT], cl&#233; des arts : il m&#232;ne &#224; l'[COLOR_TECH_TEXT]architecture gothique[COLOR_REVERT], &#224; la [COLOR_TECH_TEXT]construction monumentale[COLOR_REVERT], au [COLOR_TECH_TEXT]m&#233;c&#233;nat[COLOR_REVERT] et &#224; l'[COLOR_TECH_TEXT]art de la Renaissance[COLOR_REVERT] et permet le [COLOR_BUILDING_TEXT]sanctuaire d'Uppsala[COLOR_REVERT] et l'[COLOR_BUILDING_TEXT]&#233;glise de Boyana[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Religi&#246;se Kunst[COLOR_REVERT] als Schl&#252;ssel zu den K&#252;nsten: Sie f&#252;hrt zu [COLOR_TECH_TEXT]Gotischer Architektur[COLOR_REVERT], [COLOR_TECH_TEXT]Monumentalkunst[COLOR_REVERT], [COLOR_TECH_TEXT]Kunstpatronage[COLOR_REVERT] und [COLOR_TECH_TEXT]Kunst der Renaissance[COLOR_REVERT] und erlaubt den [COLOR_BUILDING_TEXT]Schrein von Uppsala[COLOR_REVERT] und die [COLOR_BUILDING_TEXT]Kirche von Bojana[COLOR_REVERT].</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]arte religiosa[COLOR_REVERT], chiave delle arti: porta all'[COLOR_TECH_TEXT]architettura gotica[COLOR_REVERT], alla [COLOR_TECH_TEXT]costruzione monumentale[COLOR_REVERT], al [COLOR_TECH_TEXT]mecenatismo[COLOR_REVERT] e all'[COLOR_TECH_TEXT]arte rinascimentale[COLOR_REVERT] e permette il [COLOR_BUILDING_TEXT]Santuario di Uppsala[COLOR_REVERT] e la [COLOR_BUILDING_TEXT]Chiesa di Bojana[COLOR_REVERT].</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]arte religioso[COLOR_REVERT], la clave de las artes: conduce a la [COLOR_TECH_TEXT]arquitectura g&#243;tica[COLOR_REVERT], la [COLOR_TECH_TEXT]construcci&#243;n monumental[COLOR_REVERT], el [COLOR_TECH_TEXT]mecenazgo[COLOR_REVERT] y el [COLOR_TECH_TEXT]arte renacentista[COLOR_REVERT] y permite el [COLOR_BUILDING_TEXT]santuario de Uppsala[COLOR_REVERT] y la [COLOR_BUILDING_TEXT]iglesia de Boyana[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Religious Art[COLOR_REVERT] as the key to the arts: it leads to [COLOR_TECH_TEXT]Gothic Architecture[COLOR_REVERT], [COLOR_TECH_TEXT]Monument Building[COLOR_REVERT], [COLOR_TECH_TEXT]Patronage[COLOR_REVERT] and [COLOR_TECH_TEXT]Renaissance Art[COLOR_REVERT] and allows the [COLOR_BUILDING_TEXT]Shrine of Uppsala[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Boyana Church[COLOR_REVERT].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_ARCHITECTURE</Tag>
@@ -176,10 +230,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_ARCHITECTURE_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Architecture[COLOR_REVERT] to protect your cities with [COLOR_BUILDING_TEXT]Walls[COLOR_REVERT]: it also lets your workers build Quarries and roads cross rivers, and it leads to [COLOR_TECH_TEXT]Engineering[COLOR_REVERT].</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]architecture[COLOR_REVERT] pour prot&#233;ger vos villes avec des [COLOR_BUILDING_TEXT]remparts[COLOR_REVERT] : vos ouvriers peuvent aussi construire des carri&#232;res et les routes franchir les rivi&#232;res, et elle m&#232;ne &#224; l'[COLOR_TECH_TEXT]ing&#233;nierie[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Architektur[COLOR_REVERT], um Eure St&#228;dte mit [COLOR_BUILDING_TEXT]Stadtmauern[COLOR_REVERT] zu sch&#252;tzen: Au&#223;erdem k&#246;nnen Eure Arbeitstrupps Steinbr&#252;che anlegen, Stra&#223;en f&#252;hren &#252;ber Fl&#252;sse, und sie f&#252;hrt zum [COLOR_TECH_TEXT]Ingenieurwesen[COLOR_REVERT].</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]architettura[COLOR_REVERT] per proteggere le citt&#224; con le [COLOR_BUILDING_TEXT]mura[COLOR_REVERT]: i lavoratori possono anche costruire cave e le strade attraversare i fiumi, e porta all'[COLOR_TECH_TEXT]ingegneria[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]arquitectura[COLOR_REVERT] para proteger tus ciudades con [COLOR_BUILDING_TEXT]murallas[COLOR_REVERT]: tus trabajadores tambi&#233;n pueden construir canteras y los caminos cruzar los r&#237;os, y conduce a la [COLOR_TECH_TEXT]ingenier&#237;a[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Architecture[COLOR_REVERT] to protect your cities with [COLOR_BUILDING_TEXT]Walls[COLOR_REVERT]: it also lets your workers build Quarries and roads cross rivers, and it leads to [COLOR_TECH_TEXT]Engineering[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_MONASTICISM</Tag>
 		<English>Monasticism</English>
 		<French>
-			<Text>Monasticisme</Text>
+			<Text>Monachisme</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -194,7 +257,7 @@
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Monasticsm</Text>
+			<Text>Monacato</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -205,10 +268,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_MONASTICISM_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Monasticism[COLOR_REVERT] to trade technologies with other civilizations and to build [COLOR_BUILDING_TEXT]Cluny Abbey[COLOR_REVERT]; it opens the way to [COLOR_TECH_TEXT]Vaulted Arches[COLOR_REVERT], [COLOR_TECH_TEXT]Music[COLOR_REVERT] and [COLOR_TECH_TEXT]Herbal Medicine[COLOR_REVERT].</English>
+		<French>Recherchez le [COLOR_TECH_TEXT]monachisme[COLOR_REVERT] pour &#233;changer des technologies avec d'autres civilisations et construire l'[COLOR_BUILDING_TEXT]abbaye de Cluny[COLOR_REVERT] ; il ouvre la voie aux [COLOR_TECH_TEXT]vo&#251;tes[COLOR_REVERT], &#224; la [COLOR_TECH_TEXT]musique[COLOR_REVERT] et &#224; l'[COLOR_TECH_TEXT]herboristerie[COLOR_REVERT].</French>
+		<German>Erforscht das [COLOR_TECH_TEXT]M&#246;nchtum[COLOR_REVERT], um mit anderen Zivilisationen Technologien zu tauschen und die [COLOR_BUILDING_TEXT]Abtei von Cluny[COLOR_REVERT] zu bauen; es &#246;ffnet den Weg zu [COLOR_TECH_TEXT]Gew&#246;lbebau[COLOR_REVERT], [COLOR_TECH_TEXT]Musik[COLOR_REVERT] und [COLOR_TECH_TEXT]Kr&#228;uterheilkunde[COLOR_REVERT].</German>
+		<Italian>Ricerca il [COLOR_TECH_TEXT]monachesimo[COLOR_REVERT] per scambiare tecnologie con altre civilt&#224; e costruire l'[COLOR_BUILDING_TEXT]Abbazia di Cluny[COLOR_REVERT]; apre la strada a [COLOR_TECH_TEXT]volte[COLOR_REVERT], [COLOR_TECH_TEXT]musica[COLOR_REVERT] ed [COLOR_TECH_TEXT]erboristeria[COLOR_REVERT].</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]monacato[COLOR_REVERT] para intercambiar tecnolog&#237;as con otras civilizaciones y construir el [COLOR_BUILDING_TEXT]monasterio de Cluny[COLOR_REVERT]; abre el camino a las [COLOR_TECH_TEXT]b&#243;vedas[COLOR_REVERT], la [COLOR_TECH_TEXT]m&#250;sica[COLOR_REVERT] y la [COLOR_TECH_TEXT]herborister&#237;a[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Monasticism[COLOR_REVERT] to trade technologies with other civilizations and to build [COLOR_BUILDING_TEXT]Cluny Abbey[COLOR_REVERT]; it opens the way to [COLOR_TECH_TEXT]Vaulted Arches[COLOR_REVERT], [COLOR_TECH_TEXT]Music[COLOR_REVERT] and [COLOR_TECH_TEXT]Herbal Medicine[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_CLASSICAL_KNOWLEDGE</Tag>
 		<English>Classical Knowledge</English>
 		<French>
-			<Text>Savoir-Faire Classique</Text>
+			<Text>Savoir classique</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -218,12 +290,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Conoscenza Classica</Text>
+			<Text>Sapere classico</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Conocimiento cl&#225;sico</Text>
+			<Text>Saber cl&#225;sico</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -234,10 +306,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_CLASSICAL_KNOWLEDGE_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Classical Knowledge[COLOR_REVERT] as the gateway to science: it leads to [COLOR_TECH_TEXT]Alchemy[COLOR_REVERT], [COLOR_TECH_TEXT]Philosophy[COLOR_REVERT], [COLOR_TECH_TEXT]Education[COLOR_REVERT] and [COLOR_TECH_TEXT]Arabic Knowledge[COLOR_REVERT].</English>
+		<French>Recherchez le [COLOR_TECH_TEXT]savoir classique[COLOR_REVERT], porte d'entr&#233;e des sciences : il m&#232;ne &#224; l'[COLOR_TECH_TEXT]alchimie[COLOR_REVERT], &#224; la [COLOR_TECH_TEXT]philosophie[COLOR_REVERT], &#224; l'[COLOR_TECH_TEXT]&#233;ducation[COLOR_REVERT] et au [COLOR_TECH_TEXT]savoir arabe[COLOR_REVERT].</French>
+		<German>Erforscht das [COLOR_TECH_TEXT]Antike Wissen[COLOR_REVERT] als Tor zur Wissenschaft: Es f&#252;hrt zu [COLOR_TECH_TEXT]Alchemie[COLOR_REVERT], [COLOR_TECH_TEXT]Philosophie[COLOR_REVERT], [COLOR_TECH_TEXT]Bildungswesen[COLOR_REVERT] und [COLOR_TECH_TEXT]Arabischem Wissen[COLOR_REVERT].</German>
+		<Italian>Ricerca il [COLOR_TECH_TEXT]sapere classico[COLOR_REVERT], porta d'accesso alle scienze: porta all'[COLOR_TECH_TEXT]alchimia[COLOR_REVERT], alla [COLOR_TECH_TEXT]filosofia[COLOR_REVERT], all'[COLOR_TECH_TEXT]educazione[COLOR_REVERT] e al [COLOR_TECH_TEXT]sapere arabo[COLOR_REVERT].</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]saber cl&#225;sico[COLOR_REVERT], la puerta de las ciencias: conduce a la [COLOR_TECH_TEXT]alquimia[COLOR_REVERT], la [COLOR_TECH_TEXT]filosof&#237;a[COLOR_REVERT], la [COLOR_TECH_TEXT]educaci&#243;n[COLOR_REVERT] y el [COLOR_TECH_TEXT]saber &#225;rabe[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Classical Knowledge[COLOR_REVERT] as the gateway to science: it leads to [COLOR_TECH_TEXT]Alchemy[COLOR_REVERT], [COLOR_TECH_TEXT]Philosophy[COLOR_REVERT], [COLOR_TECH_TEXT]Education[COLOR_REVERT] and [COLOR_TECH_TEXT]Arabic Knowledge[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_VAULTED_ARCHES</Tag>
 		<English>Vaulted Arches</English>
 		<French>
-			<Text>Arche Vout&#233;e</Text>
+			<Text>Vo&#251;tes</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -247,12 +328,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Archi a Volta</Text>
+			<Text>Volte</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Arcos abovedados</Text>
+			<Text>B&#243;vedas</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -263,16 +344,25 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_VAULTED_ARCHES_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Vaulted Arches[COLOR_REVERT] to make your roads faster; it also allows the [COLOR_BUILDING_TEXT]Smokehouse[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Gothic Architecture[COLOR_REVERT] and [COLOR_TECH_TEXT]Banking[COLOR_REVERT].</English>
+		<French>Recherchez les [COLOR_TECH_TEXT]vo&#251;tes[COLOR_REVERT] pour rendre vos routes plus rapides ; elles permettent aussi le [COLOR_BUILDING_TEXT]fumoir[COLOR_REVERT] et m&#232;nent &#224; l'[COLOR_TECH_TEXT]architecture gothique[COLOR_REVERT] et &#224; la [COLOR_TECH_TEXT]banque[COLOR_REVERT].</French>
+		<German>Erforscht den [COLOR_TECH_TEXT]Gew&#246;lbebau[COLOR_REVERT], um Eure Stra&#223;en schneller zu machen; au&#223;erdem erlaubt er die [COLOR_BUILDING_TEXT]R&#228;ucherei[COLOR_REVERT] und f&#252;hrt zur [COLOR_TECH_TEXT]Gotischen Architektur[COLOR_REVERT] und zum [COLOR_TECH_TEXT]Bankwesen[COLOR_REVERT].</German>
+		<Italian>Ricerca le [COLOR_TECH_TEXT]volte[COLOR_REVERT] per rendere pi&#249; veloci le strade; permettono anche l'[COLOR_BUILDING_TEXT]affumicatoio[COLOR_REVERT] e portano all'[COLOR_TECH_TEXT]architettura gotica[COLOR_REVERT] e al [COLOR_TECH_TEXT]sistema bancario[COLOR_REVERT].</Italian>
+		<Spanish>Investiga las [COLOR_TECH_TEXT]b&#243;vedas[COLOR_REVERT] para que tus caminos sean m&#225;s r&#225;pidos; tambi&#233;n permiten el [COLOR_BUILDING_TEXT]ahumadero[COLOR_REVERT] y conducen a la [COLOR_TECH_TEXT]arquitectura g&#243;tica[COLOR_REVERT] y a la [COLOR_TECH_TEXT]banca[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Vaulted Arches[COLOR_REVERT] to make your roads faster; it also allows the [COLOR_BUILDING_TEXT]Smokehouse[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Gothic Architecture[COLOR_REVERT] and [COLOR_TECH_TEXT]Banking[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_FARRIERS</Tag>
 		<English>Farriers</English>
 		<French>
-			<Text>Mar&#233;chal-Ferrants</Text>
+			<Text>Mar&#233;chaux-ferrants</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
 		<German>
 			<Text>Hufschmied</Text>
-			<Gender>Female</Gender>
+			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</German>
 		<Italian>
@@ -292,6 +382,15 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_FARRIERS_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Farriers[COLOR_REVERT] for your first heavy cavalry, the [COLOR_UNIT_TEXT]Lancer[COLOR_REVERT], and for the [COLOR_BUILDING_TEXT]Stable[COLOR_REVERT]; it also allows the [COLOR_HIGHLIGHT_TEXT]Militarism[COLOR_REVERT] civic.</English>
+		<French>Recherchez les [COLOR_TECH_TEXT]mar&#233;chaux-ferrants[COLOR_REVERT] pour votre premi&#232;re cavalerie lourde, le [COLOR_UNIT_TEXT]cavalier &#224; la lance[COLOR_REVERT], et pour l'[COLOR_BUILDING_TEXT]&#233;curie[COLOR_REVERT] ; ils permettent aussi le r&#233;gime [COLOR_HIGHLIGHT_TEXT]Militarisme[COLOR_REVERT].</French>
+		<German>Erforscht den [COLOR_TECH_TEXT]Hufschmied[COLOR_REVERT] f&#252;r Eure erste schwere Reiterei, den [COLOR_UNIT_TEXT]Lanzenreiter[COLOR_REVERT], und f&#252;r den [COLOR_BUILDING_TEXT]Stall[COLOR_REVERT]; au&#223;erdem erlaubt er die Sozialform [COLOR_HIGHLIGHT_TEXT]Militarismus[COLOR_REVERT].</German>
+		<Italian>Ricerca i [COLOR_TECH_TEXT]maniscalchi[COLOR_REVERT] per la tua prima cavalleria pesante, il [COLOR_UNIT_TEXT]cavaliere con lancia[COLOR_REVERT], e per la [COLOR_BUILDING_TEXT]stalla[COLOR_REVERT]; permettono anche l'ordinamento [COLOR_HIGHLIGHT_TEXT]Militarismo[COLOR_REVERT].</Italian>
+		<Spanish>Investiga los [COLOR_TECH_TEXT]herradores[COLOR_REVERT] para tu primera caballer&#237;a pesada, el [COLOR_UNIT_TEXT]jinete lancero[COLOR_REVERT], y para el [COLOR_BUILDING_TEXT]establo[COLOR_REVERT]; tambi&#233;n permiten el principio [COLOR_HIGHLIGHT_TEXT]Militarismo[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Farriers[COLOR_REVERT] for your first heavy cavalry, the [COLOR_UNIT_TEXT]Lancer[COLOR_REVERT], and for the [COLOR_BUILDING_TEXT]Stable[COLOR_REVERT]; it also allows the [COLOR_HIGHLIGHT_TEXT]Militarism[COLOR_REVERT] civic.</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_SIEGE_ENGINES</Tag>
 		<English>Siege Engines</English>
 		<French>
@@ -305,12 +404,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Macchine d'Assedio</Text>
+			<Text>Macchine d'assedio</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Armas de asedios</Text>
+			<Text>M&#225;quinas de asedio</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -321,10 +420,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_SIEGE_ENGINES_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Siege Engines[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Trebuchet[COLOR_REVERT] to break city walls and for the [COLOR_BUILDING_TEXT]Castle[COLOR_REVERT] to defend your own.</English>
+		<French>Recherchez les [COLOR_TECH_TEXT]engins de si&#232;ge[COLOR_REVERT] pour le [COLOR_UNIT_TEXT]tr&#233;buchet[COLOR_REVERT], qui brise les remparts des villes, et pour le [COLOR_BUILDING_TEXT]ch&#226;teau[COLOR_REVERT], qui d&#233;fend les v&#244;tres.</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Belagerungsger&#228;te[COLOR_REVERT] f&#252;r den [COLOR_UNIT_TEXT]Tribok[COLOR_REVERT], der Stadtmauern bricht, und f&#252;r die [COLOR_BUILDING_TEXT]Burg[COLOR_REVERT], die Eure eigenen sch&#252;tzt.</German>
+		<Italian>Ricerca le [COLOR_TECH_TEXT]macchine d'assedio[COLOR_REVERT] per il [COLOR_UNIT_TEXT]trabucco[COLOR_REVERT], che abbatte le mura delle citt&#224;, e per il [COLOR_BUILDING_TEXT]castello[COLOR_REVERT], che difende le tue.</Italian>
+		<Spanish>Investiga las [COLOR_TECH_TEXT]m&#225;quinas de asedio[COLOR_REVERT] para el [COLOR_UNIT_TEXT]trabuquete[COLOR_REVERT], que derriba las murallas de las ciudades, y para el [COLOR_BUILDING_TEXT]castillo[COLOR_REVERT], que defiende las tuyas.</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Siege Engines[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Trebuchet[COLOR_REVERT] to break city walls and for the [COLOR_BUILDING_TEXT]Castle[COLOR_REVERT] to defend your own.</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_BLAST_FURNACE</Tag>
 		<English>Blast Furnace</English>
 		<French>
-			<Text>Haut Fourneau</Text>
+			<Text>Haut fourneau</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -334,12 +442,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Fornace a Scoppio</Text>
+			<Text>Altoforno</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Alto Horno</Text>
+			<Text>Alto horno</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -348,6 +456,15 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_BALST_FURNACE_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Blast Furnace[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Longswordsman[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Blacksmith[COLOR_REVERT], and to let your workers clear Woodland; with [COLOR_TECH_TEXT]Farriers[COLOR_REVERT] it allows the [COLOR_UNIT_TEXT]Armored Lancer[COLOR_REVERT].</English>
+		<French>Recherchez le [COLOR_TECH_TEXT]haut fourneau[COLOR_REVERT] pour le [COLOR_UNIT_TEXT]fantassin &#224; l'&#233;p&#233;e longue[COLOR_REVERT] et la [COLOR_BUILDING_TEXT]forge[COLOR_REVERT], et pour que vos ouvriers puissent d&#233;fricher les bois ; avec les [COLOR_TECH_TEXT]mar&#233;chaux-ferrants[COLOR_REVERT], il permet le [COLOR_UNIT_TEXT]cavalier cuirass&#233;[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Hoch&#246;fen[COLOR_REVERT] f&#252;r den [COLOR_UNIT_TEXT]Langschwertk&#228;mpfer[COLOR_REVERT] und die [COLOR_BUILDING_TEXT]Schmiede[COLOR_REVERT] und damit Eure Arbeitstrupps Wald roden k&#246;nnen; zusammen mit dem [COLOR_TECH_TEXT]Hufschmied[COLOR_REVERT] erlauben sie den [COLOR_UNIT_TEXT]Gepanzerten Lanzenreiter[COLOR_REVERT].</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]altoforno[COLOR_REVERT] per lo [COLOR_UNIT_TEXT]spadaccino con spada lunga[COLOR_REVERT] e la [COLOR_BUILDING_TEXT]fucina[COLOR_REVERT], e perch&#233; i lavoratori possano disboscare i boschi; con i [COLOR_TECH_TEXT]maniscalchi[COLOR_REVERT] permette il [COLOR_UNIT_TEXT]cavaliere corazzato[COLOR_REVERT].</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]alto horno[COLOR_REVERT] para el [COLOR_UNIT_TEXT]espadach&#237;n de espada larga[COLOR_REVERT] y la [COLOR_BUILDING_TEXT]herrer&#237;a[COLOR_REVERT], y para que tus trabajadores puedan talar los bosques; junto con los [COLOR_TECH_TEXT]herradores[COLOR_REVERT] permite el [COLOR_UNIT_TEXT]jinete acorazado[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Blast Furnace[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Longswordsman[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Blacksmith[COLOR_REVERT], and to let your workers clear Woodland; with [COLOR_TECH_TEXT]Farriers[COLOR_REVERT] it allows the [COLOR_UNIT_TEXT]Armored Lancer[COLOR_REVERT].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_GOTHIC_ARCHITECTURE</Tag>
@@ -363,12 +480,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Architettura Gotica</Text>
+			<Text>Architettura gotica</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Arquitectura G&#243;tico</Text>
+			<Text>Arquitectura g&#243;tica</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -379,10 +496,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_GOTHIC_ARCHITECTURE_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Gothic Architecture[COLOR_REVERT] for the [COLOR_BUILDING_TEXT]Great Mosque of Kairouan[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Palais des Papes[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Monument Building[COLOR_REVERT].</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]architecture gothique[COLOR_REVERT] pour la [COLOR_BUILDING_TEXT]Grande Mosqu&#233;e de Kairouan[COLOR_REVERT] et le [COLOR_BUILDING_TEXT]palais des Papes[COLOR_REVERT] ; elle m&#232;ne &#224; la [COLOR_TECH_TEXT]construction monumentale[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Gotische Architektur[COLOR_REVERT] f&#252;r die [COLOR_BUILDING_TEXT]Gro&#223;e Moschee von Kairouan[COLOR_REVERT] und den [COLOR_BUILDING_TEXT]Papstpalast[COLOR_REVERT]; sie f&#252;hrt zur [COLOR_TECH_TEXT]Monumentalkunst[COLOR_REVERT].</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]architettura gotica[COLOR_REVERT] per la [COLOR_BUILDING_TEXT]Grande Moschea di Qayrawan[COLOR_REVERT] e il [COLOR_BUILDING_TEXT]Palazzo dei Papi[COLOR_REVERT]; porta alla [COLOR_TECH_TEXT]costruzione monumentale[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]arquitectura g&#243;tica[COLOR_REVERT] para la [COLOR_BUILDING_TEXT]Gran Mezquita de Cairu&#225;n[COLOR_REVERT] y el [COLOR_BUILDING_TEXT]Palacio Papal de Avi&#241;&#243;n[COLOR_REVERT]; conduce a la [COLOR_TECH_TEXT]construcci&#243;n monumental[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Gothic Architecture[COLOR_REVERT] for the [COLOR_BUILDING_TEXT]Great Mosque of Kairouan[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Palais des Papes[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Monument Building[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_MONUMENT_BUILDING</Tag>
 		<English>Monument Building</English>
 		<French>
-			<Text>Construction</Text>
+			<Text>Construction monumentale</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -392,12 +518,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Costruzione Monumentale</Text>
+			<Text>Costruzione monumentale</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Edificio de monumento</Text>
+			<Text>Construcci&#243;n monumental</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -406,6 +532,15 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_MONUMENT_BUILDING_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Monument Building[COLOR_REVERT] for the [COLOR_HIGHLIGHT_TEXT]Organized Religion[COLOR_REVERT] civic and Windmills; it also allows [COLOR_BUILDING_TEXT]Notre Dame[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Patronage[COLOR_REVERT].</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]construction monumentale[COLOR_REVERT] pour le r&#233;gime [COLOR_HIGHLIGHT_TEXT]Religion organis&#233;e[COLOR_REVERT] et les moulins &#224; vent ; elle permet aussi [COLOR_BUILDING_TEXT]Notre-Dame[COLOR_REVERT] et m&#232;ne au [COLOR_TECH_TEXT]m&#233;c&#233;nat[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Monumentalkunst[COLOR_REVERT] f&#252;r die Sozialform [COLOR_HIGHLIGHT_TEXT]Organisierte Religion[COLOR_REVERT] und Windm&#252;hlen; au&#223;erdem erlaubt sie [COLOR_BUILDING_TEXT]Notre-Dame[COLOR_REVERT] und f&#252;hrt zur [COLOR_TECH_TEXT]Kunstpatronage[COLOR_REVERT].</German>
+		<Italian>Ricerca la [COLOR_TECH_TEXT]costruzione monumentale[COLOR_REVERT] per l'ordinamento [COLOR_HIGHLIGHT_TEXT]Religione organizzata[COLOR_REVERT] e i mulini a vento; permette anche [COLOR_BUILDING_TEXT]Notre-Dame[COLOR_REVERT] e porta al [COLOR_TECH_TEXT]mecenatismo[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]construcci&#243;n monumental[COLOR_REVERT] para el principio [COLOR_HIGHLIGHT_TEXT]Religi&#243;n organizada[COLOR_REVERT] y los molinos de viento; tambi&#233;n permite [COLOR_BUILDING_TEXT]Notre Dame[COLOR_REVERT] y conduce al [COLOR_TECH_TEXT]mecenazgo[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Monument Building[COLOR_REVERT] for the [COLOR_HIGHLIGHT_TEXT]Organized Religion[COLOR_REVERT] civic and Windmills; it also allows [COLOR_BUILDING_TEXT]Notre Dame[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Patronage[COLOR_REVERT].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_ALCHEMY</Tag>
@@ -437,10 +572,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_ALCHEMY_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Alchemy[COLOR_REVERT] for the [COLOR_BUILDING_TEXT]Brewery[COLOR_REVERT] and to let cities turn production into gold; it leads to [COLOR_TECH_TEXT]Guilds[COLOR_REVERT] and [COLOR_TECH_TEXT]Gunpowder[COLOR_REVERT].</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]alchimie[COLOR_REVERT] pour la [COLOR_BUILDING_TEXT]brasserie[COLOR_REVERT] et pour que les villes puissent convertir leur production en or ; elle m&#232;ne aux [COLOR_TECH_TEXT]guildes[COLOR_REVERT] et &#224; la [COLOR_TECH_TEXT]poudre &#224; canon[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Alchemie[COLOR_REVERT] f&#252;r die [COLOR_BUILDING_TEXT]Brauerei[COLOR_REVERT] und damit St&#228;dte Produktion in Gold verwandeln k&#246;nnen; sie f&#252;hrt zu den [COLOR_TECH_TEXT]Gilden[COLOR_REVERT] und zum [COLOR_TECH_TEXT]Schie&#223;pulver[COLOR_REVERT].</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]alchimia[COLOR_REVERT] per il [COLOR_BUILDING_TEXT]birrificio[COLOR_REVERT] e perch&#233; le citt&#224; possano convertire la produzione in oro; porta alle [COLOR_TECH_TEXT]associazioni[COLOR_REVERT] e alla [COLOR_TECH_TEXT]polvere da sparo[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]alquimia[COLOR_REVERT] para la [COLOR_BUILDING_TEXT]cervecer&#237;a[COLOR_REVERT] y para que las ciudades puedan convertir su producci&#243;n en oro; conduce a los [COLOR_TECH_TEXT]gremios[COLOR_REVERT] y a la [COLOR_TECH_TEXT]p&#243;lvora[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Alchemy[COLOR_REVERT] for the [COLOR_BUILDING_TEXT]Brewery[COLOR_REVERT] and to let cities turn production into gold; it leads to [COLOR_TECH_TEXT]Guilds[COLOR_REVERT] and [COLOR_TECH_TEXT]Gunpowder[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_LATEEN_SAILS</Tag>
 		<English>Lateen Sails</English>
 		<French>
-			<Text>Voiles latines</Text>
+			<Text>Voile latine</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -450,12 +594,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Vele Latine</Text>
+			<Text>Vela latina</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Velas latinas</Text>
+			<Text>Vela latina</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -466,10 +610,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_LATEEN_SAILS_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Lateen Sails[COLOR_REVERT] for the [COLOR_UNIT_TEXT]War Galley[COLOR_REVERT], your first warship, and the [COLOR_BUILDING_TEXT]Weaver[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Cartography[COLOR_REVERT].</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]voile latine[COLOR_REVERT] pour la [COLOR_UNIT_TEXT]gal&#232;re de guerre[COLOR_REVERT], votre premier navire de guerre, et pour le [COLOR_BUILDING_TEXT]tisserand[COLOR_REVERT] ; elle m&#232;ne &#224; la [COLOR_TECH_TEXT]cartographie[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Lateinersegel[COLOR_REVERT] f&#252;r die [COLOR_UNIT_TEXT]Kriegsgaleere[COLOR_REVERT], Euer erstes Kriegsschiff, und die [COLOR_BUILDING_TEXT]Weberei[COLOR_REVERT]; sie f&#252;hren zur [COLOR_TECH_TEXT]Kartografie[COLOR_REVERT].</German>
+		<Italian>Ricerca la [COLOR_TECH_TEXT]vela latina[COLOR_REVERT] per la [COLOR_UNIT_TEXT]galea da guerra[COLOR_REVERT], la tua prima nave da guerra, e per la [COLOR_BUILDING_TEXT]tessitoria[COLOR_REVERT]; porta alla [COLOR_TECH_TEXT]cartografia[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]vela latina[COLOR_REVERT] para la [COLOR_UNIT_TEXT]galera de guerra[COLOR_REVERT], tu primer buque de guerra, y para el [COLOR_BUILDING_TEXT]telar[COLOR_REVERT]; conduce a la [COLOR_TECH_TEXT]cartograf&#237;a[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Lateen Sails[COLOR_REVERT] for the [COLOR_UNIT_TEXT]War Galley[COLOR_REVERT], your first warship, and the [COLOR_BUILDING_TEXT]Weaver[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Cartography[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_PLATE_ARMOR</Tag>
 		<English>Plate Armor</English>
 		<French>
-			<Text>Arme Plate</Text>
+			<Text>Armure de plates</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -479,12 +632,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Armatura a Placche</Text>
+			<Text>Armatura a piastre</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Armadura Plato</Text>
+			<Text>Armadura de placas</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -495,10 +648,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_PLATE_ARMOR_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Plate Armor[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Arbalestier[COLOR_REVERT], a crossbowman strong against heavy infantry and heavy cavalry, and for Lumbermills; it leads to [COLOR_TECH_TEXT]Chivalry[COLOR_REVERT].</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]armure de plates[COLOR_REVERT] pour l'[COLOR_UNIT_TEXT]arbalestrier[COLOR_REVERT], un arbal&#233;trier fort contre l'infanterie lourde et la cavalerie lourde, et pour les scieries ; elle m&#232;ne &#224; la [COLOR_TECH_TEXT]chevalerie[COLOR_REVERT].</French>
+		<German>Erforscht den [COLOR_TECH_TEXT]Plattenpanzer[COLOR_REVERT] f&#252;r den [COLOR_UNIT_TEXT]Arbalestier[COLOR_REVERT], einen Armbrustsch&#252;tzen, der gegen schwere Infanterie und schwere Reiterei stark ist, und f&#252;r S&#228;gewerke; er f&#252;hrt zur [COLOR_TECH_TEXT]Ritterlichkeit[COLOR_REVERT].</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]armatura a piastre[COLOR_REVERT] per il [COLOR_UNIT_TEXT]balestriere pesante[COLOR_REVERT], un balestriere forte contro la fanteria pesante e la cavalleria pesante, e per le segherie; porta alla [COLOR_TECH_TEXT]cavalleria[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]armadura de placas[COLOR_REVERT] para el [COLOR_UNIT_TEXT]ballestero pesado[COLOR_REVERT], un ballestero fuerte contra la infanter&#237;a pesada y la caballer&#237;a pesada, y para los aserraderos; conduce a la [COLOR_TECH_TEXT]caballer&#237;a[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Plate Armor[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Arbalestier[COLOR_REVERT], a crossbowman strong against heavy infantry and heavy cavalry, and for Lumbermills; it leads to [COLOR_TECH_TEXT]Chivalry[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_HERBAL_MEDICINE</Tag>
 		<English>Herbal Medicine</English>
 		<French>
-			<Text>Botanique</Text>
+			<Text>Herboristerie</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -508,12 +670,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Medicina Erbale</Text>
+			<Text>Erboristeria</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Medicina de hierbas</Text>
+			<Text>Herborister&#237;a</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -522,6 +684,15 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HERBAL_MEDICINE_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Herbal Medicine[COLOR_REVERT] for Vineyards and Apiaries; it leads to [COLOR_TECH_TEXT]Alchemy[COLOR_REVERT].</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]herboristerie[COLOR_REVERT] pour les vignobles et les ruchers ; elle m&#232;ne &#224; l'[COLOR_TECH_TEXT]alchimie[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Kr&#228;uterheilkunde[COLOR_REVERT] f&#252;r Weing&#252;ter und Imkereien; sie f&#252;hrt zur [COLOR_TECH_TEXT]Alchemie[COLOR_REVERT].</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]erboristeria[COLOR_REVERT] per vigneti e apiari; porta all'[COLOR_TECH_TEXT]alchimia[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]herborister&#237;a[COLOR_REVERT] para los vi&#241;edos y los colmenares; conduce a la [COLOR_TECH_TEXT]alquimia[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Herbal Medicine[COLOR_REVERT] for Vineyards and Apiaries; it leads to [COLOR_TECH_TEXT]Alchemy[COLOR_REVERT].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_STEAM_ENGINES</Tag>
@@ -537,12 +708,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Energia a Vapore</Text>
+			<Text>Macchine a vapore</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>M&#225;quinas de Vapor</Text>
+			<Text>M&#225;quinas de vapor</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -553,10 +724,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_STEAM_ENGINES_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Steam Engines[COLOR_REVERT] to make your workers 50% faster and for the [COLOR_BUILDING_TEXT]Textile Mill[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Levee[COLOR_REVERT]; Mines, Workshops and Lumbermills give +1[ICON_PRODUCTION], and Coal is revealed. It leads to [COLOR_TECH_TEXT]Machine Tools[COLOR_REVERT].</English>
+		<French>Recherchez les [COLOR_TECH_TEXT]machines &#224; vapeur[COLOR_REVERT] pour rendre vos ouvriers 50% plus rapides, et pour la [COLOR_BUILDING_TEXT]filature[COLOR_REVERT] et la [COLOR_BUILDING_TEXT]lev&#233;e[COLOR_REVERT] ; mines, ateliers et scieries donnent +1[ICON_PRODUCTION], et le charbon est r&#233;v&#233;l&#233;. Elles m&#232;nent aux [COLOR_TECH_TEXT]machines-outils[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Dampfmaschine[COLOR_REVERT], um Eure Arbeitstrupps um 50 % schneller zu machen, und f&#252;r die [COLOR_BUILDING_TEXT]Walkm&#252;hle[COLOR_REVERT] und den [COLOR_BUILDING_TEXT]Damm[COLOR_REVERT]; Minen, Werkst&#228;tten und S&#228;gewerke geben +1[ICON_PRODUCTION], und Kohle wird sichtbar. Sie f&#252;hrt zu den [COLOR_TECH_TEXT]Werkzeugmaschinen[COLOR_REVERT].</German>
+		<Italian>Ricerca le [COLOR_TECH_TEXT]macchine a vapore[COLOR_REVERT] per rendere i lavoratori pi&#249; veloci del 50%, e per la [COLOR_BUILDING_TEXT]filanda[COLOR_REVERT] e l'[COLOR_BUILDING_TEXT]argine[COLOR_REVERT]; miniere, laboratori e segherie danno +1[ICON_PRODUCTION], e il carbone viene rivelato. Portano alle [COLOR_TECH_TEXT]macchine utensili[COLOR_REVERT].</Italian>
+		<Spanish>Investiga las [COLOR_TECH_TEXT]m&#225;quinas de vapor[COLOR_REVERT] para que tus trabajadores sean un 50% m&#225;s r&#225;pidos, y para la [COLOR_BUILDING_TEXT]f&#225;brica textil[COLOR_REVERT] y el [COLOR_BUILDING_TEXT]dique[COLOR_REVERT]; minas, talleres y aserraderos dan +1[ICON_PRODUCTION], y se revela el carb&#243;n. Conducen a las [COLOR_TECH_TEXT]m&#225;quinas herramienta[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Steam Engines[COLOR_REVERT] to make your workers 50% faster and for the [COLOR_BUILDING_TEXT]Textile Mill[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Levee[COLOR_REVERT]; Mines, Workshops and Lumbermills give +1[ICON_PRODUCTION], and Coal is revealed. It leads to [COLOR_TECH_TEXT]Machine Tools[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_SHIPBUILDING</Tag>
 		<English>Shipbuilding</English>
 		<French>
-			<Text>Construction Naval</Text>
+			<Text>Construction navale</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -566,7 +746,7 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Ingegneria Navale</Text>
+			<Text>Costruzione navale</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
@@ -582,10 +762,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_SHIPBUILDING_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Shipbuilding[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Carrack[COLOR_REVERT], the [COLOR_BUILDING_TEXT]Drydock[COLOR_REVERT], the [COLOR_BUILDING_TEXT]Warehouse[COLOR_REVERT] and the [COLOR_HIGHLIGHT_TEXT]Merchant Republic[COLOR_REVERT] civic; it leads to [COLOR_TECH_TEXT]Astronomy[COLOR_REVERT].</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]construction navale[COLOR_REVERT] pour la [COLOR_UNIT_TEXT]caraque[COLOR_REVERT], la [COLOR_BUILDING_TEXT]cale s&#232;che[COLOR_REVERT], l'[COLOR_BUILDING_TEXT]entrep&#244;t[COLOR_REVERT] et le r&#233;gime [COLOR_HIGHLIGHT_TEXT]R&#233;publique marchande[COLOR_REVERT] ; elle m&#232;ne &#224; l'[COLOR_TECH_TEXT]astronomie[COLOR_REVERT].</French>
+		<German>Erforscht den [COLOR_TECH_TEXT]Schiffsbau[COLOR_REVERT] f&#252;r die [COLOR_UNIT_TEXT]Karacke[COLOR_REVERT], das [COLOR_BUILDING_TEXT]Trockendock[COLOR_REVERT], den [COLOR_BUILDING_TEXT]Speicher[COLOR_REVERT] und die Sozialform [COLOR_HIGHLIGHT_TEXT]Handelsrepublik[COLOR_REVERT]; er f&#252;hrt zur [COLOR_TECH_TEXT]Astronomie[COLOR_REVERT].</German>
+		<Italian>Ricerca la [COLOR_TECH_TEXT]costruzione navale[COLOR_REVERT] per la [COLOR_UNIT_TEXT]caracca[COLOR_REVERT], il [COLOR_BUILDING_TEXT]cantiere navale[COLOR_REVERT], il [COLOR_BUILDING_TEXT]magazzino[COLOR_REVERT] e l'ordinamento [COLOR_HIGHLIGHT_TEXT]Repubblica mercantile[COLOR_REVERT]; porta all'[COLOR_TECH_TEXT]astronomia[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]construcci&#243;n naval[COLOR_REVERT] para la [COLOR_UNIT_TEXT]carraca[COLOR_REVERT], los [COLOR_BUILDING_TEXT]astilleros[COLOR_REVERT], el [COLOR_BUILDING_TEXT]almac&#233;n[COLOR_REVERT] y el principio [COLOR_HIGHLIGHT_TEXT]Rep&#250;blica mercantil[COLOR_REVERT]; conduce a la [COLOR_TECH_TEXT]astronom&#237;a[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Shipbuilding[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Carrack[COLOR_REVERT], the [COLOR_BUILDING_TEXT]Drydock[COLOR_REVERT], the [COLOR_BUILDING_TEXT]Warehouse[COLOR_REVERT] and the [COLOR_HIGHLIGHT_TEXT]Merchant Republic[COLOR_REVERT] civic; it leads to [COLOR_TECH_TEXT]Astronomy[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_PATRONAGE</Tag>
 		<English>Patronage</English>
 		<French>
-			<Text>Patronage</Text>
+			<Text>M&#233;c&#233;nat</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -611,10 +800,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_PATRONAGE_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Patronage[COLOR_REVERT] to let cities turn half of their production into culture, and for the [COLOR_BUILDING_TEXT]Stephansdom[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Drama[COLOR_REVERT] and [COLOR_TECH_TEXT]Professional Army[COLOR_REVERT].</English>
+		<French>Recherchez le [COLOR_TECH_TEXT]m&#233;c&#233;nat[COLOR_REVERT] pour que les villes puissent convertir la moiti&#233; de leur production en culture, et pour la [COLOR_BUILDING_TEXT]cath&#233;drale Saint-&#201;tienne de Vienne[COLOR_REVERT] ; il m&#232;ne au [COLOR_TECH_TEXT]th&#233;&#226;tre[COLOR_REVERT] et &#224; l'[COLOR_TECH_TEXT]arm&#233;e de m&#233;tier[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Kunstpatronage[COLOR_REVERT], damit St&#228;dte die H&#228;lfte ihrer Produktion in Kultur verwandeln k&#246;nnen, und f&#252;r den [COLOR_BUILDING_TEXT]Stephansdom[COLOR_REVERT]; sie f&#252;hrt zur [COLOR_TECH_TEXT]Schauspielkunst[COLOR_REVERT] und zur [COLOR_TECH_TEXT]Berufsarmee[COLOR_REVERT].</German>
+		<Italian>Ricerca il [COLOR_TECH_TEXT]mecenatismo[COLOR_REVERT] perch&#233; le citt&#224; possano convertire met&#224; della produzione in cultura, e per il [COLOR_BUILDING_TEXT]Duomo di Santo Stefano[COLOR_REVERT]; porta alla [COLOR_TECH_TEXT]drammaturgia[COLOR_REVERT] e all'[COLOR_TECH_TEXT]esercito professionale[COLOR_REVERT].</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]mecenazgo[COLOR_REVERT] para que las ciudades puedan convertir la mitad de su producci&#243;n en cultura, y para la [COLOR_BUILDING_TEXT]catedral de San Esteban[COLOR_REVERT]; conduce al [COLOR_TECH_TEXT]drama[COLOR_REVERT] y al [COLOR_TECH_TEXT]ej&#233;rcito profesional[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Patronage[COLOR_REVERT] to let cities turn half of their production into culture, and for the [COLOR_BUILDING_TEXT]Stephansdom[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Drama[COLOR_REVERT] and [COLOR_TECH_TEXT]Professional Army[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_PUBLIC_WORKS</Tag>
 		<English>Public Works</English>
 		<French>
-			<Text>Travaux Publique</Text>
+			<Text>Travaux publics</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -624,12 +822,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Servizi Pubblici</Text>
+			<Text>Lavori pubblici</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Obra p&#250;blica</Text>
+			<Text>Obras p&#250;blicas</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -640,10 +838,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_PUBLIC_WORKS_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Public Works[COLOR_REVERT] for the [COLOR_BUILDING_TEXT]Aqueduct[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Night Watch[COLOR_REVERT]; your Farms then carry irrigation on to neighbouring tiles. It allows the colonies [COLOR_HIGHLIGHT_TEXT]Hispaniola[COLOR_REVERT] and [COLOR_HIGHLIGHT_TEXT]Brazil[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Polygonal Fort[COLOR_REVERT] and [COLOR_TECH_TEXT]Renaissance Art[COLOR_REVERT].</English>
+		<French>Recherchez les [COLOR_TECH_TEXT]travaux publics[COLOR_REVERT] pour l'[COLOR_BUILDING_TEXT]aqueduc[COLOR_REVERT] et le [COLOR_BUILDING_TEXT]guet[COLOR_REVERT] ; vos fermes transmettent alors l'irrigation aux cases voisines. Ils permettent les colonies [COLOR_HIGHLIGHT_TEXT]Hispaniola[COLOR_REVERT] et [COLOR_HIGHLIGHT_TEXT]Br&#233;sil[COLOR_REVERT] et m&#232;nent au [COLOR_TECH_TEXT]fort polygonal[COLOR_REVERT] et &#224; l'[COLOR_TECH_TEXT]art de la Renaissance[COLOR_REVERT].</French>
+		<German>Erforscht den [COLOR_TECH_TEXT]St&#228;dtebau[COLOR_REVERT] f&#252;r das [COLOR_BUILDING_TEXT]Aqu&#228;dukt[COLOR_REVERT] und die [COLOR_BUILDING_TEXT]Nachtwache[COLOR_REVERT]; Eure Getreidefelder leiten die Bew&#228;sserung dann an benachbarte Gel&#228;ndefelder weiter. Er erlaubt die Kolonien [COLOR_HIGHLIGHT_TEXT]Hispaniola[COLOR_REVERT] und [COLOR_HIGHLIGHT_TEXT]Brasilien[COLOR_REVERT] und f&#252;hrt zur [COLOR_TECH_TEXT]Bastion[COLOR_REVERT] und zur [COLOR_TECH_TEXT]Kunst der Renaissance[COLOR_REVERT].</German>
+		<Italian>Ricerca i [COLOR_TECH_TEXT]lavori pubblici[COLOR_REVERT] per l'[COLOR_BUILDING_TEXT]acquedotto[COLOR_REVERT] e la [COLOR_BUILDING_TEXT]guardia notturna[COLOR_REVERT]; le fattorie trasmettono poi l'irrigazione alle caselle vicine. Permettono le colonie [COLOR_HIGHLIGHT_TEXT]Hispaniola[COLOR_REVERT] e [COLOR_HIGHLIGHT_TEXT]Brasile[COLOR_REVERT] e portano al [COLOR_TECH_TEXT]forte poligonale[COLOR_REVERT] e all'[COLOR_TECH_TEXT]arte rinascimentale[COLOR_REVERT].</Italian>
+		<Spanish>Investiga las [COLOR_TECH_TEXT]obras p&#250;blicas[COLOR_REVERT] para el [COLOR_BUILDING_TEXT]acueducto[COLOR_REVERT] y la [COLOR_BUILDING_TEXT]ronda nocturna[COLOR_REVERT]; tus granjas llevan entonces la irrigaci&#243;n a las casillas vecinas. Permiten las colonias [COLOR_HIGHLIGHT_TEXT]La Espa&#241;ola[COLOR_REVERT] y [COLOR_HIGHLIGHT_TEXT]Brasil[COLOR_REVERT] y conducen al [COLOR_TECH_TEXT]fuerte poligonal[COLOR_REVERT] y al [COLOR_TECH_TEXT]arte renacentista[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Public Works[COLOR_REVERT] for the [COLOR_BUILDING_TEXT]Aqueduct[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Night Watch[COLOR_REVERT]; your Farms then carry irrigation on to neighbouring tiles. It allows the colonies [COLOR_HIGHLIGHT_TEXT]Hispaniola[COLOR_REVERT] and [COLOR_HIGHLIGHT_TEXT]Brazil[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Polygonal Fort[COLOR_REVERT] and [COLOR_TECH_TEXT]Renaissance Art[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_MILITARY_TACTICS</Tag>
 		<English>Military Tactics</English>
 		<French>
-			<Text>Tactique Militaire</Text>
+			<Text>Tactique militaire</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -653,12 +860,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Tattiche Militari</Text>
+			<Text>Tattiche militari</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>T&#225;cticas militares</Text>
+			<Text>T&#225;ctica militar</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -669,10 +876,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_MILITARY_TACTICS_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Military Tactics[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Cuirassier[COLOR_REVERT], your heaviest gunpowder cavalry, and the [COLOR_BUILDING_TEXT]Brandenburg Gate[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Combined Arms[COLOR_REVERT] and [COLOR_TECH_TEXT]Explosives[COLOR_REVERT].</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]tactique militaire[COLOR_REVERT] pour le [COLOR_UNIT_TEXT]cuirassier[COLOR_REVERT], votre cavalerie &#224; poudre la plus lourde, et la [COLOR_BUILDING_TEXT]porte de Brandebourg[COLOR_REVERT] ; elle m&#232;ne aux [COLOR_TECH_TEXT]armes combin&#233;es[COLOR_REVERT] et aux [COLOR_TECH_TEXT]explosifs[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Milit&#228;rtaktiken[COLOR_REVERT] f&#252;r den [COLOR_UNIT_TEXT]K&#252;rassier[COLOR_REVERT], Eure schwerste Reiterei der Schie&#223;pulverzeit, und das [COLOR_BUILDING_TEXT]Brandenburger Tor[COLOR_REVERT]; sie f&#252;hren zum [COLOR_TECH_TEXT]Truppenverband[COLOR_REVERT] und zu den [COLOR_TECH_TEXT]Explosivstoffen[COLOR_REVERT].</German>
+		<Italian>Ricerca le [COLOR_TECH_TEXT]tattiche militari[COLOR_REVERT] per il [COLOR_UNIT_TEXT]corazziere[COLOR_REVERT], la tua cavalleria a polvere pi&#249; pesante, e la [COLOR_BUILDING_TEXT]Porta di Brandeburgo[COLOR_REVERT]; portano alle [COLOR_TECH_TEXT]armi combinate[COLOR_REVERT] e agli [COLOR_TECH_TEXT]esplosivi[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]t&#225;ctica militar[COLOR_REVERT] para el [COLOR_UNIT_TEXT]coracero[COLOR_REVERT], tu caballer&#237;a de p&#243;lvora m&#225;s pesada, y la [COLOR_BUILDING_TEXT]Puerta de Brandeburgo[COLOR_REVERT]; conduce a las [COLOR_TECH_TEXT]armas combinadas[COLOR_REVERT] y a los [COLOR_TECH_TEXT]explosivos[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Military Tactics[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Cuirassier[COLOR_REVERT], your heaviest gunpowder cavalry, and the [COLOR_BUILDING_TEXT]Brandenburg Gate[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Combined Arms[COLOR_REVERT] and [COLOR_TECH_TEXT]Explosives[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_TRADING_COMPANIES</Tag>
 		<English>Trading Companies</English>
 		<French>
-			<Text>Compagnie Marchande</Text>
+			<Text>Compagnies commerciales</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -682,12 +898,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Compagnie Commerciali</Text>
+			<Text>Compagnie commerciali</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Comerciar las Compa&#241;&#237;as</Text>
+			<Text>Compa&#241;&#237;as comerciales</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -698,10 +914,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_TRADING_COMPANIES_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Trading Companies[COLOR_REVERT] for +1 trade route in every city and for the [COLOR_HIGHLIGHT_TEXT]East India Company[COLOR_REVERT] and the [COLOR_HIGHLIGHT_TEXT]West India Company[COLOR_REVERT]; it allows the [COLOR_BUILDING_TEXT]Torre del Oro[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Naval Architecture[COLOR_REVERT].</English>
+		<French>Recherchez les [COLOR_TECH_TEXT]compagnies commerciales[COLOR_REVERT] pour +1 route commerciale dans chaque ville et pour la [COLOR_HIGHLIGHT_TEXT]Compagnie des Indes orientales[COLOR_REVERT] et la [COLOR_HIGHLIGHT_TEXT]Compagnie des Indes occidentales[COLOR_REVERT] ; elles permettent la [COLOR_BUILDING_TEXT]Torre del Oro[COLOR_REVERT] et m&#232;nent &#224; l'[COLOR_TECH_TEXT]architecture navale[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Handelskompanie[COLOR_REVERT] f&#252;r +1 Handelsweg in jeder Stadt und f&#252;r die [COLOR_HIGHLIGHT_TEXT]Ostindien-Kompanie[COLOR_REVERT] und die [COLOR_HIGHLIGHT_TEXT]Westindien-Kompanie[COLOR_REVERT]; sie erlaubt den [COLOR_BUILDING_TEXT]Torre del Oro[COLOR_REVERT] und f&#252;hrt zur [COLOR_TECH_TEXT]Schiffstechnik[COLOR_REVERT].</German>
+		<Italian>Ricerca le [COLOR_TECH_TEXT]compagnie commerciali[COLOR_REVERT] per +1 rotta commerciale in ogni citt&#224; e per la [COLOR_HIGHLIGHT_TEXT]Compagnia delle Indie orientali[COLOR_REVERT] e la [COLOR_HIGHLIGHT_TEXT]Compagnia delle Indie occidentali[COLOR_REVERT]; permettono la [COLOR_BUILDING_TEXT]Torre del Oro[COLOR_REVERT] e portano all'[COLOR_TECH_TEXT]architettura navale[COLOR_REVERT].</Italian>
+		<Spanish>Investiga las [COLOR_TECH_TEXT]compa&#241;&#237;as comerciales[COLOR_REVERT] para +1 ruta comercial en cada ciudad y para la [COLOR_HIGHLIGHT_TEXT]Compa&#241;&#237;a de las Indias Orientales[COLOR_REVERT] y la [COLOR_HIGHLIGHT_TEXT]Compa&#241;&#237;a de las Indias Occidentales[COLOR_REVERT]; permiten la [COLOR_BUILDING_TEXT]Torre del Oro[COLOR_REVERT] y conducen a la [COLOR_TECH_TEXT]arquitectura naval[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Trading Companies[COLOR_REVERT] for +1 trade route in every city and for the [COLOR_HIGHLIGHT_TEXT]East India Company[COLOR_REVERT] and the [COLOR_HIGHLIGHT_TEXT]West India Company[COLOR_REVERT]; it allows the [COLOR_BUILDING_TEXT]Torre del Oro[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Naval Architecture[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_ARABIC_KNOWLEDGE</Tag>
 		<English>Arabic Knowledge</English>
 		<French>
-			<Text>Savoir-Faire Arabe</Text>
+			<Text>Savoir arabe</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -711,12 +936,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Conoscenza Araba</Text>
+			<Text>Sapere arabo</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Conocimiento &#193;rabe</Text>
+			<Text>Saber &#225;rabe</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -727,10 +952,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_ARABIC_KNOWLEDGE_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Arabic Knowledge[COLOR_REVERT] for the civics [COLOR_HIGHLIGHT_TEXT]Trade Economy[COLOR_REVERT] and [COLOR_HIGHLIGHT_TEXT]Theocracy[COLOR_REVERT]; it is the gateway to [COLOR_TECH_TEXT]Chemistry[COLOR_REVERT], [COLOR_TECH_TEXT]Arabic Medicine[COLOR_REVERT], [COLOR_TECH_TEXT]Renaissance Art[COLOR_REVERT] and [COLOR_TECH_TEXT]Scientific Method[COLOR_REVERT].</English>
+		<French>Recherchez le [COLOR_TECH_TEXT]savoir arabe[COLOR_REVERT] pour les r&#233;gimes [COLOR_HIGHLIGHT_TEXT]&#201;conomie marchande[COLOR_REVERT] et [COLOR_HIGHLIGHT_TEXT]Th&#233;ocratie[COLOR_REVERT] ; il ouvre la voie &#224; la [COLOR_TECH_TEXT]chimie[COLOR_REVERT], &#224; la [COLOR_TECH_TEXT]m&#233;decine arabe[COLOR_REVERT], &#224; l'[COLOR_TECH_TEXT]art de la Renaissance[COLOR_REVERT] et &#224; la [COLOR_TECH_TEXT]m&#233;thode scientifique[COLOR_REVERT].</French>
+		<German>Erforscht das [COLOR_TECH_TEXT]Arabische Wissen[COLOR_REVERT] f&#252;r die Sozialformen [COLOR_HIGHLIGHT_TEXT]Marktwirtschaft[COLOR_REVERT] und [COLOR_HIGHLIGHT_TEXT]Theokratie[COLOR_REVERT]; es ist das Tor zu [COLOR_TECH_TEXT]Chemie[COLOR_REVERT], [COLOR_TECH_TEXT]Arabischer Medizin[COLOR_REVERT], [COLOR_TECH_TEXT]Kunst der Renaissance[COLOR_REVERT] und [COLOR_TECH_TEXT]Wissenschaftlicher Methodik[COLOR_REVERT].</German>
+		<Italian>Ricerca il [COLOR_TECH_TEXT]sapere arabo[COLOR_REVERT] per gli ordinamenti [COLOR_HIGHLIGHT_TEXT]Economia mercantile[COLOR_REVERT] e [COLOR_HIGHLIGHT_TEXT]Teocrazia[COLOR_REVERT]; apre la strada a [COLOR_TECH_TEXT]chimica[COLOR_REVERT], [COLOR_TECH_TEXT]medicina araba[COLOR_REVERT], [COLOR_TECH_TEXT]arte rinascimentale[COLOR_REVERT] e [COLOR_TECH_TEXT]metodo scientifico[COLOR_REVERT].</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]saber &#225;rabe[COLOR_REVERT] para los principios [COLOR_HIGHLIGHT_TEXT]Econom&#237;a comercial[COLOR_REVERT] y [COLOR_HIGHLIGHT_TEXT]Teocracia[COLOR_REVERT]; abre el camino a la [COLOR_TECH_TEXT]qu&#237;mica[COLOR_REVERT], la [COLOR_TECH_TEXT]medicina &#225;rabe[COLOR_REVERT], el [COLOR_TECH_TEXT]arte renacentista[COLOR_REVERT] y el [COLOR_TECH_TEXT]m&#233;todo cient&#237;fico[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Arabic Knowledge[COLOR_REVERT] for the civics [COLOR_HIGHLIGHT_TEXT]Trade Economy[COLOR_REVERT] and [COLOR_HIGHLIGHT_TEXT]Theocracy[COLOR_REVERT]; it is the gateway to [COLOR_TECH_TEXT]Chemistry[COLOR_REVERT], [COLOR_TECH_TEXT]Arabic Medicine[COLOR_REVERT], [COLOR_TECH_TEXT]Renaissance Art[COLOR_REVERT] and [COLOR_TECH_TEXT]Scientific Method[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_ARABIC_MEDICINE</Tag>
 		<English>Arabic Medicine</English>
 		<French>
-			<Text>M&#233;decine Orientale</Text>
+			<Text>M&#233;decine arabe</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -740,12 +974,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Medicina Araba</Text>
+			<Text>Medicina araba</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Medicina &#193;rabe</Text>
+			<Text>Medicina &#225;rabe</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -754,6 +988,15 @@
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_ARABIC_MEDICINE_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Arabic Medicine[COLOR_REVERT] for the [COLOR_BUILDING_TEXT]Apothecary[COLOR_REVERT], which gives +2[ICON_HEALTHY]; it allows the colonies [COLOR_HIGHLIGHT_TEXT]Cape Town[COLOR_REVERT] and [COLOR_HIGHLIGHT_TEXT]Panama[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Medicine[COLOR_REVERT].</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]m&#233;decine arabe[COLOR_REVERT] pour l'[COLOR_BUILDING_TEXT]apothicairerie[COLOR_REVERT], qui donne +2[ICON_HEALTHY] ; elle permet les colonies [COLOR_HIGHLIGHT_TEXT]Le Cap[COLOR_REVERT] et [COLOR_HIGHLIGHT_TEXT]Panama[COLOR_REVERT] et m&#232;ne &#224; la [COLOR_TECH_TEXT]m&#233;decine[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Arabische Medizin[COLOR_REVERT] f&#252;r die [COLOR_BUILDING_TEXT]Apotheke[COLOR_REVERT], die +2[ICON_HEALTHY] gibt; sie erlaubt die Kolonien [COLOR_HIGHLIGHT_TEXT]Kapstadt[COLOR_REVERT] und [COLOR_HIGHLIGHT_TEXT]Panama[COLOR_REVERT] und f&#252;hrt zur [COLOR_TECH_TEXT]Medizin[COLOR_REVERT].</German>
+		<Italian>Ricerca la [COLOR_TECH_TEXT]medicina araba[COLOR_REVERT] per la [COLOR_BUILDING_TEXT]spezieria[COLOR_REVERT], che d&#224; +2[ICON_HEALTHY]; permette le colonie [COLOR_HIGHLIGHT_TEXT]Citt&#224; del Capo[COLOR_REVERT] e [COLOR_HIGHLIGHT_TEXT]Panama[COLOR_REVERT] e porta alla [COLOR_TECH_TEXT]medicina[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]medicina &#225;rabe[COLOR_REVERT] para la [COLOR_BUILDING_TEXT]botica[COLOR_REVERT], que da +2[ICON_HEALTHY]; permite las colonias [COLOR_HIGHLIGHT_TEXT]Ciudad del Cabo[COLOR_REVERT] y [COLOR_HIGHLIGHT_TEXT]Panam&#225;[COLOR_REVERT] y conduce a la [COLOR_TECH_TEXT]medicina[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Arabic Medicine[COLOR_REVERT] for the [COLOR_BUILDING_TEXT]Apothecary[COLOR_REVERT], which gives +2[ICON_HEALTHY]; it allows the colonies [COLOR_HIGHLIGHT_TEXT]Cape Town[COLOR_REVERT] and [COLOR_HIGHLIGHT_TEXT]Panama[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Medicine[COLOR_REVERT].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_EXPLOSIVES</Tag>
@@ -785,10 +1028,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_EXPLOSIVES_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Explosives[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Field Artillery[COLOR_REVERT], the strongest siege weapon of the game.</English>
+		<French>Recherchez les [COLOR_TECH_TEXT]explosifs[COLOR_REVERT] pour l'[COLOR_UNIT_TEXT]artillerie de campagne[COLOR_REVERT], l'arme de si&#232;ge la plus forte du jeu.</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Explosivstoffe[COLOR_REVERT] f&#252;r die [COLOR_UNIT_TEXT]Feldartillerie[COLOR_REVERT], die st&#228;rkste Belagerungswaffe des Spiels.</German>
+		<Italian>Ricerca gli [COLOR_TECH_TEXT]esplosivi[COLOR_REVERT] per l'[COLOR_UNIT_TEXT]artiglieria da campo[COLOR_REVERT], l'arma d'assedio pi&#249; forte del gioco.</Italian>
+		<Spanish>Investiga los [COLOR_TECH_TEXT]explosivos[COLOR_REVERT] para la [COLOR_UNIT_TEXT]artiller&#237;a de campa&#241;a[COLOR_REVERT], el arma de asedio m&#225;s fuerte del juego.</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Explosives[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Field Artillery[COLOR_REVERT], the strongest siege weapon of the game.</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_MACHINE_TOOLS</Tag>
 		<English>Machine Tools</English>
 		<French>
-			<Text>Outils M&#233;canique</Text>
+			<Text>Machines-outils</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -798,12 +1050,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Fabbricare degli Attrezzi</Text>
+			<Text>Macchine utensili</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Mecanice Herramientas</Text>
+			<Text>M&#225;quinas herramienta</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -814,10 +1066,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_MACHINE_TOOLS_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Machine Tools[COLOR_REVERT] so that your workers can clear Dense Forest; it leads to the [COLOR_TECH_TEXT]Industrial Revolution[COLOR_REVERT].</English>
+		<French>Recherchez les [COLOR_TECH_TEXT]machines-outils[COLOR_REVERT] pour que vos ouvriers puissent d&#233;fricher la for&#234;t dense ; elles m&#232;nent &#224; la [COLOR_TECH_TEXT]r&#233;volution industrielle[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Werkzeugmaschinen[COLOR_REVERT], damit Eure Arbeitstrupps dichten Wald roden k&#246;nnen; sie f&#252;hren zur [COLOR_TECH_TEXT]Industriellen Revolution[COLOR_REVERT].</German>
+		<Italian>Ricerca le [COLOR_TECH_TEXT]macchine utensili[COLOR_REVERT] perch&#233; i lavoratori possano disboscare la foresta fitta; portano alla [COLOR_TECH_TEXT]rivoluzione industriale[COLOR_REVERT].</Italian>
+		<Spanish>Investiga las [COLOR_TECH_TEXT]m&#225;quinas herramienta[COLOR_REVERT] para que tus trabajadores puedan talar el bosque denso; conducen a la [COLOR_TECH_TEXT]Revoluci&#243;n Industrial[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Machine Tools[COLOR_REVERT] so that your workers can clear Dense Forest; it leads to the [COLOR_TECH_TEXT]Industrial Revolution[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_CIVIL_ENGINEERING</Tag>
 		<English>Civil Engineering</English>
 		<French>
-			<Text>Ing&#233;nierie Civil</Text>
+			<Text>G&#233;nie civil</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -827,7 +1088,7 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Ingegneria Civile</Text>
+			<Text>Ingegneria civile</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
@@ -843,10 +1104,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_CIVIL_ENGINEERING_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Civil Engineering[COLOR_REVERT] for the colonies [COLOR_HIGHLIGHT_TEXT]Hudson Bay[COLOR_REVERT] and [COLOR_HIGHLIGHT_TEXT]Philippines[COLOR_REVERT].</English>
+		<French>Recherchez le [COLOR_TECH_TEXT]g&#233;nie civil[COLOR_REVERT] pour les colonies [COLOR_HIGHLIGHT_TEXT]Baie d'Hudson[COLOR_REVERT] et [COLOR_HIGHLIGHT_TEXT]Philippines[COLOR_REVERT].</French>
+		<German>Erforscht das [COLOR_TECH_TEXT]Bauwesen[COLOR_REVERT] f&#252;r die Kolonien [COLOR_HIGHLIGHT_TEXT]Hudsons Bay[COLOR_REVERT] und [COLOR_HIGHLIGHT_TEXT]Philippinen[COLOR_REVERT].</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]ingegneria civile[COLOR_REVERT] per le colonie [COLOR_HIGHLIGHT_TEXT]Baia di Hudson[COLOR_REVERT] e [COLOR_HIGHLIGHT_TEXT]Filippine[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]ingenier&#237;a civil[COLOR_REVERT] para las colonias [COLOR_HIGHLIGHT_TEXT]Bah&#237;a de Hudson[COLOR_REVERT] y [COLOR_HIGHLIGHT_TEXT]Filipinas[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Civil Engineering[COLOR_REVERT] for the colonies [COLOR_HIGHLIGHT_TEXT]Hudson Bay[COLOR_REVERT] and [COLOR_HIGHLIGHT_TEXT]Philippines[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_FREE_MARKET</Tag>
 		<English>Free Market</English>
 		<French>
-			<Text>Economie de march&#233;</Text>
+			<Text>Libre march&#233;</Text>
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -856,12 +1126,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Libero Mercato</Text>
+			<Text>Libero mercato</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Mercado libre</Text>
+			<Text>Libre mercado</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -872,10 +1142,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_FREE_MARKET_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Free Market[COLOR_REVERT] for +1 trade route in every city and for the [COLOR_BUILDING_TEXT]Luxury Store[COLOR_REVERT]; it leads to the [COLOR_TECH_TEXT]Industrial Revolution[COLOR_REVERT].</English>
+		<French>Recherchez le [COLOR_TECH_TEXT]libre march&#233;[COLOR_REVERT] pour +1 route commerciale dans chaque ville et pour la [COLOR_BUILDING_TEXT]boutique de luxe[COLOR_REVERT] ; il m&#232;ne &#224; la [COLOR_TECH_TEXT]r&#233;volution industrielle[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Freie Marktwirtschaft[COLOR_REVERT] f&#252;r +1 Handelsweg in jeder Stadt und f&#252;r den [COLOR_BUILDING_TEXT]Luxusladen[COLOR_REVERT]; sie f&#252;hrt zur [COLOR_TECH_TEXT]Industriellen Revolution[COLOR_REVERT].</German>
+		<Italian>Ricerca il [COLOR_TECH_TEXT]libero mercato[COLOR_REVERT] per +1 rotta commerciale in ogni citt&#224; e per il [COLOR_BUILDING_TEXT]negozio di lusso[COLOR_REVERT]; porta alla [COLOR_TECH_TEXT]rivoluzione industriale[COLOR_REVERT].</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]libre mercado[COLOR_REVERT] para +1 ruta comercial en cada ciudad y para la [COLOR_BUILDING_TEXT]tienda de lujo[COLOR_REVERT]; conduce a la [COLOR_TECH_TEXT]Revoluci&#243;n Industrial[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Free Market[COLOR_REVERT] for +1 trade route in every city and for the [COLOR_BUILDING_TEXT]Luxury Store[COLOR_REVERT]; it leads to the [COLOR_TECH_TEXT]Industrial Revolution[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_RIGHT_OF_MAN</Tag>
-		<English>Right of Man</English>
+		<English>Rights of Man</English>
 		<French>
-			<Text>Droit de L'Homme</Text>
+			<Text>Droits de l'homme</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -885,12 +1164,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Diritti dell'Uomo</Text>
+			<Text>Diritti dell'uomo</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Derecho de Hombre</Text>
+			<Text>Derechos del hombre</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -901,10 +1180,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_RIGHT_OF_MAN_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Rights of Man[COLOR_REVERT] for the project [COLOR_HIGHLIGHT_TEXT]L'Encyclop&#233;die[COLOR_REVERT]; the first civilization to discover it gets a free [COLOR_UNIT_TEXT]Great Spy[COLOR_REVERT]. It leads to the [COLOR_TECH_TEXT]Industrial Revolution[COLOR_REVERT].</English>
+		<French>Recherchez les [COLOR_TECH_TEXT]droits de l'homme[COLOR_REVERT] pour le projet [COLOR_HIGHLIGHT_TEXT]L'Encyclop&#233;die[COLOR_REVERT] ; la premi&#232;re civilisation &#224; les d&#233;couvrir re&#231;oit un [COLOR_UNIT_TEXT]espion illustre[COLOR_REVERT] gratuit. Ils m&#232;nent &#224; la [COLOR_TECH_TEXT]r&#233;volution industrielle[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Menschenrechte[COLOR_REVERT] f&#252;r das Projekt [COLOR_HIGHLIGHT_TEXT]Enzyklop&#228;die[COLOR_REVERT]; die erste Zivilisation, die sie entdeckt, erh&#228;lt einen freien [COLOR_UNIT_TEXT]Gro&#223;en Spion[COLOR_REVERT]. Sie f&#252;hren zur [COLOR_TECH_TEXT]Industriellen Revolution[COLOR_REVERT].</German>
+		<Italian>Ricerca i [COLOR_TECH_TEXT]diritti dell'uomo[COLOR_REVERT] per il progetto [COLOR_HIGHLIGHT_TEXT]L'Encyclop&#233;die[COLOR_REVERT]; la prima civilt&#224; a scoprirli riceve una [COLOR_UNIT_TEXT]grande spia[COLOR_REVERT] gratuita. Portano alla [COLOR_TECH_TEXT]rivoluzione industriale[COLOR_REVERT].</Italian>
+		<Spanish>Investiga los [COLOR_TECH_TEXT]derechos del hombre[COLOR_REVERT] para el proyecto [COLOR_HIGHLIGHT_TEXT]L'Encyclop&#233;die[COLOR_REVERT]; la primera civilizaci&#243;n en descubrirlos recibe un [COLOR_UNIT_TEXT]gran esp&#237;a[COLOR_REVERT] gratuito. Conducen a la [COLOR_TECH_TEXT]Revoluci&#243;n Industrial[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Rights of Man[COLOR_REVERT] for the project [COLOR_HIGHLIGHT_TEXT]L'Encyclop&#233;die[COLOR_REVERT]; the first civilization to discover it gets a free [COLOR_UNIT_TEXT]Great Spy[COLOR_REVERT]. It leads to the [COLOR_TECH_TEXT]Industrial Revolution[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_COMBINED_ARMS</Tag>
 		<English>Combined Arms</English>
 		<French>
-			<Text>Arme Combin&#233;e</Text>
+			<Text>Armes combin&#233;es</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -914,12 +1202,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Eserciti Misti</Text>
+			<Text>Armi combinate</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Armamentos combinados</Text>
+			<Text>Armas combinadas</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -930,10 +1218,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_COMBINED_ARMS_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Combined Arms[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Dragoon[COLOR_REVERT] and, together with [COLOR_TECH_TEXT]Nationalism[COLOR_REVERT], the [COLOR_UNIT_TEXT]Line Infantry[COLOR_REVERT]; it also allows the colony [COLOR_HIGHLIGHT_TEXT]Malaya[COLOR_REVERT].</English>
+		<French>Recherchez les [COLOR_TECH_TEXT]armes combin&#233;es[COLOR_REVERT] pour le [COLOR_UNIT_TEXT]dragon[COLOR_REVERT] et, avec le [COLOR_TECH_TEXT]nationalisme[COLOR_REVERT], l'[COLOR_UNIT_TEXT]infanterie de ligne[COLOR_REVERT] ; elles permettent aussi la colonie [COLOR_HIGHLIGHT_TEXT]Malaisie[COLOR_REVERT].</French>
+		<German>Erforscht den [COLOR_TECH_TEXT]Truppenverband[COLOR_REVERT] f&#252;r den [COLOR_UNIT_TEXT]Dragoner[COLOR_REVERT] und, zusammen mit dem [COLOR_TECH_TEXT]Nationalismus[COLOR_REVERT], die [COLOR_UNIT_TEXT]Linieninfanterie[COLOR_REVERT]; au&#223;erdem erlaubt er die Kolonie [COLOR_HIGHLIGHT_TEXT]Malaysia[COLOR_REVERT].</German>
+		<Italian>Ricerca le [COLOR_TECH_TEXT]armi combinate[COLOR_REVERT] per il [COLOR_UNIT_TEXT]dragone[COLOR_REVERT] e, con il [COLOR_TECH_TEXT]nazionalismo[COLOR_REVERT], la [COLOR_UNIT_TEXT]fanteria di linea[COLOR_REVERT]; permettono anche la colonia [COLOR_HIGHLIGHT_TEXT]Malacca[COLOR_REVERT].</Italian>
+		<Spanish>Investiga las [COLOR_TECH_TEXT]armas combinadas[COLOR_REVERT] para el [COLOR_UNIT_TEXT]drag&#243;n[COLOR_REVERT] y, junto con el [COLOR_TECH_TEXT]nacionalismo[COLOR_REVERT], la [COLOR_UNIT_TEXT]infanter&#237;a de l&#237;nea[COLOR_REVERT]; tambi&#233;n permiten la colonia [COLOR_HIGHLIGHT_TEXT]Malaca[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Combined Arms[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Dragoon[COLOR_REVERT] and, together with [COLOR_TECH_TEXT]Nationalism[COLOR_REVERT], the [COLOR_UNIT_TEXT]Line Infantry[COLOR_REVERT]; it also allows the colony [COLOR_HIGHLIGHT_TEXT]Malaya[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_INDUSTRIAL_TECH</Tag>
 		<English>Industrial Revolution</English>
 		<French>
-			<Text>R&#233;volution Industrielle</Text>
+			<Text>R&#233;volution industrielle</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -943,7 +1240,7 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Rivoluzione Industriale</Text>
+			<Text>Rivoluzione industriale</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
@@ -959,10 +1256,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_INDUSTRIAL_TECH_STRATEGY</Tag>
+		<English>Research the [COLOR_TECH_TEXT]Industrial Revolution[COLOR_REVERT] last: you can research it again and again, and each time all your cities get +1[ICON_HAPPY] and +1[ICON_HEALTHY].</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]r&#233;volution industrielle[COLOR_REVERT] en dernier : vous pouvez la rechercher encore et encore, et chaque fois toutes vos villes re&#231;oivent +1[ICON_HAPPY] et +1[ICON_HEALTHY].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Industrielle Revolution[COLOR_REVERT] zuletzt: Ihr k&#246;nnt sie immer wieder erforschen, und jedes Mal erhalten all Eure St&#228;dte +1[ICON_HAPPY] und +1[ICON_HEALTHY].</German>
+		<Italian>Ricerca la [COLOR_TECH_TEXT]rivoluzione industriale[COLOR_REVERT] per ultima: puoi ricercarla ancora e ancora, e ogni volta tutte le tue citt&#224; ricevono +1[ICON_HAPPY] e +1[ICON_HEALTHY].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]Revoluci&#243;n Industrial[COLOR_REVERT] en &#250;ltimo lugar: puedes investigarla una y otra vez, y cada vez todas tus ciudades reciben +1[ICON_HAPPY] y +1[ICON_HEALTHY].</Spanish>
+		<Portuguese>Research the [COLOR_TECH_TEXT]Industrial Revolution[COLOR_REVERT] last: you can research it again and again, and each time all your cities get +1[ICON_HAPPY] and +1[ICON_HEALTHY].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_MANORIALISM</Tag>
 		<English>Manorialism</English>
 		<French>
-			<Text>Manorialisme</Text>
+			<Text>Seigneurie</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -972,7 +1278,7 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Manorialismo</Text>
+			<Text>Sistema curtense</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
@@ -986,6 +1292,15 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_MANORIALISM_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Manorialism[COLOR_REVERT] for the civic of the same name, Cottages and the [COLOR_BUILDING_TEXT]Manor House[COLOR_REVERT], which gives lasting stability.</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]seigneurie[COLOR_REVERT] pour le r&#233;gime du m&#234;me nom, les cottages et le [COLOR_BUILDING_TEXT]manoir[COLOR_REVERT], qui donne une stabilit&#233; durable.</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Grundherrschaft[COLOR_REVERT] f&#252;r die gleichnamige Sozialform, Geh&#246;fte und das [COLOR_BUILDING_TEXT]Herrenhaus[COLOR_REVERT], das dauerhaft Stabilit&#228;t bringt.</German>
+		<Italian>Ricerca il [COLOR_TECH_TEXT]sistema curtense[COLOR_REVERT] per l'ordinamento omonimo, i casolari e la [COLOR_BUILDING_TEXT]casa padronale[COLOR_REVERT], che d&#224; stabilit&#224; duratura.</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]se&#241;or&#237;o[COLOR_REVERT] para el principio del mismo nombre, las casas de campo y la [COLOR_BUILDING_TEXT]casa se&#241;orial[COLOR_REVERT], que da estabilidad duradera.</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Manorialism[COLOR_REVERT] for the civic of the same name, Cottages and the [COLOR_BUILDING_TEXT]Manor House[COLOR_REVERT], which gives lasting stability.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_CHIVALRY</Tag>
@@ -1006,7 +1321,7 @@
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Caballerosidad</Text>
+			<Text>Caballer&#237;a</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -1017,10 +1332,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_CHIVALRY_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Chivalry[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Knight[COLOR_REVERT], your best heavy cavalry before gunpowder, and the [COLOR_BUILDING_TEXT]Krak des Chevaliers[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Military Tradition[COLOR_REVERT]. A Crusade whose leader knows it gets knights and knightly orders instead of lancers.</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]chevalerie[COLOR_REVERT] pour le [COLOR_UNIT_TEXT]chevalier[COLOR_REVERT], votre meilleure cavalerie lourde avant la poudre, et le [COLOR_BUILDING_TEXT]krak des Chevaliers[COLOR_REVERT] ; elle m&#232;ne &#224; la [COLOR_TECH_TEXT]tradition militaire[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Ritterlichkeit[COLOR_REVERT] f&#252;r den [COLOR_UNIT_TEXT]Ritter[COLOR_REVERT], Eure beste schwere Reiterei vor dem Schie&#223;pulver, und den [COLOR_BUILDING_TEXT]Krak des Chevaliers[COLOR_REVERT]; sie f&#252;hrt zur [COLOR_TECH_TEXT]Milit&#228;rtradition[COLOR_REVERT]. Ein Kreuzzug, dessen Anf&#252;hrer sie kennt, erh&#228;lt Ritter und Ritterorden statt Lanzenreiter.</German>
+		<Italian>Ricerca la [COLOR_TECH_TEXT]cavalleria[COLOR_REVERT] per il [COLOR_UNIT_TEXT]cavaliere[COLOR_REVERT], la tua migliore cavalleria pesante prima della polvere da sparo, e il [COLOR_BUILDING_TEXT]Krak des Chevaliers[COLOR_REVERT]; porta alla [COLOR_TECH_TEXT]tradizione militare[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]caballer&#237;a[COLOR_REVERT] para el [COLOR_UNIT_TEXT]caballero[COLOR_REVERT], tu mejor caballer&#237;a pesada antes de la p&#243;lvora, y el [COLOR_BUILDING_TEXT]Krak des Chevaliers[COLOR_REVERT]; conduce a la [COLOR_TECH_TEXT]tradici&#243;n militar[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Chivalry[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Knight[COLOR_REVERT], your best heavy cavalry before gunpowder, and the [COLOR_BUILDING_TEXT]Krak des Chevaliers[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Military Tradition[COLOR_REVERT]. A Crusade whose leader knows it gets knights and knightly orders instead of lancers.</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_MATCHLOCK</Tag>
 		<English>Flintlock</English>
 		<French>
-			<Text>Silex</Text>
+			<Text>Fusil &#224; silex</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -1046,10 +1370,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_MATCHLOCK_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Flintlock[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Musketman[COLOR_REVERT], the backbone of your gunpowder infantry, and the [COLOR_UNIT_TEXT]Pistolier[COLOR_REVERT]; it makes the [COLOR_BUILDING_TEXT]Archery Range[COLOR_REVERT] obsolete and leads to [COLOR_TECH_TEXT]Polygonal Fort[COLOR_REVERT] and [COLOR_TECH_TEXT]Scientific Method[COLOR_REVERT].</English>
+		<French>Recherchez le [COLOR_TECH_TEXT]fusil &#224; silex[COLOR_REVERT] pour le [COLOR_UNIT_TEXT]fusilier[COLOR_REVERT], pilier de votre infanterie &#224; poudre, et le [COLOR_UNIT_TEXT]pistolier[COLOR_REVERT] ; il rend le [COLOR_BUILDING_TEXT]champ de tir &#224; l'arc[COLOR_REVERT] obsol&#232;te et m&#232;ne au [COLOR_TECH_TEXT]fort polygonal[COLOR_REVERT] et &#224; la [COLOR_TECH_TEXT]m&#233;thode scientifique[COLOR_REVERT].</French>
+		<German>Erforscht das [COLOR_TECH_TEXT]Steinschloss[COLOR_REVERT] f&#252;r den [COLOR_UNIT_TEXT]Musketensch&#252;tzen[COLOR_REVERT], das R&#252;ckgrat Eurer Schie&#223;pulverinfanterie, und den [COLOR_UNIT_TEXT]Pistolier[COLOR_REVERT]; es l&#228;sst die [COLOR_BUILDING_TEXT]Bogenschie&#223;anlage[COLOR_REVERT] veralten und f&#252;hrt zur [COLOR_TECH_TEXT]Bastion[COLOR_REVERT] und zur [COLOR_TECH_TEXT]Wissenschaftlichen Methodik[COLOR_REVERT].</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]acciarino[COLOR_REVERT] per il [COLOR_UNIT_TEXT]soldato con moschetto[COLOR_REVERT], il pilastro della tua fanteria a polvere, e il [COLOR_UNIT_TEXT]pistoliere[COLOR_REVERT]; rende obsoleto il [COLOR_BUILDING_TEXT]campo di tiro con l'arco[COLOR_REVERT] e porta al [COLOR_TECH_TEXT]forte poligonale[COLOR_REVERT] e al [COLOR_TECH_TEXT]metodo scientifico[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]llave de chispa[COLOR_REVERT] para el [COLOR_UNIT_TEXT]fusilero[COLOR_REVERT], el pilar de tu infanter&#237;a de p&#243;lvora, y el [COLOR_UNIT_TEXT]pistolero[COLOR_REVERT]; deja obsoleto el [COLOR_BUILDING_TEXT]campo de tiro con arco[COLOR_REVERT] y conduce al [COLOR_TECH_TEXT]fuerte poligonal[COLOR_REVERT] y al [COLOR_TECH_TEXT]m&#233;todo cient&#237;fico[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Flintlock[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Musketman[COLOR_REVERT], the backbone of your gunpowder infantry, and the [COLOR_UNIT_TEXT]Pistolier[COLOR_REVERT]; it makes the [COLOR_BUILDING_TEXT]Archery Range[COLOR_REVERT] obsolete and leads to [COLOR_TECH_TEXT]Polygonal Fort[COLOR_REVERT] and [COLOR_TECH_TEXT]Scientific Method[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_PROFESSIONAL_ARMY</Tag>
 		<English>Professional Army</English>
 		<French>
-			<Text>Arme Professionel</Text>
+			<Text>Arm&#233;e de m&#233;tier</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -1059,7 +1392,7 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Esercito di Professione</Text>
+			<Text>Esercito professionale</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
@@ -1075,10 +1408,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_PROFESSIONAL_ARMY_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Professional Army[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Pikeman[COLOR_REVERT], your answer to heavy cavalry, for permanent alliances and for the colony [COLOR_HIGHLIGHT_TEXT]Gold Coast[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Polygonal Fort[COLOR_REVERT], [COLOR_TECH_TEXT]Nationalism[COLOR_REVERT] and [COLOR_TECH_TEXT]Military Tactics[COLOR_REVERT]. Researching it permanently lowers your Economy stability by 1.</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]arm&#233;e de m&#233;tier[COLOR_REVERT] pour le [COLOR_UNIT_TEXT]piquier[COLOR_REVERT], votre r&#233;ponse &#224; la cavalerie lourde, pour les alliances permanentes et pour la colonie [COLOR_HIGHLIGHT_TEXT]C&#244;te d'Or[COLOR_REVERT] ; elle m&#232;ne au [COLOR_TECH_TEXT]fort polygonal[COLOR_REVERT], au [COLOR_TECH_TEXT]nationalisme[COLOR_REVERT] et &#224; la [COLOR_TECH_TEXT]tactique militaire[COLOR_REVERT]. Sa d&#233;couverte r&#233;duit d&#233;finitivement votre stabilit&#233; &#201;conomie de 1.</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Berufsarmee[COLOR_REVERT] f&#252;r den [COLOR_UNIT_TEXT]Pikenier[COLOR_REVERT], Eure Antwort auf schwere Reiterei, f&#252;r unaufl&#246;sliche Allianzen und f&#252;r die Kolonie [COLOR_HIGHLIGHT_TEXT]Goldk&#252;ste[COLOR_REVERT]; sie f&#252;hrt zur [COLOR_TECH_TEXT]Bastion[COLOR_REVERT], zum [COLOR_TECH_TEXT]Nationalismus[COLOR_REVERT] und zu den [COLOR_TECH_TEXT]Milit&#228;rtaktiken[COLOR_REVERT]. Die Erforschung senkt Eure Stabilit&#228;t im Bereich Wirtschaft dauerhaft um 1.</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]esercito professionale[COLOR_REVERT] per il [COLOR_UNIT_TEXT]picchiere[COLOR_REVERT], la tua risposta alla cavalleria pesante, per le alleanze permanenti e per la colonia [COLOR_HIGHLIGHT_TEXT]Costa dell'Oro[COLOR_REVERT]; porta al [COLOR_TECH_TEXT]forte poligonale[COLOR_REVERT], al [COLOR_TECH_TEXT]nazionalismo[COLOR_REVERT] e alle [COLOR_TECH_TEXT]tattiche militari[COLOR_REVERT]. La sua scoperta riduce per sempre di 1 la tua stabilit&#224; Economia.</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]ej&#233;rcito profesional[COLOR_REVERT] para el [COLOR_UNIT_TEXT]piquero[COLOR_REVERT], tu respuesta a la caballer&#237;a pesada, para las alianzas permanentes y para la colonia [COLOR_HIGHLIGHT_TEXT]Costa del Oro[COLOR_REVERT]; conduce al [COLOR_TECH_TEXT]fuerte poligonal[COLOR_REVERT], al [COLOR_TECH_TEXT]nacionalismo[COLOR_REVERT] y a la [COLOR_TECH_TEXT]t&#225;ctica militar[COLOR_REVERT]. Investigarlo reduce para siempre en 1 tu estabilidad de Econom&#237;a.</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Professional Army[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Pikeman[COLOR_REVERT], your answer to heavy cavalry, for permanent alliances and for the colony [COLOR_HIGHLIGHT_TEXT]Gold Coast[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Polygonal Fort[COLOR_REVERT], [COLOR_TECH_TEXT]Nationalism[COLOR_REVERT] and [COLOR_TECH_TEXT]Military Tactics[COLOR_REVERT]. Researching it permanently lowers your Economy stability by 1.</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_POLYGONAL_FORT</Tag>
 		<English>Polygonal Fort</English>
 		<French>
-			<Text>Forts Polygonaux</Text>
+			<Text>Fort polygonal</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -1088,7 +1430,7 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Fortezze Poligonali</Text>
+			<Text>Forte poligonale</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
@@ -1104,6 +1446,15 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_POLYGONAL_FORT_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Polygonal Fort[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Cannon[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Star Fort[COLOR_REVERT], the fortress of the gunpowder age; it also allows the [COLOR_BUILDING_TEXT]Dungeon[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Military Tactics[COLOR_REVERT].</English>
+		<French>Recherchez le [COLOR_TECH_TEXT]fort polygonal[COLOR_REVERT] pour le [COLOR_UNIT_TEXT]canon[COLOR_REVERT] et le [COLOR_BUILDING_TEXT]fort bastionn&#233;[COLOR_REVERT], la forteresse de l'&#226;ge de la poudre ; il permet aussi le [COLOR_BUILDING_TEXT]cachot[COLOR_REVERT] et m&#232;ne &#224; la [COLOR_TECH_TEXT]tactique militaire[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Bastion[COLOR_REVERT] f&#252;r die [COLOR_UNIT_TEXT]Kanone[COLOR_REVERT] und die [COLOR_BUILDING_TEXT]Sternfestung[COLOR_REVERT], die Festung des Schie&#223;pulverzeitalters; au&#223;erdem erlaubt sie den [COLOR_BUILDING_TEXT]Kerker[COLOR_REVERT] und f&#252;hrt zu den [COLOR_TECH_TEXT]Milit&#228;rtaktiken[COLOR_REVERT].</German>
+		<Italian>Ricerca il [COLOR_TECH_TEXT]forte poligonale[COLOR_REVERT] per il [COLOR_UNIT_TEXT]cannone[COLOR_REVERT] e il [COLOR_BUILDING_TEXT]forte a stella[COLOR_REVERT], la fortezza dell'et&#224; della polvere da sparo; permette anche le [COLOR_BUILDING_TEXT]segrete[COLOR_REVERT] e porta alle [COLOR_TECH_TEXT]tattiche militari[COLOR_REVERT].</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]fuerte poligonal[COLOR_REVERT] para el [COLOR_UNIT_TEXT]ca&#241;&#243;n[COLOR_REVERT] y la [COLOR_BUILDING_TEXT]fortaleza abaluartada[COLOR_REVERT], la fortaleza de la era de la p&#243;lvora; tambi&#233;n permite la [COLOR_BUILDING_TEXT]mazmorra[COLOR_REVERT] y conduce a la [COLOR_TECH_TEXT]t&#225;ctica militar[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Polygonal Fort[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Cannon[COLOR_REVERT] and the [COLOR_BUILDING_TEXT]Star Fort[COLOR_REVERT], the fortress of the gunpowder age; it also allows the [COLOR_BUILDING_TEXT]Dungeon[COLOR_REVERT] and leads to [COLOR_TECH_TEXT]Military Tactics[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_RENAISSANCE_ART</Tag>
 		<English>Renaissance Art</English>
 		<French>
@@ -1117,12 +1468,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Arte Rinascimentale</Text>
+			<Text>Arte rinascimentale</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Arte de renacimiento</Text>
+			<Text>Arte renacentista</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -1133,10 +1484,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_RENAISSANCE_ART_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Renaissance Art[COLOR_REVERT] for five wonders, among them [COLOR_BUILDING_TEXT]The Sistine Chapel[COLOR_REVERT] and [COLOR_BUILDING_TEXT]Leonardo's Inventions[COLOR_REVERT], and to let cities turn two thirds of their production into culture; it leads to [COLOR_TECH_TEXT]Nationalism[COLOR_REVERT], [COLOR_TECH_TEXT]Naval Architecture[COLOR_REVERT] and [COLOR_TECH_TEXT]Civil Engineering[COLOR_REVERT].</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]art de la Renaissance[COLOR_REVERT] pour cinq merveilles, dont la [COLOR_BUILDING_TEXT]chapelle Sixtine[COLOR_REVERT] et les [COLOR_BUILDING_TEXT]Inventions de L&#233;onard[COLOR_REVERT], et pour que les villes puissent convertir les deux tiers de leur production en culture ; il m&#232;ne au [COLOR_TECH_TEXT]nationalisme[COLOR_REVERT], &#224; l'[COLOR_TECH_TEXT]architecture navale[COLOR_REVERT] et au [COLOR_TECH_TEXT]g&#233;nie civil[COLOR_REVERT].</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Kunst der Renaissance[COLOR_REVERT] f&#252;r f&#252;nf Wunder, darunter die [COLOR_BUILDING_TEXT]Sixtinische Kapelle[COLOR_REVERT] und [COLOR_BUILDING_TEXT]Leonardos Erfindungen[COLOR_REVERT], und damit St&#228;dte zwei Drittel ihrer Produktion in Kultur verwandeln k&#246;nnen; sie f&#252;hrt zum [COLOR_TECH_TEXT]Nationalismus[COLOR_REVERT], zur [COLOR_TECH_TEXT]Schiffstechnik[COLOR_REVERT] und zum [COLOR_TECH_TEXT]Bauwesen[COLOR_REVERT].</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]arte rinascimentale[COLOR_REVERT] per cinque meraviglie, tra cui la [COLOR_BUILDING_TEXT]Cappella Sistina[COLOR_REVERT] e le [COLOR_BUILDING_TEXT]Invenzioni di Leonardo[COLOR_REVERT], e perch&#233; le citt&#224; possano convertire due terzi della produzione in cultura; porta al [COLOR_TECH_TEXT]nazionalismo[COLOR_REVERT], all'[COLOR_TECH_TEXT]architettura navale[COLOR_REVERT] e all'[COLOR_TECH_TEXT]ingegneria civile[COLOR_REVERT].</Italian>
+		<Spanish>Investiga el [COLOR_TECH_TEXT]arte renacentista[COLOR_REVERT] para cinco maravillas, entre ellas la [COLOR_BUILDING_TEXT]Capilla Sixtina[COLOR_REVERT] y el [COLOR_BUILDING_TEXT]Taller de Leonardo[COLOR_REVERT], y para que las ciudades puedan convertir dos tercios de su producci&#243;n en cultura; conduce al [COLOR_TECH_TEXT]nacionalismo[COLOR_REVERT], la [COLOR_TECH_TEXT]arquitectura naval[COLOR_REVERT] y la [COLOR_TECH_TEXT]ingenier&#237;a civil[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Renaissance Art[COLOR_REVERT] for five wonders, among them [COLOR_BUILDING_TEXT]The Sistine Chapel[COLOR_REVERT] and [COLOR_BUILDING_TEXT]Leonardo's Inventions[COLOR_REVERT], and to let cities turn two thirds of their production into culture; it leads to [COLOR_TECH_TEXT]Nationalism[COLOR_REVERT], [COLOR_TECH_TEXT]Naval Architecture[COLOR_REVERT] and [COLOR_TECH_TEXT]Civil Engineering[COLOR_REVERT].</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_NAVAL_ARCHITECTURE</Tag>
 		<English>Naval Architecture</English>
 		<French>
-			<Text>Architecture Naval</Text>
+			<Text>Architecture navale</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -1146,7 +1506,7 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Architettura Navale</Text>
+			<Text>Architettura navale</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
@@ -1162,10 +1522,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_NAVAL_ARCHITECTURE_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Naval Architecture[COLOR_REVERT] for the colony [COLOR_HIGHLIGHT_TEXT]East Indies[COLOR_REVERT] and, together with [COLOR_TECH_TEXT]Physics[COLOR_REVERT], the [COLOR_UNIT_TEXT]Frigate[COLOR_REVERT], the strongest warship of the game.</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]architecture navale[COLOR_REVERT] pour la colonie [COLOR_HIGHLIGHT_TEXT]Indes orientales[COLOR_REVERT] et, avec la [COLOR_TECH_TEXT]physique[COLOR_REVERT], la [COLOR_UNIT_TEXT]fr&#233;gate[COLOR_REVERT], le navire de guerre le plus fort du jeu.</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Schiffstechnik[COLOR_REVERT] f&#252;r die Kolonie [COLOR_HIGHLIGHT_TEXT]Ostindien[COLOR_REVERT] und, zusammen mit der [COLOR_TECH_TEXT]Physik[COLOR_REVERT], die [COLOR_UNIT_TEXT]Fregatte[COLOR_REVERT], das st&#228;rkste Kriegsschiff des Spiels.</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]architettura navale[COLOR_REVERT] per la colonia [COLOR_HIGHLIGHT_TEXT]Indie orientali[COLOR_REVERT] e, con la [COLOR_TECH_TEXT]fisica[COLOR_REVERT], la [COLOR_UNIT_TEXT]fregata[COLOR_REVERT], la nave da guerra pi&#249; forte del gioco.</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]arquitectura naval[COLOR_REVERT] para la colonia [COLOR_HIGHLIGHT_TEXT]Indias Orientales[COLOR_REVERT] y, junto con la [COLOR_TECH_TEXT]f&#237;sica[COLOR_REVERT], la [COLOR_UNIT_TEXT]fragata[COLOR_REVERT], el buque de guerra m&#225;s fuerte del juego.</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Naval Architecture[COLOR_REVERT] for the colony [COLOR_HIGHLIGHT_TEXT]East Indies[COLOR_REVERT] and, together with [COLOR_TECH_TEXT]Physics[COLOR_REVERT], the [COLOR_UNIT_TEXT]Frigate[COLOR_REVERT], the strongest warship of the game.</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_BRONZE_CASTING</Tag>
 		<English>Bronze Casting</English>
 		<French>
-			<Text>Coul&#233;e de Bronze</Text>
+			<Text>Fonte du bronze</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -1175,12 +1544,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Lavorazione del Bronzo</Text>
+			<Text>Fusione del bronzo</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Broncee Lanzar</Text>
+			<Text>Fundici&#243;n de bronce</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -1191,10 +1560,19 @@
 		</Portuguese>
 	</TEXT>
 	<TEXT>
+		<Tag>TXT_KEY_TECH_BRONZE_CASTING_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Bronze Casting[COLOR_REVERT] for Mines and the [COLOR_UNIT_TEXT]Axeman[COLOR_REVERT], your first answer to polearm units; it also allows trading gold.</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]fonte du bronze[COLOR_REVERT] pour les mines et le [COLOR_UNIT_TEXT]soldat avec hache[COLOR_REVERT], votre premi&#232;re r&#233;ponse aux unit&#233;s d'hast ; elle permet aussi d'&#233;changer de l'or.</French>
+		<German>Erforscht den [COLOR_TECH_TEXT]Bronzeguss[COLOR_REVERT] f&#252;r Minen und den [COLOR_UNIT_TEXT]Axtk&#228;mpfer[COLOR_REVERT], Eure erste Antwort auf Stangenwaffeninfanterie; au&#223;erdem k&#246;nnt Ihr dann Gold handeln.</German>
+		<Italian>Ricerca la [COLOR_TECH_TEXT]fusione del bronzo[COLOR_REVERT] per le miniere e il [COLOR_UNIT_TEXT]guerriero con ascia[COLOR_REVERT], la tua prima risposta alle unit&#224; con armi in asta; permette anche di scambiare oro.</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]fundici&#243;n de bronce[COLOR_REVERT] para las minas y el [COLOR_UNIT_TEXT]soldado con hacha[COLOR_REVERT], tu primera respuesta a las unidades de asta; tambi&#233;n permite intercambiar oro.</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Bronze Casting[COLOR_REVERT] for Mines and the [COLOR_UNIT_TEXT]Axeman[COLOR_REVERT], your first answer to polearm units; it also allows trading gold.</Portuguese>
+	</TEXT>
+	<TEXT>
 		<Tag>TXT_KEY_TECH_CHAIN_MAIL</Tag>
 		<English>Chain Mail</English>
 		<French>
-			<Text>C&#244;te de Maille</Text>
+			<Text>Cotte de mailles</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</French>
@@ -1204,12 +1582,12 @@
 			<Plural>0</Plural>
 		</German>
 		<Italian>
-			<Text>Maglia a Catena</Text>
+			<Text>Cotta di maglia</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Italian>
 		<Spanish>
-			<Text>Cota de Malla</Text>
+			<Text>Cota de malla</Text>
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
@@ -1218,6 +1596,15 @@
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_CHAIN_MAIL_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Chain Mail[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Swordsman[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Aristocracy[COLOR_REVERT] and [COLOR_TECH_TEXT]Plate Armor[COLOR_REVERT].</English>
+		<French>Recherchez la [COLOR_TECH_TEXT]cotte de mailles[COLOR_REVERT] pour l'[COLOR_UNIT_TEXT]&#233;p&#233;iste[COLOR_REVERT] ; elle m&#232;ne &#224; l'[COLOR_TECH_TEXT]aristocratie[COLOR_REVERT] et &#224; l'[COLOR_TECH_TEXT]armure de plates[COLOR_REVERT].</French>
+		<German>Erforscht den [COLOR_TECH_TEXT]Kettenpanzer[COLOR_REVERT] f&#252;r den [COLOR_UNIT_TEXT]Schwertk&#228;mpfer[COLOR_REVERT]; er f&#252;hrt zur [COLOR_TECH_TEXT]Aristokratie[COLOR_REVERT] und zum [COLOR_TECH_TEXT]Plattenpanzer[COLOR_REVERT].</German>
+		<Italian>Ricerca la [COLOR_TECH_TEXT]cotta di maglia[COLOR_REVERT] per lo [COLOR_UNIT_TEXT]spadaccino[COLOR_REVERT]; porta all'[COLOR_TECH_TEXT]aristocrazia[COLOR_REVERT] e all'[COLOR_TECH_TEXT]armatura a piastre[COLOR_REVERT].</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]cota de malla[COLOR_REVERT] para el [COLOR_UNIT_TEXT]espadach&#237;n[COLOR_REVERT]; conduce a la [COLOR_TECH_TEXT]aristocracia[COLOR_REVERT] y a la [COLOR_TECH_TEXT]armadura de placas[COLOR_REVERT].</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Chain Mail[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Swordsman[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Aristocracy[COLOR_REVERT] and [COLOR_TECH_TEXT]Plate Armor[COLOR_REVERT].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TECH_ARISTOCRACY</Tag>
@@ -1247,5 +1634,14 @@
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_ARISTOCRACY_STRATEGY</Tag>
+		<English>Research [COLOR_TECH_TEXT]Aristocracy[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Guisarmier[COLOR_REVERT], a heavy spearman against mounted units, and the [COLOR_BUILDING_TEXT]Summer Palace[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Chivalry[COLOR_REVERT]. Researching it permanently lowers your Economy stability by 1.</English>
+		<French>Recherchez l'[COLOR_TECH_TEXT]aristocratie[COLOR_REVERT] pour le [COLOR_UNIT_TEXT]guisarmier[COLOR_REVERT], un lancier lourd contre les unit&#233;s mont&#233;es, et le [COLOR_BUILDING_TEXT]palais d'&#233;t&#233;[COLOR_REVERT] ; elle m&#232;ne &#224; la [COLOR_TECH_TEXT]chevalerie[COLOR_REVERT]. Sa d&#233;couverte r&#233;duit d&#233;finitivement votre stabilit&#233; &#201;conomie de 1.</French>
+		<German>Erforscht die [COLOR_TECH_TEXT]Aristokratie[COLOR_REVERT] f&#252;r den [COLOR_UNIT_TEXT]Guisarmier[COLOR_REVERT], einen schweren Speerk&#228;mpfer gegen berittene Einheiten, und die [COLOR_BUILDING_TEXT]Sommerresidenz[COLOR_REVERT]; sie f&#252;hrt zur [COLOR_TECH_TEXT]Ritterlichkeit[COLOR_REVERT]. Die Erforschung senkt Eure Stabilit&#228;t im Bereich Wirtschaft dauerhaft um 1.</German>
+		<Italian>Ricerca l'[COLOR_TECH_TEXT]aristocrazia[COLOR_REVERT] per il [COLOR_UNIT_TEXT]ronconiere[COLOR_REVERT], un lanciere pesante contro le unit&#224; a cavallo, e il [COLOR_BUILDING_TEXT]Palazzo d'Estate[COLOR_REVERT]; porta alla [COLOR_TECH_TEXT]cavalleria[COLOR_REVERT]. La sua scoperta riduce per sempre di 1 la tua stabilit&#224; Economia.</Italian>
+		<Spanish>Investiga la [COLOR_TECH_TEXT]aristocracia[COLOR_REVERT] para el [COLOR_UNIT_TEXT]guisarmero[COLOR_REVERT], un lancero pesado contra las unidades montadas, y el [COLOR_BUILDING_TEXT]Palacio de Verano[COLOR_REVERT]; conduce a la [COLOR_TECH_TEXT]caballer&#237;a[COLOR_REVERT]. Investigarla reduce para siempre en 1 tu estabilidad de Econom&#237;a.</Spanish>
+		<Portuguese>Research [COLOR_TECH_TEXT]Aristocracy[COLOR_REVERT] for the [COLOR_UNIT_TEXT]Guisarmier[COLOR_REVERT], a heavy spearman against mounted units, and the [COLOR_BUILDING_TEXT]Summer Palace[COLOR_REVERT]; it leads to [COLOR_TECH_TEXT]Chivalry[COLOR_REVERT]. Researching it permanently lowers your Economy stability by 1.</Portuguese>
 	</TEXT>
 </Civ4GameText>

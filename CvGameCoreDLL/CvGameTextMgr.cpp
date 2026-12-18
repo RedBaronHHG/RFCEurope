@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 //---------------------------------------------------------------------------------------
 //
 //  *****************   Civilization IV   ********************
@@ -33,6 +34,7 @@
 #include "CyArgsList.h"
 #include "CvDLLPythonIFaceBase.h"
 #include "CvRhyes.h" //Rhye
+#include "CvInitCore.h" // HHG: scenario start turn for the starting year line
 
 // BUG - start
 #include "CvBugOptions.h"
@@ -261,7 +263,8 @@ void CvGameTextMgr::setDateStr(CvWString &szString, int iGameTurn, bool bSave, C
 void CvGameTextMgr::setDateStrPlayer(CvWString &szString, int iGameTurn, bool bSave, CalendarTypes eCalendar,
                                      int iStartYear, GameSpeedTypes eSpeed, PlayerTypes ePlayer)
 {
-  if (GET_TEAM(GET_PLAYER(ePlayer).getTeam()).isHasTech((TechTypes)CALENDAR) || GC.getGameINLINE().getAIAutoPlay() > 0)
+  // HHG: save file names always get the year (bSave); the era names held umlauts the game garbles in file names
+  if (bSave || GET_TEAM(GET_PLAYER(ePlayer).getTeam()).isHasTech((TechTypes)CALENDAR) || GC.getGameINLINE().getAIAutoPlay() > 0)
     setDateStr(szString, iGameTurn, bSave, eCalendar, iStartYear, eSpeed);
   else if (GET_PLAYER(ePlayer).getCurrentEra() >= 3)
     szString = gDLL->getText("TXT_KEY_ERA_RENAISSANCE");
@@ -272,7 +275,7 @@ void CvGameTextMgr::setDateStrPlayer(CvWString &szString, int iGameTurn, bool bS
   else
     szString = gDLL->getText("TXT_KEY_ERA_EARLY_MEDIEVAL");
   if (bSave)
-    szString = szString + " " + gDLL->getText("TXT_KEY_SAVEGAME_TURN", (iGameTurn));
+    szString = szString + CvWString::format(L" #%d", iGameTurn); // HHG 2026-12-18: "#317" instead of the localized "Turn 317"
 }
 
 void CvGameTextMgr::setTimeStr(CvWString &szString, int iGameTurn, bool bSave)
@@ -4032,9 +4035,11 @@ void CvGameTextMgr::setPlotHelp(CvWStringBuffer &szString, CvPlot *pPlot)
     szString.append(gDLL->getText(szTempBuffer.GetCString()));
     szString.append(NEWLINE);
     szString.append(gDLL->getText("TXT_KEY_PROVINCE_STABILITY_HELP"));
-    szTempBuffer.Format(L"TXT_KEY_PROVINCE_TYPE_%d",
-                        GET_PLAYER(GC.getGameINLINE().getActivePlayer()).getProvinceType(iProvince));
-    szString.append(gDLL->getText(szTempBuffer.GetCString()));
+    int iProvinceLevel = GET_PLAYER(GC.getGameINLINE().getActivePlayer()).getProvinceLevel(iProvince);
+    if ((iProvinceLevel > -1) && (iProvinceLevel < GC.getNumProvinceLevelInfos()))
+    { // HHG: level name from CIV4ProvinceLevelInfos.xml (was TXT_KEY_PROVINCE_TYPE_%d)
+      szString.append(GC.getProvinceLevelInfo(iProvinceLevel).getDescription());
+    }
     szString.append(NEWLINE);
   };
   // 3MiroProvince: end
@@ -4080,14 +4085,34 @@ void CvGameTextMgr::setPlotHelp(CvWStringBuffer &szString, CvPlot *pPlot)
     {
       if (iCoreToPlot == 1)
       {
+        // HHG - start: one tooltip line per civ whose spawn zone holds the plot (with its birth year, "already born"
+        // once that date has passed); the outline shows the next birth still to come (was: the highest slot only)
         iPlotCore = -1;
+        int iLastMatch = -1;
+        int iNextBirthTurn = MAX_INT;
+        int iGameTurn = GC.getGameINLINE().getGameTurn();
         for (iI = 0; iI < NUM_MAJOR_PLAYERS; iI++)
         {
           if (MiroBelongToCore(iI, pPlot->getX_INLINE(), pPlot->getY_INLINE()))
           {
-            iPlotCore = iI;
+            iLastMatch = iI;
+            int iBirthTurn = GET_PLAYER((PlayerTypes)iI).getInitialBirthTurn();
+            szString.append(NEWLINE);
+            szString.append(gDLL->getText((iBirthTurn > iGameTurn) ? "TXT_KEY_SPAWN_ZONE_CIV" : "TXT_KEY_SPAWN_ZONE_CIV_BORN",
+                                          GET_PLAYER((PlayerTypes)iI).getCivilizationShortDescription(), // HHG: the player's current (period) name
+                                          GC.getGameINLINE().getTurnYear(iBirthTurn)));
+            if (iBirthTurn > iGameTurn && iBirthTurn < iNextBirthTurn)
+            {
+              iNextBirthTurn = iBirthTurn;
+              iPlotCore = iI;
+            }
           };
         };
+        if (iPlotCore == -1)
+        {
+          iPlotCore = iLastMatch; // all born: as before, the last match
+        }
+        // HHG - end
       };
       GC.getGameINLINE().updateColoredPlots();
     };
@@ -4113,6 +4138,9 @@ void CvGameTextMgr::setPlotHelp(CvWStringBuffer &szString, CvPlot *pPlot)
           if (MiroBelongToNormal(iI, pPlot->getX_INLINE(), pPlot->getY_INLINE()))
           {
             iPlotNormal = iI;
+            // HHG: one tooltip line per civ whose respawn zone holds the plot
+            szString.append(NEWLINE);
+            szString.append(gDLL->getText("TXT_KEY_RESPAWN_ZONE_CIV", GET_PLAYER((PlayerTypes)iI).getCivilizationShortDescription())); // HHG: current (period) name
           };
         };
       };
@@ -6426,6 +6454,8 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
 			}
 					szInfoText.append(szBuffer);
 		}*/
+    // HHG - start: one line "Starting year: 500 AD" in both modes, the year from the XML number with TXT_KEY_TIME_AD
+    // (localised "500 n.Chr."; was the XML string "500AD" on its own bullet line in the tooltip)
     szText = gDLL->getText("TXT_KEY_STARTING_YEAR");
     if (bDawnOfMan)
     {
@@ -6433,14 +6463,37 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
     }
     else
     {
-      swprintf(szBuffer, NEWLINE SETCOLR L"%s" ENDCOLR, TEXT_COLOR("COLOR_ALT_HIGHLIGHT_TEXT"), szText.GetCString());
+      swprintf(szBuffer, NEWLINE SETCOLR L"%s: " ENDCOLR, TEXT_COLOR("COLOR_ALT_HIGHLIGHT_TEXT"),
+               szText.GetCString());
     }
     szInfoText.append(szBuffer);
+    // HHG: a civ born before the scenario start shows the scenario's start year (1200AD scenario: 1200, not the
+    // 500AD birth year); start turn from the running game, else from the loaded scenario (civ selection screen)
+    int iStartYear = _wtoi(GC.getCivilizationInfo(eCivilization).getStartingYear());
+    int iScenarioTurn = GC.getGameINLINE().isFinalInitialized() ? GC.getGameINLINE().getStartTurn()
+                                                                 : GC.getInitCore().getGameTurn();
+    if (iScenarioTurn > 0)
+    {
+      int iScenarioYear = getTurnYearForGame(iScenarioTurn, GC.getDefineINT("START_YEAR"),
+                                             GC.getInitCore().getCalendar(), GC.getInitCore().getGameSpeed());
+      if (iScenarioYear > iStartYear)
+      {
+        iStartYear = iScenarioYear;
+      }
+    }
+    szText = gDLL->getText("TXT_KEY_TIME_AD", iStartYear);
+    if (bDawnOfMan)
+    {
+      szText += NEWLINE;
+    }
+    szInfoText.append(szText);
+    // HHG - end
 
     // 3Miro: for starting years
     //if (GET_PLAYER((PlayerTypes)EGYPT).isPlayable()) { //late start condition
     // 3Miro: staring year vallue
     //szText = startingYear[eCivilization];
+    /* HHG: written above with TXT_KEY_TIME_AD
     szText = GC.getCivilizationInfo(eCivilization).getStartingYear();
     //if (startingEra[eCivilization])
     //szText += gDLL->getText("TXT_KEY_AD"); // 3Miro: AD only
@@ -6466,6 +6519,7 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
       swprintf(szBuffer, L"%s  %c%s", NEWLINE, gDLL->getSymbolID(BULLET_CHAR), szText.GetCString());
       szInfoText.append(szBuffer);
     }
+    */
 
     if (bDawnOfMan)
     {
@@ -6500,8 +6554,8 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
     }
     else
     {
-      swprintf(szTempString, NEWLINE SETCOLR L"%s" ENDCOLR, TEXT_COLOR("COLOR_ALT_HIGHLIGHT_TEXT"),
-               szText.GetCString());
+      swprintf(szTempString, NEWLINE SETCOLR L"%s: " ENDCOLR, TEXT_COLOR("COLOR_ALT_HIGHLIGHT_TEXT"),
+               szText.GetCString()); // HHG: label and entry on one line (was a heading over bullet lines)
     }
     szInfoText.append(szTempString);
 
@@ -6516,20 +6570,13 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
         {
           iCounter++;
           // Add Unit
-          if (bDawnOfMan)
+          // HHG: "Unique (Default)" after the label in both modes, several joined by ", " (was " - (...)", bullet lines)
+          if (iCounter > 1)
           {
-            if (iCounter > 1)
-            {
-              szInfoText.append(L", ");
-            }
-            swprintf(szBuffer, L"%s - (%s)", GC.getUnitInfo(eDefaultUnit).getDescription(),
-                     GC.getUnitInfo(eUniqueUnit).getDescription());
+            szInfoText.append(L", ");
           }
-          else
-          {
-            swprintf(szBuffer, L"\n  %c%s - (%s)", gDLL->getSymbolID(BULLET_CHAR),
-                     GC.getUnitInfo(eDefaultUnit).getDescription(), GC.getUnitInfo(eUniqueUnit).getDescription());
-          }
+          swprintf(szBuffer, L"%s (%s)", GC.getUnitInfo(eDefaultUnit).getDescription(),
+                   GC.getUnitInfo(eUniqueUnit).getDescription());
           szInfoText.append(szBuffer);
         }
       }
@@ -6538,14 +6585,7 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
     {
       iCounter++;
       szText = gDLL->getText("TXT_KEY_FREE_UNITS_NO");
-      if (bDawnOfMan)
-      {
-        swprintf(szTempString, L"%s", szText.GetCString());
-      }
-      else
-      {
-        swprintf(szTempString, L"%s  %s", NEWLINE, szText.GetCString());
-      }
+      swprintf(szTempString, L"%s", szText.GetCString()); // HHG: after the label in both modes
       szInfoText.append(szTempString);
     }
 
@@ -6562,8 +6602,8 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
     }
     else
     {
-      swprintf(szTempString, NEWLINE SETCOLR L"%s" ENDCOLR, TEXT_COLOR("COLOR_ALT_HIGHLIGHT_TEXT"),
-               szText.GetCString());
+      swprintf(szTempString, NEWLINE SETCOLR L"%s: " ENDCOLR, TEXT_COLOR("COLOR_ALT_HIGHLIGHT_TEXT"),
+               szText.GetCString()); // HHG: label and entry on one line (was a heading over bullet lines)
     }
     szInfoText.append(szTempString);
 
@@ -6578,21 +6618,13 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
         {
           iCounter++;
           // Add Building
-          if (bDawnOfMan)
+          // HHG: "Unique (Default)" after the label in both modes, several joined by ", " (was " - (...)", bullet lines)
+          if (iCounter > 1)
           {
-            if (iCounter > 1)
-            {
-              szInfoText.append(L", ");
-            }
-            swprintf(szBuffer, L"%s - (%s)", GC.getBuildingInfo(eDefaultBuilding).getDescription(),
-                     GC.getBuildingInfo(eUniqueBuilding).getDescription());
+            szInfoText.append(L", ");
           }
-          else
-          {
-            swprintf(szBuffer, L"\n  %c%s - (%s)", gDLL->getSymbolID(BULLET_CHAR),
-                     GC.getBuildingInfo(eDefaultBuilding).getDescription(),
-                     GC.getBuildingInfo(eUniqueBuilding).getDescription());
-          }
+          swprintf(szBuffer, L"%s (%s)", GC.getBuildingInfo(eDefaultBuilding).getDescription(),
+                   GC.getBuildingInfo(eUniqueBuilding).getDescription());
           szInfoText.append(szBuffer);
         }
       }
@@ -6601,14 +6633,7 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
     {
       iCounter++;
       szText = gDLL->getText("TXT_KEY_UNIQUE_BUILDINGS_NO");
-      if (bDawnOfMan)
-      {
-        swprintf(szTempString, L"%s", szText.GetCString());
-      }
-      else
-      {
-        swprintf(szTempString, L"%s  %s", NEWLINE, szText.GetCString());
-      }
+      swprintf(szTempString, L"%s", szText.GetCString()); // HHG: after the label in both modes
       szInfoText.append(szTempString);
     }
 
@@ -6621,15 +6646,18 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
     else
     {
       szText = gDLL->getText("TXT_KEY_UNIQUE_POWER");
-      swprintf(szTempString, NEWLINE SETCOLR L"%s" ENDCOLR NEWLINE, TEXT_COLOR("COLOR_ALT_HIGHLIGHT_TEXT"),
-               szText.GetCString());
+      swprintf(szTempString, NEWLINE SETCOLR L"%s: " ENDCOLR, TEXT_COLOR("COLOR_ALT_HIGHLIGHT_TEXT"),
+               szText.GetCString()); // HHG: the title follows on the same line (was a heading line)
     }
     szInfoText.append(szTempString);
 
     /*if (bDawnOfMan)
 		{*/
+    // HHG: title in yellow as the UHV titles, the effects on a bullet line below (was plain title, plain text line)
     szText = gDLL->getText(GC.getCivilizationInfo(eCivilization).getUP1());
-    swprintf(szTempString, L"%s" NEWLINE, szText.GetCString());
+    swprintf(szTempString, SETCOLR L"%s" ENDCOLR NEWLINE L"  ", TEXT_COLOR("COLOR_YELLOW"), szText.GetCString());
+    szText = gDLL->getText("TXT_KEY_ICON_BULLET");
+    wcscat(szTempString, szText.GetCString());
     /*}
 		else
 		{
@@ -6664,13 +6692,13 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
 
     szText += gDLL->getText("TXT_KEY_ICON_BULLET");
     //szText += gDLL->getText(uniqueGoals[eCivilization][0]);
-    szText += gDLL->getText(GC.getCivilizationInfo(eCivilization).getUHV1());
+    szText += CvPlayer::getUHVText(eCivilization, 0); // HHG: 1200AD variant where one exists
     szText += NEWLINE L"  " + gDLL->getText("TXT_KEY_ICON_BULLET");
     //szText += gDLL->getText(uniqueGoals[eCivilization][1]);
-    szText += gDLL->getText(GC.getCivilizationInfo(eCivilization).getUHV2());
+    szText += CvPlayer::getUHVText(eCivilization, 1);
     szText += NEWLINE L"  " + gDLL->getText("TXT_KEY_ICON_BULLET");
     //szText += gDLL->getText(uniqueGoals[eCivilization][2]);
-    szText += gDLL->getText(GC.getCivilizationInfo(eCivilization).getUHV3());
+    szText += CvPlayer::getUHVText(eCivilization, 2);
     szText += NEWLINE L"  ";
 
     if (bDawnOfMan)
@@ -8596,24 +8624,23 @@ void CvGameTextMgr::setTechTradeHelp(CvWStringBuffer &szBuffer, TechTypes eTech,
   }
   // BUG - Trade Denial - end
 
-  //Rhye - start comment
-  /*if (bStrategyText)
-	{
-		if (!CvWString(GC.getTechInfo(eTech).getStrategy()).empty())
-		{
-			if ((GC.getGameINLINE().getActivePlayer() == NO_PLAYER) || GET_PLAYER(GC.getGameINLINE().getActivePlayer()).isOption(PLAYEROPTION_ADVISOR_HELP))
-			{
-				szBuffer += SEPARATOR;
-				szBuffer += NEWLINE;
-				szBuffer += gDLL->getText("TXT_KEY_SIDS_TIPS");
-				szBuffer += L"\"";
-				szBuffer += GC.getTechInfo(eTech).getStrategy();
-				szBuffer += L"\"";
-			}
-		}
-	}
-	*/
-  //Rhye - end comment
+  // HHG - start: strategy tips shown again (Rhye had commented this out; stock BtS form)
+  if (bStrategyText)
+  {
+    if (!CvWString(GC.getTechInfo(eTech).getStrategy()).empty())
+    {
+      if ((GC.getGameINLINE().getActivePlayer() == NO_PLAYER) || GET_PLAYER(GC.getGameINLINE().getActivePlayer()).isOption(PLAYEROPTION_ADVISOR_HELP))
+      {
+        szBuffer.append(SEPARATOR);
+        szBuffer.append(NEWLINE);
+        szBuffer.append(gDLL->getText("TXT_KEY_SIDS_TIPS"));
+        szBuffer.append(L'\"');
+        szBuffer.append(GC.getTechInfo(eTech).getStrategy());
+        szBuffer.append(L'\"');
+      }
+    }
+  }
+  // HHG - end
 }
 
 void CvGameTextMgr::setBasicUnitHelp(CvWStringBuffer &szBuffer, UnitTypes eUnit, bool bCivilopediaText)
@@ -9906,41 +9933,26 @@ void CvGameTextMgr::setUnitHelp(CvWStringBuffer &szBuffer, UnitTypes eUnit, bool
     }
   }
 
-  //Rhye - start comment
-  /*if (bStrategyText)
-	{
-		if (!CvWString(GC.getUnitInfo(eUnit).getStrategy()).empty())
-		{
-			if ((ePlayer == NO_PLAYER) || GET_PLAYER(ePlayer).isOption(PLAYEROPTION_ADVISOR_HELP))
-			{
-				szBuffer += SEPARATOR;
-				szBuffer += NEWLINE;
-				szBuffer += gDLL->getText("TXT_KEY_SIDS_TIPS");
-				szBuffer += L"\"";
-				szBuffer += GC.getUnitInfo(eUnit).getStrategy();
-				szBuffer += L"\"";
-		}
-	}
-	}*/
-  //Rhye - end comment
-
-  if (bCivilopediaText)
+  // HHG - start: strategy tips shown again (Rhye had commented this out; stock BtS form)
+  if (bStrategyText)
   {
-    if (eDefaultUnit == eUnit)
+    if (!CvWString(GC.getUnitInfo(eUnit).getStrategy()).empty())
     {
-      for (iI = 0; iI < GC.getNumUnitInfos(); ++iI)
+      // HHG: with Shift held the tip shows even when the advisor-help option is off
+      if ((ePlayer == NO_PLAYER) || GET_PLAYER(ePlayer).isOption(PLAYEROPTION_ADVISOR_HELP) || gDLL->shiftKey())
       {
-        if (iI != eUnit)
-        {
-          if (eUnitClass == GC.getUnitInfo((UnitTypes)iI).getUnitClassType())
-          {
-            szBuffer.append(NEWLINE);
-            szBuffer.append(gDLL->getText("TXT_KEY_REPLACED_BY_UNIT", GC.getUnitInfo((UnitTypes)iI).getTextKeyWide()));
-          }
-        }
+        szBuffer.append(SEPARATOR);
+        szBuffer.append(NEWLINE);
+        szBuffer.append(gDLL->getText("TXT_KEY_SIDS_TIPS"));
+        szBuffer.append(L'\"');
+        szBuffer.append(GC.getUnitInfo(eUnit).getStrategy());
+        szBuffer.append(L'\"');
       }
     }
   }
+  // HHG - end
+
+  // HHG: the Civilopedia "Replaced by <unique unit>" lines are gone: they named no civilization
 
   if (pCity != NULL)
   {
@@ -11148,7 +11160,8 @@ void CvGameTextMgr::setBuildingHelpActual(CvWStringBuffer &szBuffer, BuildingTyp
 
   for (iI = 0; iI < GC.getNumUnitInfos(); ++iI)
   {
-    if (GC.getUnitInfo((UnitTypes)iI).getPrereqBuilding() == eBuilding)
+    // HHG: not on the Civilopedia page - its "Ermoeglicht" block shows these units as buttons
+    if (!bCivilopediaText && GC.getUnitInfo((UnitTypes)iI).getPrereqBuilding() == eBuilding)
     {
       szFirstBuffer.Format(L"%s%s", NEWLINE, gDLL->getText("TXT_KEY_BUILDING_REQUIRED_TO_TRAIN").c_str());
       szTempBuffer.Format(SETCOLR L"<link=literal>%s</link>" ENDCOLR, TEXT_COLOR("COLOR_UNIT_TEXT"),
@@ -11301,6 +11314,7 @@ void CvGameTextMgr::setBuildingHelpActual(CvWStringBuffer &szBuffer, BuildingTyp
   };
   // 3MiroBuildings: end
 
+  // HHG - start: "Required to build" in two lists, buildings and wonders (was one list)
   bFirst = true;
 
   for (iI = 0; iI < GC.getNumBuildingClassInfos(); ++iI)
@@ -11315,7 +11329,8 @@ void CvGameTextMgr::setBuildingHelpActual(CvWStringBuffer &szBuffer, BuildingTyp
       eLoopBuilding = (BuildingTypes)GC.getBuildingClassInfo((BuildingClassTypes)iI).getDefaultBuildingIndex();
     }
 
-    if (eLoopBuilding != NO_BUILDING)
+    // HHG: not on the Civilopedia page (both lists) - its "Ermoeglicht" block shows these buildings as buttons
+    if (!bCivilopediaText && eLoopBuilding != NO_BUILDING && !isLimitedWonderClass((BuildingClassTypes)iI))
     {
       if (GC.getBuildingInfo(eLoopBuilding).isBuildingClassNeededInCity(kBuilding.getBuildingClassType()))
       {
@@ -11330,6 +11345,37 @@ void CvGameTextMgr::setBuildingHelpActual(CvWStringBuffer &szBuffer, BuildingTyp
       }
     }
   }
+
+  bFirst = true;
+
+  for (iI = 0; iI < GC.getNumBuildingClassInfos(); ++iI)
+  {
+    if (ePlayer != NO_PLAYER)
+    {
+      eLoopBuilding = ((BuildingTypes)(GC.getCivilizationInfo(GET_PLAYER(ePlayer).getCivilizationType())
+                                           .getCivilizationBuildings(iI)));
+    }
+    else
+    {
+      eLoopBuilding = (BuildingTypes)GC.getBuildingClassInfo((BuildingClassTypes)iI).getDefaultBuildingIndex();
+    }
+
+    if (!bCivilopediaText && eLoopBuilding != NO_BUILDING && isLimitedWonderClass((BuildingClassTypes)iI))
+    {
+      if (GC.getBuildingInfo(eLoopBuilding).isBuildingClassNeededInCity(kBuilding.getBuildingClassType()))
+      {
+        if ((pCity == NULL) || pCity->canConstruct(eLoopBuilding, false, true))
+        {
+          szFirstBuffer.Format(L"%s%s", NEWLINE, gDLL->getText("TXT_KEY_BUILDING_REQUIRED_TO_BUILD_WONDERS").c_str());
+          szTempBuffer.Format(SETCOLR L"<link=literal>%s</link>" ENDCOLR, TEXT_COLOR("COLOR_BUILDING_TEXT"),
+                              GC.getBuildingInfo(eLoopBuilding).getDescription());
+          setListHelp(szBuffer, szFirstBuffer, szTempBuffer, L", ", bFirst);
+          bFirst = false;
+        }
+      }
+    }
+  }
+  // HHG - end
 
   //Rhye - start comment
   /*if (bCivilopediaText)
@@ -11576,42 +11622,26 @@ void CvGameTextMgr::setBuildingHelpActual(CvWStringBuffer &szBuffer, BuildingTyp
       szBuffer.append(CvWString::format(L"\nAI Building Value = %d", iBuildingValue));
     }
   }
-  //Rhye - start comment
-  /*if (bStrategyText)
-	{
-		if (!CvWString(kBuilding.getStrategy()).empty())
-		{
-			if ((ePlayer == NO_PLAYER) || GET_PLAYER(ePlayer).isOption(PLAYEROPTION_ADVISOR_HELP))
-			{
-				szBuffer += SEPARATOR;
-				szBuffer += NEWLINE;
-				szBuffer += gDLL->getText("TXT_KEY_SIDS_TIPS");
-				szBuffer += L"\"";
-				szBuffer += GC.getBuildingInfo(eBuilding).getStrategy();
-				szBuffer += L"\"";
-		}
-	}
-	}*/
-  //Rhye - end comment
-
-  if (bCivilopediaText)
+  // HHG - start: strategy tips shown again (Rhye had commented this out; stock BtS form)
+  if (bStrategyText)
   {
-    if (eDefaultBuilding == eBuilding)
+    if (!CvWString(GC.getBuildingInfo(eBuilding).getStrategy()).empty())
     {
-      for (iI = 0; iI < GC.getNumBuildingInfos(); ++iI)
+      // HHG: with Shift held the tip shows even when the advisor-help option is off
+      if ((ePlayer == NO_PLAYER) || GET_PLAYER(ePlayer).isOption(PLAYEROPTION_ADVISOR_HELP) || gDLL->shiftKey())
       {
-        if (iI != eBuilding)
-        {
-          if (eBuildingClass == GC.getBuildingInfo((BuildingTypes)iI).getBuildingClassType())
-          {
-            szBuffer.append(NEWLINE);
-            szBuffer.append(
-                gDLL->getText("TXT_KEY_REPLACED_BY_BUILDING", GC.getBuildingInfo((BuildingTypes)iI).getTextKeyWide()));
-          }
-        }
+        szBuffer.append(SEPARATOR);
+        szBuffer.append(NEWLINE);
+        szBuffer.append(gDLL->getText("TXT_KEY_SIDS_TIPS"));
+        szBuffer.append(L'\"');
+        szBuffer.append(GC.getBuildingInfo(eBuilding).getStrategy());
+        szBuffer.append(L'\"');
       }
     }
   }
+  // HHG - end
+
+  // HHG: the Civilopedia "Replaced by <unique building>" lines are gone: they named no civilization
 }
 
 void CvGameTextMgr::buildBuildingRequiresString(CvWStringBuffer &szBuffer, BuildingTypes eBuilding,
@@ -11686,7 +11716,8 @@ void CvGameTextMgr::buildBuildingRequiresString(CvWStringBuffer &szBuffer, Build
       }
     }
 
-    for (int iI = 0; iI < GC.getNumBuildingClassInfos(); ++iI)
+    // HHG: required buildings not on the Civilopedia page - its "Voraussetzungen" block shows them as buttons
+    for (int iI = 0; !bCivilopediaText && iI < GC.getNumBuildingClassInfos(); ++iI)
     {
       if (ePlayer == NO_PLAYER && kBuilding.getPrereqNumOfBuildingClass((BuildingClassTypes)iI) > 0)
       {

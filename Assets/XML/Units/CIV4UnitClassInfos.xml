@@ -280,7 +280,7 @@
 		</UnitClassInfo>
 		<UnitClassInfo>
 			<Type>UNITCLASS_MOUNTED_INFANTRY</Type>
-			<Description>TXT_KEY_MOUNTED_INFANTRY</Description>
+			<Description>TXT_KEY_UNIT_MOUNTED_SERGEANT</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>
@@ -289,7 +289,7 @@
 		</UnitClassInfo>
 		<UnitClassInfo>
 			<Type>UNITCLASS_HORSE_ARCHER</Type>
-			<Description>TXT_KEY_HORSE_ARCHER</Description>
+			<Description>TXT_KEY_UNIT_HORSE_ARCHER</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>
@@ -352,7 +352,7 @@
 		</UnitClassInfo>
 		<UnitClassInfo>
 			<Type>UNITCLASS_TEMPLAR</Type>
-			<Description>TXT_KEY_UNIT_TEMPLAR</Description>
+			<Description>TXT_KEY_UNIT_TEMPLAR_KNIGHT</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>5</iMaxPlayerInstances>
@@ -361,7 +361,7 @@
 		</UnitClassInfo>
 		<UnitClassInfo>
 			<Type>UNITCLASS_TEUTONIC</Type>
-			<Description>TXT_KEY_UNIT_TEUTONIC</Description>
+			<Description>TXT_KEY_UNIT_TEUTONIC_KNIGHT</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>5</iMaxPlayerInstances>
@@ -505,7 +505,7 @@
 		</UnitClassInfo>
 		<UnitClassInfo>
 			<Type>UNITCLASS_CARRACK</Type>
-			<Description>TXT_KEY_UNIT_CARRACK</Description>
+			<Description>TXT_KEY_UNIT_PORTUGAL_CARRACK</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>
@@ -595,7 +595,7 @@
 		</UnitClassInfo>
 		<UnitClassInfo>
 			<Type>UNITCLASS_MERCHANT</Type>
-			<Description>TXT_KEY_UNIT_GREAT_TYCOON</Description>
+			<Description>TXT_KEY_UNIT_GREAT_MERCHANT</Description> 
 			<iMaxGlobalInstances>-1</iMaxGlobalInstances>
 			<iMaxTeamInstances>-1</iMaxTeamInstances>
 			<iMaxPlayerInstances>-1</iMaxPlayerInstances>

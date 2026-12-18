@@ -234,7 +234,7 @@
 		<FeatureInfo>
 			<Type>FEATURE_DENSE_FOREST</Type>
 			<Description>TXT_KEY_FEATURE_DENSE_FOREST</Description>
-			<Civilopedia>TXT_KEY_FEATURE_FOREST_PEDIA</Civilopedia>
+			<Civilopedia>TXT_KEY_FEATURE_DENSE_FOREST_PEDIA</Civilopedia>
 			<ArtDefineTag>ART_DEF_FEATURE_DENSE_FOREST</ArtDefineTag>
 			<YieldChanges>
 				<iYieldChange>-1</iYieldChange>
@@ -818,7 +818,7 @@
 		<FeatureInfo>
 			<Type>FEATURE_PALM_FOREST</Type>
 			<Description>TXT_KEY_FEATURE_PALM_FOREST</Description>
-			<Civilopedia>TXT_KEY_FEATURE_FOREST_PEDIA</Civilopedia>
+			<Civilopedia>TXT_KEY_FEATURE_PALM_FOREST_PEDIA</Civilopedia>
 			<ArtDefineTag>ART_DEF_FEATURE_PALM_FOREST</ArtDefineTag>
 			<YieldChanges>
 				<iYieldChange>0</iYieldChange>

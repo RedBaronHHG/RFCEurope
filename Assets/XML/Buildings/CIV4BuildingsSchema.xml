@@ -411,6 +411,17 @@
 	<ElementType name="GenericBuildingInfos" content="eltOnly">
 		<element type="GenericBuildingInfo" maxOccurs="*"/>
 	</ElementType>
+	<!-- HHG - start: wonder cost discounts for the owner (2026-12-16; names after DoC/BtS: list of building class + cost modifier) -->
+	<ElementType name="iCostModifier" content="textOnly" dt:type="int"/>
+	<ElementType name="BuildingCostModifier" content="eltOnly">
+		<element type="BuildingType"/>
+		<element type="iCostModifier"/>
+	</ElementType>
+	<ElementType name="BuildingCostModifiers" content="eltOnly">
+		<element type="BuildingCostModifier" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="iCapitalBuildingCostModifier" content="textOnly" dt:type="int"/>
+	<!-- HHG - end -->
 	<ElementType name="BuildingInfo" content="eltOnly">
 		<element type="BuildingClass"/>
 		<element type="Type"/>
@@ -591,6 +602,8 @@
 		<element type="iPaganCulturePerCity"/>
 		<element type="iInterestPerTurn"/>
 		<!-- 3Miro -->
+		<element type="BuildingCostModifiers" minOccurs="0"/> <!-- HHG -->
+		<element type="iCapitalBuildingCostModifier" minOccurs="0"/> <!-- HHG -->
 	</ElementType>
 	<ElementType name="BuildingInfos" content="eltOnly">
 		<element type="BuildingInfo" maxOccurs="*"/>

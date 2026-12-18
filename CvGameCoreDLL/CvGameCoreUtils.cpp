@@ -1695,6 +1695,43 @@ int pathHeuristic(int iFromX, int iFromY, int iToX, int iToY)
   return (stepDistance(iFromX, iFromY, iToX, iToY) * PATH_MOVEMENT_WEIGHT);
 }
 
+// HHG - start: speed (2026-12-17, behaviour-identical). One generatePath call is synchronous and changes no game state,
+// so inside it the parent-only part of pathValid is a pure function of (parent node, its plot and move data) and
+// movementCost a pure function of (unit, from plot, to plot). The exe tests the 8 neighbours of one expanded node in a
+// row (same parent 8 times), and pathAdd repeats the movementCost pathCost just computed. Both memos live only while
+// CvSelectionGroup::generatePath runs (flag set and cleared there); every other search (interface, other finders)
+// uses the plain code.
+#define HHG_COST_MEMO 32
+static bool s_bHHGPathMemo = false;
+static const FAStarNode *s_pHHGValidParent = NULL;
+static int s_iHHGValidX = 0, s_iHHGValidY = 0, s_iHHGValidData1 = 0, s_iHHGValidData2 = 0, s_iHHGValidResult = 0;
+static const CvPlot *s_pHHGCostFrom = NULL;
+static const CvPlot *s_pHHGCostTo = NULL;
+static int s_iHHGCostCount = 0;
+static const CvUnit *s_apHHGCostUnit[HHG_COST_MEMO];
+static int s_aiHHGCost[HHG_COST_MEMO];
+
+void HHGPathMemoBegin()
+{
+  s_bHHGPathMemo = true;
+  s_pHHGValidParent = NULL;
+  s_pHHGCostFrom = NULL;
+  s_pHHGCostTo = NULL;
+  s_iHHGCostCount = 0;
+}
+
+void HHGPathMemoEnd()
+{
+  s_bHHGPathMemo = false;
+  s_pHHGValidParent = NULL;
+  s_pHHGCostFrom = NULL;
+  s_pHHGCostTo = NULL;
+  s_iHHGCostCount = 0;
+}
+
+static int pathValidParentPart(FAStarNode *parent, CvPlot *pFromPlot, CvSelectionGroup *pSelectionGroup, FAStar *finder);
+// HHG - end
+
 int pathCost(FAStarNode *parent, FAStarNode *node, int data, const void *pointer, FAStar *finder)
 {
   CLLNode<IDInfo> *pUnitNode;
@@ -1720,6 +1757,13 @@ int pathCost(FAStarNode *parent, FAStarNode *node, int data, const void *pointer
   iWorstMovesLeft = MAX_INT;
   iWorstMax = MAX_INT;
 
+  if (s_bHHGPathMemo) // HHG: speed memo - this call records the movementCost of each unit for these two plots
+  {
+    s_pHHGCostFrom = pFromPlot;
+    s_pHHGCostTo = pToPlot;
+    s_iHHGCostCount = 0;
+  }
+
   pUnitNode = pSelectionGroup->headUnitNode();
 
   while (pUnitNode != NULL)
@@ -1739,6 +1783,12 @@ int pathCost(FAStarNode *parent, FAStarNode *node, int data, const void *pointer
     }
 
     iCost = pToPlot->movementCost(pLoopUnit, pFromPlot);
+    if (s_bHHGPathMemo && s_iHHGCostCount < HHG_COST_MEMO) // HHG: speed memo for pathAdd (same unit, plots, pure function)
+    {
+      s_apHHGCostUnit[s_iHHGCostCount] = pLoopUnit;
+      s_aiHHGCost[s_iHHGCostCount] = iCost;
+      s_iHHGCostCount++;
+    }
 
     iMovesLeft = std::max(0, (iMax - iCost));
 
@@ -1951,6 +2001,31 @@ int pathValid(FAStarNode *parent, FAStarNode *node, int data, const void *pointe
     }
   }
 
+  // HHG - start: speed memo (see HHGPathMemoBegin); the rest depends only on the parent node
+  if (s_bHHGPathMemo)
+  {
+    if (parent == s_pHHGValidParent && parent->m_iX == s_iHHGValidX && parent->m_iY == s_iHHGValidY &&
+        parent->m_iData1 == s_iHHGValidData1 && parent->m_iData2 == s_iHHGValidData2)
+    {
+      return s_iHHGValidResult;
+    }
+    int iResult = pathValidParentPart(parent, pFromPlot, pSelectionGroup, finder);
+    s_pHHGValidParent = parent;
+    s_iHHGValidX = parent->m_iX;
+    s_iHHGValidY = parent->m_iY;
+    s_iHHGValidData1 = parent->m_iData1;
+    s_iHHGValidData2 = parent->m_iData2;
+    s_iHHGValidResult = iResult;
+    return iResult;
+  }
+  return pathValidParentPart(parent, pFromPlot, pSelectionGroup, finder);
+}
+
+// HHG: the parent-only part of pathValid, unchanged (moved out of pathValid for the memo)
+static int pathValidParentPart(FAStarNode *parent, CvPlot *pFromPlot, CvSelectionGroup *pSelectionGroup, FAStar *finder)
+{
+  bool bAIControl;
+
   if (pSelectionGroup->atPlot(pFromPlot))
   {
     return TRUE;
@@ -2088,13 +2163,24 @@ int pathAdd(FAStarNode *parent, FAStarNode *node, int data, const void *pointer,
       iTurns++;
     }
 
+    // HHG: speed memo - the movementCost values pathCost recorded for exactly these plots and units
+    bool bHHGMemo = s_bHHGPathMemo && s_pHHGCostFrom == pFromPlot && s_pHHGCostTo == pToPlot;
+    int iHHGIndex = 0;
     for (CLLNode<IDInfo> *pUnitNode = pSelectionGroup->headUnitNode(); pUnitNode != NULL;
          pUnitNode = pSelectionGroup->nextUnitNode(pUnitNode))
     {
       CvUnit *pLoopUnit = ::getUnit(pUnitNode->m_data);
 
       int iUnitMoves = (iStartMoves == 0 ? pLoopUnit->maxMoves() : iStartMoves);
-      iUnitMoves -= pToPlot->movementCost(pLoopUnit, pFromPlot);
+      if (bHHGMemo && iHHGIndex < s_iHHGCostCount && s_apHHGCostUnit[iHHGIndex] == pLoopUnit) // HHG
+      {
+        iUnitMoves -= s_aiHHGCost[iHHGIndex];
+      }
+      else
+      {
+        iUnitMoves -= pToPlot->movementCost(pLoopUnit, pFromPlot);
+      }
+      iHHGIndex++;
       iUnitMoves = std::max(iUnitMoves, 0);
 
       iMoves = std::min(iMoves, iUnitMoves);

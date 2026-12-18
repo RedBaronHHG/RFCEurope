@@ -34,6 +34,7 @@ from Core import (
     year,
     cities,
     plots,
+    units,  # HHG
 )
 from History import ottoman_invasion
 from PyUtils import percentage, percentage_chance, rand, choice
@@ -162,7 +163,7 @@ def newCivPopup(iCiv):
     event_popup(
         7614,
         text("TXT_KEY_NEWCIV_TITLE"),
-        text("TXT_KEY_NEWCIV_MESSAGE", player(iCiv).getCivilizationAdjectiveKey()),
+        text("TXT_KEY_NEWCIV_MESSAGE", player(iCiv).getCivilizationShortDescriptionKey()),  # HHG: was the adjective (German "das novgorod Volk")
         [text("TXT_KEY_POPUP_YES"), text("TXT_KEY_POPUP_NO")],
     )
     data.new_civ = iCiv
@@ -243,16 +244,16 @@ def FlipPopupEvent(playerID, netUserData, popupReturn):
         for plot in plots.rectangle(tTopLeft, tBottomRight).entities():
             iNumUnitsInAPlot = plot.getNumUnits()
             if iNumUnitsInAPlot > 0:
-                for i in range(iNumUnitsInAPlot):
-                    unit = plot.getUnit(i)
+                # HHG: units collected first (killing while indexing skipped the next unit; i = i - 1 had no effect)
+                lUnits = units.of([plot.getUnit(i) for i in range(iNumUnitsInAPlot)])
+                for unit in lUnits.live_entities():  # HHG: live_entities - a killed ship also kills its cargo
                     if unit.getOwner() == iHuman:
                         rndNum = percentage()
                         if rndNum >= iBetrayalThreshold:
-                            if unit.getDomainType() == DomainTypes.DOMAIN_SEA:  # land unit
+                            if unit.getDomainType() == DomainTypes.DOMAIN_LAND and not unit.isCargo():  # land unit (HHG: was DOMAIN_SEA; cargo stays with its ship)
                                 iUnitType = unit.getUnitType()
                                 unit.kill(False, iNewCivFlip)
                                 make_unit(iNewCivFlip, iUnitType, location(plot))
-                                i = i - 1
 
         if data.cheaters_check[0] == 0:
             data.cheaters_check[0] = iCheatersPeriod
@@ -284,6 +285,9 @@ def ResurrectionEvent(playerID, netUserData, popupReturn):
     # resurrection when some human controlled cities are also included
     iHuman = human()
     iChoice = popupReturn.getButtonClicked()
+    # HHG: the list was made at the game turn start; the civs moving before the human may have razed a city meanwhile
+    # (its empty plot counted for the Pope and stopped resurectCiv halfway) - drop cities that no longer exist
+    data.cities_to_resurrect = [(x, y) for (x, y) in data.cities_to_resurrect if gc.getMap().plot(x, y).isCity()]
     iHumanCity = 0
     for (x, y) in data.cities_to_resurrect:
         iOwner = gc.getMap().plot(x, y).getPlotCity().getOwner()
@@ -302,6 +306,8 @@ def ResurrectionEvent(playerID, netUserData, popupReturn):
             data.players[iHuman].resurrect_suppress = 3  # keep cities + war
         else:
             data.players[iHuman].resurrect_suppress = 4  # let go + war
+    elif iChoice in (3, 4) and iHumanCity == 0:
+        pass  # HHG: none of the human's cities left in the list (divided by 0): like "let it happen", nothing paid
     elif iChoice == 3:
         iLoyalPrice = min((10 * gc.getPlayer(iHuman).getGold()) / 100, 50 * iHumanCity)
         gc.getPlayer(iHuman).setGold(gc.getPlayer(iHuman).getGold() - iLoyalPrice)
@@ -429,10 +435,11 @@ def checkTurn(iGameTurn):
     # Absinthe: Reduce cities to town, if not owned by the human player
     if iGameTurn == year(1057):
         # Reduce Kairouan
-        pPlot = gc.getMap().plot(43, 55)
+        # HHG: was (43, 55) = Norwich (also r1282); Kairouan spawns at (48, 14) (Barbs.tKairouan, LocationsData)
+        pPlot = gc.getMap().plot(48, 14)
         if pPlot.isCity():
             if pPlot.getPlotCity().getOwner() != human():
-                reduceCity((43, 55))
+                reduceCity((48, 14))
 
 
 def reduceCity(tPlot):
@@ -607,7 +614,7 @@ def fragmentBarbarians(iGameTurn):
                             tCity, 0, 0, iNewCiv, [Civ.BARBARIAN]
                         )  # by trade because by conquest may raze the city
                         flipUnitsInCityAfter(tCity, iNewCiv)
-                        iDivideCounter += 1
+                    iDivideCounter += 1  # HHG: counted for every city (was inside the if: at most 2 flips, also r1282)
                 return
 
 
@@ -709,6 +716,8 @@ def deleteMode(iGameTurn, iCurrentPlayer):
                     if iLoopCiv != data.delete_civ:
                         plot.setCulture(iLoopCiv, 0, True)
                 plot.setOwner(data.delete_civ)
+
+
 
 
 def birthInFreeRegion(iCiv, tCapital, tTopLeft, tBottomRight):
@@ -1151,13 +1160,13 @@ def unitsBetrayal(iNewOwner, iOldOwner, tTopLeft, tBottomRight, tPlot):
         message(data.old_civ_flip, text("TXT_KEY_FLIP_BETRAYAL"), color=MessageData.RED)
     elif gc.getPlayer(data.new_civ_flip).isHuman():
         message(data.new_civ_flip, text("TXT_KEY_FLIP_BETRAYAL_NEW"), color=MessageData.GREEN)
-    for unit in plots.rectangle(tTopLeft, tBottomRight).units().owner(iOldOwner).entities():
+    for unit in plots.rectangle(tTopLeft, tBottomRight).units().owner(iOldOwner).live_entities():  # HHG: live_entities - a killed ship also kills its cargo
         if percentage_chance(iBetrayalThreshold, reverse=True):
-            if unit.getDomainType() == DomainTypes.DOMAIN_LAND:
+            if unit.getDomainType() == DomainTypes.DOMAIN_LAND and not unit.isCargo():  # HHG: cargo stays with its ship
                 iUnitType = unit.getUnitType()
                 unit.kill(False, iNewOwner)
                 make_unit(iNewOwner, iUnitType, tPlot)
-                i = i - 1
+                # i = i - 1
 
 
 def createAdditionalUnits(iCiv, tPlot):
@@ -1251,3 +1260,41 @@ def createStartingUnits(iCiv, tPlot):
         if tSeaPlot:
             make_units(iCiv, Unit.WORKBOAT, tSeaPlot, 2)
             make_units(iCiv, Unit.GALLEON, tSeaPlot, 2)
+
+# HHG - start: period short name and adjective by year, forward only (France: Franks, from 843 West Francia, from 1190
+# France; Germany: East Francia, from 962 Roman Empire, from 1254 Holy Roman Empire); the civ entries hold the name at
+# birth. setCivName stores the text keys in the init core (saved, language and grammatical forms follow the key).
+PERIOD_NAMES = (
+    (Civ.FRANCE, 843, "TXT_KEY_CIV_FRANCE_WEST_SHORT_DESC", "TXT_KEY_CIV_FRANCE_WEST_ADJECTIVE"),
+    (Civ.FRANCE, 1190, "TXT_KEY_CIV_FRANCE_LATE_SHORT_DESC", "TXT_KEY_CIV_FRANCE_LATE_ADJECTIVE"),
+    (Civ.GERMANY, 962, "TXT_KEY_CIV_GERMANY_ROMAN_SHORT_DESC", "TXT_KEY_CIV_GERMANY_IMPERIAL_ADJECTIVE"),
+    (Civ.GERMANY, 1254, "TXT_KEY_CIV_GERMANY_HOLY_ROMAN_SHORT_DESC", "TXT_KEY_CIV_GERMANY_IMPERIAL_ADJECTIVE"),
+    # Spain: León at its birth (civ entry), Castile from the final union of Castile and León, Spain from the union
+    # of the crowns of Castile and Aragon
+    (Civ.CASTILE, 1230, "TXT_KEY_CIV_SPAIN_CASTILE_SHORT_DESC", "TXT_KEY_CIV_SPAIN_CASTILE_ADJECTIVE"),
+    (Civ.CASTILE, 1479, "TXT_KEY_CIV_SPAIN_LATE_SHORT_DESC", "TXT_KEY_CIV_SPAIN_LATE_ADJECTIVE"),
+)
+
+
+def setPeriodNames(iGameTurn):  # plain function: @handler wraps its function into an event-argument handler
+    dStage = {}
+    for iCiv, iYear, sShort, sAdjective in PERIOD_NAMES:  # in year order per civ: the last stage reached wins
+        if iGameTurn >= year(iYear):
+            dStage[iCiv] = (sShort, sAdjective)
+    for iCiv, (sShort, sAdjective) in dStage.items():
+        pPlayer = gc.getPlayer(iCiv)
+        if pPlayer.getCivilizationShortDescriptionKey() != sShort:
+            pPlayer.setCivName(u"", sShort, sAdjective)
+
+
+@handler("BeginGameTurn")
+def updatePeriodNames(iGameTurn):
+    setPeriodNames(iGameTurn)
+
+
+@handler("GameStart")
+def setPeriodNamesAtStart():
+    setPeriodNames(turn())  # 1200AD start: France and Germany show their 1200 names from the first turn
+
+
+# HHG - end

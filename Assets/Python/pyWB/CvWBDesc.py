@@ -2019,7 +2019,7 @@ class CvSignDesc:
                 gc.getPlayer(sign.getPlayerType()).getName().encode(fileencoding),
             )
         )
-        f.write("\tcaption=%s\n" % (sign.getCaption(),))
+        f.write("\tcaption=%s\n" % (sign.getCaption().encode(fileencoding),))  # HHG: Latin-1 as the other names (a sign caption with an umlaut or sharp s broke the save)
         f.write("EndSign\n")
 
     def read(self, f):
@@ -2052,7 +2052,7 @@ class CvSignDesc:
 
             v = parser.findTokenValue(toks, "caption")
             if v != -1:
-                self.szCaption = v
+                self.szCaption = v.decode(fileencoding)  # HHG: written as Latin-1
                 continue
 
             if parser.findTokenValue(toks, "EndSign") != -1:

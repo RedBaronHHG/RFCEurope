@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 #pragma once
 
 #ifndef CyPlayer_h
@@ -571,14 +572,15 @@ public:
   void setUHV2of3(bool bNewValue);
   bool getUHV2of3();
 
-  // 3MiroProvinces: get and set the relation of a province for the player (default is 0, should be 0 <= iType < iNumProvinceTypes)
-  void setProvinceType(int iProvince, int iType);
-  int getProvinceType(int iProvince);
+  // 3MiroProvinces: get and set the relation of a province for the player (default is 0, should be 0 <= iType < iNumProvinceLevels)
+  void setProvinceLevel(int iProvince, int iType);
+  int getProvinceLevel(int iProvince);
   int getProvinceCurrentState(int iProvince); // own, conquer, etc ...
   int getProvinceCityCount(int iProvince);
-  int getForeignCitiesInMyProvinceType(int iProvinceType);
+  int getForeignCitiesInMyProvinceLevel(int iProvinceLevel);
 
   std::wstring getUHVDescription(int iUHV) const;
+  std::wstring getUHVText(int iUHV) const; // HHG: goal text with its province lists
 
   // 3MiroStability: functions to work with the stability
   int getStabilityBase(int iCathegory);

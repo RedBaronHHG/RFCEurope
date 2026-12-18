@@ -26,9 +26,15 @@ class CvPediaPromotion:
 
         self.BUTTON_SIZE = 46
 
-        self.X_UNIT_PANE = self.top.X_PEDIA_PAGE + 20
+        # HHG - start: common page layout (picture / effects / requires | leads to / unit types instead of a text; was requires beside the picture, leads to below, effects and unit types side by side), every block as wide as the page
+        X0 = self.top.X_PEDIA_PAGE + 20
+        R = self.top.W_SCREEN - 24
+        GAP = 5
+        HALF = (R - X0 - GAP) / 2
+
+        self.X_UNIT_PANE = X0
         self.Y_UNIT_PANE = 55
-        self.W_UNIT_PANE = 250
+        self.W_UNIT_PANE = R - X0
         self.H_UNIT_PANE = 116
 
         self.X_ICON = self.X_UNIT_PANE + 8
@@ -37,26 +43,27 @@ class CvPediaPromotion:
         self.H_ICON = 100
         self.ICON_SIZE = 64
 
-        self.X_PREREQ_PANE = self.X_UNIT_PANE + self.W_UNIT_PANE + 10
-        self.Y_PREREQ_PANE = 55
-        self.W_PREREQ_PANE = 1024 - (self.X_PREREQ_PANE) - 24
-        self.H_PREREQ_PANE = 116
+        self.X_SPECIAL_PANE = X0
+        self.Y_SPECIAL_PANE = self.Y_UNIT_PANE + self.H_UNIT_PANE + GAP
+        self.W_SPECIAL_PANE = R - X0
+        self.H_SPECIAL_PANE = 150
 
-        self.X_LEADS_TO_PANE = self.X_UNIT_PANE + 10
-        self.Y_LEADS_TO_PANE = 180
-        self.W_LEADS_TO_PANE = 1000 - self.X_LEADS_TO_PANE
+        self.X_PREREQ_PANE = X0
+        self.Y_PREREQ_PANE = self.Y_SPECIAL_PANE + self.H_SPECIAL_PANE + GAP
+        self.W_PREREQ_PANE = HALF
+        self.H_PREREQ_PANE = 110
+
+        self.X_LEADS_TO_PANE = X0 + HALF + GAP
+        self.Y_LEADS_TO_PANE = self.Y_PREREQ_PANE
+        self.W_LEADS_TO_PANE = R - self.X_LEADS_TO_PANE
         self.H_LEADS_TO_PANE = 110
 
-        self.X_SPECIAL_PANE = self.X_UNIT_PANE + 10
-        self.Y_SPECIAL_PANE = 294
-        self.W_SPECIAL_PANE = 250
-        self.H_SPECIAL_PANE = 380
-
-        self.X_UNIT_GROUP_PANE = self.X_SPECIAL_PANE + self.W_SPECIAL_PANE + 10
-        self.Y_UNIT_GROUP_PANE = 294
-        self.W_UNIT_GROUP_PANE = 250
-        self.H_UNIT_GROUP_PANE = 380
+        self.X_UNIT_GROUP_PANE = X0
+        self.Y_UNIT_GROUP_PANE = self.Y_PREREQ_PANE + self.H_PREREQ_PANE + GAP
+        self.W_UNIT_GROUP_PANE = R - X0
+        self.H_UNIT_GROUP_PANE = 700 - self.Y_UNIT_GROUP_PANE
         self.DY_UNIT_GROUP_PANE = 25
+        # HHG - end
 
     #         self.ITEMS_MARGIN = 18
     #         self.ITEMS_SEPARATION = 2

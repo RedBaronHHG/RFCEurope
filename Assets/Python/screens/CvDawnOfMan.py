@@ -32,10 +32,10 @@ class CvDawnOfMan:
         self.W_SCREEN = 1024
         self.H_SCREEN = 768
 
-        self.X_MAIN_PANEL = 250
-        self.Y_MAIN_PANEL = 190
-        self.W_MAIN_PANEL = 550
-        self.H_MAIN_PANEL = 350
+        self.X_MAIN_PANEL = 187  # HHG: 650 x 415 centred, text box 590 x 220 (longer texts scroll); was 250, 190, 550 x 350
+        self.Y_MAIN_PANEL = 177
+        self.W_MAIN_PANEL = 650
+        self.H_MAIN_PANEL = 415
 
         self.iMarginSpace = 15
 
@@ -70,8 +70,8 @@ class CvDawnOfMan:
         self.H_TEXT_PANEL = self.H_MAIN_PANEL - (self.iMarginSpace * 3) + 10
         self.iTEXT_PANEL_MARGIN = 35
 
-        self.X_EXIT = 460
-        self.Y_EXIT = self.Y_MAIN_PANEL + 290
+        self.X_EXIT = 452  # HHG: centered on the panel, was 460 and Y + 290
+        self.Y_EXIT = self.Y_MAIN_PANEL + 376  # HHG: was + 481 with the 520 high panel
         self.W_EXIT = 120
         self.H_EXIT = 30
 
@@ -83,6 +83,15 @@ class CvDawnOfMan:
 
         self.player = gc.getPlayer(gc.getGame().getActivePlayer())
         self.EXIT_TEXT = text("TXT_KEY_SCREEN_CONTINUE")
+
+        # HHG - start: camera on the human civ's birth spot from the first autoplay turn on (as the user's RFC):
+        # capital spot (x, y) tuple from the civ's location data; the camera centre goes 2 plots east and 1 south (map y
+        # grows northward), so the birth spot shows a little left of and above the centre, not covered by the popup
+        x, y = civilization().location.capital
+        x = max(0, min(x + 2, gc.getMap().getGridWidth() - 1))
+        y = max(0, min(y - 1, gc.getMap().getGridHeight() - 1))
+        CyCamera().JustLookAtPlot(gc.getMap().plot(x, y))  # CyPlot
+        # HHG - end
 
         screen = CyGInterfaceScreen("CvDawnOfMan", self.iScreenID)
         screen.showScreen(PopupStates.POPUPSTATE_QUEUED, False)
@@ -144,8 +153,8 @@ class CvDawnOfMan:
 
         screen.addStackedBarGFC(
             "ProgressBar",
-            300,
-            400,
+            295,  # HHG: centered, was 300, 400
+            self.Y_MAIN_PANEL + 311,  # HHG: below the text box, was 540
             435,
             40,
             InfoBarTypes.NUM_INFOBAR_TYPES,
@@ -176,7 +185,7 @@ class CvDawnOfMan:
             self.X_TEXT_PANEL + self.iMarginSpace,
             self.Y_TEXT_PANEL + self.iMarginSpace + self.iTEXT_PANEL_MARGIN,
             self.W_TEXT_PANEL - (self.iMarginSpace * 2),
-            self.H_TEXT_PANEL - (self.iMarginSpace * 2) - 165,
+            self.H_TEXT_PANEL - (self.iMarginSpace * 2) - 130,  # HHG: text box 590 x 220, was 520 x 120
             WidgetTypes.WIDGET_GENERAL,
             -1,
             -1,
@@ -235,8 +244,8 @@ class CvDawnOfMan:
             "",
             text("TXT_KEY_AUTOPLAY_TURNS_REMAINING", iAutoplayRemaining),
             CvUtil.FONT_CENTER_JUSTIFY,
-            530,
-            445,
+            512,  # HHG: centered, was 530, 445
+            self.Y_MAIN_PANEL + 356,  # HHG: below the bar, was 585
             0,
             FontTypes.GAME_FONT,
             WidgetTypes.WIDGET_GENERAL,

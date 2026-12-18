@@ -13,124 +13,124 @@
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_2</Tag>
 		<English>If you can read any of French, German, Italian, Spanish or Portuguese, you could help us translate this mod into that language.</English>
-		<French></French>
+		<French>Si vous savez lire le fran&#231;ais, l'allemand, l'italien, l'espagnol ou le portugais, vous pourriez nous aider &#224; traduire ce mod dans cette langue.</French>
 		<German>Falls ihr des Franz&#246;sischen, Deutschen, Italienischen, Spanischen oder Russischen m&#228;chtig seid, k&#246;nnt ihr uns helfen diese Mod in die entsprechende Sprache zu &#252;bersetzen</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Se sai leggere il francese, il tedesco, l'italiano, lo spagnolo o il portoghese, potresti aiutarci a tradurre questa mod in quella lingua.</Italian>
+		<Spanish>Si sabes leer franc&#233;s, alem&#225;n, italiano, espa&#241;ol o portugu&#233;s, podr&#237;as ayudarnos a traducir este mod a ese idioma.</Spanish>
 		<Portuguese>If you can read any of French, German, Italian, Spanish or Portuguese, you could help us translate this mod into that language.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_3</Tag>
 		<English>Combining more oppressive civics with more liberal ones will result in a stability penalty.</English>
-		<French>Si vous passez d'une doctrine autoritaire &#233; la d&#233;mocratie, votre empire conna&#233;tra une p&#233;riode d'instabilit&#233;.</French>
-		<German>Die Kombination von gewaltsamen mit liberalen Gesellschaftsformen f&#252;hrt zu Stabilit&#228;tsverlusten.</German>
-		<Italian>Passare da una forma di governo autoritaria alla democrazia causer&#224; un periodo di instabilit&#224;.</Italian>
-		<Spanish>Al cambiar de un principio autoritario a la Democracia se producir&#225; un periodo de inestabilidad.</Spanish>
+		<French>Combiner des r&#233;gimes plus oppressifs avec des r&#233;gimes plus lib&#233;raux entra&#238;ne une perte de stabilit&#233;.</French>
+		<German>Die Kombination von unterdr&#252;ckenden mit liberalen Sozialformen f&#252;hrt zu Stabilit&#228;tsverlusten.</German>
+		<Italian>Combinare ordinamenti pi&#249; oppressivi con altri pi&#249; liberali causa una perdita di stabilit&#224;.</Italian>
+		<Spanish>Combinar principios m&#225;s opresivos con otros m&#225;s liberales provoca una penalizaci&#243;n de estabilidad.</Spanish>
 		<Portuguese>Combining more oppressive civics with more liberal ones will result in a stability penalty.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_4</Tag>
-		<English>You can check the parameters influencing your stability in the Financial Advisor.</English>
-		<French>Vous pouvez consulter les param&#233;tres qui influencent votre stabilit&#233; dans l'&#233;cran du conseiller financier.</French>
-		<German>Im Finanzberater k&#246;nnt Ihr die f&#252;r eure Stabilit&#228;t entscheidenden Parameter &#252;berpr&#252;fen</German>
-		<Italian>Puoi controllare i parametri che influenzano la tua stabilit&#224; nella schermata del consigliere economico.</Italian>
-		<Spanish>Puedes comprobar los par&#225;metros que afectan a tu estabilidad en el consejero financiero.</Spanish>
-		<Portuguese>You can check the parameters influencing your stability in the Financial Advisor.</Portuguese>
+		<English>You can check the parameters influencing your stability in the Finance and Stability Advisor (F2).</English>
+		<French>Vous pouvez consulter les param&#232;tres qui influencent votre stabilit&#233; dans le conseiller financier et de stabilit&#233; (F2).</French>
+		<German>Im Finanz- und Stabilit&#228;tsberater (F2) k&#246;nnt Ihr die f&#252;r Eure Stabilit&#228;t entscheidenden Parameter &#252;berpr&#252;fen</German>
+		<Italian>Puoi controllare i parametri che influenzano la tua stabilit&#224; nel consigliere delle finanze e della stabilit&#224; (F2).</Italian>
+		<Spanish>Puedes comprobar los par&#225;metros que afectan a tu estabilidad en el consejero de finanzas y estabilidad (F2).</Spanish>
+		<Portuguese>You can check the parameters influencing your stability in the Finance and Stability Advisor (F2).</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_5</Tag>
 		<English>RFC Europe is based on Rhye's and Fall of Civilization. You can visit the official site for the original mod at http://rhye.civfanatics.net</English>
-		<French>RFC Europe est bas&#233; de Rhye's and Fall of Civilization</French>
+		<French>RFC Europe est bas&#233; sur Rhye's and Fall of Civilization. Vous pouvez visiter le site officiel du mod original sur http://rhye.civfanatics.net</French>
 		<German>RFC Europe basiert auf Rhye's and Fall of Civilization</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>RFC Europe si basa su Rhye's and Fall of Civilization. Puoi visitare il sito ufficiale della mod originale su http://rhye.civfanatics.net</Italian>
+		<Spanish>RFC Europe se basa en Rhye's and Fall of Civilization. Puedes visitar el sitio oficial del mod original en http://rhye.civfanatics.net</Spanish>
 		<Portuguese>RFC Europe is based on Rhye's and Fall of Civilization. You can visit the official site for the original mod at http://rhye.civfanatics.net</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_6</Tag>
 		<English>In RFC Europe plagues are often fatal, and nothing can keep you safe from them.</English>
-		<French>Dans RFC Europe, rien ne pourra vous prot&#233;ger de la peste.</French>
+		<French>Dans RFC Europe, la peste est souvent mortelle, et rien ne peut vous en prot&#233;ger.</French>
 		<German>In RFC Europe sch&#252;tzt euch nichts vor der Pest</German>
-		<Italian>Scoprendo la medicina sarai al sicuro dalla peste.</Italian>
-		<Spanish>Cuando descubras la Medicina estar&#225;s a salvo de la peste.</Spanish>
+		<Italian>In RFC Europe la peste &#232; spesso mortale e niente pu&#242; proteggerti.</Italian>
+		<Spanish>En RFC Europe la peste suele ser mortal y nada puede protegerte de ella.</Spanish>
 		<Portuguese>In RFC Europe plagues are often fatal, and nothing can keep you safe from them.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_7</Tag>
 		<English>For RFC Europe discussions and lots of additional information about RFCE visit the mod forum at Civfanatics: http://forums.civfanatics.com/forumdisplay.php?f=386</English>
-		<French>Visitez le site officiel de "Rhye's and Fall" sur http://rhye.civfanatics.net (site en anglais).</French>
+		<French>Pour discuter de RFC Europe et trouver beaucoup d'informations suppl&#233;mentaires sur RFCE, visitez le forum du mod sur Civfanatics : http://forums.civfanatics.com/forumdisplay.php?f=386</French>
 		<German>Zum Diskutieren von RFC Europe besucht die offizielle "Rhye's and Fall"-Website unter http://rhye.civfanatics.net und wechselt ins modmod Forum.</German>
-		<Italian>Visita il sito ufficiale di "Rhye's and Fall" all'indirizzo http://rhye.civfanatics.net</Italian>
-		<Spanish>Visita el sitio web oficial de "Rhye's and Fall" en http://rhye.civfanatics.net</Spanish>
+		<Italian>Per discutere di RFC Europe e trovare molte informazioni aggiuntive su RFCE, visita il forum della mod su Civfanatics: http://forums.civfanatics.com/forumdisplay.php?f=386</Italian>
+		<Spanish>Para hablar de RFC Europe y encontrar mucha informaci&#243;n adicional sobre RFCE, visita el foro del mod en Civfanatics: http://forums.civfanatics.com/forumdisplay.php?f=386</Spanish>
 		<Portuguese>For RFC Europe discussions and lots of additional information about RFCE visit the mod forum at Civfanatics: http://forums.civfanatics.com/forumdisplay.php?f=386</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_8</Tag>
 		<English>In RFC Europe contacts are permanent and all nations establish contact with the Pope when Catholicism first spread to their cities.</English>
-		<French></French>
+		<French>Dans RFC Europe, les contacts sont permanents, et toutes les nations entrent en contact avec le pape d&#232;s que le catholicisme se r&#233;pand dans leurs villes.</French>
 		<German>In RFC Europe sind Kontakte permanent und all katholischen Zivilisationen stellen bei der Konvertierung den Kontakt zum Papst her</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>In RFC Europe i contatti sono permanenti e tutte le nazioni entrano in contatto con il papa quando il cattolicesimo si diffonde per la prima volta nelle loro citt&#224;.</Italian>
+		<Spanish>En RFC Europe los contactos son permanentes y todas las naciones entran en contacto con el papa cuando el catolicismo llega por primera vez a sus ciudades.</Spanish>
 		<Portuguese>In RFC Europe contacts are permanent and all nations establish contact with the Pope when Catholicism first spread to their cities.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_9</Tag>
 		<English>Embassies have been removed from RFC Europe, all contacts are permanent in the mod.</English>
-		<French></French>
+		<French>Les ambassades ont &#233;t&#233; supprim&#233;es de RFC Europe ; tous les contacts y sont permanents.</French>
 		<German>Botschaften wurden aus RFC Europe entfernt.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Le ambasciate sono state rimosse da RFC Europe; nella mod tutti i contatti sono permanenti.</Italian>
+		<Spanish>Las embajadas se han eliminado de RFC Europe; en el mod todos los contactos son permanentes.</Spanish>
 		<Portuguese>Embassies have been removed from RFC Europe, all contacts are permanent in the mod.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_10</Tag>
 		<English>Every now and then the Pope would call upon the Catholic nations to go on a Crusade. This may provide either danger or opportunity for you.</English>
-		<French></French>
+		<French>De temps en temps, le pape appelle les nations catholiques &#224; partir en croisade. Cela peut &#234;tre pour vous un danger ou une occasion.</French>
 		<German>Hin und wieder ruft der Papst die katholischen Nationen zum Kreuzzug auf. Das kann f&#252;r euch eine Gefahr aber auch eine g&#252;nstige Gelegenheit sein.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Di tanto in tanto il papa chiama le nazioni cattoliche alla crociata. Pu&#242; essere per te un pericolo o un'opportunit&#224;.</Italian>
+		<Spanish>De vez en cuando el papa llama a las naciones cat&#243;licas a una cruzada. Puede ser para ti un peligro o una oportunidad.</Spanish>
 		<Portuguese>Every now and then the Pope would call upon the Catholic nations to go on a Crusade. This may provide either danger or opportunity for you.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_11</Tag>
 		<English>The Hungarian V&#233;gv&#225;r is an excellent defensive building, damaging all enemy units within 2 tiles of the city.</English>
-		<French></French>
+		<French>Le V&#233;gv&#225;r hongrois est un excellent b&#226;timent d&#233;fensif : il blesse toutes les unit&#233;s ennemies &#224; moins de 2 cases de la ville.</French>
 		<German>Ungarische Vegvars sind exzellente Verteidigungsgeb&#228;ude, durch die feindliche Einheiten in einem 2x2 Quadrat um die Stadt besch&#228;digt werden.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Il V&#233;gv&#225;r ungherese &#232; un ottimo edificio difensivo: danneggia tutte le unit&#224; nemiche entro 2 caselle dalla citt&#224;.</Italian>
+		<Spanish>El V&#233;gv&#225;r h&#250;ngaro es un excelente edificio defensivo: da&#241;a a todas las unidades enemigas a 2 casillas o menos de la ciudad.</Spanish>
 		<Portuguese>The Hungarian V&#233;gv&#225;r is an excellent defensive building, damaging all enemy units within 2 tiles of the city.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_12</Tag>
 		<English>Janissaries were the elite guards of the Ottoman Sultans and were drafted from the conquered Christian population in the Empire.</English>
-		<French></French>
+		<French>Les janissaires &#233;taient la garde d'&#233;lite des sultans ottomans ; ils &#233;taient lev&#233;s parmi la population chr&#233;tienne conquise de l'empire.</French>
 		<German>Janitscharen waren die Elitegardisten des Osmanischen Sultans und wurden aus der eroberten christlichen Bev&#246;lkerung rekrutiert</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>I giannizzeri erano la guardia scelta dei sultani ottomani e venivano reclutati tra la popolazione cristiana conquistata dell'impero.</Italian>
+		<Spanish>Los jen&#237;zaros eran la guardia de &#233;lite de los sultanes otomanos y se reclutaban entre la poblaci&#243;n cristiana conquistada del imperio.</Spanish>
 		<Portuguese>Janissaries were the elite guards of the Ottoman Sultans and were drafted from the conquered Christian population in the Empire.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_13</Tag>
 		<English>The only way in and out of the Black Sea is via the Bosporus near Constantinople (Istanbul).</English>
-		<French></French>
+		<French>La seule entr&#233;e et sortie de la mer Noire passe par le Bosphore, pr&#232;s de Constantinople (Istanbul).</French>
 		<German>Der einzige Zugang zum Schwarzen Meer ist &#252;ber den Bosporus nahe Konstantinopel (Istanbul)</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>L'unico accesso al mar Nero passa per il Bosforo, vicino a Costantinopoli (Istanbul).</Italian>
+		<Spanish>La &#250;nica entrada y salida del mar Negro es el B&#243;sforo, junto a Constantinopla (Estambul).</Spanish>
 		<Portuguese>The only way in and out of the Black Sea is via the Bosporus near Constantinople (Istanbul).</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_14</Tag>
 		<English>If you get a skull over your cities, it means they have the plague! The population and units in the city and in the surrounding region will probably decrease dramatically. To reduce the effects and the duration of plague, keep your cities healthy.</English>
-		<French>Si un cr&#233;ne appara&#233;t au-dessus d'une de vos villes, cela signifie qu'elle est frapp&#233;e par la peste ! Attendez-vous alors &#233; voir la population et les unit&#233;s dans la ville et la r&#233;gion environnante diminuer consid&#233;rablement. Pour r&#233;duire la dur&#233;e et les effets de la peste, gardez vos villes en bonne sant&#233;.</French>
+		<French>Si un cr&#226;ne appara&#238;t au-dessus de vos villes, cela signifie qu'elles ont la peste ! La population et les unit&#233;s de la ville et de la r&#233;gion environnante vont probablement diminuer consid&#233;rablement. Pour r&#233;duire les effets et la dur&#233;e de la peste, gardez vos villes en bonne sant&#233;.</French>
 		<German>Wenn ein Totenkopf &#252;ber Euren St&#228;dten erscheint, ist dort die Pest ausgebrochen! Die Bev&#246;lkerung und die Einheiten in der betroffenen Stadt und der n&#228;heren Umgebung werden aller Voraussicht nach dramatisch abnehmen. Um die Auswirkungen und Dauer der Pest zu reduzieren, solltet Ihr den Gesundheitswert in den St&#228;dten m&#246;glichst hoch halten.</German>
 		<Italian>Se vedi un teschio sulle tue citt&#224; significa che c'&#232; la peste! Popolazione e unit&#224; in citt&#224; e nella zona circostante diminuiranno drasticamente. Per ridurre effetti e durata della peste mantieni in salute le tue citt&#224;.</Italian>
-		<Spanish>Si aparece una calavera sobre tus ciudades... &#233;es por que tienen la peste! La poblaci&#243;n y las unidades de la ciudad y su regi&#243;n circundante probablemente comiencen a decrecer dram&#225;ticamente. Para reducir los efectos y la duraci&#243;n de la peste, mant&#233;n elevada la salud de tus ciudades.</Spanish>
+		<Spanish>Si aparece una calavera sobre tus ciudades, &#161;es que tienen la peste! La poblaci&#243;n y las unidades de la ciudad y de la regi&#243;n circundante probablemente disminuir&#225;n de forma dr&#225;stica. Para reducir los efectos y la duraci&#243;n de la peste, mant&#233;n sanas tus ciudades.</Spanish>
 		<Portuguese>If you get a skull over your cities, it means they have the plague! The population and units in the city and in the surrounding region will probably decrease dramatically. To reduce the effects and the duration of plague, keep your cities healthy.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_15</Tag>
 		<English>Plague can spread in many ways - through trade routes, along roads and between neighbouring cities.</English>
-		<French>La peste peut se propager de nombreuses fa&#233;ons. Elle peut &#233;tre apport&#233;e par les routes commerciales, les routes et les villes voisines.</French>
+		<French>La peste peut se propager de nombreuses fa&#231;ons - par les routes commerciales, le long des routes et entre villes voisines.</French>
 		<German>Die Pest kann sich auf viele Arten ausbreiten - &#252;ber Handelswege, Stra&#223;en und zwischen benachbarten St&#228;dten.</German>
 		<Italian>La peste si pu&#242; diffondere in molti modi: attraverso rotte commerciali, lungo le strade e tra citt&#224; confinanti.</Italian>
 		<Spanish>La peste se puede propagar de muchas maneras, a trav&#233;s de las rutas comerciales, por los caminos o entre ciudades vecinas.</Spanish>
@@ -139,7 +139,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_16</Tag>
 		<English>The civilization you choose to play affects your difficulty every bit as much as the difficulty level you choose. Make sure to pick a civ that suits your playing style and your level of expertise.</English>
-		<French>La difficult&#233; du jeu d&#233;pend tout autant du niveau de difficult&#233; s&#233;lectionn&#233; que de la civilisation avec laquelle vous jouez. Veillez &#233; choisir une civilisation qui correspond &#233; votre fa&#233;on de jouer et &#233; votre niveau d'exp&#233;rience.</French>
+		<French>La civilisation que vous choisissez influe sur la difficult&#233; tout autant que le niveau de difficult&#233; choisi. Veillez &#224; choisir une civilisation adapt&#233;e &#224; votre style de jeu et &#224; votre niveau d'exp&#233;rience.</French>
 		<German>Neben dem eingestellten Schwierigkeitsgrad wirkt sich auch die Wahl der Zivilisation auf das Schwierigkeitsniveau dieser Partie aus. Achtet deshalb darauf, eine Zivilisation zu w&#228;hlen, die Eurem Spielstil und Eurem Erfahrungsstand entspricht.</German>
 		<Italian>La civilt&#224; che scegli influenza la difficolt&#224; tanto quanto il livello di difficolt&#224; che hai scelto. Assicurati di selezionare una civilt&#224; che sia adatta al tuo stile di gioco e al tuo livello di esperienza.</Italian>
 		<Spanish>La civilizaci&#243;n que elijas afecta a la dificultad tanto como el nivel de dificultad que elijas. Elige una civilizaci&#243;n que se acomode a tu estilo de juego y tu nivel de experiencia.</Spanish>
@@ -148,7 +148,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_17</Tag>
 		<English>Every civ has hidden modifiers that influence their growth. This way, modern civs are not disadvantaged by their late start.</English>
-		<French>Des modificateurs cach&#233;s influent sur le d&#233;veloppement de chaque civilisation. Ainsi, les civilisations modernes ne sont pas d&#233;savantag&#233;es en commen&#233;ant plus tard.</French>
+		<French>Chaque civilisation a des modificateurs cach&#233;s qui influent sur sa croissance. Ainsi, les civilisations modernes ne sont pas d&#233;savantag&#233;es par leur d&#233;part tardif.</French>
 		<German>Jede Zivilisation verf&#252;gt &#252;ber verborgene Modifikatoren, die ihr Wachstum beeinflussen. Auf diese Weise werden auch moderne Zivilisationen trotz ihres sp&#228;teren Spielstarts nicht benachteiligt.</German>
 		<Italian>Ogni civilt&#224; ha dei modificatori nascosti che ne influenzano la crescita. In questo modo le civilt&#224; moderne non sono svantaggiate dall'avvio in ritardo.</Italian>
 		<Spanish>Todas las civilizaciones tienen modificadores ocultos que afectan a su crecimiento. De este modo, el inicio tard&#237;o de las civilizaciones modernas no constituye una desventaja.</Spanish>
@@ -157,118 +157,118 @@
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_18</Tag>
 		<English>You can declare war on independent states and minor civs simply by moving your units into their territory.</English>
-		<French>Vous ne pouvez d&#233;clarer la guerre aux &#233;tats ind&#233;pendants et aux petites civilisations qu'en envoyant des unit&#233;s sur leur territoire.</French>
+		<French>Vous pouvez d&#233;clarer la guerre aux &#201;tats ind&#233;pendants et aux civilisations mineures simplement en faisant entrer vos unit&#233;s sur leur territoire.</French>
 		<German>Ihr k&#246;nnt unabh&#228;ngigen Staaten und unbedeutenderen Zivilisationen nur dadurch den Krieg erkl&#228;ren, dass Ihr Einheiten in ihr Territorium einmarschieren l&#228;sst.</German>
-		<Italian>Puoi dichiarare guerra agli stati indipendenti e alle civilt&#224; minori solo facendo entrare le tue unit&#224; nel loro territorio.</Italian>
+		<Italian>Puoi dichiarare guerra agli stati indipendenti e alle civilt&#224; minori semplicemente facendo entrare le tue unit&#224; nel loro territorio.</Italian>
 		<Spanish>Puedes declarar la guerra a estados independientes y civilizaciones menores si mueves tus unidades a su territorio.</Spanish>
 		<Portuguese>You can declare war on independent states and minor civs simply by moving your units into their territory.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_19</Tag>
 		<English>You can become a colonial power by building colonial projects and establishing monopoly over exotic goods.</English>
-		<French></French>
+		<French>Vous pouvez devenir une puissance coloniale en construisant des projets coloniaux et en &#233;tablissant un monopole sur les marchandises exotiques.</French>
 		<German>Ihr k&#246;nnt Kolonialmacht werden indem ihr Kolonialprojekte erstellt und Monopole &#252;ber exotische Waren aufbaut.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Puoi diventare una potenza coloniale costruendo progetti coloniali e ottenendo il monopolio delle merci esotiche.</Italian>
+		<Spanish>Puedes convertirte en una potencia colonial construyendo proyectos coloniales y monopolizando las mercanc&#237;as ex&#243;ticas.</Spanish>
 		<Portuguese>You can become a colonial power by building colonial projects and establishing monopoly over exotic goods.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_20</Tag>
 		<English>Merchant Republic is a great Civic, for a peaceful commercial Empire.</English>
-		<French></French>
+		<French>La R&#233;publique marchande est un excellent r&#233;gime pour un empire commer&#231;ant et pacifique.</French>
 		<German>Die Handelsrepublik ist f&#252;r friedfertige kommerzielle Reiche eine gro&#223;artige Gesellchaftsform.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>La Repubblica mercantile &#232; un ottimo ordinamento per un impero commerciale e pacifico.</Italian>
+		<Spanish>La Rep&#250;blica mercantil es un excelente principio para un imperio comercial y pac&#237;fico.</Spanish>
 		<Portuguese>Merchant Republic is a great Civic, for a peaceful commercial Empire.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_21</Tag>
 		<English>Combining certain civics will improve or harm the stability of your empire.</English>
-		<French>La combinaison de certaines doctrines peut am&#233;liorer ou r&#233;duire la stabilit&#233; de votre empire.</French>
-		<German>Die Kombination bestimmter Staatsformen kann die Stabilit&#228;t Eurer Zivilisation verbessern oder auch beeintr&#228;chtigen.</German>
-		<Italian>Combinare alcune forme di governo pu&#242; migliorare o peggiorare la stabilit&#224; del tuo impero.</Italian>
+		<French>Certaines combinaisons de r&#233;gimes am&#233;liorent ou r&#233;duisent la stabilit&#233; de votre empire.</French>
+		<German>Die Kombination bestimmter Sozialformen kann die Stabilit&#228;t Eurer Zivilisation verbessern oder auch beeintr&#228;chtigen.</German>
+		<Italian>Combinare certi ordinamenti migliora o peggiora la stabilit&#224; del tuo impero.</Italian>
 		<Spanish>Al combinar algunos principios mejorar&#225;s o perjudicar&#225;s la estabilidad de tu imperio.</Spanish>
 		<Portuguese>Combining certain civics will improve or harm the stability of your empire.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_22</Tag>
 		<English>Keep track of the current year, this mod spans from 500 AD to 1800 AD in 500 turns.</English>
-		<French></French>
+		<French>Gardez un oeil sur l'ann&#233;e en cours : ce mod s'&#233;tend de 500 &#224; 1800 ap. J.-C. en 500 tours.</French>
 		<German>Behaltet das aktuelle Jahr im Auge, diese Mod erstreckt sich von 500 n.Chr. bis 1800 n.Chr. in 500 Runden.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Tieni d'occhio l'anno in corso: questa mod va dal 500 al 1800 d.C. in 500 turni.</Italian>
+		<Spanish>Vigila el a&#241;o actual: este mod abarca del 500 al 1800 d.C. en 500 turnos.</Spanish>
 		<Portuguese>Keep track of the current year, this mod spans from 500 AD to 1800 AD in 500 turns.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_23</Tag>
 		<English>Remember that you can always take control of a newborn civ if you don't like the civilization you started with. You can also use this feature to play from 500AD even when you want to pick a civ that starts later on.</English>
-		<French>N'oubliez pas que vous pouvez toujours prendre le contr&#233;le d'une civilisation &#233;mergente, si la civilisation avec laquelle vous avez commenc&#233; ne vous pla&#233;t pas. Vous pouvez aussi utiliser cette option pour jouer &#233; partir de 3000 av. J.-C., m&#233;me si vous voulez choisir une civilisation qui commence plus tard.</French>
-		<German>Beachtet, dass Ihr jederzeit eine neu entstandene Zivilisation &#252;bernehmen k&#246;nnt, wenn Ihr mit der Zivilisation, die Ihr zuerst gew&#228;hlt habt, nicht zufrieden seid. Ihr k&#246;nen diese M&#246;glichkeit auch nutzen, um bereits ab dem Jahr 500 n.Chr. zu spielen, obwohl Ihr eigentlich eine Zivilisation ausgesucht habt, die erst sp&#228;ter im Spiel startet.</German>
-		<Italian>Ricorda che puoi sempre assumere il controllo di una civilt&#224; appena sorta, se non ti piace quella con cui hai iniziato. Inoltre puoi usare questa caratteristica per cominciare a giocare dal 3000 a.C. anche se vuoi scegliere una civilt&#224; che comincia pi&#233; tardi.</Italian>
-		<Spanish>Recuerda que siempre puedes asumir el control de una civilizaci&#243;n reciente si no te gusta la civilizaci&#243;n con la que has empezado. Tambi&#233;n puedes aprovechar esta opci&#243;n para jugar desde el a&#241;o 3000 a. C. si deseas jugar con una civilizaci&#243;n que empiece m&#225;s tarde.</Spanish>
+		<French>N'oubliez pas que vous pouvez toujours prendre le contr&#244;le d'une civilisation qui vient de na&#238;tre si celle avec laquelle vous avez commenc&#233; ne vous pla&#238;t pas. Vous pouvez aussi utiliser cette possibilit&#233; pour jouer d&#232;s 500 ap. J.-C., m&#234;me si vous voulez choisir une civilisation qui commence plus tard.</French>
+		<German>Beachtet, dass Ihr jederzeit eine neu entstandene Zivilisation &#252;bernehmen k&#246;nnt, wenn Ihr mit der Zivilisation, die Ihr zuerst gew&#228;hlt habt, nicht zufrieden seid. Ihr k&#246;nnt diese M&#246;glichkeit auch nutzen, um bereits ab dem Jahr 500 n.Chr. zu spielen, obwohl Ihr eigentlich eine Zivilisation ausgesucht habt, die erst sp&#228;ter im Spiel startet.</German>
+		<Italian>Ricorda che puoi sempre assumere il controllo di una civilt&#224; appena sorta, se non ti piace quella con cui hai iniziato. Puoi usare questa possibilit&#224; anche per giocare dal 500 d.C. pur scegliendo una civilt&#224; che compare pi&#249; tardi.</Italian>
+		<Spanish>Recuerda que siempre puedes asumir el control de una civilizaci&#243;n reci&#233;n nacida si no te gusta la civilizaci&#243;n con la que has empezado. Tambi&#233;n puedes aprovechar esta opci&#243;n para jugar desde el a&#241;o 500 d.C. aunque quieras jugar con una civilizaci&#243;n que aparezca m&#225;s tarde.</Spanish>
 		<Portuguese>Remember that you can always take control of a newborn civ if you don't like the civilization you started with. You can also use this feature to play from 500AD even when you want to pick a civ that starts later on.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_24</Tag>
 		<English>Combining Religious Law and Religious Tolerance is not a good idea.</English>
-		<French>Il est d&#233;conseill&#233; d'instaurer la libert&#233; d'expression dans un &#233;tat policier.</French>
-		<German>Die Kombination von Kirchenrecht und Religionsfreiheit ist keine gute Idee.</German>
-		<Italian>Combinare lo stato di polizia con la libert&#224; di parola non &#232; una buona idea.</Italian>
-		<Spanish>Combinar Estado policial y Libertad de expresi&#243;n no es una buena idea.</Spanish>
+		<French>Combiner Droit religieux et Tol&#233;rance religieuse n'est pas une bonne id&#233;e.</French>
+		<German>Die Kombination von Kirchenrecht und Religionsduldung ist keine gute Idee.</German>
+		<Italian>Combinare Diritto religioso e Tolleranza religiosa non &#232; una buona idea.</Italian>
+		<Spanish>Combinar Derecho religioso y Tolerancia religiosa no es una buena idea.</Spanish>
 		<Portuguese>Combining Religious Law and Religious Tolerance is not a good idea.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_25</Tag>
 		<English>In Rhye's and Fall of Civilization and RFC Europe, vassals can declare war.</English>
-		<French>Dans Rhye's and Fall of Civilization, les vassaux peuvent d&#233;clarer la guerre.</French>
+		<French>Dans Rhye's and Fall of Civilization et RFC Europe, les vassaux peuvent d&#233;clarer la guerre.</French>
 		<German>In Rhye's and Fall of Civilization und RFC Europe k&#246;nnen Vasallenstaaten Kriegserkl&#228;rungen ausgeben.</German>
-		<Italian>In Rhye's and Fall i vassalli possono dichiarare guerra.</Italian>
-		<Spanish>Los vasallos pueden declarar una guerra en Rhye's and Fall of Civilization.</Spanish>
+		<Italian>In Rhye's and Fall of Civilization e RFC Europe i vassalli possono dichiarare guerra.</Italian>
+		<Spanish>En Rhye's and Fall of Civilization y RFC Europe, los vasallos pueden declarar la guerra.</Spanish>
 		<Portuguese>In Rhye's and Fall of Civilization and RFC Europe, vassals can declare war.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_26</Tag>
-		<English>In Rhye's and Fall of Civilization and RFC Europe, movement through ocean tiles costs 1/2 movement point.</English>
-		<French>Dans Rhye's and Fall of Civilization, les d&#233;placements sur les cases d'oc&#233;an co&#233;tent &#189; point de mouvement.</French>
-		<German>In Rhye's and Fall of Civilization und RFC Europe kostet die Fortbewegung auf Ozean-Gel&#228;ndefeldern &#189; Fortbewegungspunkt.</German>
-		<Italian>In Rhye's and Fall il movimento nelle caselle oceaniche costa &#233; punto movimento.</Italian>
-		<Spanish>En Rhye's and Fall of Civilization el movimiento a trav&#233;s de casillas de oc&#233;ano cuesta medio punto de movimiento.</Spanish>
-		<Portuguese>In Rhye's and Fall of Civilization and RFC Europe, movement through ocean tiles costs 1/2 movement point.</Portuguese>
+		<English>In Rhye's and Fall of Civilization and RFC Europe, movement through ocean tiles costs 1/2[ICON_MOVES].</English>
+		<French>Dans Rhye's and Fall of Civilization et RFC Europe, les d&#233;placements sur les cases d'oc&#233;an co&#251;tent 1/2[ICON_MOVES].</French>
+		<German>In Rhye's and Fall of Civilization und RFC Europe kostet die Fortbewegung auf Ozean-Gel&#228;ndefeldern &#189;[ICON_MOVES].</German>
+		<Italian>In Rhye's and Fall of Civilization e RFC Europe il movimento sulle caselle di oceano costa 1/2[ICON_MOVES].</Italian>
+		<Spanish>En Rhye's and Fall of Civilization y RFC Europe, el movimiento por casillas de oc&#233;ano cuesta 1/2[ICON_MOVES].</Spanish>
+		<Portuguese>In Rhye's and Fall of Civilization and RFC Europe, movement through ocean tiles costs 1/2[ICON_MOVES].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_27</Tag>
 		<English>In Rhye's and Fall of Civilization and RFC Europe, the max income from a shrine is 20 gold per turn.</English>
-		<French>Dans Rhye's and Fall of Civilization, le revenu maximum d'un sanctuaire est de 20 pi&#233;ces d'or par tour.</French>
+		<French>Dans Rhye's and Fall of Civilization et RFC Europe, le revenu maximal d'un sanctuaire est de 20 pi&#232;ces d'or par tour.</French>
 		<German>In Rhye's and Fall of Civilization und RFC Europe betr&#228;gt das maximale Einkommen durch Schreine 20 Gold pro Runde.</German>
-		<Italian>In Rhye's and Fall l'entrata massima da un santuario &#232; di 20 oro per turno.</Italian>
-		<Spanish>En Rhye's and Fall of Civilization los ingresos m&#225;ximos de un santuario o corporaci&#243;n son de 20 monedas por turno.</Spanish>
+		<Italian>In Rhye's and Fall of Civilization e RFC Europe l'entrata massima di un santuario &#232; di 20 monete d'oro per turno.</Italian>
+		<Spanish>En Rhye's and Fall of Civilization y RFC Europe, los ingresos m&#225;ximos de un santuario son de 20 monedas de oro por turno.</Spanish>
 		<Portuguese>In Rhye's and Fall of Civilization and RFC Europe, the max income from a shrine is 20 gold per turn.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_28</Tag>
 		<English>RFC Europe introduces many wonders which correspond to the time period and the nations not included in standard Civilization.</English>
-		<French></French>
+		<French>RFC Europe ajoute de nombreuses merveilles propres &#224; l'&#233;poque et aux nations absentes de Civilization standard.</French>
 		<German>RFC Europe f&#252;hrt viele zetigen&#246;ssischen Wunder und Zivilisationen ein, die im normalen Civilization nicht vorhanden sind</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>RFC Europe introduce molte meraviglie dell'epoca e delle nazioni non presenti nel Civilization standard.</Italian>
+		<Spanish>RFC Europe a&#241;ade muchas maravillas propias de la &#233;poca y de las naciones que no aparecen en el Civilization est&#225;ndar.</Spanish>
 		<Portuguese>RFC Europe introduces many wonders which correspond to the time period and the nations not included in standard Civilization.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_29</Tag>
 		<English>In RFC Europe, vassal states are enabled by the discovery of the Vassalage tech.</English>
-		<French></French>
+		<French>Dans RFC Europe, les &#201;tats vassaux deviennent possibles avec la d&#233;couverte de la technologie Vassalit&#233;.</French>
 		<German>In RFC Europe werden Vasallenstaaten durch die Entdeckung von Vasallentum freigeschaltet.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>In RFC Europe gli Stati vassalli diventano possibili con la scoperta della tecnologia Vassallaggio.</Italian>
+		<Spanish>En RFC Europe los Estados vasallos se habilitan al descubrir la tecnolog&#237;a Vasallaje.</Spanish>
 		<Portuguese>In RFC Europe, vassal states are enabled by the discovery of the Vassalage tech.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_30</Tag>
 		<English>While in RFC you can hire out one of your units as a Mercenary and another civ may hire it, this feature is disabled in RFCE. In our mod all potential mercenaries come from a global mercenary pool instead.</English>
-		<French>Vous pouvez louer les services de l'une de vos unit&#233;s comme mercenaire. Pour cela, cliquez sur la main dans sa fen&#233;tre d'action. Une autre civilisation pourra alors l'engager.</French>
+		<French>Dans RFC, vous pouvez louer l'une de vos unit&#233;s comme mercenaire pour qu'une autre civilisation l'engage, mais cette fonction est d&#233;sactiv&#233;e dans RFCE. Dans notre mod, tous les mercenaires potentiels viennent plut&#244;t d'une r&#233;serve mondiale de mercenaires.</French>
 		<German>Ihr k&#246;nnt eine Eurer Einheiten als S&#246;ldner verdingen, indem Ihr den Button mit dem Hand-Symbol im Einheitenaktionsmen&#252; anklickt. Anschlie&#223;end kann sie von anderen Zivilisationen angeheuert werden.</German>
-		<Italian>Puoi affittare una delle tue unit&#224; come mercenari cliccando sul pulsante con il simbolo della mano, nell'interfaccia delle azioni delle unit&#224;. Potrebbe essere ingaggiata da un'altra civilt&#224;.</Italian>
-		<Spanish>Puedes alquilar los servicios de una de tus unidades como mercenaria si haces clic en el s&#237;mbolo de la mano de la interfaz de acciones de la unidad. Otra civilizaci&#243;n podr&#237;a contratarla.</Spanish>
+		<Italian>In RFC puoi affittare una delle tue unit&#224; come mercenario e un'altra civilt&#224; pu&#242; assoldarla, ma questa funzione &#232; disattivata in RFCE. Nella nostra mod tutti i potenziali mercenari provengono invece da una riserva globale di mercenari.</Italian>
+		<Spanish>En RFC puedes alquilar una de tus unidades como mercenaria para que otra civilizaci&#243;n la contrate, pero esta funci&#243;n est&#225; desactivada en RFCE. En nuestro mod, todos los mercenarios posibles proceden en cambio de una reserva global de mercenarios.</Spanish>
 		<Portuguese>While in RFC you can hire out one of your units as a Mercenary and another civ may hire it, this feature is disabled in RFCE. In our mod all potential mercenaries come from a global mercenary pool instead.</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -277,67 +277,67 @@
 		<French>Si le mod vous pla&#238;t et que vous avez des id&#233;es pour l'am&#233;liorer, ou simplement un bug &#224; signaler, pensez &#224; consulter le forum de d&#233;veloppement sur CivFanatics.com.</French>
 		<German>Wenn Ihr die Mod m&#246;gt und Verbesserungsvorschl&#228;ge habt oder einen Bug melden wollt, besucht das Entwicklerforum unter CivFanatics.com.</German>
 		<Italian>Se ti piace questo mod e hai delle idee per migliorarlo, o anche se devi semplicemente segnalare un problema, assicurati di controllare il forum di sviluppo su CivFanatics.com.</Italian>
-		<Spanish>Si te gusta el mod y tienes ideas para mejorarlo o has encontrado alg&#233;n error del que informar, visita el foro de dise&#241;o en CivFanatics.com.</Spanish>
+		<Spanish>Si tienes un error que informar, ideas para mejorar el mod o simplemente te gusta RFCE, no dejes de visitar el foro de desarrollo en CivFanatics.com.</Spanish>
 		<Portuguese>If you have have a bug to report, have any ideas how to improve the mod, or just simply like RFCE, make sure to check out the development forum at CivFanatics.com.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_32</Tag>
 		<English>If it's been a while since the last time you got an updated version of the mod, make sure to check CivFanatics.com for a new version. The mod is in active development, and updates are uploaded often. Every update is full of fixes and new features.</English>
-		<French>Si votre version du mod commence &#233; dater, rendez-vous sur CivFanatics.com pour t&#233;l&#233;charger une version mise &#233; jour. Le mod est en plein d&#233;veloppement et b&#233;n&#233;ficie de mises &#233; jour fr&#233;quentes. Chaque mise &#233; jour apporte une multitude de corrections et de nouvelles options.</French>
+		<French>Si cela fait un moment que vous n'avez pas r&#233;cup&#233;r&#233; de version &#224; jour du mod, consultez CivFanatics.com pour en trouver une nouvelle. Le mod est en d&#233;veloppement actif et des mises &#224; jour sont publi&#233;es souvent. Chaque mise &#224; jour apporte de nombreuses corrections et nouveaut&#233;s.</French>
 		<German>Wenn es schon eine Weile her ist, seit Ihr das letzte Mod-Update installiert habt, besucht CivFanatics.com, um eine neuere Version herunterzuladen. Bei diesem Mod handelt es sich um ein aktives Entwicklungsprojekt und dementsprechend h&#228;ufig werden neue Updates bereitgestellt, von denen jedes zahlreiche Fixes und neue Features enth&#228;lt.</German>
 		<Italian>Se &#232; passato un po' di tempo dall'ultima volta che hai scaricato una versione aggiornata del mod, assicurati di controllare su CivFanatics.com se ce n'&#232; una nuova. Il mod &#232; in continuo sviluppo e spesso vengono caricati degli aggiornamenti, ognuno dei quali &#232; pieno di novit&#224; e risolve i problemi di quelli precedenti.</Italian>
-		<Spanish>Si ya hace tiempo que conseguiste tu &#233;ltima versi&#243;n actualizada del mod, visita CivFanatics.com para ver si hay alguna nueva. El mod est&#225; en continuo desarrollo, por lo que las actualizaciones son frecuentes. Todas las actualizaciones incluyen nuevas caracter&#237;sticas y soluciones de errores.</Spanish>
+		<Spanish>Si hace tiempo que no consigues una versi&#243;n actualizada del mod, visita CivFanatics.com para ver si hay una nueva. El mod est&#225; en desarrollo activo y las actualizaciones se publican a menudo. Cada actualizaci&#243;n trae muchas correcciones y novedades.</Spanish>
 		<Portuguese>If it's been a while since the last time you got an updated version of the mod, make sure to check CivFanatics.com for a new version. The mod is in active development, and updates are uploaded often. Every update is full of fixes and new features.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_33</Tag>
 		<English>Creating an enormous empire may seem tempting, but you have to be very careful not to let your expansion destabilize your empire! The Expansion Civics can help with that.</English>
-		<French>Cr&#233;er un empire gigantesque peut sembler tentant, mais vous devez veiller &#233; ce que votre expansion territoriale n'entra&#233;ne pas d''instabilit&#233; ! La doctrine Expansion peut vous faciliter la t&#233;che.</French>
-		<German>Es mag verlockend erscheinen, ein riesiges Imperium aufzubauen, dennoch sollten Ihr darauf achten, dass Eure Expansionsbestrebung nicht zu einer Destabilisierung Eurer Zivilisation f&#252;hrt! Expansiv orientierte Staatsformen k&#246;nnen dabei sicherlich hilfreich sein.</German>
-		<Italian>Potr&#224; anche sembrare una buona idea, creare un impero enorme, ma devi stare attento a non lasciare che la tua espansione destabilizzi l'impero! La forma di governo espansione ti pu&#242; aiutare.</Italian>
+		<French>Cr&#233;er un empire gigantesque peut sembler tentant, mais veillez bien &#224; ce que votre expansion ne d&#233;stabilise pas votre empire ! Les r&#233;gimes d'Expansion peuvent vous y aider.</French>
+		<German>Es mag verlockend erscheinen, ein riesiges Imperium aufzubauen, dennoch solltet Ihr darauf achten, dass Eure Expansionsbestrebung nicht zu einer Destabilisierung Eurer Zivilisation f&#252;hrt! Sozialformen der Expansion k&#246;nnen dabei helfen.</German>
+		<Italian>Creare un impero enorme pu&#242; sembrare allettante, ma devi stare molto attento a non lasciare che l'espansione destabilizzi il tuo impero! Gli ordinamenti di Espansione possono aiutarti.</Italian>
 		<Spanish>Crear un imperio enorme puede ser tentador, pero debes tener cuidado para que tu expansi&#243;n no lo desestabilice. Los principios de expansi&#243;n te ayudar&#225;n a conseguirlo.</Spanish>
 		<Portuguese>Creating an enormous empire may seem tempting, but you have to be very careful not to let your expansion destabilize your empire! The Expansion Civics can help with that.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_34</Tag>
 		<English>Check the files in the Reference folder for details on some of the new features in RFCE.</English>
-		<French></French>
+		<French>Consultez les fichiers du dossier Reference pour plus de d&#233;tails sur certaines nouveaut&#233;s de RFCE.</French>
 		<German>Schaut euch die Dateien im Reference Verzeichnis an um Details und Eigenschaften von RFC Europe zu erhalten</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>Consulta i file nella cartella Reference per i dettagli su alcune novit&#224; di RFCE.</Italian>
+		<Spanish>Consulta los archivos de la carpeta Reference para conocer detalles de algunas novedades de RFCE.</Spanish>
 		<Portuguese>Check the files in the Reference folder for details on some of the new features in RFCE.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_35</Tag>
 		<English>In Rhye's and Fall of Civilization and RFC Europe, camera flying mode hotkey has changed to [CTRL + F].</English>
-		<French>Dans Rhye's and Fall of Civilization, le raccourci pour activer la cam&#233;ra libre est [CTRL + F].</French>
+		<French>Dans Rhye's and Fall of Civilization et RFC Europe, le raccourci du mode cam&#233;ra libre est devenu [CTRL + F].</French>
 		<German>In Rhye's and Fall of Civilization und RFC Europe ist die Schnelltaste f&#252;r den Kameraflugmodus [STRG + F]</German>
-		<Italian>In Rhye's and Fall la combinazione di tasti per la selezione rapida della visuale dall'alto &#232; diventata [CTRL + F]</Italian>
-		<Spanish>En Rhye's and Fall of Civilization se ha cambiado el atajo de teclado para la c&#225;mara a&#233;rea a [CTRL + F].</Spanish>
+		<Italian>In Rhye's and Fall of Civilization e RFC Europe il tasto rapido della visuale libera &#232; diventato [CTRL + F].</Italian>
+		<Spanish>En Rhye's and Fall of Civilization y RFC Europe, el atajo de teclado del modo de c&#225;mara a&#233;rea ha cambiado a [CTRL + F].</Spanish>
 		<Portuguese>In Rhye's and Fall of Civilization and RFC Europe, camera flying mode hotkey has changed to [CTRL + F].</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_36</Tag>
 		<English>RFC Europe has many new terrain types and resources, to be able to better represent medieval Europe in the mod.</English>
-		<French></French>
+		<French>RFC Europe ajoute de nombreux terrains et ressources pour mieux repr&#233;senter l'Europe m&#233;di&#233;vale.</French>
 		<German>RFC Europe beinhaltet viele neuen Landschaftstypen und Resourcen</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>RFC Europe aggiunge molti nuovi terreni e risorse per rappresentare meglio l'Europa medievale.</Italian>
+		<Spanish>RFC Europe a&#241;ade muchos terrenos y recursos nuevos para representar mejor la Europa medieval.</Spanish>
 		<Portuguese>RFC Europe has many new terrain types and resources, to be able to better represent medieval Europe in the mod.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_37</Tag>
 		<English>RFC Europe has a completely reworked mod-specific technology tree, with lots of new techs from the Middle Ages.</English>
-		<French></French>
+		<French>RFC Europe poss&#232;de un arbre technologique enti&#232;rement refait, avec de nombreuses technologies nouvelles du Moyen &#194;ge.</French>
 		<German>RFC Europe besitzt einen vollst&#228;ndig &#252;berarbeiteten Technologiebaum</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>RFC Europe ha un albero tecnologico completamente rifatto, con molte nuove tecnologie del Medioevo.</Italian>
+		<Spanish>RFC Europe tiene un &#225;rbol tecnol&#243;gico completamente rehecho, con muchas tecnolog&#237;as nuevas de la Edad Media.</Spanish>
 		<Portuguese>RFC Europe has a completely reworked mod-specific technology tree, with lots of new techs from the Middle Ages.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_38</Tag>
 		<English>If you attempt to stop the growth of newborn civs, some of your units will flip to their side.</English>
-		<French>Si vous tentez d'arr&#233;ter le d&#233;veloppement d'une civilisation &#233;mergente, certaines de vos unit&#233;s se rangeront de son c&#233;t&#233;.</French>
+		<French>Si vous tentez d'arr&#234;ter la croissance des civilisations naissantes, certaines de vos unit&#233;s passeront de leur c&#244;t&#233;.</French>
 		<German>Wenn Ihr versucht, das Wachstum neu entstandener Zivilisationen zu behindern, werden einige Eurer Einheiten die Seiten wechseln.</German>
 		<Italian>Se provi a fermare la crescita delle civilt&#224; appena nate, alcune delle tue unit&#224; passeranno dalla loro parte.</Italian>
 		<Spanish>Si intentas frenar el crecimiento de civilizaciones recientes, algunas de tus unidades se unir&#225;n a ellas.</Spanish>
@@ -346,37 +346,37 @@
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_39</Tag>
 		<English>RFC Europe has several new unit types which significantly change the combat mechanics.</English>
-		<French>Dans Rhye's and Fall of Civilization, les effets de beaucoup de merveilles ont &#233;t&#233; modifi&#233;s.</French>
+		<French>RFC Europe ajoute plusieurs nouveaux types d'unit&#233;s qui modifient sensiblement les m&#233;canismes de combat.</French>
 		<German>RFC Europe enth&#228;lt mehrere neue Einheitentypen die die Kampfmechanik ver&#228;ndern.</German>
-		<Italian>In Rhye's and Fall sono stati cambiati gli effetti di molte Grandi Meraviglie.</Italian>
-		<Spanish>En Rhye's and Fall of Civilization se han cambiado los efectos de muchas maravillas.</Spanish>
+		<Italian>RFC Europe ha diversi nuovi tipi di unit&#224; che cambiano in modo significativo le meccaniche di combattimento.</Italian>
+		<Spanish>RFC Europe tiene varios tipos de unidades nuevos que cambian notablemente las mec&#225;nicas de combate.</Spanish>
 		<Portuguese>RFC Europe has several new unit types which significantly change the combat mechanics.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_40</Tag>
-		<English>You can do religious persecutions with the Prosecutor unit. Having many foreign religions in your cities will hurt your stability severely, so use them!</English>
-		<French>Les unit&#233;s militaires azt&#233;ques peuvent asservir les unit&#233;s ennemies vaincues.</French>
-		<German>Ihr k&#246;nnt relig&#246;se Verfolgungen mit einem Inquisitor durchf&#252;hren</German>
-		<Italian>Le unit&#224; militari azteche possono schiavizzare le unit&#224; nemiche sconfitte.</Italian>
-		<Spanish>Las unidades militares aztecas pueden esclavizar a las unidades enemigas derrotadas.</Spanish>
-		<Portuguese>You can do religious persecutions with the Prosecutor unit. Having many foreign religions in your cities will hurt your stability severely, so use them!</Portuguese>
+		<English>You can purge religions with the Inquisitor. Having many foreign religions in your cities will hurt your stability severely, so use them!</English>
+		<French>Vous pouvez chasser des religions avec l'inquisiteur. Beaucoup de religions &#233;trang&#232;res dans vos villes nuisent gravement &#224; votre stabilit&#233; : servez-vous-en !</French>
+		<German>Mit Inquisitoren k&#246;nnt Ihr Religionen vertreiben. Viele fremde Religionen in Euren St&#228;dten schaden Eurer Stabilit&#228;t erheblich, also setzt sie ein!</German>
+		<Italian>Puoi eliminare le religioni con l'inquisitore. Molte religioni straniere nelle tue citt&#224; danneggiano gravemente la stabilit&#224;: usalo!</Italian>
+		<Spanish>Puedes purgar religiones con el inquisidor. Tener muchas religiones extranjeras en tus ciudades perjudica gravemente tu estabilidad: &#161;&#250;salo!</Spanish>
+		<Portuguese>You can purge religions with the Inquisitor. Having many foreign religions in your cities will hurt your stability severely, so use them!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_41</Tag>
 		<English>Moorland is a new type of terrain in RFC Europe, with limited ability to be worked on.</English>
-		<French></French>
+		<French>La lande est un nouveau type de terrain de RFC Europe, peu exploitable.</French>
 		<German>Das Moor ist eine neue Gel&#228;ndeform mit begrenzter Bearbeitungsm&#246;glichkeit.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<Italian>La brughiera &#232; un nuovo tipo di terreno di RFC Europe, poco sfruttabile.</Italian>
+		<Spanish>El p&#225;ramo es un nuevo tipo de terreno de RFC Europe, poco aprovechable.</Spanish>
 		<Portuguese>Moorland is a new type of terrain in RFC Europe, with limited ability to be worked on.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_42</Tag>
 		<English>Light cavalry are fast and have high withdrawal rates; use them to pillage land and to harass the enemy.</English>
-		<French></French>
-		<German>Leichte Kavalerie ist schnell und besitze eine hohe R&#252;ckzugsm&#246;glichkeit; benutzt sie um Land zu pl&#252;ndern und den Feind zu schikanieren.</German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>La cavalerie l&#233;g&#232;re est rapide et se retire souvent ; utilisez-la pour piller et harceler l'ennemi.</French>
+		<German>Leichte Reiterei ist schnell und zieht sich oft aus K&#228;mpfen zur&#252;ck; setzt sie ein, um Land zu pl&#252;ndern und den Feind zu zerm&#252;rben.</German>
+		<Italian>La cavalleria leggera &#232; veloce e si ritira spesso; usala per saccheggiare e molestare il nemico.</Italian>
+		<Spanish>La caballer&#237;a ligera es r&#225;pida y se retira a menudo; &#250;sala para saquear y hostigar al enemigo.</Spanish>
 		<Portuguese>Light cavalry are fast and have high withdrawal rates; use them to pillage land and to harass the enemy.</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -384,8 +384,8 @@
 		<English>If you feel you are too tired to keep playing, there's always coffee...</English>
 		<French>Si vous &#234;tes trop fatigu&#233; pour continuer, il y a toujours le caf&#233;...</French>
 		<German>Falls Ihr zu m&#252;de seid um weiterzuspielen, es gibt immer Kaffee...</German>
-		<Italian>Se siete stanchi di continuare a giocare, c'&#232; sempre il caff&#232;...</Italian>
-		<Spanish>Si usted est&#225; cansado de seguir jugando, siempre hay caf&#233;...</Spanish>
+		<Italian>Se sei troppo stanco per continuare a giocare, c'&#232; sempre il caff&#232;...</Italian>
+		<Spanish>Si est&#225;s demasiado cansado para seguir jugando, siempre queda el caf&#233;...</Spanish>
 		<Portuguese>If you feel you are too tired to keep playing, there's always coffee...</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -393,351 +393,360 @@
 		<English>Keep in mind that snacks are only good in moderation!</English>
 		<French>Les en-cas sont &#224; consommer avec mod&#233;ration.</French>
 		<German>Snacks in Ma&#223;en schaden nicht!</German>
-		<Italian>Gli spuntini sono buoni con moderazione.</Italian>
-		<Spanish>Las meriendas son buenas en la moderaci&#243;n.</Spanish>
+		<Italian>Ricorda che gli spuntini vanno bene solo con moderazione!</Italian>
+		<Spanish>&#161;Recuerda que los tentempi&#233;s solo son buenos con moderaci&#243;n!</Spanish>
 		<Portuguese>Keep in mind that snacks are only good in moderation!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_45</Tag>
 		<English>In RFC Europe, the map is divided into historical provinces, which determine AI wars, your stability and historical goals. To see the name of a province, just hover your pointer over a map tile.</English>
-		<French>In RFC Europe, the map is divided into historical provinces, which determine AI wars, your stability and historical goals. To see the name of a province, just hover your pointer over a map tile.</French>
-		<German>In RFC Europe ist die Landkarte in historische Provinzen eingeteilt, die KI Kriege, die Stabilit&#228;t und historische Siegbedingungen festlegen. Um den Namen der Provinz zu sehen, bewegt Ihr den Mauszeiger &#252;ber ein Feld der Landkarte.</German>
-		<Italian>In RFC Europe, the map is divided into historical provinces, which determine AI wars, your stability and historical goals. To see the name of a province, just hover your pointer over a map tile.</Italian>
-		<Spanish>In RFC Europe, the map is divided into historical provinces, which determine AI wars, your stability and historical goals. To see the name of a province, just hover your pointer over a map tile.</Spanish>
+		<French>Dans RFC Europe, la carte est divis&#233;e en provinces historiques, qui d&#233;terminent les guerres de l'IA, votre stabilit&#233; et vos objectifs historiques. Pour voir le nom d'une province, survolez une case de la carte avec le pointeur.</French>
+		<German>In RFC Europe ist die Landkarte in historische Provinzen eingeteilt, die KI Kriege, die Stabilit&#228;t und historische Siegbedingungen festlegen. Um den Namen der Provinz zu sehen, bewegt Ihr den Mauszeiger &#252;ber ein Gel&#228;ndefeld.</German>
+		<Italian>In RFC Europe la mappa &#232; divisa in province storiche, che determinano le guerre dell'IA, la tua stabilit&#224; e gli obiettivi storici. Per vedere il nome di una provincia, passa il puntatore su una casella della mappa.</Italian>
+		<Spanish>En RFC Europe el mapa est&#225; dividido en provincias hist&#243;ricas, que determinan las guerras de la IA, tu estabilidad y tus objetivos hist&#243;ricos. Para ver el nombre de una provincia, pasa el puntero sobre una casilla del mapa.</Spanish>
 		<Portuguese>In RFC Europe, the map is divided into historical provinces, which determine AI wars, your stability and historical goals. To see the name of a province, just hover your pointer over a map tile.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_46</Tag>
 		<English>If you hold down the "Ctrl" key while hovering over the map, you can highlight the provinces' borders.</English>
-		<French>If you hold down the "Ctrl" key while hovering over the map, you can highlight the provinces' borders.</French>
+		<French>Si vous maintenez la touche &#171; Ctrl &#187; en survolant la carte, vous pouvez mettre en &#233;vidence les fronti&#232;res des provinces.</French>
 		<German>Wenn Ihr bei gedr&#252;ckter [Strg]-Taste &#252;ber die Landkarte gleitet, k&#246;nnt Ihr die Provinzgrenzen hervorheben.</German>
-		<Italian>If you hold down the "Ctrl" key while hovering over the map, you can highlight the provinces' borders.</Italian>
-		<Spanish>If you hold down the "Ctrl" key while hovering over the map, you can highlight the provinces' borders.</Spanish>
+		<Italian>Se tieni premuto il tasto "Ctrl" passando sulla mappa, puoi evidenziare i confini delle province.</Italian>
+		<Spanish>Si mantienes pulsada la tecla "Ctrl" al pasar sobre el mapa, puedes resaltar las fronteras de las provincias.</Spanish>
 		<Portuguese>If you hold down the "Ctrl" key while hovering over the map, you can highlight the provinces' borders.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_47</Tag>
 		<English>In order to qualify for "controlling" a province for your historical goals, you need to make sure that all cities in the province are yours, or you own all tiles (by cultural expansion) in the province.</English>
-		<French>In order to qualify for "controlling" a province for your historical goals, you need to make sure that all cities in the province are yours, or you own all tiles (by cultural expansion) in the province.</French>
-		<German>Um eine Provinz f&#252;r eine historische Siegbedingung zu "kontrollieren" m&#252;sst Ihr sicherstellen, dass alle St&#228;dte in dieser Provinz unter Eurer Kontrolle stehen oder Ihr besitzt alle Felder dieser Provinz durch kulturelle Expansion.</German>
-		<Italian>In order to qualify for "controlling" a province for your historical goals, you need to make sure that all cities in the province are yours, or you own all tiles (by cultural expansion) in the province.</Italian>
-		<Spanish>In order to qualify for "controlling" a province for your historical goals, you need to make sure that all cities in the province are yours, or you own all tiles (by cultural expansion) in the province.</Spanish>
+		<French>Pour &#171; contr&#244;ler &#187; une province au sens de vos objectifs historiques, toutes les villes de la province doivent vous appartenir, ou toutes ses cases (par expansion culturelle).</French>
+		<German>Um eine Provinz f&#252;r eine historische Siegbedingung zu "kontrollieren" m&#252;sst Ihr sicherstellen, dass alle St&#228;dte in dieser Provinz unter Eurer Kontrolle stehen oder Ihr besitzt alle Gel&#228;ndefelder dieser Provinz durch kulturelle Expansion.</German>
+		<Italian>Per "controllare" una provincia ai fini degli obiettivi storici, tutte le citt&#224; della provincia devono essere tue, oppure tutte le sue caselle (per espansione culturale).</Italian>
+		<Spanish>Para "controlar" una provincia a efectos de tus objetivos hist&#243;ricos, todas las ciudades de la provincia deben ser tuyas, o todas sus casillas (por expansi&#243;n cultural).</Spanish>
 		<Portuguese>In order to qualify for "controlling" a province for your historical goals, you need to make sure that all cities in the province are yours, or you own all tiles (by cultural expansion) in the province.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_48</Tag>
 		<English>Press the "Ctrl" key and hover over a tile to see which Province it is in.</English>
-		<French>Press the "Ctrl" key and hover over a tile to see which Province it is in.</French>
-		<German>Dr&#252;ckt die [Strg]-Taste und bewegt den Mauszeiger &#252;ber die einzelnen Felder um zu sehen um welche Provinz es sich handelt.</German>
-		<Italian>Press the "Ctrl" key and hover over a tile to see which Province it is in.</Italian>
-		<Spanish>Press the "Ctrl" key and hover over a tile to see which Province it is in.</Spanish>
+		<French>Appuyez sur &#171; Ctrl &#187; et survolez une case pour voir dans quelle province elle se trouve.</French>
+		<German>Dr&#252;ckt die [Strg]-Taste und bewegt den Mauszeiger &#252;ber die einzelnen Gel&#228;ndefelder, um zu sehen, um welche Provinz es sich handelt.</German>
+		<Italian>Premi "Ctrl" e passa su una casella per vedere in quale provincia si trova.</Italian>
+		<Spanish>Pulsa "Ctrl" y pasa sobre una casilla para ver en qu&#233; provincia est&#225;.</Spanish>
 		<Portuguese>Press the "Ctrl" key and hover over a tile to see which Province it is in.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_49</Tag>
 		<English>You can easily keep track of the progress of your UHVs in the Victory Screen (F10).</English>
-		<French>You can easily keep track of the progress of your UHVs in the Victory Screen (F10).</French>
+		<French>Vous pouvez suivre facilement la progression de vos objectifs historiques dans l'&#233;cran Victoire (F10).</French>
 		<German>Ihr k&#246;nnt den Forschritt der einzigartigen historischen Siegbedingungen (UHV) leicht im Siegbildschirm (F10) mitverfolgen.</German>
-		<Italian>You can easily keep track of the progress of your UHVs in the Victory Screen (F10).</Italian>
-		<Spanish>You can easily keep track of the progress of your UHVs in the Victory Screen (F10).</Spanish>
+		<Italian>Puoi seguire facilmente i progressi dei tuoi obiettivi storici nella schermata Vittoria (F10).</Italian>
+		<Spanish>Puedes seguir f&#225;cilmente el progreso de tus objetivos hist&#243;ricos en la pantalla de Victoria (F10).</Spanish>
 		<Portuguese>You can easily keep track of the progress of your UHVs in the Victory Screen (F10).</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_50</Tag>
-		<English>Don't let another civilization keep cities in your core territory. It will seriously hurt your stability!</English>
-		<French>Don't let another civilization keep cities in your core territory. It will seriously hurt your stability!</French>
-		<German>Lasst nicht zu dass andere Zivilisationen St&#228;dte in Eurem Kerngebiet besitzen. Es wird Eure Stabilit&#228;t ernsthaft besch&#228;digen!</German>
-		<Italian>Don't let another civilization keep cities in your core territory. It will seriously hurt your stability!</Italian>
-		<Spanish>Don't let another civilization keep cities in your core territory. It will seriously hurt your stability!</Spanish>
-		<Portuguese>Don't let another civilization keep cities in your core territory. It will seriously hurt your stability!</Portuguese>
+		<English>Don't let another civilization keep cities in your core lands. It will seriously hurt your stability!</English>
+		<French>Ne laissez pas une autre civilisation garder des villes dans vos terres centrales. Cela nuit gravement &#224; votre stabilit&#233; !</French>
+		<German>Lasst nicht zu, dass andere Zivilisationen St&#228;dte in Eurem Kernland besitzen. Es wird Eure Stabilit&#228;t ernsthaft besch&#228;digen!</German>
+		<Italian>Non lasciare che un'altra civilt&#224; conservi citt&#224; nelle tue terre centrali. Danneggia gravemente la tua stabilit&#224;!</Italian>
+		<Spanish>No dejes que otra civilizaci&#243;n conserve ciudades en tus tierras centrales. &#161;Perjudica gravemente tu estabilidad!</Spanish>
+		<Portuguese>Don't let another civilization keep cities in your core lands. It will seriously hurt your stability!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_51</Tag>
 		<English>Watch out for minor civs. Their national identity is very high, so you can expect revolts if conquering them!</English>
-		<French>Watch out for minor civs. Their national identity is very high, so you can expect revolts if conquering them!</French>
+		<French>M&#233;fiez-vous des civilisations mineures. Leur identit&#233; nationale est tr&#232;s forte : attendez-vous &#224; des r&#233;voltes si vous les conqu&#233;rez !</French>
 		<German>Achtet auf Kleinzivilisationen. Ihre nationale Identit&#228;t ist sehr hoch, sodass Ihr Revolten erwarten k&#246;nnt wenn Ihr sie erobert!</German>
-		<Italian>Watch out for minor civs. Their national identity is very high, so you can expect revolts if conquering them!</Italian>
-		<Spanish>Watch out for minor civs. Their national identity is very high, so you can expect revolts if conquering them!</Spanish>
+		<Italian>Attento alle civilt&#224; minori. La loro identit&#224; nazionale &#232; molto forte: aspettati rivolte se le conquisti!</Italian>
+		<Spanish>Cuidado con las civilizaciones menores. Su identidad nacional es muy fuerte: &#161;espera revueltas si las conquistas!</Spanish>
 		<Portuguese>Watch out for minor civs. Their national identity is very high, so you can expect revolts if conquering them!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_52</Tag>
 		<English>Golden Ages have an additional benefit in RFC Europe (compared to vanilla RFC): there is no anarchy when you change your civics.</English>
-		<French>Golden Ages have an additional benefit in RFC Europe (compared to vanilla RFC): there is no anarchy when you change your civics.</French>
-		<German>Goldene Zeitalter haben in RFC Europe (verglichen mit RFC) einen zus&#228;tzlichen Vorteil: Ihr k&#246;nnt die Gesellschaftsformen ohne Anarchie wechseln.</German>
-		<Italian>Golden Ages have an additional benefit in RFC Europe (compared to vanilla RFC): there is no anarchy when you change your civics.</Italian>
-		<Spanish>Golden Ages have an additional benefit in RFC Europe (compared to vanilla RFC): there is no anarchy when you change your civics.</Spanish>
+		<French>Les &#226;ges d'or ont un avantage suppl&#233;mentaire dans RFC Europe (par rapport &#224; RFC) : aucune anarchie quand vous changez de r&#233;gime.</French>
+		<German>Goldene Zeitalter haben in RFC Europe (verglichen mit RFC) einen zus&#228;tzlichen Vorteil: Ihr k&#246;nnt die Sozialformen ohne Anarchie wechseln.</German>
+		<Italian>Le et&#224; dell'oro hanno un vantaggio in pi&#249; in RFC Europe (rispetto a RFC): nessuna anarchia quando cambi ordinamento.</Italian>
+		<Spanish>Las edades de oro tienen una ventaja adicional en RFC Europe (frente a RFC): no hay anarqu&#237;a al cambiar de principios.</Spanish>
 		<Portuguese>Golden Ages have an additional benefit in RFC Europe (compared to vanilla RFC): there is no anarchy when you change your civics.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_53</Tag>
 		<English>Watch out for changing civics. Combining the right ones have huge advantages, but do not switch too often. Every turn you spend in anarchy can permanently cause stability points loss!</English>
-		<French>Watch out for changing civics. Combining the right ones have huge advantages, but do not switch too often. Every turn you spend in anarchy can permanently cause stability points loss!</French>
-		<German>Achtet auf den Wechsel der Gesellschaftsformen. Die Richtigen zu kombinieren hat enorme Vorteile, aber wechselt nicht zu oft. Jede Runde in Anarchie kann bis zu 3 Stabilit&#228;tspunkte permanent abziehen.</German>
-		<Italian>Watch out for changing civics. Combining the right ones have huge advantages, but do not switch too often. Every turn you spend in anarchy can permanently cause stability points loss!</Italian>
-		<Spanish>Watch out for changing civics. Combining the right ones have huge advantages, but do not switch too often. Every turn you spend in anarchy can permanently cause stability points loss!</Spanish>
+		<French>Attention aux changements de r&#233;gime. Les bonnes combinaisons apportent d'&#233;normes avantages, mais n'en changez pas trop souvent : chaque tour d'anarchie peut co&#251;ter d&#233;finitivement des points de stabilit&#233; !</French>
+		<German>Achtet auf den Wechsel der Sozialformen. Die Richtigen zu kombinieren hat enorme Vorteile, aber wechselt nicht zu oft. Jede Runde in Anarchie kann bis zu 3 Stabilit&#228;tspunkte permanent abziehen.</German>
+		<Italian>Attento ai cambi di ordinamento. Le combinazioni giuste danno enormi vantaggi, ma non cambiarli troppo spesso: ogni turno di anarchia pu&#242; costare per sempre punti di stabilit&#224;!</Italian>
+		<Spanish>Cuidado al cambiar de principios. Las combinaciones adecuadas dan enormes ventajas, pero no los cambies demasiado a menudo: &#161;cada turno de anarqu&#237;a puede costar puntos de estabilidad para siempre!</Spanish>
 		<Portuguese>Watch out for changing civics. Combining the right ones have huge advantages, but do not switch too often. Every turn you spend in anarchy can permanently cause stability points loss!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_54</Tag>
-		<English>You cannot proclaim a state religion while you are at Paganism. You have to change your civics first, then declare your state religion.</English>
-		<French>You cannot proclaim a state religion while you are at Paganism. You have to change your civics first, then declare your state religion.</French>
-		<German>Ihr k&#246;nnt im Heidentum keine Staatsreligion proklamieren. Ihr m&#252;sst zuerst die Gesellschaftsfrom &#228;ndern und dann die Staatsreligion deklarieren.</German>
-		<Italian>You cannot proclaim a state religion while you are at Paganism. You have to change your civics first, then declare your state religion.</Italian>
-		<Spanish>You cannot proclaim a state religion while you are at Paganism. You have to change your civics first, then declare your state religion.</Spanish>
-		<Portuguese>You cannot proclaim a state religion while you are at Paganism. You have to change your civics first, then declare your state religion.</Portuguese>
+		<English>You cannot proclaim a state religion while you are at Paganism. Change your religion civic first: switching from Paganism to State Religion, Theocracy or Organized Religion lets you adopt one of the religions in your cities as your state religion for free.</English>
+		<French>Vous ne pouvez pas proclamer de religion d'&#201;tat sous le paganisme. Changez d'abord de r&#233;gime religieux : passer du paganisme &#224; Religion d'&#201;tat, Th&#233;ocratie ou Religion organis&#233;e vous permet d'adopter gratuitement comme religion d'&#201;tat l'une des religions de vos villes.</French>
+		<German>Unter Heidentum k&#246;nnt Ihr keine Staatsreligion ausrufen. Wechselt zuerst die Sozialform der Religion: Beim Wechsel vom Heidentum zu Staatsreligion, Theokratie oder Organisierter Religion d&#252;rft Ihr eine der Religionen Eurer St&#228;dte kostenlos zur Staatsreligion erheben.</German>
+		<Italian>Non puoi proclamare una religione di Stato con il paganesimo. Cambia prima l'ordinamento religioso: passare dal paganesimo a Religione di Stato, Teocrazia o Religione organizzata ti permette di adottare gratis come religione di Stato una delle religioni delle tue citt&#224;.</Italian>
+		<Spanish>No puedes proclamar una religi&#243;n de Estado con el paganismo. Cambia primero el principio religioso: pasar del paganismo a Religi&#243;n de Estado, Teocracia o Religi&#243;n organizada te permite adoptar gratis como religi&#243;n de Estado una de las religiones de tus ciudades.</Spanish>
+		<Portuguese>You cannot proclaim a state religion while you are at Paganism. Change your religion civic first: switching from Paganism to State Religion, Theocracy or Organized Religion lets you adopt one of the religions in your cities as your state religion for free.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_55</Tag>
-		<English>It's usually very hard to prosecute a religion from cities where one or more wonders/shrines are tied to this religion. So if you play with Spain and want to win by UHVs, don't feel bad if you raze cities with such wonders.</English>
-		<French>It's usually very hard to prosecute a religion from cities where one or more wonders/shrines are tied to this religion. So if you play with Spain and want to win by UHVs, don't feel bad if you raze cities with such wonders.</French>
-		<German>Ihr k&#246;nnt keine Religion aus einer Stadt verbannen sofern diese Religion an ein oder mehrere Wunder/Schreine gebunden ist. Falls Ihr also mit Spanien spielt und durch UHV gewinnen wollt, habt keine Hemmungen St&#228;dte mit solchen Geb&#228;uden niederzurei&#223;en.</German>
-		<Italian>It's usually very hard to prosecute a religion from cities where one or more wonders/shrines are tied to this religion. So if you play with Spain and want to win by UHVs, don't feel bad if you raze cities with such wonders.</Italian>
-		<Spanish>It's usually very hard to prosecute a religion from cities where one or more wonders/shrines are tied to this religion. So if you play with Spain and want to win by UHVs, don't feel bad if you raze cities with such wonders.</Spanish>
-		<Portuguese>It's usually very hard to prosecute a religion from cities where one or more wonders/shrines are tied to this religion. So if you play with Spain and want to win by UHVs, don't feel bad if you raze cities with such wonders.</Portuguese>
+		<English>It's usually very hard to purge a religion from cities where one or more wonders/shrines are tied to this religion. So if you play with Spain and want to win by UHVs, don't feel bad if you raze cities with such wonders.</English>
+		<French>Il est g&#233;n&#233;ralement tr&#232;s difficile de chasser une religion des villes o&#249; se trouvent des merveilles ou lieux saints qui lui sont li&#233;s. Si vous jouez l'Espagne et visez les objectifs historiques, n'h&#233;sitez pas &#224; raser les villes qui en ont.</French>
+		<German>Eine Religion aus St&#228;dten zu vertreiben, in denen ein oder mehrere Wunder oder Schreine dieser Religion stehen, ist meist sehr schwer. Spielt Ihr also mit Spanien und wollt durch UHV gewinnen, dann scheut Euch nicht, St&#228;dte mit solchen Wundern zu schleifen.</German>
+		<Italian>Di solito &#232; molto difficile eliminare una religione dalle citt&#224; con meraviglie o santuari legati a essa. Se giochi con la Spagna e punti agli obiettivi storici, non farti scrupoli a radere al suolo le citt&#224; che li hanno.</Italian>
+		<Spanish>Suele ser muy dif&#237;cil purgar una religi&#243;n de las ciudades con maravillas o santuarios ligados a ella. Si juegas con Espa&#241;a y buscas los objetivos hist&#243;ricos, no te sientas mal por arrasar las ciudades que los tengan.</Spanish>
+		<Portuguese>It's usually very hard to purge a religion from cities where one or more wonders/shrines are tied to this religion. So if you play with Spain and want to win by UHVs, don't feel bad if you raze cities with such wonders.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_56</Tag>
 		<English>Check out the progress on the colonies as the game advances in the new Colony Information Screen. You can easily find out which colonies are already completed, and what parts of the world is still waiting for you. It's under the 5th tab in the Info Screen (F11).</English>
-		<French>Check out the progress on the colonies as the game advances in the new Colony Information Screen. You can easily find out which colonies are already completed, and what parts of the world is still waiting for you. It's under the 5th tab in the Info Screen (F11).</French>
+		<French>Suivez la progression des colonies au fil de la partie dans l'&#233;cran d'information sur les colonies. Vous verrez quelles colonies sont d&#233;j&#224; achev&#233;es et quelles parties du monde vous attendent encore. Il se trouve dans le 5e onglet de l'&#233;cran Informations (F11).</French>
 		<German>Beobachtet den Fortschritt der Kolonien auf dem neuen Kolonieinformationsbildschirm. Ihr k&#246;nnt sehr einfach ersehen, welche Kolonien bereits erstellt wurden und welche Teile der Welt immer noch auf Euch warten. Der Bildschirm befindet sich im 5. Tab im Informationsbildschirm (F11).</German>
-		<Italian>Check out the progress on the colonies as the game advances in the new Colony Information Screen. You can easily find out which colonies are already completed, and what parts of the world is still waiting for you. It's under the 5th tab in the Info Screen (F11).</Italian>
-		<Spanish>Check out the progress on the colonies as the game advances in the new Colony Information Screen. You can easily find out which colonies are already completed, and what parts of the world is still waiting for you. It's under the 5th tab in the Info Screen (F11).</Spanish>
+		<Italian>Segui i progressi delle colonie durante la partita nella schermata delle colonie. Vedrai quali colonie sono gi&#224; completate e quali parti del mondo ti aspettano ancora. Si trova nella 5a scheda della schermata Informazioni (F11).</Italian>
+		<Spanish>Sigue el progreso de las colonias durante la partida en la pantalla de colonias. Ver&#225;s qu&#233; colonias est&#225;n ya completadas y qu&#233; partes del mundo te esperan todav&#237;a. Est&#225; en la 5.&#170; pesta&#241;a de la pantalla de Informaci&#243;n (F11).</Spanish>
 		<Portuguese>Check out the progress on the colonies as the game advances in the new Colony Information Screen. You can easily find out which colonies are already completed, and what parts of the world is still waiting for you. It's under the 5th tab in the Info Screen (F11).</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_57</Tag>
 		<English>In RFC Europe, some unique mercenaries can only be hired if you have a city in or near their native province.</English>
-		<French>In RFC Europe, some unique mercenaries can only be hired if you have a city in or near their native province.</French>
+		<French>Dans RFC Europe, certains mercenaires uniques ne peuvent &#234;tre engag&#233;s que si vous avez une ville dans leur province d'origine ou &#224; proximit&#233;.</French>
 		<German>In RFC Europe k&#246;nnnen manche S&#246;ldner nur dann angeworben werden, wenn Ihr eine Stadt innerhalb oder in der N&#228;he ihrer Heimatprovinz besitzt.</German>
-		<Italian>In RFC Europe, some unique mercenaries can only be hired if you have a city in or near their native province.</Italian>
-		<Spanish>In RFC Europe, some unique mercenaries can only be hired if you have a city in or near their native province.</Spanish>
+		<Italian>In RFC Europe alcuni mercenari unici si possono assoldare solo se hai una citt&#224; nella loro provincia d'origine o vicino.</Italian>
+		<Spanish>En RFC Europe algunos mercenarios &#250;nicos solo pueden contratarse si tienes una ciudad en su provincia de origen o cerca de ella.</Spanish>
 		<Portuguese>In RFC Europe, some unique mercenaries can only be hired if you have a city in or near their native province.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_58</Tag>
 		<English>Stability can ruin your games if you overexpand. Make sure you build as many stability boosting buildings (Manor House, Courthouse, Castle and Night Watch) as possible in all your cities.</English>
-		<French>Stability can ruin your games if you overexpand. Make sure you build as many stability boosting buildings (Manor House, Courthouse, Castle and Night Watch) as possible in all your cities.</French>
-		<German>Stabilit&#228;t kann Ihre Partie bei &#220;berexpansion ruinieren. Achtet darauf in all Euren St&#228;dten so viele stabilit&#228;tssteigernde Geb&#228;ude (Herrenhaus, Gericht, Burg und Nachtwache) wie nur m&#246;glich zu errichten.</German>
-		<Italian>Stability can ruin your games if you overexpand. Make sure you build as many stability boosting buildings (Manor House, Courthouse, Castle and Night Watch) as possible in all your cities.</Italian>
-		<Spanish>Stability can ruin your games if you overexpand. Make sure you build as many stability boosting buildings (Manor House, Courthouse, Castle and Night Watch) as possible in all your cities.</Spanish>
+		<French>La stabilit&#233; peut ruiner vos parties si vous vous &#233;tendez trop. Construisez autant que possible les b&#226;timents qui donnent de la stabilit&#233; (manoir, tribunal, ch&#226;teau et guet) dans toutes vos villes.</French>
+		<German>Stabilit&#228;t kann Eure Partie bei &#220;berexpansion ruinieren. Achtet darauf in all Euren St&#228;dten so viele stabilit&#228;tssteigernde Geb&#228;ude (Herrenhaus, Gericht, Burg und Nachtwache) wie nur m&#246;glich zu errichten.</German>
+		<Italian>La stabilit&#224; pu&#242; rovinarti la partita se ti espandi troppo. Costruisci il pi&#249; possibile gli edifici che danno stabilit&#224; (casa padronale, palazzo di giustizia, castello e guardia notturna) in tutte le citt&#224;.</Italian>
+		<Spanish>La estabilidad puede arruinar tus partidas si te expandes demasiado. Construye en todas tus ciudades tantos edificios de estabilidad como puedas (casa se&#241;orial, delegaci&#243;n, castillo y ronda nocturna).</Spanish>
 		<Portuguese>Stability can ruin your games if you overexpand. Make sure you build as many stability boosting buildings (Manor House, Courthouse, Castle and Night Watch) as possible in all your cities.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_59</Tag>
 		<English>You cannot trade techs you didn't discover yourself, also your newly discovered techs cannot be traded for 10 turns.</English>
-		<French>You cannot trade techs you didn't discover yourself, also your newly discovered techs cannot be traded for 10 turns.</French>
+		<French>Vous ne pouvez pas &#233;changer les technologies que vous n'avez pas d&#233;couvertes vous-m&#234;me, et vos nouvelles technologies ne sont &#233;changeables qu'apr&#232;s 10 tours.</French>
 		<German>Ihr k&#246;nnt keine Technologien handeln, die Ihr nicht selbst erforscht habt. Auch d&#252;rft Ihr gerade erforschte Technologien in den n&#228;chsten 10 Runden nicht handeln.</German>
-		<Italian>You cannot trade techs you didn't discover yourself, also your newly discovered techs cannot be traded for 10 turns.</Italian>
-		<Spanish>You cannot trade techs you didn't discover yourself, also your newly discovered techs cannot be traded for 10 turns.</Spanish>
+		<Italian>Non puoi scambiare tecnologie che non hai scoperto tu, e le tue nuove tecnologie non si possono scambiare per 10 turni.</Italian>
+		<Spanish>No puedes intercambiar tecnolog&#237;as que no hayas descubierto t&#250;, y tus nuevas tecnolog&#237;as no pueden intercambiarse durante 10 turnos.</Spanish>
 		<Portuguese>You cannot trade techs you didn't discover yourself, also your newly discovered techs cannot be traded for 10 turns.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_60</Tag>
 		<English>Don't be surprised if the AI of small civs value techs surprisingly high: One of the factors modifying your tech costs is the size of your empire.</English>
-		<French>Don't be surprised if the AI of small civs value techs surprisingly high: One of the factors modifying your tech costs is the size of your empire.</French>
+		<French>Ne soyez pas surpris si l'IA des petites civilisations estime les technologies tr&#232;s cher : la taille de votre empire est l'un des facteurs qui modifient vos co&#251;ts de recherche.</French>
 		<German>Seid nicht &#252;berrascht wenn die KI kleiner Zivilisationen Technologien erstaunlich hoch bewerten: Einer der Faktoren, die die Technologiekosten beeinflussen ist die gr&#246;&#223;e Eures Reiches.</German>
-		<Italian>Don't be surprised if the AI of small civs value techs surprisingly high: One of the factors modifying your tech costs is the size of your empire.</Italian>
-		<Spanish>Don't be surprised if the AI of small civs value techs surprisingly high: One of the factors modifying your tech costs is the size of your empire.</Spanish>
+		<Italian>Non sorprenderti se l'IA delle piccole civilt&#224; valuta molto le tecnologie: la dimensione del tuo impero &#232; uno dei fattori che modificano i costi di ricerca.</Italian>
+		<Spanish>No te sorprendas si la IA de las civilizaciones peque&#241;as valora mucho las tecnolog&#237;as: el tama&#241;o de tu imperio es uno de los factores que modifican tus costes de investigaci&#243;n.</Spanish>
 		<Portuguese>Don't be surprised if the AI of small civs value techs surprisingly high: One of the factors modifying your tech costs is the size of your empire.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_61</Tag>
 		<English>In RFC Europe you cannot declare war on newly spawned civs for 5 turns.</English>
-		<French>In RFC Europe you cannot declare war on newly spawned civs for 5 turns.</French>
+		<French>Dans RFC Europe, vous ne pouvez pas d&#233;clarer la guerre &#224; une civilisation nouvellement apparue pendant 5 tours.</French>
 		<German>In RFC Europe k&#246;nnt Ihr neugeborenen Zivilisationen 5 Runden lang keinen Krieg erkl&#228;ren.</German>
-		<Italian>In RFC Europe you cannot declare war on newly spawned civs for 5 turns.</Italian>
-		<Spanish>In RFC Europe you cannot declare war on newly spawned civs for 5 turns.</Spanish>
+		<Italian>In RFC Europe non puoi dichiarare guerra a una civilt&#224; appena nata per 5 turni.</Italian>
+		<Spanish>En RFC Europe no puedes declarar la guerra a una civilizaci&#243;n reci&#233;n aparecida durante 5 turnos.</Spanish>
 		<Portuguese>In RFC Europe you cannot declare war on newly spawned civs for 5 turns.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_62</Tag>
 		<English>You won't get a huge diplo boost just for sharing a religion with another civ. You have to earn faith points in the common religion to be recognized.</English>
-		<French>You won't get a huge diplo boost just for sharing a religion with another civ. You have to earn faith points in the common religion to be recognized.</French>
+		<French>Partager une religion avec une autre civilisation ne vous donne pas &#224; lui seul un grand bonus diplomatique : il faut gagner des points de foi dans la religion commune pour &#234;tre reconnu.</French>
 		<German>Ihr werdet keinen hohen Diplomatiebonus mit einer anderen Zivilisation erhalten nur weil Ihr dieselbe Religion habt. Daf&#252;r m&#252;sst Ihr Glaubenspunkte sammeln.</German>
-		<Italian>You won't get a huge diplo boost just for sharing a religion with another civ. You have to earn faith points in the common religion to be recognized.</Italian>
-		<Spanish>You won't get a huge diplo boost just for sharing a religion with another civ. You have to earn faith points in the common religion to be recognized.</Spanish>
+		<Italian>Condividere una religione con un'altra civilt&#224; non ti d&#224; da solo un grande vantaggio diplomatico: devi guadagnare punti fede nella religione comune per essere riconosciuto.</Italian>
+		<Spanish>Compartir una religi&#243;n con otra civilizaci&#243;n no te da por s&#237; solo una gran ventaja diplom&#225;tica: debes ganar puntos de fe en la religi&#243;n com&#250;n para ser reconocido.</Spanish>
 		<Portuguese>You won't get a huge diplo boost just for sharing a religion with another civ. You have to earn faith points in the common religion to be recognized.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_63</Tag>
 		<English>The scrolling image in the loading screen of RFCE is the Bayeux Tapestry, a nearly 70 metres long and 50 centimetres tall embroidered cloth made in the 1070s, which depicts the events leading up to the Norman conquest of England.</English>
-		<French>The scrolling image in the loading screen of RFCE is the Bayeux Tapestry, a nearly 70 metres long and 50 centimetres tall embroidered cloth made in the 1070s, which depicts the events leading up to the Norman conquest of England.</French>
-		<German>Das Panoramabild im &#214;ffnungsbildschirm von RFC Europe ist der "Teppich von Bayeux" - nur falls Ihr euch wundert.</German>
-		<Italian>The scrolling image in the loading screen of RFCE is the Bayeux Tapestry, a nearly 70 metres long and 50 centimetres tall embroidered cloth made in the 1070s, which depicts the events leading up to the Norman conquest of England.</Italian>
-		<Spanish>The scrolling image in the loading screen of RFCE is the Bayeux Tapestry, a nearly 70 metres long and 50 centimetres tall embroidered cloth made in the 1070s, which depicts the events leading up to the Norman conquest of England.</Spanish>
+		<French>L'image d&#233;filante de l'&#233;cran de chargement de RFCE est la tapisserie de Bayeux, une broderie de pr&#232;s de 70 m&#232;tres de long et 50 centim&#232;tres de haut, r&#233;alis&#233;e dans les ann&#233;es 1070, qui raconte les &#233;v&#233;nements menant &#224; la conqu&#234;te normande de l'Angleterre.</French>
+		<German>Das durchlaufende Bild im Ladebildschirm von RFCE ist der Teppich von Bayeux, eine fast 70 Meter lange und 50 Zentimeter hohe Stickerei aus den 1070er Jahren, die die Ereignisse bis zur normannischen Eroberung Englands zeigt.</German>
+		<Italian>L'immagine che scorre nella schermata di caricamento di RFCE &#232; l'arazzo di Bayeux, un ricamo lungo quasi 70 metri e alto 50 centimetri realizzato negli anni 1070, che racconta gli eventi che portarono alla conquista normanna dell'Inghilterra.</Italian>
+		<Spanish>La imagen que se desplaza en la pantalla de carga de RFCE es el tapiz de Bayeux, un bordado de casi 70 metros de largo y 50 cent&#237;metros de alto hecho en la d&#233;cada de 1070, que narra los sucesos que llevaron a la conquista normanda de Inglaterra.</Spanish>
 		<Portuguese>The scrolling image in the loading screen of RFCE is the Bayeux Tapestry, a nearly 70 metres long and 50 centimetres tall embroidered cloth made in the 1070s, which depicts the events leading up to the Norman conquest of England.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_64</Tag>
 		<English>Be sure to check out the Colony Screen - you can find it in the Info Screen (F11) - and follow the progress of European dominance throughout the World!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>Consultez l'&#233;cran des colonies - il se trouve dans l'&#233;cran Informations (F11) - et suivez la progression de la domination europ&#233;enne dans le monde !</French>
+		<German>Verfolgt unter "Informationen" (F11) den Fortschritt der europ&#228;ischen Vorherrschaft in der Welt!</German>
+		<Italian>Dai un'occhiata alla schermata delle colonie - si trova nella schermata Informazioni (F11) - e segui l'avanzata del dominio europeo nel mondo!</Italian>
+		<Spanish>&#161;Echa un vistazo a la pantalla de colonias -est&#225; en la pantalla de Informaci&#243;n (F11)- y sigue el avance del dominio europeo en el mundo!</Spanish>
 		<Portuguese>Be sure to check out the Colony Screen - you can find it in the Info Screen (F11) - and follow the progress of European dominance throughout the World!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_65</Tag>
 		<English>Open the victory screen to view more detailed information about your civ's Unique Historical Victory.</English>
-		<French>Open the victory screen to view more detailed information about your civ's Unique Historical Victory.</French>
-		<German>Open the victory screen to view more detailed information about your civ's Unique Historical Victory.</German>
-		<Italian>Open the victory screen to view more detailed information about your civ's Unique Historical Victory.</Italian>
-		<Spanish>Open the victory screen to view more detailed information about your civ's Unique Historical Victory.</Spanish>
+		<French>Ouvrez l'&#233;cran Victoire pour voir des informations d&#233;taill&#233;es sur la victoire historique unique de votre civilisation.</French>
+		<German>&#214;ffnet die "Siegvarianten", um mehr Einzelheiten zu den UHVs Eurer Zivilisation zu sehen.</German>
+		<Italian>Apri la schermata Vittoria per vedere informazioni dettagliate sulla vittoria storica unica della tua civilt&#224;.</Italian>
+		<Spanish>Abre la pantalla de Victoria para ver informaci&#243;n detallada sobre la victoria hist&#243;rica &#250;nica de tu civilizaci&#243;n.</Spanish>
 		<Portuguese>Open the victory screen to view more detailed information about your civ's Unique Historical Victory.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_66</Tag>
 		<English>In RFCE the following straits are passable by both naval and land units: Oresund, Bosporus, Dardanelles</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>Dans RFCE, les d&#233;troits suivants sont franchissables par les unit&#233;s navales comme terrestres : l'&#216;resund, le Bosphore, les Dardanelles</French>
+		<German>In RFCE sind folgende Meerengen f&#252;r See- und Landeinheiten passierbar: &#214;resund, Bosporus, Dardanellen</German>
+		<Italian>In RFCE i seguenti stretti sono attraversabili sia dalle unit&#224; navali sia da quelle terrestri: &#216;resund, Bosforo, Dardanelli</Italian>
+		<Spanish>En RFCE los siguientes estrechos son transitables tanto por unidades navales como terrestres: &#216;resund, B&#243;sforo, Dardanelos</Spanish>
 		<Portuguese>In RFCE the following straits are passable by both naval and land units: Oresund, Bosporus, Dardanelles</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_67</Tag>
 		<English>In RFCE diagonally connected land tiles are passable for naval units too. The narrow straits of Bosporus, Dardanelles, Oresund are represented this way, also this makes naval movement more realistic between small groups of islands.</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>Dans RFCE, les cases de terre reli&#233;es en diagonale sont aussi franchissables par les unit&#233;s navales. Les &#233;troits d&#233;troits du Bosphore, des Dardanelles et de l'&#216;resund sont repr&#233;sent&#233;s ainsi, ce qui rend aussi la navigation entre petits groupes d'&#238;les plus r&#233;aliste.</French>
+		<German>In RFCE sind diagonal verbundene Landfelder auch f&#252;r Schiffseinheiten passierbar. So werden die engen Meerengen von Bosporus, Dardanellen und &#214;resund dargestellt; zudem wird die Seefahrt zwischen kleinen Inselgruppen dadurch realistischer.</German>
+		<Italian>In RFCE le caselle di terra collegate in diagonale sono attraversabili anche dalle unit&#224; navali. Gli stretti del Bosforo, dei Dardanelli e dell'&#216;resund sono rappresentati cos&#236;, e questo rende pi&#249; realistica la navigazione tra piccoli gruppi di isole.</Italian>
+		<Spanish>En RFCE las casillas de tierra unidas en diagonal tambi&#233;n son transitables para las unidades navales. As&#237; se representan los estrechos del B&#243;sforo, los Dardanelos y el &#216;resund, y adem&#225;s la navegaci&#243;n entre peque&#241;os grupos de islas resulta m&#225;s realista.</Spanish>
 		<Portuguese>In RFCE diagonally connected land tiles are passable for naval units too. The narrow straits of Bosporus, Dardanelles, Oresund are represented this way, also this makes naval movement more realistic between small groups of islands.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_68</Tag>
 		<English>Naval units can pass foreign territory without signing open borders with the owner or declaring war on them!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>Les unit&#233;s navales peuvent traverser un territoire &#233;tranger sans accord d'ouverture des fronti&#232;res et sans d&#233;clarer la guerre !</French>
+		<German>Schiffseinheiten k&#246;nnen fremdes Territorium durchqueren, ohne offene Grenzen mit dem Besitzer zu vereinbaren oder ihm den Krieg zu erkl&#228;ren!</German>
+		<Italian>Le unit&#224; navali possono attraversare territori stranieri senza accordo di frontiere aperte e senza dichiarare guerra!</Italian>
+		<Spanish>&#161;Las unidades navales pueden atravesar territorio extranjero sin firmar fronteras abiertas ni declarar la guerra!</Spanish>
 		<Portuguese>Naval units can pass foreign territory without signing open borders with the owner or declaring war on them!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_69</Tag>
 		<English>Sleep is for the weak! RFCE is for the bold!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>Le sommeil, c'est pour les faibles ! RFCE, c'est pour les audacieux !</French>
+		<German>Schlaf ist f&#252;r die Schwachen! RFCE ist f&#252;r die K&#252;hnen!</German>
+		<Italian>Il sonno &#232; per i deboli! RFCE &#232; per gli audaci!</Italian>
+		<Spanish>&#161;Dormir es de d&#233;biles! &#161;RFCE es para los audaces!</Spanish>
 		<Portuguese>Sleep is for the weak! RFCE is for the bold!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_70</Tag>
 		<English>Yeah, I can get behind this. Just load back your game, it's not that late. You will get some sleep tomorrow. Or next week.</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>Oui, je comprends. Rechargez donc votre partie, il n'est pas si tard. Vous dormirez demain. Ou la semaine prochaine.</French>
+		<German>Schon recht, das kann ich nachvollziehen. Ladet einfach Euren Spielstand neu, so sp&#228;t ist es ja noch nicht. Schlafen k&#246;nnt Ihr morgen. Oder n&#228;chste Woche.</German>
+		<Italian>S&#236;, ti capisco. Ricarica pure la partita, non &#232; cos&#236; tardi. Dormirai domani. O la settimana prossima.</Italian>
+		<Spanish>S&#237;, te entiendo. Carga otra vez tu partida, no es tan tarde. Ya dormir&#225;s ma&#241;ana. O la semana que viene.</Spanish>
 		<Portuguese>Yeah, I can get behind this. Just load back your game, it's not that late. You will get some sleep tomorrow. Or next week.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_71</Tag>
 		<English>Your nation needs you more than ever, don't you dare to leave your people alone until you reach that UHV!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>Votre nation a plus que jamais besoin de vous : n'osez pas abandonner votre peuple avant d'avoir atteint cet objectif historique !</French>
+		<German>Euer Volk braucht Euch mehr denn je - wagt es nicht, es im Stich zu lassen, bevor Ihr dieses UHV erreicht habt!</German>
+		<Italian>La tua nazione ha bisogno di te pi&#249; che mai: non osare abbandonare il tuo popolo finch&#233; non avrai raggiunto quell'obiettivo storico!</Italian>
+		<Spanish>Tu naci&#243;n te necesita m&#225;s que nunca: &#161;no te atrevas a abandonar a tu pueblo hasta lograr ese objetivo hist&#243;rico!</Spanish>
 		<Portuguese>Your nation needs you more than ever, don't you dare to leave your people alone until you reach that UHV!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_72</Tag>
 		<English>You know you shouldn't continue playing... Yeah, I'm talking to you! No more "just one more turn".[NEWLINE][NEWLINE]Seriously, stop... you have more important things to do!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>Vous savez que vous ne devriez pas continuer &#224; jouer... Oui, c'est &#224; vous que je parle ! Fini, le &#171; encore un tour &#187;.[NEWLINE][NEWLINE]S&#233;rieusement, arr&#234;tez... vous avez plus important &#224; faire !</French>
+		<German>Ihr wisst, dass Ihr nicht weiterspielen solltet ... Ja, genau Euch meine ich! Kein "nur noch eine Runde" mehr.[NEWLINE][NEWLINE]Im Ernst, h&#246;rt auf ... Ihr habt Wichtigeres zu tun!</German>
+		<Italian>Lo sai che non dovresti continuare a giocare... S&#236;, dico proprio a te! Basta con "ancora un turno".[NEWLINE][NEWLINE]Sul serio, smetti... hai cose pi&#249; importanti da fare!</Italian>
+		<Spanish>Sabes que no deber&#237;as seguir jugando... &#161;S&#237;, te hablo a ti! Se acab&#243; el "un turno m&#225;s".[NEWLINE][NEWLINE]En serio, para... &#161;tienes cosas m&#225;s importantes que hacer!</Spanish>
 		<Portuguese>You know you shouldn't continue playing... Yeah, I'm talking to you! No more "just one more turn".[NEWLINE][NEWLINE]Seriously, stop... you have more important things to do!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_73</Tag>
 		<English>RNG can be a b*tch... Get over it quickly, it will come back. Theoretically...</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>Le hasard peut &#234;tre cruel... Remettez-vous-en vite, la chance tournera. En th&#233;orie...</French>
+		<German>Der Zufallsgenerator kann gemein sein ... Kommt schnell dar&#252;ber hinweg, das Gl&#252;ck kehrt zur&#252;ck. Theoretisch ...</German>
+		<Italian>Il caso pu&#242; essere crudele... Fattene una ragione, la fortuna torner&#224;. In teoria...</Italian>
+		<Spanish>El azar puede ser cruel... Sup&#233;ralo pronto, la suerte volver&#225;. En teor&#237;a...</Spanish>
 		<Portuguese>RNG can be a b*tch... Get over it quickly, it will come back. Theoretically...</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_74</Tag>
 		<English>The opening image of the mod is depicting the fall of Acre in 1291: "Guillaume de Clermont defending the walls at the Siege of Acre, 1291", by Dominique Papety.</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>L'image d'ouverture du mod repr&#233;sente la chute d'Acre en 1291 : &#171; Guillaume de Clermont d&#233;fendant les murailles au si&#232;ge d'Acre, 1291 &#187;, de Dominique Papety.</French>
+		<German>Das Startbild der Mod zeigt den Fall von Akkon 1291: "Guillaume de Clermont verteidigt die Mauern bei der Belagerung von Akkon, 1291" von Dominique Papety.</German>
+		<Italian>L'immagine iniziale della mod raffigura la caduta di Acri nel 1291: "Guillaume de Clermont difende le mura all'assedio di Acri, 1291", di Dominique Papety.</Italian>
+		<Spanish>La imagen de inicio del mod representa la ca&#237;da de Acre en 1291: "Guillaume de Clermont defendiendo las murallas en el asedio de Acre, 1291", de Dominique Papety.</Spanish>
 		<Portuguese>The opening image of the mod is depicting the fall of Acre in 1291: "Guillaume de Clermont defending the walls at the Siege of Acre, 1291", by Dominique Papety.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_75</Tag>
-		<English>Under most religious civics your nation's stability highly depends on your religious unity. So try not to keep multiple religions in your cities unless you run Religious Tolerance; use those Prosecutors!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese>Under most religious civics your nation's stability highly depends on your religious unity. So try not to keep multiple religions in your cities unless you run Religious Tolerance; use those Prosecutors!</Portuguese>
+		<English>Under most religious civics your nation's stability highly depends on your religious unity. So try not to keep multiple religions in your cities unless you run Religious Tolerance; use those Inquisitors!</English>
+		<French>Sous la plupart des r&#233;gimes religieux, la stabilit&#233; de votre nation d&#233;pend fortement de son unit&#233; religieuse. &#201;vitez donc de garder plusieurs religions dans vos villes, sauf sous la tol&#233;rance religieuse ; servez-vous des inquisiteurs !</French>
+		<German>Unter den meisten religi&#246;sen Sozialformen h&#228;ngt die Stabilit&#228;t Eures Reiches stark von der religi&#246;sen Einheit ab. Duldet also m&#246;glichst nicht mehrere Religionen in Euren St&#228;dten, es sei denn, Ihr habt Religionsduldung eingef&#252;hrt; nutzt diese Inquisitoren!</German>
+		<Italian>Con la maggior parte degli ordinamenti religiosi la stabilit&#224; della tua nazione dipende molto dall'unit&#224; religiosa. Evita quindi pi&#249; religioni nelle citt&#224;, a meno che non adotti la tolleranza religiosa; usa gli inquisitori!</Italian>
+		<Spanish>Con la mayor&#237;a de los principios religiosos, la estabilidad de tu naci&#243;n depende mucho de su unidad religiosa. Evita tener varias religiones en tus ciudades salvo con la tolerancia religiosa; &#161;usa a los inquisidores!</Spanish>
+		<Portuguese>Under most religious civics your nation's stability highly depends on your religious unity. So try not to keep multiple religions in your cities unless you run Religious Tolerance; use those Inquisitors!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_76</Tag>
-		<English>If you hold down the "Shift" key while hovering over the map, you can check all civilizations' spawn zones. Same with the "Alt" key and respawn zones. Take a look before you decide where to expand!</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
-		<Portuguese>If you hold down the "Shift" key while hovering over the map, you can check all civilizations' spawn zones. Same with the "Alt" key and respawn zones. Take a look before you decide where to expand!</Portuguese>
+		<English>When enabled, holding down the "Shift" key while hovering over the map shows all civilizations' spawn zones; when enabled, the "Alt" key shows their respawn zones. Take a look before you decide where to expand!</English>
+		<French>Si l'option est activ&#233;e, maintenir la touche &#171; Maj &#187; en survolant la carte montre les berceaux de toutes les civilisations ; si elle est activ&#233;e, la touche &#171; Alt &#187; montre leurs terres de renaissance. Jetez-y un oeil avant de d&#233;cider o&#249; vous &#233;tendre !</French>
+		<German>Wenn aktiviert, seht Ihr bei gedr&#252;ckter Umschalttaste &#252;ber der Karte, in wessen Wiege ein Gel&#228;ndefeld liegt und wann diese Zivilisation entsteht; wenn aktiviert, mit der Alt-Taste das Land ihrer Wiedergeburt. Schaut es Euch an, bevor Ihr entscheidet, wohin Ihr expandiert!</German>
+		<Italian>Se attivato, tenere premuto il tasto "Maiusc" passando sulla mappa mostra le culle di tutte le civilt&#224;; se attivato, il tasto "Alt" mostra le loro terre di rinascita. Dai un'occhiata prima di decidere dove espanderti!</Italian>
+		<Spanish>Si est&#225; activado, mantener pulsada la tecla "May&#250;s" al pasar sobre el mapa muestra las cunas de todas las civilizaciones; si est&#225; activado, la tecla "Alt" muestra sus tierras de renacimiento. &#161;&#201;chales un vistazo antes de decidir d&#243;nde expandirte!</Spanish>
+		<Portuguese>When enabled, holding down the "Shift" key while hovering over the map shows all civilizations' spawn zones; when enabled, the "Alt" key shows their respawn zones. Take a look before you decide where to expand!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_77</Tag>
 		<English>"To eat your fill but not apply your mind to anything all day is a problem. Are there no games to play? Even that would be smarter than doing nothing." - Confucius</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>&#171; Se rassasier sans appliquer son esprit &#224; rien de toute la journ&#233;e, voil&#224; un probl&#232;me. N'y a-t-il pas de jeux ? M&#234;me cela vaudrait mieux que de ne rien faire. &#187; - Confucius</French>
+		<German>"Sich satt essen den ganzen Tag, ohne den Geist mit irgend etwas zu besch&#228;ftigen, wahrlich, das ist ein schwieriger Fall. Gibt es denn nicht wenigstens Schach und Dambrett? Das zu treiben ist doch immer noch besser." - Konfuzius</German>
+		<Italian>"Mangiare a saziet&#224; senza applicare la mente a nulla per tutto il giorno &#232; un problema. Non ci sono giochi? Anche quello sarebbe meglio che non fare niente." - Confucio</Italian>
+		<Spanish>"Comer hasta saciarse sin aplicar la mente a nada en todo el d&#237;a es un problema. &#191;No hay juegos? Incluso eso ser&#237;a mejor que no hacer nada." - Confucio</Spanish>
 		<Portuguese>"To eat your fill but not apply your mind to anything all day is a problem. Are there no games to play? Even that would be smarter than doing nothing." - Confucius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_78</Tag>
 		<English>"The essence of strategy is choosing what not to do." - Michael Porter</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>&#171; L'essence de la strat&#233;gie, c'est de choisir ce qu'il ne faut pas faire. &#187; - Michael Porter</French>
+		<German>"Das Wesen der Strategie besteht darin, zu w&#228;hlen, was man nicht tut." - Michael Porter</German>
+		<Italian>"L'essenza della strategia &#232; scegliere che cosa non fare." - Michael Porter</Italian>
+		<Spanish>"La esencia de la estrategia es elegir qu&#233; no hacer." - Michael Porter</Spanish>
 		<Portuguese>"The essence of strategy is choosing what not to do." - Michael Porter</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_79</Tag>
 		<English>"Never interrupt your enemy when he is making a mistake." - Napoleon Bonaparte</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>&#171; N'interrompez jamais un ennemi qui est en train de faire une erreur. &#187; - Napol&#233;on Bonaparte</French>
+		<German>"Unterbrich niemals deinen Feind, wenn er gerade einen Fehler macht." - Napoleon Bonaparte</German>
+		<Italian>"Non interrompere mai il nemico mentre sta commettendo un errore." - Napoleone Bonaparte</Italian>
+		<Spanish>"Nunca interrumpas a tu enemigo cuando est&#225; cometiendo un error." - Napole&#243;n Bonaparte</Spanish>
 		<Portuguese>"Never interrupt your enemy when he is making a mistake." - Napoleon Bonaparte</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_80</Tag>
 		<English>"I speak Spanish to God, Italian to women, French to men, and German to my horse." - Charles V</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>&#171; Je parle espagnol &#224; Dieu, italien aux femmes, fran&#231;ais aux hommes et allemand &#224; mon cheval. &#187; - Charles Quint</French>
+		<German>"Ich spreche Spanisch mit Gott, Italienisch mit den Frauen, Franz&#246;sisch mit den M&#228;nnern und Deutsch mit meinem Pferd." - Karl V.</German>
+		<Italian>"Parlo spagnolo a Dio, italiano alle donne, francese agli uomini e tedesco al mio cavallo." - Carlo V</Italian>
+		<Spanish>"Hablo en espa&#241;ol a Dios, en italiano a las mujeres, en franc&#233;s a los hombres y en alem&#225;n a mi caballo." - Carlos V</Spanish>
 		<Portuguese>"I speak Spanish to God, Italian to women, French to men, and German to my horse." - Charles V</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_81</Tag>
 		<English>"All men can see these tactics whereby I conquer, but what none can see is the strategy out of which victory is evolved." - Sun Tzu</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>&#171; Tout le monde peut voir les tactiques par lesquelles je conquiers, mais personne ne voit la strat&#233;gie dont na&#238;t la victoire. &#187; - Sun Tzu</French>
+		<German>"Alle Menschen sehen die Taktik, mit der ich siege, aber niemand sieht die Strategie, aus der der Sieg erw&#228;chst." - Sunzi</German>
+		<Italian>"Tutti possono vedere le tattiche con cui conquisto, ma nessuno vede la strategia da cui nasce la vittoria." - Sun Tzu</Italian>
+		<Spanish>"Todos pueden ver las t&#225;cticas con las que conquisto, pero nadie ve la estrategia de la que nace la victoria." - Sun Tzu</Spanish>
 		<Portuguese>"All men can see these tactics whereby I conquer, but what none can see is the strategy out of which victory is evolved." - Sun Tzu</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_RFCE_82</Tag>
 		<English>"Onward, Christian soldiers, marching as to war, with the cross of Jesus going on before. Christ, the royal Master, leads against the foe; forward into battle see His banners go!" - Sabine Baring-Gould</English>
-		<French></French>
-		<German></German>
-		<Italian></Italian>
-		<Spanish></Spanish>
+		<French>&#171; En avant, soldats chr&#233;tiens, marchant comme &#224; la guerre, la croix de J&#233;sus devant vous. Christ, le Ma&#238;tre royal, m&#232;ne contre l'ennemi ; voyez ses banni&#232;res aller au combat ! &#187; - Sabine Baring-Gould</French>
+		<German>"Vorw&#228;rts, Christi Streiter, auf, zum heil'gen Krieg ..." - Sabine Baring-Gould</German>
+		<Italian>"Avanti, soldati cristiani, in marcia come alla guerra, con la croce di Ges&#249; davanti. Cristo, il Signore regale, guida contro il nemico; guardate le sue insegne andare in battaglia!" - Sabine Baring-Gould</Italian>
+		<Spanish>"Adelante, soldados cristianos, marchando como a la guerra, con la cruz de Jes&#250;s delante. Cristo, el Se&#241;or real, gu&#237;a contra el enemigo; &#161;ved sus estandartes ir a la batalla!" - Sabine Baring-Gould</Spanish>
 		<Portuguese>"Onward, Christian soldiers, marching as to war, with the cross of Jesus going on before. Christ, the royal Master, leads against the foe; forward into battle see His banners go!" - Sabine Baring-Gould</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HINT_RFCE_83</Tag>
+		<English>In the city screen, hold down the [SHIFT] key while hovering over a build button to see the advisor tip for that unit or building.</English>
+		<French>Dans l'&#233;cran de la ville, maintenez la touche [SHIFT] en survolant un bouton de construction pour voir le conseil pour cette unit&#233; ou ce b&#226;timent.</French>
+		<German>Haltet im Stadtbildschirm [UMSCHALTEN] gedr&#252;ckt und fahrt mit der Maus &#252;ber eine Bauschaltfl&#228;che, um den Tipp zu dieser Einheit oder diesem Geb&#228;ude zu sehen.</German>
+		<Italian>Nella schermata della citt&#224;, tieni premuto il tasto [SHIFT] passando su un pulsante di costruzione per vedere il consiglio per quell'unit&#224; o edificio.</Italian>
+		<Spanish>En la pantalla de la ciudad, mant&#233;n pulsada la tecla [SHIFT] al pasar sobre un bot&#243;n de construcci&#243;n para ver el consejo de esa unidad o edificio.</Spanish>
+		<Portuguese>In the city screen, hold down the [SHIFT] key while hovering over a build button to see the advisor tip for that unit or building.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HINT_INTERFACE_1</Tag>
@@ -1148,7 +1157,7 @@
 		<Tag>TXT_KEY_HINT_INTERFACE_50</Tag>
 		<English>You can group move all units on the same tile by a [ALT + RIGHT-CLICK] on the destination...</English>
 		<French>Pour regrouper et d&#233;placer toutes les unit&#233;s sur la m&#234;me case, appuyez sur touche [ALT] et faites un [CLIC DROIT] sur la destination.</French>
-		<German>Ihr k&#246;nnt alle Einheiten eines Feldes mit [ALT + RECHTSKLICK] auf die gew&#252;nschte Position bewegen.</German>
+		<German>Ihr k&#246;nnt alle Einheiten eines Gel&#228;ndefeldes mit [ALT + RECHTSKLICK] auf die gew&#252;nschte Position bewegen.</German>
 		<Italian>Puoi muovere un gruppo di unit&#224; sulla stessa casella con [ALT + PULSANTE DESTRO] sulla destinazione...</Italian>
 		<Spanish>Se pueden mover en grupo todas las unidades de la misma casilla pulsando [ALT + CLIC DERECHO] en el lugar de destino...</Spanish>
 		<Portuguese>You can group move all units on the same tile by a [ALT + RIGHT-CLICK] on the destination...</Portuguese>
@@ -1202,7 +1211,7 @@
 		<Tag>TXT_KEY_HINT_INTERFACE_56</Tag>
 		<English>Press [ALT + C] to select all units on the same tile as the active unit...</English>
 		<French>Appuyez sur [ALT + C] pour s&#233;lectionner toutes les unit&#233;s sur la m&#234;me case que l'unit&#233; active.</French>
-		<German>Dr&#252;cken [ALT + C] um die aktive Einheit und alle Einheiten auf demselben Feld auszuw&#228;hlen.</German>
+		<German>Dr&#252;cken [ALT + C] um die aktive Einheit und alle Einheiten auf demselben Gel&#228;ndefeld auszuw&#228;hlen.</German>
 		<Italian>Premi [ALT + C] per selezionare tutte le unit&#224; sulla stessa casella di quella attiva...</Italian>
 		<Spanish>Pulsar [ALT + C] para seleccionar todas las unidades de la misma casilla que la unidad activa...</Spanish>
 		<Portuguese>Press [ALT + C] to select all units on the same tile as the active unit...</Portuguese>
@@ -1247,7 +1256,7 @@
 		<Tag>TXT_KEY_HINT_INTERFACE_61</Tag>
 		<English>You can give a unit consecutive orders by pressing the SHIFT key. For example, you could tell a worker to build a road and then a mine by clicking on both buttons while holding down SHIFT...</English>
 		<French>Vous pouvez donner des ordres cons&#233;cutifs &#224; une unit&#233; en appuyant sur la touche MAJ. Ainsi, vous pouvez ordonner &#224; un ouvrier de construire une route suivie d'une mine en cliquant sur les deux boutons correspondants tout en maintenant la touche MAJ enfonc&#233;e.</French>
-		<German>Dr&#252;ckt die UMSCHALT-Taste, um einer Einheit aufeinander folgende Befehle zu erteilen. So k&#246;nnt Ihr beispielsweise einem Bautrupp befehlen, zun&#228;chst eine Stra&#223;e und anschlie&#223;end eine Mine zu bauen, indem Sie bei gedr&#252;ckter UMSCHALT-Taste beide Buttons anklicken ...</German>
+		<German>Dr&#252;ckt die UMSCHALT-Taste, um einer Einheit aufeinander folgende Befehle zu erteilen. So k&#246;nnt Ihr beispielsweise einem Bautrupp befehlen, zun&#228;chst eine Stra&#223;e und anschlie&#223;end eine Mine zu bauen, indem Ihr bei gedr&#252;ckter UMSCHALT-Taste beide Buttons anklicken ...</German>
 		<Italian>Puoi assegnare ordini consecutivi a un'unit&#224; premendo il tasto MAIUSC. Per esempio, puoi dire a un lavoratore di costruire una strada e poi una miniera cliccando su entrambi i pulsanti e tenendo premuto il tasto MAIUSC...</Italian>
 		<Spanish>Es posible darle &#243;rdenes consecutivas a una unidad si se pulsa la tecla MAY&#218;S. Por ejemplo, se le puede decir a un trabajador que construya primero una carretera y luego una mina haciendo clic en esos dos botones mientras se mantiene pulsada la tecla MAY&#218;S...</Spanish>
 		<Portuguese>You can give a unit consecutive orders by pressing the SHIFT key. For example, you could tell a worker to build a road and then a mine by clicking on both buttons while holding down SHIFT...</Portuguese>

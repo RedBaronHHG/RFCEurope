@@ -18,14 +18,15 @@ from Core import (
     plot as _plot,
     cities,
     plots,
+    units,  # HHG
 )
 from CoreTypes import PlagueType, Improvement, Civ
-from PyUtils import percentage, percentage_chance, rand
+from PyUtils import percentage, percentage_chance, rand, shuffle  # HHG: + shuffle
 from RFCUtils import calculateDistance, getPlagueCountdown, isMortalUnit, setPlagueCountdown
 from StoredData import data
 from MiscData import PLAGUE_IMMUNITY
 from Events import handler
-import random
+# HHG: import random removed (all draws use the synced PyUtils helpers)
 
 gc = CyGlobalContext()
 
@@ -258,12 +259,16 @@ def killUnitsByPlague(city, plot, iThreshold, iDamage, iPreserveDefenders):
     if iNumUnitsInAPlot > 0:
         # Absinthe: if we mix up the order of the units, health will be much less static for the chosen defender units
         bOrderChange = percentage_chance(25)
+        # HHG: units collected first; the forward order skipped the unit after a killed one
+        lUnits = units.of([plot.getUnit(i) for i in range(iNumUnitsInAPlot)])  # HHG: keys; a killed ship kills its cargo
         for j in range(iNumUnitsInAPlot):
             if bOrderChange:
                 i = j  # we are counting from the strongest unit
             else:
                 i = iNumUnitsInAPlot - j - 1  # count back from the weakest unit
-            unit = plot.getUnit(i)
+            unit = lUnits.live(i)  # HHG: was plot.getUnit(i); None = died with its ship
+            if unit is None:
+                continue
             if isMortalUnit(unit) and percentage_chance(
                 iThreshold + 5 * iCityHealthRate, strict=True, reverse=True
             ):
@@ -317,11 +322,14 @@ def killUnitsByPlague(city, plot, iThreshold, iDamage, iPreserveDefenders):
                         iUnitDamage = max(iUnitDamage, unit.getDamage() + iCivilDamage)
                     # kill the unit if necessary
                     if iUnitDamage >= 100:
+                        # HHG: owner and name read before kill (the unit is deleted at once)
+                        iUnitOwner = unit.getOwner()
+                        sUnitName = unit.getName()
                         unit.kill(False, Civ.BARBARIAN)
-                        if unit.getOwner() == iHuman:
+                        if iUnitOwner == iHuman:
                             message(
                                 iHuman,
-                                text("TXT_KEY_PLAGUE_PROCESS_UNIT", unit.getName())
+                                text("TXT_KEY_PLAGUE_PROCESS_UNIT", sUnitName)
                                 + " "
                                 + city.getName()
                                 + "!",
@@ -474,10 +482,12 @@ def processPlague(iGameTurn, iPlayer):
                         iMaxNumInfections = 1
 
                     # plagues are rather short, always spread at least once
+                    # HHG: FLAG, kept unchanged (user 2026-11-23, maybe intended): min(1, ...) means at most 1 new
+                    # infection per turn (0 when rand gives 0); r1282 had min(len, rand(iMaxNumInfections) + 1), 1-4
                     iNumSpreads = min(1, len(lNotInfectedCities), rand(iMaxNumInfections))
 
                     iInfections = 0
-                    random.shuffle(lNotInfectedCities)
+                    shuffle(lNotInfectedCities)  # HHG: synced random, was random.shuffle
                     for targetCity in lNotInfectedCities:
                         if [
                             city
@@ -514,7 +524,7 @@ def processPlague(iGameTurn, iPlayer):
                     iInfections = 0
                     _cities = cities.owner(iPlayer).not_building(PlagueType.PLAGUE).entities()
                     # TODO fix shuffle
-                    random.shuffle(_cities)
+                    shuffle(_cities)  # HHG: synced random, was random.shuffle
                     for city in _cities:
                         if percentage_chance(20, strict=True):
                             infectCity(city)

@@ -1,3 +1,4 @@
+// HHG: + CvCivilizationInfo.getProvinceLevel (2026-12-14)
 #include "CvGameCoreDLL.h"
 #include "CvInfos.h"
 
@@ -36,6 +37,8 @@ void CyInfoPythonInterface2()
       .def("getRotateString", &CvRouteModelInfo::getRotateString, "string ()");
 
   python::class_<CvCivilizationInfo, python::bases<CvInfoBase> >("CvCivilizationInfo")
+      .def("getProvinceLevel", &CvCivilizationInfo::getProvinceLevel,
+           "int (int iProvince)") // HHG: start province level of the civ (CIV4CivilizationInfos.xml <ProvinceLevels>)
       .def("getDefaultPlayerColor", &CvCivilizationInfo::getDefaultPlayerColor, "int ()")
       .def("getArtStyleType", &CvCivilizationInfo::getArtStyleType, "int ()")
       .def("getNumCityNames", &CvCivilizationInfo::getNumCityNames, "int ()")

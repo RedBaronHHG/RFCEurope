@@ -20,10 +20,10 @@
 	<TEXT>
 		<Tag>TXT_KEY_SIGN_FORMAT_FOOD</Tag>
 		<English>%D1 F</English>
-		<French>%D1 F</French>
+		<French>%D1 N</French>
 		<German>%D1 N</German>
 		<Italian>%D1 Cibo</Italian>
-		<Spanish>%D1 F</Spanish>
+		<Spanish>%D1 A</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SIGN_FORMAT_PROD</Tag>

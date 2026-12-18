@@ -1,6 +1,9 @@
 from CvPythonExtensions import *
 from Core import (
+    civ_name,
+    info,
     civilization,
+    get_scenario,  # HHG
     companies,
     civilizations,
     message,
@@ -15,9 +18,11 @@ from Core import (
     year,
     plots,
     cities,
+    region,  # HHG: goal regions
 )
 from CoreTypes import (
     Building,
+    Scenario,  # HHG
     City,
     Civ,
     Civic,
@@ -25,7 +30,6 @@ from CoreTypes import (
     Company,
     Project,
     ProvinceStatus,
-    Region,
     Specialist,
     StabilityCategory,
     Religion,
@@ -35,128 +39,45 @@ from CoreTypes import (
     Wonder,
     Province,
 )
-from LocationsData import CITIES, CIV_CAPITAL_LOCATIONS, REGIONS
-from PyUtils import rand
+from LocationsData import CITIES, CIV_CAPITAL_LOCATIONS
+from PyUtils import rand, shuffle  # HHG: + shuffle
 from RFCUtils import calculateDistance, countAchievedGoals, getNumberCargoShips, getMostAdvancedCiv
 import UniquePowers
 from StoredData import data
-import random
+# HHG: import random removed (all draws use the synced PyUtils helpers)
 from Events import handler
 from Consts import MessageData
 
 gc = CyGlobalContext()
 
 
-tByzantiumControl = [
-    Province.CALABRIA,
-    Province.APULIA,
-    Province.DALMATIA,
-    Province.VERONA,
-    Province.LOMBARDY,
-    Province.LIGURIA,
-    Province.TUSCANY,
-    Province.LATIUM,
-    Province.CORSICA,
-    Province.SARDINIA,
-    Province.SICILY,
-    Province.TRIPOLITANIA,
-    Province.IFRIQIYA,
-]
-tByzantiumControlII = [
-    Province.COLONEA,
-    Province.ANTIOCHIA,
-    Province.CHARSIANON,
-    Province.CILICIA,
-    Province.ARMENIAKON,
-    Province.ANATOLIKON,
-    Province.PAPHLAGONIA,
-    Province.THRAKESION,
-    Province.OPSIKION,
-    Province.CONSTANTINOPLE,
-    Province.THRACE,
-    Province.THESSALONIKI,
-    Province.MOESIA,
-    Province.MACEDONIA,
-    Province.SERBIA,
-    Province.ARBERIA,
-    Province.EPIRUS,
-    Province.THESSALY,
-    Province.MOREA,
-]
-tFrankControl = [
-    Province.SWABIA,
-    Province.SAXONY,
-    Province.LORRAINE,
-    Province.ILE_DE_FRANCE,
-    Province.NORMANDY,
-    Province.PICARDY,
-    Province.AQUITAINE,
-    Province.PROVENCE,
-    Province.BURGUNDY,
-    Province.ORLEANS,
-    Province.CHAMPAGNE,
-    Province.CATALONIA,
-    Province.LOMBARDY,
-    Province.TUSCANY,
-]
-tArabiaControlI = [
-    Province.ARABIA,
-    Province.JERUSALEM,
-    Province.SYRIA,
-    Province.LEBANON,
-    Province.ANTIOCHIA,
-    Province.EGYPT,
-    Province.CYRENAICA,
-    Province.TRIPOLITANIA,
-    Province.IFRIQIYA,
-    Province.SICILY,
-    Province.CRETE,
-    Province.CYPRUS,
-]
-tArabiaControlII = [
-    Province.ARABIA,
-    Province.JERUSALEM,
-    Province.SYRIA,
-    Province.LEBANON,
-    Province.ANTIOCHIA,
-    Province.EGYPT,
-]
-tBulgariaControl = [
-    Province.CONSTANTINOPLE,
-    Province.THESSALONIKI,
-    Province.SERBIA,
-    Province.THRACE,
-    Province.MACEDONIA,
-    Province.MOESIA,
-    Province.ARBERIA,
-]
-tCordobaWonders = [
+tByzantiumControl = region("REGION_RENOVATIO_IMPERII")  # HHG: Provinces/CIV4RegionInfos.xml
+tByzantiumControlII = region("REGION_BYZANTINE_EMPIRE")  # HHG: Provinces/CIV4RegionInfos.xml
+tFrankControl = region("REGION_CAROLINGIAN_EMPIRE")  # HHG: Provinces/CIV4RegionInfos.xml
+# HHG: UHV1 of a 1200AD start - the French provinces of England's UHV1 (The Hundred Years' War)
+tFranceControl1200AD = region("REGION_ANGEVIN_FRANCE")  # HHG: Provinces/CIV4RegionInfos.xml
+# HHG: UHV2 of a 1200AD start - hold the Balkan and Anatolian core, take back Anatolikon, Charsianon and Colonea
+tByzantiumControlII1200AD = region("REGION_BYZANTINE_EMPIRE_1200AD")  # HHG: Provinces/CIV4RegionInfos.xml
+# HHG: UHV1 of a 1200AD start - Lord of Thrace (Skafida 1304): Thrace (Hadrianopolis is Byzantine at the start)
+tBulgariaControl1200AD = [Province.THRACE]
+# HHG: UHV2 of a 1200AD start - The Tarnovo School: an Orthodox cathedral in Tarnovo (scenario city tile)
+tTarnovo = (75, 29)
+# HHG: UHV1 of a 1200AD start - The Return to Dalmatia (whole coast Venetian again by 1420; Zara is Hungarian at the start)
+tVenetianControl1200AD = [Province.DALMATIA]
+# HHG: UHV1 of a 1200AD start - The Treaty of Ribe (1460): Holstein (Lubeck, German at the start)
+tDenmarkControl1200AD = [Province.HOLSTEIN]
+# HHG: UHV1 of a 1200AD start - The Old Covenant: Iceland (Reykjavik is independent at the start)
+tNorwayControl1200AD = [Province.ICELAND]
+tArabiaControlI = region("REGION_ARAB_CONQUESTS")  # HHG: Provinces/CIV4RegionInfos.xml
+tArabiaControlII = region("REGION_ARAB_LEVANT")  # HHG: Provinces/CIV4RegionInfos.xml
+tBulgariaControl = region("REGION_FIRST_BULGARIAN_EMPIRE")  # HHG: Provinces/CIV4RegionInfos.xml
+tCordobaWonders = [  # HHG: in the order of the goal text (the two Patronage wonders side by side on the Victory screen)
     Wonder.ALHAMBRA,
-    Wonder.LA_MEZQUITA,
     Wonder.GARDENS_AL_ANDALUS,
+    Wonder.LA_MEZQUITA,
 ]
-tCordobaIslamize = [
-    Province.GALICIA,
-    Province.CASTILE,
-    Province.LEON,
-    Province.LUSITANIA,
-    Province.CATALONIA,
-    Province.ARAGON,
-    Province.NAVARRE,
-    Province.VALENCIA,
-    Province.LA_MANCHA,
-    Province.ANDALUSIA,
-]
-tNorwayControl = [
-    Province.THE_ISLES,
-    Province.IRELAND,
-    Province.SCOTLAND,
-    Province.NORMANDY,
-    Province.SICILY,
-    Province.APULIA,
-    Province.CALABRIA,
-    Province.ICELAND,
-]
+tCordobaIslamize = region("REGION_IBERIA")  # HHG: Provinces/CIV4RegionInfos.xml
+tNorwayControl = region("REGION_VIKING_RAIDS")  # HHG: Provinces/CIV4RegionInfos.xml
 tNorwayOutrank = [
     Civ.SWEDEN,
     Civ.DENMARK,
@@ -165,269 +86,41 @@ tNorwayOutrank = [
     Civ.GERMANY,
     Civ.FRANCE,
 ]
-tVenetianControl = [
-    Province.EPIRUS,
-    Province.DALMATIA,
-    Province.VERONA,
-    Province.ARBERIA,
-]
-tVenetianControlII = [
-    Province.THESSALY,
-    Province.MOREA,
-    Province.CRETE,
-    Province.CYPRUS,
-]
-tBurgundyControl = [
-    Province.FLANDERS,
-    Province.PICARDY,
-    Province.PROVENCE,
-    Province.BURGUNDY,
-    Province.CHAMPAGNE,
-    Province.LORRAINE,
-]
+tVenetianControl = region("REGION_ADRIATIC")  # HHG: Provinces/CIV4RegionInfos.xml
+tVenetianControlII = region("REGION_STATO_DA_MAR")  # HHG: Provinces/CIV4RegionInfos.xml
+# HHG: UHV2 of a 1200AD start (the 1204 goal lies 2 turns after the start): Crete and Morea by 1261
+# (Constantinople dropped 2026-12-15: Walls + Castle + Theodosian Walls, not takeable in 21 turns)
+tVenetianControlII1200AD = [Province.MOREA, Province.CRETE]
+tBurgundyControl = region("REGION_BURGUNDIAN_STATE")  # HHG: Provinces/CIV4RegionInfos.xml
 tBurgundyOutrank = [Civ.FRANCE, Civ.ENGLAND, Civ.GERMANY]
-tGermanyControl = [
-    Province.TUSCANY,
-    Province.LIGURIA,
-    Province.LOMBARDY,
-    Province.LORRAINE,
-    Province.SWABIA,
-    Province.SAXONY,
-    Province.BAVARIA,
-    Province.FRANCONIA,
-    Province.BRANDENBURG,
-    Province.HOLSTEIN,
-]
-tGermanyControlII = [
-    Province.AUSTRIA,
-    Province.FLANDERS,
-    Province.POMERANIA,
-    Province.SILESIA,
-    Province.BOHEMIA,
-    Province.MORAVIA,
-    Province.SWABIA,
-    Province.SAXONY,
-    Province.BAVARIA,
-    Province.FRANCONIA,
-    Province.BRANDENBURG,
-    Province.HOLSTEIN,
-]
-tKievControl = [
-    Province.KIEV,
-    Province.PODOLIA,
-    Province.PEREYASLAVL,
-    Province.SLOBODA,
-    Province.CHERNIGOV,
-    Province.VOLHYNIA,
-    Province.MINSK,
-    Province.POLOTSK,
-    Province.SMOLENSK,
-    Province.MOSCOW,
-    Province.MUROM,
-    Province.ROSTOV,
-    Province.NOVGOROD,
-    Province.VOLOGDA,
-]
-tHungaryControl = [
-    Province.AUSTRIA,
-    Province.CARINTHIA,
-    Province.MORAVIA,
-    Province.SILESIA,
-    Province.BOHEMIA,
-    Province.DALMATIA,
-    Province.BOSNIA,
-    Province.BANAT,
-    Province.WALLACHIA,
-    Province.MOLDOVA,
-]
-tHungaryControlII = [
-    Province.THRACE,
-    Province.MOESIA,
-    Province.MACEDONIA,
-    Province.THESSALONIKI,
-    Province.WALLACHIA,
-    Province.THESSALY,
-    Province.MOREA,
-    Province.EPIRUS,
-    Province.ARBERIA,
-    Province.SERBIA,
-    Province.BANAT,
-    Province.BOSNIA,
-    Province.DALMATIA,
-    Province.SLAVONIA,
-]
-tSpainConvert = [
-    Province.GALICIA,
-    Province.CASTILE,
-    Province.LEON,
-    Province.LUSITANIA,
-    Province.CATALONIA,
-    Province.ARAGON,
-    Province.NAVARRE,
-    Province.VALENCIA,
-    Province.LA_MANCHA,
-    Province.ANDALUSIA,
-]
-tPolishControl = [
-    Province.BOHEMIA,
-    Province.MORAVIA,
-    Province.UPPER_HUNGARY,
-    Province.PRUSSIA,
-    Province.LITHUANIA,
-    Province.LIVONIA,
-    Province.POLOTSK,
-    Province.MINSK,
-    Province.VOLHYNIA,
-    Province.PODOLIA,
-    Province.MOLDOVA,
-    Province.KIEV,
-]
-tGenoaControl = [
-    Province.CORSICA,
-    Province.SARDINIA,
-    Province.CRETE,
-    Province.RHODES,
-    Province.THRAKESION,
-    Province.CYPRUS,
-    Province.CRIMEA,
-]
-tEnglandControl = [
-    Province.AQUITAINE,
-    Province.LONDON,
-    Province.WALES,
-    Province.WESSEX,
-    Province.SCOTLAND,
-    Province.EAST_ANGLIA,
-    Province.MERCIA,
-    Province.NORTHUMBRIA,
-    Province.IRELAND,
-    Province.NORMANDY,
-    Province.BRETAGNE,
-    Province.ILE_DE_FRANCE,
-    Province.ORLEANS,
-    Province.PICARDY,
-]
-tPortugalControlI = [Province.AZORES, Province.CANARIES, Province.MADEIRA]
-tPortugalControlII = [Province.MOROCCO, Province.TETOUAN, Province.ORAN]
-tAustriaControl = [
-    Province.HUNGARY,
-    Province.UPPER_HUNGARY,
-    Province.AUSTRIA,
-    Province.CARINTHIA,
-    Province.BAVARIA,
-    Province.TRANSYLVANIA,
-    Province.PANNONIA,
-    Province.MORAVIA,
-    Province.SILESIA,
-    Province.BOHEMIA,
-]
-tOttomanControlI = [
-    Province.SERBIA,
-    Province.BOSNIA,
-    Province.BANAT,
-    Province.MACEDONIA,
-    Province.THRACE,
-    Province.MOESIA,
-    Province.CONSTANTINOPLE,
-    Province.ARBERIA,
-    Province.EPIRUS,
-    Province.THESSALONIKI,
-    Province.THESSALY,
-    Province.MOREA,
-    Province.COLONEA,
-    Province.ANTIOCHIA,
-    Province.CHARSIANON,
-    Province.CILICIA,
-    Province.ARMENIAKON,
-    Province.ANATOLIKON,
-    Province.PAPHLAGONIA,
-    Province.THRAKESION,
-    Province.OPSIKION,
-    Province.SYRIA,
-    Province.LEBANON,
-    Province.JERUSALEM,
-    Province.EGYPT,
-]
+tGermanyControl = region("REGION_HOLY_ROMAN_EMPIRE")  # HHG: Provinces/CIV4RegionInfos.xml
+tGermanyControlII = region("REGION_PEACE_OF_WESTPHALIA")  # HHG: Provinces/CIV4RegionInfos.xml
+tKievControl = region("REGION_KIEVAN_RUS")  # HHG: Provinces/CIV4RegionInfos.xml
+tHungaryControl = region("REGION_CORVINUS")  # HHG: Provinces/CIV4RegionInfos.xml
+tOutsideEurope = region("REGION_OUTSIDE_EUROPE")  # HHG: land not counted as Europe (LIT2)
+tHungaryControlII = region("REGION_OTTOMAN_BALKANS")  # HHG: Provinces/CIV4RegionInfos.xml
+tSpainConvert = region("REGION_IBERIA")  # HHG: Provinces/CIV4RegionInfos.xml
+tPolishControl = region("REGION_JAGIELLONIAN")  # HHG: Provinces/CIV4RegionInfos.xml
+tGenoaControl = region("REGION_GENOESE_COLONIES")  # HHG: Provinces/CIV4RegionInfos.xml
+tEnglandControl = region("REGION_ANGEVIN_EMPIRE")  # HHG: Provinces/CIV4RegionInfos.xml
+tPortugalControlI = region("REGION_ATLANTIC_ISLANDS")  # HHG: Provinces/CIV4RegionInfos.xml
+tPortugalControlII = region("REGION_PORTUGUESE_MOROCCO")  # HHG: Provinces/CIV4RegionInfos.xml
+tAustriaControl = region("REGION_HABSBURG_LANDS")  # HHG: Provinces/CIV4RegionInfos.xml
+tOttomanControlI = region("REGION_OTTOMAN_EMPIRE")  # HHG: Provinces/CIV4RegionInfos.xml
 tOttomanWonders = [
     Wonder.TOPKAPI_PALACE,
     Wonder.BLUE_MOSQUE,
     Wonder.SELIMIYE_MOSQUE,
     Wonder.TOMB_AL_WALID,
 ]
-tOttomanControlII = [Province.AUSTRIA, Province.PANNONIA, Province.LESSER_POLAND]
-tMoscowControl = [
-    Province.DONETS,
-    Province.KUBAN,
-    Province.ZAPORIZHIA,
-    Province.SLOBODA,
-    Province.KIEV,
-    Province.MOLDOVA,
-    Province.CRIMEA,
-    Province.PEREYASLAVL,
-    Province.CHERNIGOV,
-    Province.SIMBIRSK,
-    Province.NIZHNYNOVGOROD,
-    Province.VOLOGDA,
-    Province.ROSTOV,
-    Province.NOVGOROD,
-    Province.KARELIA,
-    Province.SMOLENSK,
-    Province.POLOTSK,
-    Province.MINSK,
-    Province.VOLHYNIA,
-    Province.PODOLIA,
-    Province.MOSCOW,
-    Province.MUROM,
-]
-tSwedenControl = [Province.NORRLAND, Province.OSTERLAND, Province.KARELIA]
-tNovgorodControl = [
-    Province.NOVGOROD,
-    Province.KARELIA,
-    Province.ESTONIA,
-    Province.LIVONIA,
-    Province.ROSTOV,
-    Province.VOLOGDA,
-    Province.OSTERLAND,
-]
-tMoroccoControl = [
-    Province.MOROCCO,
-    Province.MARRAKESH,
-    Province.FEZ,
-    Province.TETOUAN,
-    Province.ORAN,
-    Province.ALGIERS,
-    Province.IFRIQIYA,
-    Province.ANDALUSIA,
-    Province.VALENCIA,
-    Province.BALEARS,
-]
-tAragonControlI = [
-    Province.CATALONIA,
-    Province.VALENCIA,
-    Province.BALEARS,
-    Province.SICILY,
-]
-tAragonControlII = [
-    Province.CATALONIA,
-    Province.VALENCIA,
-    Province.ARAGON,
-    Province.BALEARS,
-    Province.CORSICA,
-    Province.SARDINIA,
-    Province.SICILY,
-    Province.CALABRIA,
-    Province.APULIA,
-    Province.PROVENCE,
-    Province.THESSALY,
-]
-tPrussiaControlI = [
-    Province.LITHUANIA,
-    Province.SUVALKIJA,
-    Province.LIVONIA,
-    Province.ESTONIA,
-    Province.POMERANIA,
-    Province.PRUSSIA,
-]
+tOttomanControlII = region("REGION_VIENNA_KRAKOW")  # HHG: Provinces/CIV4RegionInfos.xml
+tMoscowControl = region("REGION_ALL_RUSSIA")  # HHG: Provinces/CIV4RegionInfos.xml
+tSwedenControl = region("REGION_FINLAND")  # HHG: Provinces/CIV4RegionInfos.xml
+tNovgorodControl = region("REGION_LORD_NOVGOROD")  # HHG: Provinces/CIV4RegionInfos.xml
+tMoroccoControl = region("REGION_ALMOHAD_EMPIRE")  # HHG: Provinces/CIV4RegionInfos.xml
+tAragonControlI = region("REGION_CROWN_OF_ARAGON")  # HHG: Provinces/CIV4RegionInfos.xml
+tAragonControlII = region("REGION_ARAGONESE_MEDITERRANEAN")  # HHG: Provinces/CIV4RegionInfos.xml
+tPrussiaControlI = region("REGION_TEUTONIC_ORDER")  # HHG: Provinces/CIV4RegionInfos.xml
 tPrussiaDefeat = [
     Civ.AUSTRIA,
     Civ.MOSCOW,
@@ -436,36 +129,9 @@ tPrussiaDefeat = [
     Civ.FRANCE,
     Civ.CASTILE,
 ]
-tScotlandControl = [
-    Province.SCOTLAND,
-    Province.THE_ISLES,
-    Province.IRELAND,
-    Province.WALES,
-    Province.BRETAGNE,
-]
-tDenmarkControlI = [
-    Province.DENMARK,
-    Province.SKANELAND,
-    Province.GOTALAND,
-    Province.SVEALAND,
-    Province.MERCIA,
-    Province.LONDON,
-    Province.EAST_ANGLIA,
-    Province.NORTHUMBRIA,
-]
-tDenmarkControlIII = [
-    Province.DENMARK,
-    Province.NORWAY,
-    Province.VESTFOLD,
-    Province.SKANELAND,
-    Province.GOTALAND,
-    Province.SVEALAND,
-    Province.NORRLAND,
-    Province.GOTLAND,
-    Province.OSTERLAND,
-    Province.ESTONIA,
-    Province.ICELAND,
-]
+tScotlandControl = region("REGION_CELTIC_FRINGE")  # HHG: Provinces/CIV4RegionInfos.xml
+tDenmarkControlI = region("REGION_NORTH_SEA_EMPIRE")  # HHG: Provinces/CIV4RegionInfos.xml
+tDenmarkControlIII = region("REGION_KALMAR_UNION")  # HHG: Provinces/CIV4RegionInfos.xml
 
 totalLand = gc.getMap().getLandPlots()
 
@@ -508,7 +174,8 @@ def portugal_uhv_1(city):
 @handler("religionFounded")
 def onReligionFounded(iReligion, iFounder):
     # Germany UHV 2: Start the Reformation (Found Protestantism)
-    if iReligion == Religion.PROTESTANTISM:
+    # HHG: + isPossibleUHV (an AI goal set to failed at the start was turned into a win with +3 stability)
+    if iReligion == Religion.PROTESTANTISM and isPossibleUHV(Civ.GERMANY, 1, False):
         if iFounder == Civ.GERMANY:
             wonUHV(Civ.GERMANY, 1)
         else:
@@ -554,7 +221,7 @@ def onCityAcquired(owner, iNewOwner, city, bConquest, bTrade):
             else:
                 bIsAtWar = False
                 for civ in civilizations().majors().alive():
-                    if civilization(Civ.BULGARIA).at_war(civ):
+                    if civilization(Civ.PORTUGAL).at_war(civ):  # HHG: was Civ.BULGARIA (copied from Bulgaria's goal)
                         bIsAtWar = True
                         break
                 if bIsAtWar:
@@ -586,13 +253,16 @@ def onCityAcquired(owner, iNewOwner, city, bConquest, bTrade):
                 iJewishQu = 99
                 iCounter = iJewishQu + 100 * iProtCath + 1000 * iOrthCath + 10000 * iCathCath
                 player(Civ.POLAND).setUHVCounter(2, iCounter)
-                if iCathCath >= 3 and iOrthCath >= 2 and iProtCath >= 2 and iJewishQu >= 2:
+                if (
+                    iCathCath >= 3 and iOrthCath >= 3 and iProtCath >= 2 and iJewishQu >= 2
+                ):  # HHG: iOrthCath was >= 2 (the build path and the text require 3)
                     wonUHV(Civ.POLAND, 2)
 
     # Prussia UHV 2: Conquer two cities from each of Austria, Muscovy, Germany, Sweden, France and Spain between 1650 and 1763, if they are still alive
     elif iNewOwner == Civ.PRUSSIA:
         if isPossibleUHV(iNewOwner, 1, False):
-            if owner in tPrussiaDefeat and year(1650) <= iGameTurn <= year(1763):
+            # HHG: + bConquest ("Conquer"; trades and flips counted too)
+            if bConquest and owner in tPrussiaDefeat and year(1650) <= iGameTurn <= year(1763):
                 lNumConq = []
                 iConqRaw = player(Civ.PRUSSIA).getUHVCounter(1)
                 bConq = True
@@ -629,6 +299,27 @@ def onCityRazed(city, iPlayer):
                     wonUHV(Civ.SWEDEN, 1)
 
 
+# HHG: Arabia UHV 1 of a 1200AD start: The Jihad - destroy 25 units of Christian civilizations by 1365 (Crusade of Alexandria)
+@handler("combatResult")
+def arabia_jihad_1200AD(winning_unit, losing_unit):
+    if not gc.getGame().isVictoryValid(7):  # 7 == historical
+        return
+    if winning_unit.getOwner() != Civ.ARABIA or get_scenario() != Scenario.i1200AD:
+        return
+    iLoser = losing_unit.getOwner()
+    if iLoser < 0 or gc.getPlayer(iLoser).getStateReligion() not in (
+        Religion.CATHOLICISM,
+        Religion.ORTHODOXY,
+        Religion.PROTESTANTISM,
+    ):
+        return
+    if isPossibleUHV(Civ.ARABIA, 0, True):
+        iKilled = player(Civ.ARABIA).getUHVCounter(0) + 1
+        player(Civ.ARABIA).setUHVCounter(0, iKilled)
+        if iKilled >= 25:
+            wonUHV(Civ.ARABIA, 0)
+
+
 @handler("unitPillage")
 def onPillageImprovement(pUnit, iImprovement, iRoute, iOwner):
     # Norway UHV 1: Going Viking
@@ -656,10 +347,18 @@ def onBuildingBuilt(city, building_type):
     if not gc.getGame().isVictoryValid(7):  # 7 == historical
         return
 
-    iPlayer = player(city)
+    iPlayer = city.getOwner()  # HHG: was player(city), a CyPlayer object never equal to a Civ (Kiev 1, Poland 3, Cordoba 2, Ottoman 2)
+    # HHG: Germany UHV 1 of a 1200AD start: The Imperial Diet - build it by 1495 (Diet of Worms) (lost if another civ builds it first)
+    if building_type == Wonder.IMPERIAL_DIET and get_scenario() == Scenario.i1200AD:
+        if isPossibleUHV(Civ.GERMANY, 0, True):
+            if iPlayer == Civ.GERMANY:
+                wonUHV(Civ.GERMANY, 0)
+            else:
+                lostUHV(Civ.GERMANY, 0)
+
     # Kiev UHV 1: Build 2 Orthodox cathedrals and 8 Orthodox monasteries by 1250
     if iPlayer == Civ.KIEV:
-        if isPossibleUHV(iPlayer, 0, False):
+        if isPossibleUHV(iPlayer, 0, False) and get_scenario() != Scenario.i1200AD:  # HHG: 1200AD has its own UHV1
             if building_type in [
                 Building.ORTHODOX_MONASTERY,
                 Building.ORTHODOX_CATHEDRAL,
@@ -733,7 +432,7 @@ def onBuildingBuilt(city, building_type):
 @handler("projectBuilt")
 def onProjectBuilt(city, project):
     iPlayer = city.getOwner()
-    bColony = isProjectAColony(project)
+    bColony = isProjectAColony(project) and project != Colony.VINLAND  # HHG: Vinland counts only for Norway's UHV1
     # Absinthe: note that getProjectCount (thus getNumRealColonies too) won't count the latest project/colony
     # (which was currently built) if called from this function
     # way more straightforward, and also faster to use the UHVCounters for the UHV checks
@@ -766,7 +465,8 @@ def onProjectBuilt(city, project):
     # Spain UHV 2: Have more Colonies than any other nation in 1588 (while having at least 3)
     # this is only for the Main Screen counter
     elif iPlayer == Civ.CASTILE:
-        player(Civ.CASTILE).setUHVCounter(1, player(Civ.CASTILE).getUHVCounter(1) + 1)
+        if bColony:  # HHG: only colonies (was every project, also the trading companies)
+            player(Civ.CASTILE).setUHVCounter(1, player(Civ.CASTILE).getUHVCounter(1) + 1)
 
     # Portugal UHV 3: Build 5 Colonies
     elif iPlayer == Civ.PORTUGAL:
@@ -849,6 +549,8 @@ def getNumRealColonies(iPlayer):
     tPlayer = gc.getTeam(pPlayer.getTeam())
     iCount = 0
     for col in Colony:
+        if col == Colony.VINLAND:  # HHG: Vinland counts only for Norway's UHV1
+            continue
         if tPlayer.getProjectCount(col) > 0:
             iCount += 1
     return iCount
@@ -857,7 +559,7 @@ def getNumRealColonies(iPlayer):
 def getTerritoryPercentEurope(iPlayer, bReturnTotal=False):
     iTotal = 0
     iCount = 0
-    for plot in plots.all().land().not_provinces(*REGIONS[Region.NOT_EUROPE]).entities():
+    for plot in plots.all().land().not_provinces(*tOutsideEurope).entities():
         iTotal += 1
         if plot.getOwner() == iPlayer:
             iCount += 1
@@ -868,8 +570,15 @@ def getTerritoryPercentEurope(iPlayer, bReturnTotal=False):
 
 def checkByzantium(iGameTurn):
 
+    # HHG: UHV 1 of a 1200AD start: The Palaiologan Renaissance - start a golden age by 1347 (end of the civil war, Black Death)
+    if get_scenario() == Scenario.i1200AD:
+        if isPossibleUHV(Civ.BYZANTIUM, 0, True) and player(Civ.BYZANTIUM).isGoldenAge():
+            wonUHV(Civ.BYZANTIUM, 0)
+        if iGameTurn == year(1347):
+            expireUHV(Civ.BYZANTIUM, 0)
+
     # UHV 1: Own at least 6 cities in Calabria, Apulia, Dalmatia, Verona, Lombardy, Liguria, Tuscany, Latium, Corsica, Sardinia, Sicily, Tripolitania and Ifriqiya provinces in 632
-    if iGameTurn == year(632):
+    elif iGameTurn == year(632):
         if isPossibleUHV(Civ.BYZANTIUM, 0, True):
             iNumCities = 0
             for iProv in tByzantiumControl:
@@ -880,9 +589,10 @@ def checkByzantium(iGameTurn):
                 lostUHV(Civ.BYZANTIUM, 0)
 
     # UHV 2: Control Constantinople, Thrace, Thessaloniki, Moesia, Macedonia, Serbia, Arberia, Epirus, Thessaly, Morea, Colonea, Antiochia, Charsianon, Cilicia, Armeniakon, Anatolikon, Paphlagonia, Thrakesion and Opsikion in 1282
-    elif iGameTurn == year(1282):
+    # HHG: a 1200AD start checks its own list (the 8 provinces held at the start + Anatolikon, Charsianon and Colonea)
+    if iGameTurn == year(1282):  # HHG: was elif (the 1200AD UHV1 branch above runs every turn)
         if isPossibleUHV(Civ.BYZANTIUM, 1, True):
-            if checkProvincesStates(Civ.BYZANTIUM, tByzantiumControlII):
+            if checkProvincesStates(Civ.BYZANTIUM, getByzantiumControlII()):
                 wonUHV(Civ.BYZANTIUM, 1)
             else:
                 lostUHV(Civ.BYZANTIUM, 1)
@@ -911,15 +621,23 @@ def checkByzantium(iGameTurn):
 
 def checkFrankia(iGameTurn):
 
-    # UHV 1: Achieve Charlemagne's Empire by 840
-    if isPossibleUHV(Civ.FRANCE, 0, True):
-        if checkProvincesStates(Civ.FRANCE, tFrankControl):
-            wonUHV(Civ.FRANCE, 0)
-    if iGameTurn == year(840):
-        expireUHV(Civ.FRANCE, 0)
+    # HHG: UHV 1 of a 1200AD start: The Hundred Years' War - control England's French provinces of ENG1 in 1453
+    if get_scenario() == Scenario.i1200AD:
+        if iGameTurn == year(1453) and isPossibleUHV(Civ.FRANCE, 0, True):
+            if checkProvincesStates(Civ.FRANCE, tFranceControl1200AD):
+                wonUHV(Civ.FRANCE, 0)
+            else:
+                lostUHV(Civ.FRANCE, 0)
+    else:
+        # UHV 1: Achieve Charlemagne's Empire by 840
+        if isPossibleUHV(Civ.FRANCE, 0, True):
+            if checkProvincesStates(Civ.FRANCE, tFrankControl):
+                wonUHV(Civ.FRANCE, 0)
+        if iGameTurn == year(840):
+            expireUHV(Civ.FRANCE, 0)
 
     # UHV 2: Control Jerusalem in 1291
-    elif iGameTurn == year(1291):
+    if iGameTurn == year(1291):
         if isPossibleUHV(Civ.FRANCE, 1, True):
             pJPlot = gc.getMap().plot(*CITIES[City.JERUSALEM])
             if pJPlot.isCity():
@@ -935,6 +653,10 @@ def checkFrankia(iGameTurn):
 
 
 def checkArabia(iGameTurn):
+
+    # HHG: UHV 1 of a 1200AD start (The Jihad) is counted in arabia_jihad_1200AD and expires in 1365
+    if get_scenario() == Scenario.i1200AD and iGameTurn == year(1365):
+        expireUHV(Civ.ARABIA, 0)
 
     # UHV 1: Control all territories from Tunisia to Asia Minor in 850
     if iGameTurn == year(850):
@@ -966,25 +688,37 @@ def checkArabia(iGameTurn):
 def checkBulgaria(iGameTurn):
 
     # UHV 1: Conquer Moesia, Thrace, Macedonia, Serbia, Arberia, Thessaloniki and Constantinople by 917
+    # HHG: a 1200AD start: Lord of Thrace - Thrace by 1304
+    if get_scenario() == Scenario.i1200AD:
+        tProvinces, iDeadline = tBulgariaControl1200AD, 1304
+    else:
+        tProvinces, iDeadline = tBulgariaControl, 917
     if isPossibleUHV(Civ.BULGARIA, 0, True):
-        if checkProvincesStates(Civ.BULGARIA, tBulgariaControl):
+        if checkProvincesStates(Civ.BULGARIA, tProvinces):
             wonUHV(Civ.BULGARIA, 0)
-    if iGameTurn == year(917):
+    if iGameTurn == year(iDeadline):
         expireUHV(Civ.BULGARIA, 0)
 
     # UHV 2: Accumulate at least 100 Orthodox Faith Points by 1259
-    if isPossibleUHV(Civ.BULGARIA, 1, True):
-        if (
-            civilization(Civ.BULGARIA).has_state_religion(Religion.ORTHODOXY)
-            and player(Civ.BULGARIA).getFaith() >= 100
-        ):
+    # HHG: a 1200AD start: The Tarnovo School - an Orthodox cathedral in Tarnovo by 1350
+    if get_scenario() == Scenario.i1200AD:
+        if isPossibleUHV(Civ.BULGARIA, 1, True) and hasTarnovoCathedral():
             wonUHV(Civ.BULGARIA, 1)
-    if iGameTurn == year(1259):
-        expireUHV(Civ.BULGARIA, 1)
+        if iGameTurn == year(1350):
+            expireUHV(Civ.BULGARIA, 1)
+    else:
+        if isPossibleUHV(Civ.BULGARIA, 1, True):
+            if (
+                civilization(Civ.BULGARIA).has_state_religion(Religion.ORTHODOXY)
+                and player(Civ.BULGARIA).getFaith() >= getBulgariaFaithTarget()
+            ):
+                wonUHV(Civ.BULGARIA, 1)
+        if iGameTurn == year(1259):
+            expireUHV(Civ.BULGARIA, 1)
 
     # UHV 3: Do not lose a city to Barbarians, Mongols, Byzantines, or Ottomans before 1396
     # Controlled in the onCityAcquired function
-    elif iGameTurn == year(1396):
+    if iGameTurn == year(1396):  # HHG: was elif (chained to the UHV2 deadline line)
         if isPossibleUHV(Civ.BULGARIA, 2, True):
             wonUHV(Civ.BULGARIA, 2)
 
@@ -1023,19 +757,31 @@ def checkCordoba(iGameTurn):
 
 
 def checkNorway(iGameTurn):
-    # UHV 1: Gain 100 Viking Points and build Vinland by 1066
-    # Viking points counted in the onCityAcquired, onPillageImprovement and onCombatResult functions
-    if isPossibleUHV(Civ.NORWAY, 0, True):
-        if (
-            player(Civ.NORWAY).getUHVCounter(0) >= 100
-            and team(Civ.NORWAY).getProjectCount(Colony.VINLAND) >= 1
-        ):
+    # HHG: UHV 1 of a 1200AD start: The Old Covenant (Haakon IV, 1262) - control Iceland by 1262
+    if get_scenario() == Scenario.i1200AD:
+        if isPossibleUHV(Civ.NORWAY, 0, True) and checkProvincesStates(Civ.NORWAY, tNorwayControl1200AD):
             wonUHV(Civ.NORWAY, 0)
-    if iGameTurn == year(1066):
-        expireUHV(Civ.NORWAY, 0)
+        if iGameTurn == year(1262):
+            expireUHV(Civ.NORWAY, 0)
+    else:
+        # UHV 1: Gain 100 Viking Points and build Vinland by 1066
+        # Viking points counted in the onCityAcquired, onPillageImprovement and onCombatResult functions
+        if isPossibleUHV(Civ.NORWAY, 0, True):
+            if (
+                player(Civ.NORWAY).getUHVCounter(0) >= 100
+                and team(Civ.NORWAY).getProjectCount(Colony.VINLAND) >= 1
+            ):
+                wonUHV(Civ.NORWAY, 0)
+        if iGameTurn == year(1066):
+            expireUHV(Civ.NORWAY, 0)
 
     # UHV 2: Conquer The Isles, Ireland, Scotland, Normandy, Sicily, Apulia, Calabria and Iceland by 1194
-    if iGameTurn <= year(1194):
+    # HHG: UHV 2 of a 1200AD start: The Double Kingdom - make Sweden your vassal (no deadline)
+    if get_scenario() == Scenario.i1200AD:
+        if isPossibleUHV(Civ.NORWAY, 1, True) and isVassalOf(Civ.SWEDEN, Civ.NORWAY):
+            wonUHV(Civ.NORWAY, 1)
+
+    if iGameTurn <= year(1194) and get_scenario() != Scenario.i1200AD:
         if isPossibleUHV(Civ.NORWAY, 1, True):
             if checkProvincesStates(Civ.NORWAY, tNorwayControl):
                 wonUHV(Civ.NORWAY, 1)
@@ -1059,8 +805,16 @@ def checkNorway(iGameTurn):
 
 def checkDenmark(iGameTurn):
 
+    # HHG: UHV 1 of a 1200AD start: The Treaty of Ribe - control Holstein in 1460
+    if get_scenario() == Scenario.i1200AD:
+        if iGameTurn == year(1460) and isPossibleUHV(Civ.DENMARK, 0, True):
+            if checkProvincesStates(Civ.DENMARK, tDenmarkControl1200AD):
+                wonUHV(Civ.DENMARK, 0)
+            else:
+                lostUHV(Civ.DENMARK, 0)
+
     # UHV 1: Control Denmark, Skaneland, G�taland, Svealand, Mercia, London, Northumbria and East Anglia in 1050
-    if iGameTurn == year(1050):
+    elif iGameTurn == year(1050):
         if isPossibleUHV(Civ.DENMARK, 0, True):
             if checkProvincesStates(Civ.DENMARK, tDenmarkControlI):
                 wonUHV(Civ.DENMARK, 0)
@@ -1068,7 +822,7 @@ def checkDenmark(iGameTurn):
                 lostUHV(Civ.DENMARK, 0)
 
     # UHV 2: Control Denmark, Norway, Vestfold, Skaneland, G�taland, Svealand, Norrland, Gotland, �sterland, Estonia and Iceland in 1523
-    elif iGameTurn == year(1523):
+    if iGameTurn == year(1523):  # HHG: was elif (keeps UHV2 independent of the UHV1 chain)
         if isPossibleUHV(Civ.DENMARK, 1, True):
             if checkProvincesStates(Civ.DENMARK, tDenmarkControlIII):
                 wonUHV(Civ.DENMARK, 1)
@@ -1082,21 +836,31 @@ def checkDenmark(iGameTurn):
 def checkVenecia(iGameTurn):
 
     # UHV 1: Conquer the Adriatic by 1004
+    # HHG: a 1200AD start: The Return to Dalmatia (lost to Hungary 1358, Zara bought back 1409, whole coast by 1420) - control Dalmatia by 1420
+    if get_scenario() == Scenario.i1200AD:
+        tProvinces, iDeadline = tVenetianControl1200AD, 1420
+    else:
+        tProvinces, iDeadline = tVenetianControl, 1004
     if isPossibleUHV(Civ.VENECIA, 0, True):
-        if checkProvincesStates(Civ.VENECIA, tVenetianControl):
+        if checkProvincesStates(Civ.VENECIA, tProvinces):
             wonUHV(Civ.VENECIA, 0)
-    if iGameTurn == year(1004):
+    if iGameTurn == year(iDeadline):
         expireUHV(Civ.VENECIA, 0)
 
-    # UHV 2: Conquer Constantinople, Thessaly, Morea, Crete and Cyprus by 1204
-    if isPossibleUHV(Civ.VENECIA, 1, True):
-        if (
-            player(Civ.VENECIA).getProvinceCurrentState(Province.CONSTANTINOPLE)
-            >= ProvinceStatus.CONQUER
-        ):
-            if checkProvincesStates(Civ.VENECIA, tVenetianControlII):
+    # UHV 2 of a 1200AD start (HHG): Control Morea and Crete by 1261
+    if get_scenario() == Scenario.i1200AD:
+        if isPossibleUHV(Civ.VENECIA, 1, True):
+            if checkProvincesStates(Civ.VENECIA, tVenetianControlII1200AD):
                 wonUHV(Civ.VENECIA, 1)
-    if iGameTurn == year(1204):
+        if iGameTurn == year(1261):
+            expireUHV(Civ.VENECIA, 1)
+
+    # UHV 2: Conquer Constantinople, Thessaly, Morea, Crete and Cyprus by 1204
+    # HHG: Constantinople is part of the region (was checked separately)
+    elif isPossibleUHV(Civ.VENECIA, 1, True):
+        if checkProvincesStates(Civ.VENECIA, tVenetianControlII):
+            wonUHV(Civ.VENECIA, 1)
+    if iGameTurn == year(1204) and get_scenario() != Scenario.i1200AD:  # HHG: 1200AD has its own deadline
         expireUHV(Civ.VENECIA, 1)
 
     # UHV 3: Be the first to build a Colony from the Age of Discovery
@@ -1146,6 +910,10 @@ def checkGermany(iGameTurn):
 
     # Old UHVs: Have most Catholic FPs in 1077 (Walk to Canossa)
     # 			Have 3 vassals
+
+    # HHG: UHV 1 of a 1200AD start (The Imperial Diet) is decided in onBuildingBuilt and expires in 1495
+    if get_scenario() == Scenario.i1200AD and iGameTurn == year(1495):
+        expireUHV(Civ.GERMANY, 0)
 
     # UHV 1: Control Lorraine, Swabia, Saxony, Bavaria, Franconia, Brandenburg, Holstein, Lombardy, Liguria and Tuscany in 1167
     if iGameTurn == year(1167):
@@ -1200,14 +968,69 @@ def checkNovgorod(iGameTurn):
                 lostUHV(Civ.NOVGOROD, 2)
 
 
+def getByzantiumControlII():
+    # HHG: the province list of Byzantium's UHV2 for the scenario
+    if get_scenario() == Scenario.i1200AD:
+        return tByzantiumControlII1200AD
+    return tByzantiumControlII
+
+
+def isVassalOf(iVassal, iMaster):
+    # HHG: iVassal is alive and a vassal of iMaster (Norway's 1200AD UHV2)
+    pVassal = gc.getPlayer(iVassal)
+    return pVassal.isAlive() and gc.getTeam(pVassal.getTeam()).isVassal(gc.getPlayer(iMaster).getTeam())
+
+
+def getBulgariaFaithTarget():
+    # HHG: UHV2 faith points of a 500AD start (a 1200AD start has The Tarnovo School instead)
+    return 100
+
+
+def hasTarnovoCathedral():
+    # HHG: Bulgaria owns Tarnovo and it has an Orthodox cathedral (1200AD UHV2)
+    pPlot = gc.getMap().plot(tTarnovo[0], tTarnovo[1])
+    if not pPlot.isCity() or pPlot.getPlotCity().getOwner() != Civ.BULGARIA:
+        return False
+    return pPlot.getPlotCity().hasBuilding(Building.ORTHODOX_CATHEDRAL)
+
+
+def getNumControlledProvinces(iCiv):
+    # HHG: provinces the civ controls (ProvinceStatus.CONQUER or better: its city there and nobody else's, or all tiles)
+    iCount = 0
+    for iProv in Province:
+        if player(iCiv).getProvinceCurrentState(iProv) >= ProvinceStatus.CONQUER:
+            iCount += 1
+    return iCount
+
+
+def getNumSettledTheologiansInKyiv():
+    # HHG: Great Theologians settled in Kyiv while Kiev owns it (1200AD UHV1)
+    tKyiv = civilization(Civ.KIEV).location.capital
+    pPlot = gc.getMap().plot(tKyiv[0], tKyiv[1])
+    if not pPlot.isCity() or pPlot.getPlotCity().getOwner() != Civ.KIEV:
+        return 0
+    return pPlot.getPlotCity().getFreeSpecialistCount(Specialist.GREAT_PROPHET)
+
+
 def checkKiev(iGameTurn):
 
     # UHV 1: Build 2 Orthodox cathedrals and 8 Orthodox monasteries by 1250
     # Controlled in the onBuildingBuilt function
-    if iGameTurn == year(1250) + turns(1):
+    # HHG: a 1200AD start has its own UHV1 without a deadline: settle 2 Great Theologians in Kyiv
+    if get_scenario() == Scenario.i1200AD:
+        if isPossibleUHV(Civ.KIEV, 0, True) and getNumSettledTheologiansInKyiv() >= 2:
+            wonUHV(Civ.KIEV, 0)
+    elif iGameTurn == year(1250) + turns(1):
         expireUHV(Civ.KIEV, 0)
 
     # UHV 2: Control 10 provinces out of Kiev, Podolia, Pereyaslavl, Sloboda, Chernigov, Volhynia, Minsk, Polotsk, Smolensk, Moscow, Murom, Rostov, Novgorod and Vologda in 1288
+    # HHG: 1200AD start - The Mongol Storm: control 6 provinces in 1362 (after the Mongol waves of 1236-1288)
+    if get_scenario() == Scenario.i1200AD:  # HHG: not elif - the 1200AD UHV1 branch above runs every turn
+        if iGameTurn == year(1362) and isPossibleUHV(Civ.KIEV, 1, True):
+            if getNumControlledProvinces(Civ.KIEV) >= 6:
+                wonUHV(Civ.KIEV, 1)
+            else:
+                lostUHV(Civ.KIEV, 1)
     elif iGameTurn == year(1288):
         if isPossibleUHV(Civ.KIEV, 1, True):
             iConq = 0
@@ -1227,7 +1050,7 @@ def checkKiev(iGameTurn):
         )
         player(Civ.KIEV).setUHVCounter(2, iFood)
         if isPossibleUHV(Civ.KIEV, 2, True):
-            if iFood > 25000:
+            if iFood >= 25000:  # HHG: was > (the goal says 25000)
                 wonUHV(Civ.KIEV, 2)
     if iGameTurn == year(1300):
         expireUHV(Civ.KIEV, 2)
@@ -1358,6 +1181,50 @@ def checkSpain(iGameTurn):
                     lostUHV(Civ.CASTILE, 2)
 
 
+# HHG: Scotland UHV2 attitude points of this turn (moved out of checkScotland unchanged, also read by the Victory screen)
+def getScotlandAttitudeGain():
+    if not civilization(Civ.FRANCE).is_alive():
+        return 0
+    # Being at war with France gives a big penalty (and ignores most bonuses!)
+    if civilization(Civ.SCOTLAND).at_war(Civ.FRANCE):
+        iScore = -10
+    else:
+        # -1 for Furious 0 for Annoyed 1 for Cautious 2 for Pleased 3 for Friendly
+        iScore = player(Civ.FRANCE).AI_getAttitude(Civ.SCOTLAND) - 1
+        # Agreements
+        if team(Civ.FRANCE).isOpenBorders(Civ.SCOTLAND):
+            iScore += 1
+        if team(Civ.FRANCE).isDefensivePact(Civ.SCOTLAND):
+            iScore += 2
+        # Imports/Exports
+        iTrades = 0
+        iTrades += player(Civ.SCOTLAND).getNumTradeBonusImports(Civ.FRANCE)
+        iTrades += player(Civ.FRANCE).getNumTradeBonusImports(Civ.SCOTLAND)
+        iScore += iTrades / 2
+        # Common Wars
+        for iEnemy in civilizations().majors().ids():
+            if iEnemy in [Civ.SCOTLAND, Civ.FRANCE]:
+                continue
+            if team(Civ.FRANCE).isAtWar(iEnemy) and team(Civ.SCOTLAND).isAtWar(iEnemy):
+                iScore += 2
+    # Different religion from France also gives a penalty, same religion gives a bonus (but only if both have a state religion)
+    if (
+        civilization(Civ.SCOTLAND).has_a_state_religion()
+        and civilization(Civ.FRANCE).has_a_state_religion()
+    ):
+        if (
+            civilization(Civ.SCOTLAND).state_religion()
+            != civilization(Civ.FRANCE).state_religion()
+        ):
+            iScore -= 3
+        elif (
+            civilization(Civ.SCOTLAND).state_religion()
+            == civilization(Civ.FRANCE).state_religion()
+        ):
+            iScore += 1
+    return iScore
+
+
 def checkScotland(iGameTurn):
 
     # UHV 1: Have 10 Forts and 4 Castles by 1296
@@ -1372,43 +1239,7 @@ def checkScotland(iGameTurn):
     # UHV 2: Have 1500 Attitude Points with France by 1560 (Attitude Points are added every turn depending on your relations)
     if isPossibleUHV(Civ.SCOTLAND, 1, True):
         if civilization(Civ.FRANCE).is_alive():
-            # Being at war with France gives a big penalty (and ignores most bonuses!)
-            if civilization(Civ.SCOTLAND).at_war(Civ.FRANCE):
-                iScore = -10
-            else:
-                # -1 for Furious 0 for Annoyed 1 for Cautious 2 for Pleased 3 for Friendly
-                iScore = player(Civ.FRANCE).AI_getAttitude(Civ.SCOTLAND) - 1
-                # Agreements
-                if team(Civ.FRANCE).isOpenBorders(Civ.SCOTLAND):
-                    iScore += 1
-                if team(Civ.FRANCE).isDefensivePact(Civ.SCOTLAND):
-                    iScore += 2
-                # Imports/Exports
-                iTrades = 0
-                iTrades += player(Civ.SCOTLAND).getNumTradeBonusImports(Civ.FRANCE)
-                iTrades += player(Civ.FRANCE).getNumTradeBonusImports(Civ.SCOTLAND)
-                iScore += iTrades / 2
-                # Common Wars
-                for iEnemy in civilizations().majors().ids():
-                    if iEnemy in [Civ.SCOTLAND, Civ.FRANCE]:
-                        continue
-                    if team(Civ.FRANCE).isAtWar(iEnemy) and team(Civ.SCOTLAND).isAtWar(iEnemy):
-                        iScore += 2
-            # Different religion from France also gives a penalty, same religion gives a bonus (but only if both have a state religion)
-            if (
-                civilization(Civ.SCOTLAND).has_a_state_religion()
-                and civilization(Civ.FRANCE).has_a_state_religion()
-            ):
-                if (
-                    civilization(Civ.SCOTLAND).state_religion()
-                    != civilization(Civ.FRANCE).state_religion()
-                ):
-                    iScore -= 3
-                elif (
-                    civilization(Civ.SCOTLAND).state_religion()
-                    == civilization(Civ.FRANCE).state_religion()
-                ):
-                    iScore += 1
+            iScore = getScotlandAttitudeGain()
             iOldScore = player(Civ.SCOTLAND).getUHVCounter(1)
             iNewScore = iOldScore + iScore
             player(Civ.SCOTLAND).setUHVCounter(1, iNewScore)
@@ -1882,29 +1713,31 @@ def checkProvincesStates(iPlayer, tProvinces):
 
 
 def wonUHV(iCiv, iUHV):
+    info("game", "UHV%d won: %s", (iUHV + 1, civ_name(iCiv)))  # HHG
     pCiv = gc.getPlayer(iCiv)
     pCiv.setUHV(iUHV, 1)
     pCiv.changeStabilityBase(StabilityCategory.EXPANSION, 3)
     if human() == iCiv:
         if iUHV == 0:
-            sText = "first"
+            sText = text("TXT_KEY_UHV_ORDINAL_1")  # HHG: was "first"
         elif iUHV == 1:
-            sText = "second"
+            sText = text("TXT_KEY_UHV_ORDINAL_2")  # HHG: was "second"
         elif iUHV == 2:
-            sText = "third"
+            sText = text("TXT_KEY_UHV_ORDINAL_3")  # HHG: was "third"
         show(text("TXT_KEY_VICTORY_UHV_GOAL_WON", sText))
 
 
 def lostUHV(iCiv, iUHV):
+    info("game", "UHV%d lost: %s", (iUHV + 1, civ_name(iCiv)))  # HHG
     pCiv = gc.getPlayer(iCiv)
     pCiv.setUHV(iUHV, 0)
     if human() == iCiv:
         if iUHV == 0:
-            sText = "first"
+            sText = text("TXT_KEY_UHV_ORDINAL_1")  # HHG: was "first"
         elif iUHV == 1:
-            sText = "second"
+            sText = text("TXT_KEY_UHV_ORDINAL_2")  # HHG: was "second"
         elif iUHV == 2:
-            sText = "third"
+            sText = text("TXT_KEY_UHV_ORDINAL_3")  # HHG: was "third"
         show(text("TXT_KEY_VICTORY_UHV_GOAL_LOST", sText))
 
 
@@ -1941,24 +1774,146 @@ def expireUHV(iCiv, iUHV):
 
 
 def set1200UHVDone(iCiv):
+    # HHG: Byzantium and France have own 1200AD UHV1s (Palaiologan Renaissance, Hundred Years' War), no longer preset
     if iCiv == Civ.BYZANTIUM:
-        player(Civ.BYZANTIUM).setUHV(0, 1)
-    elif iCiv == Civ.FRANCE:
-        player(Civ.FRANCE).setUHV(0, 1)
-    elif iCiv == Civ.ARABIA:
-        player(Civ.ARABIA).setUHV(0, 1)
-    elif iCiv == Civ.BULGARIA:
-        player(Civ.BULGARIA).setUHV(0, 1)
-    elif iCiv == Civ.VENECIA:  # Venice gets conquerors near Constantinople for 2nd UHV
-        player(Civ.VENECIA).setUHV(0, 1)
-    elif iCiv == Civ.GERMANY:
-        player(Civ.GERMANY).setUHV(0, 1)
-    elif iCiv == Civ.NORWAY:
-        player(Civ.NORWAY).setUHV(0, 1)
-    elif iCiv == Civ.DENMARK:
-        player(Civ.DENMARK).setUHV(0, 1)
+        pass
+    # HHG: France has an own 1200AD UHV1 (The Hundred Years' War), no longer preset as won
+    # HHG: Arabia has an own 1200AD UHV1 (The Jihad), no longer preset as won
+    # HHG: Bulgaria has an own 1200AD UHV1 (Lord of Thrace, by 1304), no longer preset as won
+    # HHG: Venice has an own 1200AD UHV1 (The Return to Dalmatia, by 1420) and UHV2, no longer preset; the old comment
+    # promised conquerors near Constantinople, which the 1200AD setup never created
+    # HHG: Germany has an own 1200AD UHV1 (The Imperial Diet, by 1495), no longer preset as won
+    # HHG: Norway has own 1200AD goals for UHV1 (The Old Covenant) and UHV2 (The Double Kingdom), no longer preset
+    # HHG: Denmark has an own 1200AD UHV1 (The Treaty of Ribe, in 1460), no longer preset as won
     elif iCiv == Civ.SCOTLAND:
-        player(Civ.SCOTLAND).setUHVCounter(1, 100)
+        player(Civ.SCOTLAND).setUHVCounter(1, 600)  # HHG: was 100; 600 = the 500AD pace (7.5 per turn) for the 120 turns left
+    elif iCiv == Civ.KIEV:  # HHG: UHV3 food counter - the food of 882-1200 as a base, 3000 left to produce by 1300
+        player(Civ.KIEV).setUHVCounter(2, 22000)
+    elif iCiv == Civ.POLAND:  # HHG: UHV3 counter - the Jewish Quarter of Krakow in the 1200AD map (scenario buildings are not counted)
+        player(Civ.POLAND).setUHVCounter(2, 1)
+
+
+# HHG - start: deadline year of every goal (the year its check decides it; None = no deadline), for the Victory screen's
+# "turns left"; taken from the check functions below - keep both in step
+UHV_DEADLINES = {
+    Civ.BYZANTIUM: (632, 1282, 1453),
+    Civ.FRANCE: (840, 1291, None),
+    Civ.ARABIA: (850, 1291, None),
+    Civ.BULGARIA: (917, 1259, 1396),
+    Civ.CORDOBA: (961, 1309, 1492),
+    Civ.VENECIA: (1004, 1204, None),
+    Civ.BURGUNDY: (1336, 1376, 1473),
+    Civ.GERMANY: (1167, None, 1648),
+    Civ.NOVGOROD: (1284, 1397, 1478),
+    Civ.NORWAY: (1066, 1194, 1320),
+    Civ.KIEV: (1250, 1288, 1300),
+    Civ.HUNGARY: (1490, 1541, None),
+    Civ.CASTILE: (1492, 1588, 1648),
+    Civ.DENMARK: (1050, 1523, None),
+    Civ.SCOTLAND: (1296, 1560, 1700),
+    Civ.POLAND: (1520, 1569, None),
+    Civ.GENOA: (1400, 1566, 1625),
+    Civ.MOROCCO: (1248, 1465, 1578),
+    Civ.ENGLAND: (1452, None, None),
+    Civ.PORTUGAL: (None, 1640, None),
+    Civ.ARAGON: (1282, 1444, 1474),
+    Civ.SWEDEN: (1323, 1660, 1750),
+    Civ.PRUSSIA: (1410, 1763, None),
+    Civ.LITHUANIA: (1386, 1430, 1795),
+    Civ.AUSTRIA: (1617, 1700, 1780),
+    Civ.OTTOMAN: (1517, 1616, 1683),
+    Civ.MOSCOW: (1482, None, None),
+    Civ.DUTCH: (1750, None, None),
+}
+
+
+# goals of a 1200AD start that differ from the 500AD ones: own deadlines and an own text key (<key>_1200AD)
+UHV_DEADLINES_1200AD = {
+    Civ.VENECIA: (1420, 1261, None),
+    Civ.KIEV: (None, 1362, 1300),
+    Civ.FRANCE: (1453, 1291, None),
+    Civ.BYZANTIUM: (1347, 1282, 1453),
+    Civ.ARABIA: (1365, 1291, None),
+    Civ.BULGARIA: (1304, 1350, 1396),
+    Civ.GERMANY: (1495, None, 1648),
+    Civ.DENMARK: (1460, 1523, None),
+    Civ.NORWAY: (1262, None, 1320),
+}
+
+
+def getUHVTextKey(iPlayer, iUHV):
+    # the goal text key; the DLL already picks the _1200AD variant of a 1200AD start where one exists
+    return player(iPlayer).getUHVDescription(iUHV).encode("ascii", "replace")
+
+
+def getUHVText(iPlayer, iUHV):
+    # HHG: the goal text with the province lists of its regions filled in (DLL, Provinces/CIV4RegionInfos.xml)
+    return player(iPlayer).getUHVText(iUHV)
+
+
+def getUHVTurnsLeft(iPlayer, iUHV):
+    tDeadlines = UHV_DEADLINES.get(iPlayer)
+    if get_scenario() == Scenario.i1200AD and UHV_DEADLINES_1200AD.has_key(iPlayer):
+        tDeadlines = UHV_DEADLINES_1200AD[iPlayer]
+    if not tDeadlines or tDeadlines[iUHV] is None:
+        return -1
+    return max(0, year(tDeadlines[iUHV]) - turn())
+
+
+# goal provinces shown on the map from the Victory screen: green held, red missing; cleared at the human's next turn
+bGoalOverlay = False
+
+
+def showGoalOverlay(lProvinces, lPlots):
+    # lProvinces: [(iProvince, colour type)], lPlots: [(x, y, colour type)]; only plots the human has seen
+    global bGoalOverlay
+    engine = CyEngine()
+    engine.clearColoredPlots(PlotLandscapeLayers.PLOT_LANDSCAPE_LAYER_WORLD_BUILDER)
+    dColor = {}
+    for iProv, szColor in lProvinces:
+        dColor[iProv] = szColor
+    iTeam = gc.getPlayer(human()).getTeam()
+    bDebug = gc.getGame().isDebugMode()
+    map = CyMap()
+    if dColor:
+        for i in range(map.numPlots()):
+            pPlot = map.plotByIndex(i)
+            iProv = pPlot.getProvinceID()  # HHG: getProvince() reads the unused old member
+            if dColor.has_key(iProv) and (bDebug or pPlot.isRevealed(iTeam, False)):
+                engine.addColoredPlotAlt(
+                    pPlot.getX(),
+                    pPlot.getY(),
+                    int(PlotStyles.PLOT_STYLE_BOX_FILL),
+                    int(PlotLandscapeLayers.PLOT_LANDSCAPE_LAYER_WORLD_BUILDER),
+                    dColor[iProv],
+                    0.3,
+                )
+    for x, y, szColor in lPlots:
+        engine.addColoredPlotAlt(
+            x,
+            y,
+            int(PlotStyles.PLOT_STYLE_CIRCLE),
+            int(PlotLandscapeLayers.PLOT_LANDSCAPE_LAYER_WORLD_BUILDER),
+            szColor,
+            0.8,
+        )
+    bGoalOverlay = True
+
+
+def clearGoalProvinces():
+    global bGoalOverlay
+    if bGoalOverlay:
+        CyEngine().clearColoredPlots(PlotLandscapeLayers.PLOT_LANDSCAPE_LAYER_WORLD_BUILDER)
+        bGoalOverlay = False
+
+
+@handler("BeginPlayerTurn")
+def clearGoalOverlay(iGameTurn, iPlayer):
+    if iPlayer == human():
+        clearGoalProvinces()
+
+
+# HHG - end
 
 
 @handler("BeginPlayerTurn")
@@ -2001,8 +1956,8 @@ def checkPlayerTurn(iGameTurn, iPlayer):
         return
     if not pPlayer.isAlive():
         return
-    if iPlayer >= civilizations().main().len():
-        return
+    if iPlayer not in switchConditionsPerCiv:  # HHG: was iPlayer >= civilizations().main().len() - the playable count
+        return  # (26 in 1200 AD: Cordoba/Burgundy not playable) cut off Moscow and the Dutch
 
     switchConditionsPerCiv[iPlayer](iGameTurn)
 
@@ -2027,7 +1982,9 @@ def checkPlayerTurn(iGameTurn, iPlayer):
                             if pCiv.isAlive():
                                 iAttitude = pCiv.AI_getAttitude(iPlayer)
                                 if iAttitude != 0:
-                                    pCiv.AI_setAttitudeExtra(iPlayer, iAttitude - 1)
+                                    # HHG: was AI_setAttitudeExtra(iPlayer, iAttitude - 1): set the extra points to the
+                                    # attitude level - 1 (Friendly +3 ...), wiped other modifiers; now one point less
+                                    pCiv.AI_changeAttitudeExtra(iPlayer, -1)
 
                     # Absinthe: maximum 3 of your rivals declare war on you
                     lCivs = [
@@ -2037,7 +1994,7 @@ def checkPlayerTurn(iGameTurn, iPlayer):
                     ]
                     iWarCounter = 0
                     # we run through a randomized list of all available civs
-                    random.shuffle(lCivs)
+                    shuffle(lCivs)  # HHG: synced random, was random.shuffle
                     for iCiv in lCivs:
                         pCiv = gc.getPlayer(iCiv)
                         teamCiv = gc.getTeam(pCiv.getTeam())
@@ -2093,4 +2050,5 @@ def checkPlayerTurn(iGameTurn, iPlayer):
 
     if gc.getGame().getWinner() == -1:
         if pPlayer.getUHV(0) == 1 and pPlayer.getUHV(1) == 1 and pPlayer.getUHV(2) == 1:
+            info("game", "historical victory: %s", civ_name(iPlayer))  # HHG
             gc.getGame().setWinner(iPlayer, 7)  # Historical Victory

@@ -1,8 +1,9 @@
+# HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 from CvPythonExtensions import CyGlobalContext, WarPlanTypes
 
 from Consts import MessageData
-from Core import civilization, civilizations, cities, message, text, turns, year
-from CoreTypes import ProvinceType, StabilityCategory, UniquePower
+from Core import civ_name, civilization, civilizations, cities, info, message, text, turns, year
+from CoreTypes import ProvinceLevel, StabilityCategory, UniquePower
 from PyUtils import chance, rand, choice
 from RFCUtils import (
     calculateDistance,
@@ -86,10 +87,10 @@ def revoltCity(iPlayer, bForce):
                 if iDistance > 3:
                     # Absinthe: Byzantine UP: cities in normal and core provinces won't go to the list
                     bCollapseImmune = collapseImmune(iPlayer)
-                    iProvType = pPlayer.getProvinceType(city.getProvince())
+                    iProvType = pPlayer.getProvinceLevel(city.getProvince())
                     # Absinthe: if forced revolt, all cities go into the list by default (apart from the Byzantine UP and the special ones above)
                     if bForce:
-                        if iProvType >= ProvinceType.POTENTIAL:
+                        if iProvType >= ProvinceLevel.POTENTIAL:
                             if not bCollapseImmune:
                                 cityListInCore.append(city)
                         else:
@@ -98,7 +99,7 @@ def revoltCity(iPlayer, bForce):
                     # 			if the city is in a contested province, the city is added a couple more times by default, if in a foreign province, a lot more times
                     # Absinthe: bigger chance to choose the city if unhappy
                     if city.angryPopulation(0) > 0:
-                        if iProvType >= ProvinceType.POTENTIAL:
+                        if iProvType >= ProvinceLevel.POTENTIAL:
                             if not bCollapseImmune:
                                 for i in range(2):
                                     cityListInCore.append(city)
@@ -108,37 +109,29 @@ def revoltCity(iPlayer, bForce):
                     # Absinthe: health issues do not cause city secession in core provinces for anyone
                     # 			also less chance from unhealth for cities in contested and foreign provinces
                     if city.goodHealth() - city.badHealth(False) < -1:
-                        if iProvType < ProvinceType.POTENTIAL:
+                        if iProvType < ProvinceLevel.POTENTIAL:
                             cityListInNotCore.append(city)
                     # Absinthe: also not a cause for secession in core provinces, no need to punish the player this much (and especially the AI) for using the civic
                     if city.getReligionBadHappiness() < 0:
-                        if iProvType < ProvinceType.POTENTIAL:
+                        if iProvType < ProvinceLevel.POTENTIAL:
                             for i in range(2):
                                 cityListInNotCore.append(city)
                     # Absinthe: no defensive units in the city increase chance
                     if city.getNoMilitaryPercentAnger() > 0:
-                        if iProvType >= ProvinceType.POTENTIAL:
+                        if iProvType >= ProvinceLevel.POTENTIAL:
                             if not bCollapseImmune:
                                 cityListInCore.append(city)
                         else:
                             for i in range(2):
                                 cityListInNotCore.append(city)
                     # Absinthe: also add core cities if they have less than 40% own culture (and the civ doesn't have the Cultural Tolerance UP)
-                    if iProvType >= ProvinceType.POTENTIAL:
+                    if iProvType >= ProvinceLevel.POTENTIAL:
                         if not bCollapseImmune and not gc.hasUP(
                             iPlayer, UniquePower.NO_UNHAPPINESS_WITH_FOREIGN_CULTURE
                         ):
+                            # HHG 2026-12-14: below 20% checked first (twice), then below 40% (once);
+                            # the old order (< 40 first) never reached the < 20 branch
                             if (
-                                city.countTotalCultureTimes100() > 0
-                                and (
-                                    city.getCulture(iPlayer)
-                                    * 10000
-                                    / city.countTotalCultureTimes100()
-                                )
-                                < 40
-                            ):
-                                cityListInCore.append(city)
-                            elif (
                                 city.countTotalCultureTimes100() > 0
                                 and (
                                     city.getCulture(iPlayer)
@@ -149,8 +142,18 @@ def revoltCity(iPlayer, bForce):
                             ):
                                 for i in range(2):
                                     cityListInCore.append(city)
+                            elif (
+                                city.countTotalCultureTimes100() > 0
+                                and (
+                                    city.getCulture(iPlayer)
+                                    * 10000
+                                    / city.countTotalCultureTimes100()
+                                )
+                                < 40
+                            ):
+                                cityListInCore.append(city)
                     # Absinthe: cities in outer and unstable provinces have chance by default, the number of times they are added is modified by the civ's own culture in the city
-                    elif iProvType == ProvinceType.CONTESTED:
+                    elif iProvType == ProvinceLevel.CONTESTED:
                         if (
                             city.countTotalCultureTimes100() > 0
                             and (
@@ -180,7 +183,7 @@ def revoltCity(iPlayer, bForce):
                         else:
                             for i in range(4):
                                 cityListInNotCore.append(city)
-                    elif iProvType == ProvinceType.NONE:
+                    elif iProvType == ProvinceLevel.NONE:
                         if (
                             city.countTotalCultureTimes100() > 0
                             and (
@@ -236,6 +239,7 @@ def revoltCity(iPlayer, bForce):
             force=True,
             color=MessageData.ORANGE,
         )
+        info("game", "secession: %s from %s", (sCityName, civ_name(iPlayer)))  # HHG
         cultureManager(tCity, 50, iIndy, iPlayer, False, True, True)
         flipUnitsInCitySecession(tCity, iIndy, iPlayer)
         setTempFlippingCity(tCity)

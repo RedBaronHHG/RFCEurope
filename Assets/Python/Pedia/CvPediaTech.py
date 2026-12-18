@@ -25,9 +25,17 @@ class CvPediaTech(CvPediaScreen.CvPediaScreen):
         self.iTech = -1
         self.top = main
 
-        self.X_TECH_PANE = self.top.X_PEDIA_PAGE + 20
+        # HHG - start: common page layout (picture + cost / effects / requires | allows / quote and Civilopedia text),
+        # every block as wide as the page; was fixed widths (300-530) ending far before the right border, the
+        # Civilopedia text squeezed into the 102 px quote box and leads to, units and buildings in three blocks
+        X0 = self.top.X_PEDIA_PAGE + 20
+        R = self.top.W_SCREEN - 24
+        GAP = 5
+        HALF = (R - X0 - GAP) / 2
+
+        self.X_TECH_PANE = X0
         self.Y_TECH_PANE = 55
-        self.W_TECH_PANE = 300
+        self.W_TECH_PANE = R - X0
         self.H_TECH_PANE = 116
 
         self.X_ICON = self.X_TECH_PANE + 8
@@ -41,35 +49,27 @@ class CvPediaTech(CvPediaScreen.CvPediaScreen):
 
         self.BUTTON_SIZE = 64
 
-        self.X_QUOTE_PANE = self.X_TECH_PANE
-        self.Y_QUOTE_PANE = 186  # Rhye (181)
-        self.W_QUOTE_PANE = 530
-        self.H_QUOTE_PANE = 102  # Rhye (110)
+        self.X_SPECIAL_PANE = X0
+        self.Y_SPECIAL_PANE = self.Y_TECH_PANE + self.H_TECH_PANE + GAP
+        self.W_SPECIAL_PANE = R - X0
+        self.H_SPECIAL_PANE = 150
 
-        self.X_UNIT_PANE = self.X_TECH_PANE + self.W_TECH_PANE
-        self.Y_UNIT_PANE = 430
-        self.W_UNIT_PANE = 235
-        self.H_UNIT_PANE = 124
-
-        self.X_BUILDING_PANE = self.X_TECH_PANE + self.W_TECH_PANE
-        self.Y_BUILDING_PANE = 568
-        self.W_BUILDING_PANE = 235
-        self.H_BUILDING_PANE = 124
-
-        self.X_PREREQ_PANE = self.X_TECH_PANE
-        self.Y_PREREQ_PANE = 292
-        self.W_PREREQ_PANE = 280
+        self.X_PREREQ_PANE = X0
+        self.Y_PREREQ_PANE = self.Y_SPECIAL_PANE + self.H_SPECIAL_PANE + GAP
+        self.W_PREREQ_PANE = HALF
         self.H_PREREQ_PANE = 124
 
-        self.X_LEADS_TO_PANE = self.X_TECH_PANE + self.W_TECH_PANE
-        self.Y_LEADS_TO_PANE = 292
-        self.W_LEADS_TO_PANE = 235
+        # leads to: techs, then units, buildings and projects (were three blocks)
+        self.X_LEADS_TO_PANE = X0 + HALF + GAP
+        self.Y_LEADS_TO_PANE = self.Y_PREREQ_PANE
+        self.W_LEADS_TO_PANE = R - self.X_LEADS_TO_PANE
         self.H_LEADS_TO_PANE = 124
 
-        self.X_SPECIAL_PANE = self.X_TECH_PANE
-        self.Y_SPECIAL_PANE = 430
-        self.W_SPECIAL_PANE = 265
-        self.H_SPECIAL_PANE = 280
+        self.X_QUOTE_PANE = X0
+        self.Y_QUOTE_PANE = self.Y_PREREQ_PANE + self.H_PREREQ_PANE + GAP
+        self.W_QUOTE_PANE = R - X0
+        self.H_QUOTE_PANE = 700 - self.Y_QUOTE_PANE
+        # HHG - end
 
     def interfaceScreen(self, iTech):
         if iTech < 0:
@@ -221,9 +221,10 @@ class CvPediaTech(CvPediaScreen.CvPediaScreen):
         screen = self.top.getScreen()
 
         # add pane and text
-        szLeadsTo = text("TXT_KEY_PEDIA_LEADS_TO")
+        szLeadsTo = text("TXT_KEY_PEDIA_ALLOWS")  # HHG: techs, units, buildings and projects (was "Leads to", techs only)
 
         panelName = self.top.getNextWidgetName()
+        self.szAllowsPanel = panelName  # HHG: placeUnits and placeBuildings attach their buttons here
         screen.addPanel(
             panelName,
             szLeadsTo,
@@ -298,16 +299,7 @@ class CvPediaTech(CvPediaScreen.CvPediaScreen):
                     screen.attachLabel(panelName, "", text("TXT_KEY_AND"))
                 else:
                     bFirst = False
-                screen.attachImageButton(
-                    panelName,
-                    "",
-                    gc.getTechInfo(eTech).getButton(),
-                    GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                    WidgetTypes.WIDGET_PEDIA_JUMP_TO_REQUIRED_TECH,
-                    eTech,
-                    j,
-                    False,
-                )
+                self.top.attachRequirement(panelName, gc.getTechInfo(eTech).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_REQUIRED_TECH, eTech, j)
 
         # count the number of OR techs
         nOrTechs = 0
@@ -338,16 +330,7 @@ class CvPediaTech(CvPediaScreen.CvPediaScreen):
                     screen.attachLabel(panelName, "", text("TXT_KEY_OR"))
                 else:
                     bFirst = False
-                screen.attachImageButton(
-                    panelName,
-                    "",
-                    gc.getTechInfo(eTech).getButton(),
-                    GenericButtonSizes.BUTTON_SIZE_CUSTOM,
-                    WidgetTypes.WIDGET_PEDIA_JUMP_TO_REQUIRED_TECH,
-                    eTech,
-                    j,
-                    False,
-                )
+                self.top.attachRequirement(panelName, gc.getTechInfo(eTech).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_REQUIRED_TECH, eTech, j)
 
         if len(szRightDelimeter) > 0:
             screen.attachLabel(panelName, "", szRightDelimeter)
@@ -356,21 +339,7 @@ class CvPediaTech(CvPediaScreen.CvPediaScreen):
     def placeUnits(self):
 
         screen = self.top.getScreen()
-        panelName = self.top.getNextWidgetName()
-        screen.addPanel(
-            panelName,
-            text("TXT_KEY_PEDIA_UNITS_ENABLED"),
-            "",
-            False,
-            True,
-            self.X_UNIT_PANE,
-            self.Y_UNIT_PANE,
-            self.W_UNIT_PANE,
-            self.H_UNIT_PANE,
-            PanelStyles.PANEL_STYLE_BLUE50,
-        )
-
-        screen.attachLabel(panelName, "", "  ")
+        panelName = self.szAllowsPanel  # HHG: in the allows block (was an own "Units enabled" block)
 
         #         for j in range( gc.getNumUnitClassInfos() ):
         #             eLoopUnit = gc.getCivilizationInfo(gc.getGame().getActiveCivilizationType()).getCivilizationUnits(j)
@@ -393,21 +362,7 @@ class CvPediaTech(CvPediaScreen.CvPediaScreen):
 
         screen = self.top.getScreen()
 
-        panelName = self.top.getNextWidgetName()
-        screen.addPanel(
-            panelName,
-            text("TXT_KEY_PEDIA_BUILDINGS_ENABLED"),
-            "",
-            False,
-            True,
-            self.X_BUILDING_PANE,
-            self.Y_BUILDING_PANE,
-            self.W_BUILDING_PANE,
-            self.H_BUILDING_PANE,
-            PanelStyles.PANEL_STYLE_BLUE50,
-        )
-
-        screen.attachLabel(panelName, "", "  ")
+        panelName = self.szAllowsPanel  # HHG: in the allows block (was an own "Buildings enabled" block)
 
         #         for j in range(gc.getNumBuildingClassInfos()):
         #             eLoopBuilding = gc.getCivilizationInfo(gc.getGame().getActiveCivilizationType()).getCivilizationBuildings(j)
@@ -464,8 +419,8 @@ class CvPediaTech(CvPediaScreen.CvPediaScreen):
             szSpecialText,
             self.X_SPECIAL_PANE + 5,
             self.Y_SPECIAL_PANE + 30,
-            self.W_SPECIAL_PANE - 35,
-            self.H_SPECIAL_PANE - 10,
+            self.W_SPECIAL_PANE - 10,  # HHG: was - 35
+            self.H_SPECIAL_PANE - 35,  # HHG: inside the block (was - 10, ran below it)
             WidgetTypes.WIDGET_GENERAL,
             -1,
             -1,
@@ -478,7 +433,7 @@ class CvPediaTech(CvPediaScreen.CvPediaScreen):
         panelName = self.top.getNextWidgetName()
         screen.addPanel(
             panelName,
-            "",
+            text("TXT_KEY_CIVILOPEDIA_HISTORY"),  # HHG: titled like the text block of the other pages (was untitled)
             "",
             True,
             True,
@@ -497,9 +452,9 @@ class CvPediaTech(CvPediaScreen.CvPediaScreen):
             szQuoteTextWidget,
             szQuote,
             self.X_QUOTE_PANE + 15,
-            self.Y_QUOTE_PANE + 15,
+            self.Y_QUOTE_PANE + 40,  # HHG: below the title, as the history text of the other pages (was + 15)
             self.W_QUOTE_PANE - (15 * 2),
-            self.H_QUOTE_PANE - (15 * 2),
+            self.H_QUOTE_PANE - (15 * 2) - 25,
             WidgetTypes.WIDGET_GENERAL,
             -1,
             -1,

@@ -734,10 +734,10 @@ def get_minor_nations():
             Province.SERBIA,
             [],
             [],
-            [year(508), year(852), year(1346)],
-            [20, 20, 20],
-            [Unit.AXEMAN, Unit.AXEMAN, Unit.LONG_SWORDSMAN],
-            [2, 1, 2],
+            [year(852), year(1346)],  # HHG: 508 removed - no city in Serbia before Ras (768), the revolt could never happen
+            [20, 20],
+            [Unit.AXEMAN, Unit.LONG_SWORDSMAN],
+            [1, 2],
             ["TXT_KEY_THE_SERBS", "TXT_KEY_SERBIAN"],
         ],
         [
@@ -3242,8 +3242,10 @@ def checkTurn(iGameTurn):
     # Independent/barb city spawns and minor nations:
     doIndependentCities(iGameTurn)
 
-    if iGameTurn == 1:
-        setupMinorNation()
+    # HHG: was "if iGameTurn == 1", so the 1200AD scenario (starts at turn 200) never got its revolts; now set up while
+    # no revolt is scheduled yet (500AD: turn 1 as before; running 1200AD games: the next turn)
+    if iGameTurn >= 1 and data.minor_revolt_dates == [-1] * len(data.minor_revolt_dates):
+        setupMinorNation(iGameTurn)
     doMinorNations(iGameTurn)
 
 
@@ -3371,7 +3373,7 @@ def spawnPirate(
 
 def killNeighbours(tCoords):
     "Kills all units in the neigbbouring tiles of plot (as well as plot it) so late starters have some space."
-    for unit in plots.surrounding(tCoords).units().entities():
+    for unit in plots.surrounding(tCoords).units().live_entities():  # HHG: live_entities - a killed ship also kills its cargo
         unit.kill(False, Civ.BARBARIAN)
 
 
@@ -3401,11 +3403,21 @@ def onImprovementDestroyed(iX, iY):
     )
 
 
-def setupMinorNation():
+def setupMinorNation(iGameTurn):
+    # HHG: each nation starts with its first revolt date still ahead (was always the first date; at turn 1 the same)
     for lNation in get_minor_nations():
-        iNextRevolt = lNation[3][0]
+        lFutureRevolts = [iDate for iDate in lNation[3] if iDate > iGameTurn]
+        if not lFutureRevolts:
+            continue
+        iNextRevolt = lFutureRevolts[0]
+        iTries = 0
         while iNextRevolt in data.minor_revolt_dates:
-            iNextRevolt = lNation[3][0] - turns(3) + turns(rand(6))
+            # HHG: never before the next turn (a past date never fires: revolts trigger on their exact turn only)
+            iNextRevolt = max(iGameTurn + 1, lFutureRevolts[0] - turns(3) + turns(rand(6)))
+            iTries += 1
+            if iTries > 20:  # HHG: all near dates taken - the next free turn
+                while iNextRevolt in data.minor_revolt_dates:
+                    iNextRevolt += 1
         iNationIndex = get_minor_nations().index(lNation)
         data.minor_revolt_dates[iNationIndex] = iNextRevolt
 
@@ -3419,7 +3431,7 @@ def doMinorNations(iGameTurn):
                 iRevoltIndex = lRevolts.index(iRevoltDate)
                 break
         # loop over all the province tiles to find the cities revolting
-        lPlayersOwning = [0] * civilizations().main().len()
+        lPlayersOwning = [0] * civilizations().len()  # HHG: indexed by player number (main() leaves out civs not playable in the scenario)
         iProvince = lNation[0]
         for iI in range(gc.getNumProvinceTiles(iProvince)):
             iX = gc.getProvinceX(iProvince, iI)
@@ -3472,13 +3484,13 @@ def doRevoltAI(iPlayer, iGameTurn, lNation, iRevoltIndex):
     iSuppressOdds += min((5 * iNumGarrison) / len(cityList), 25)
 
     # time to roll the dice
-    if percentage_chance(iSuppressOdds, strict=True, reverse=True):
+    if percentage_chance(iSuppressOdds, strict=True):  # HHG: was reverse=True (inverted odds); r1282: odds > rand(100)
         # revolt suppressed
         for iI in range(len(cityList)):
             pCity = cityList[iI]
             pCity.changeHurryAngerTimer(10)
             pCity.changeOccupationTimer(1)
-            makeRebels(pCity, lNation[5][iRevoltIndex], lNation[6][iRevoltIndex], lNation[7][1])
+            makeRebels(pCity, lNation[5][iRevoltIndex], lNation[6][iRevoltIndex], lNation[7][0])
     else:
         # revolt succeeded
         iNewCiv = choice(INDEPENDENT_CIVS)
@@ -3502,6 +3514,9 @@ def CounterReformationEvent(playerID, netUserData, popupReturn):
     iPlayer = human()
 
     cityList = cities.owner(iPlayer).province(lNation[0]).entities()
+    # HHG: the queued popup is answered later; if the province's cities changed owner meanwhile, nothing is left to decide
+    if not cityList:
+        return
 
     iNumGarrison = 0
     iBribeGold = 0
@@ -3538,7 +3553,7 @@ def CounterReformationEvent(playerID, netUserData, popupReturn):
         pPlayer.setGold(iGold - min(iGold, iBribeGold))
         iSuppressOdds += iBribeOdds
 
-    if percentage_chance(iSuppressOdds, strict=True, reverse=True):
+    if percentage_chance(iSuppressOdds, strict=True):  # HHG: was reverse=True (inverted odds); r1282: odds > rand(100)
         # revolt suppressed
         for iI in range(len(cityList)):
             pCity = cityList[iI]
@@ -3557,11 +3572,11 @@ def CounterReformationEvent(playerID, netUserData, popupReturn):
                     pCity,
                     lNation[5][iRevoltIndex],
                     1 + lNation[6][iRevoltIndex],
-                    lNation[7][1],
+                    lNation[7][0],
                 )
             else:
                 makeRebels(
-                    pCity, lNation[5][iRevoltIndex], lNation[6][iRevoltIndex], lNation[7][1]
+                    pCity, lNation[5][iRevoltIndex], lNation[6][iRevoltIndex], lNation[7][0]
                 )
     else:
         # revolt succeeded
@@ -3592,6 +3607,8 @@ def doRevoltHuman(iPlayer, iGameTurn, lNation, iRevoltIndex):
     data.revolut_nation_index = [get_minor_nations().index(lNation), iRevoltIndex]
 
     cityList = cities.owner(iPlayer).province(lNation[0]).entities()
+    if not cityList:  # HHG: no own city in the province (counted on the province tiles), no popup
+        return
 
     iNumGarrison = 0
     iBribeGold = 0
@@ -3691,5 +3708,7 @@ def makeRebels(pCity, iUnit, iCount, szName):
     else:
         return
 
-    unit_name = text(szName)
+    # HHG: rebel units are named after the people ("Serbs"), not the adjective ("Serbian"): combat messages show
+    # "Axeman of the Serbs" (DLL CvUnit::getGroupSuffix); callers pass the TXT_KEY_THE_ people key
+    unit_name = text(szName.replace("TXT_KEY_THE_", "TXT_KEY_PEOPLE_"))
     make_units(Civ.BARBARIAN, iUnit, tPlot, iCount, UnitAITypes.UNITAI_ATTACK, unit_name)

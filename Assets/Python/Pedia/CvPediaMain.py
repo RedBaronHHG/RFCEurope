@@ -41,6 +41,20 @@ ArtFileMgr = CyArtFileMgr()
 PyCity = PyHelpers.PyCity
 
 
+
+# HHG (user 2026-12-12): Civilopedia building/project categories - regular buildings, national projects (once per civ:
+# national wonders and once-per-civ projects), world wonders, world projects; the national category is a Python-only
+# category index after the stock page types
+CATEGORY_NATIONAL = 19
+BUILDING_REGULAR = 0
+BUILDING_NATIONAL = 1
+BUILDING_WORLD = 2
+
+
+def isNationalProject(iProject):
+    # a project a civ can have once (team limit); India and the Treaty Port (once per civ, at most 3 civs) included
+    return gc.getProjectInfo(iProject).getMaxTeamInstances() > 0
+
 class CvPediaMain(CvPediaScreen.CvPediaScreen):
     "Civilopedia Main Screen"
 
@@ -77,12 +91,12 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
 
         self.X_SCREEN = 500
         self.Y_SCREEN = 396
-        self.W_SCREEN = 1024
+        self.W_SCREEN = 1024  # HHG: set from the resolution in setWidth (1024..1280, height stays 768)
         self.H_SCREEN = 768
         self.Y_TITLE = 8
         self.DY_TEXT = 45
 
-        self.X_EXIT = 915  # Rhye 925
+        self.X_EXIT = 994  # HHG: right-aligned as stock BtS (was 915 left-aligned, cut off "Verlassen"); Rhye 925
         self.Y_EXIT = 730
 
         self.X_BACK = 50  # Rhye #700
@@ -105,38 +119,21 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
         self.X_LINKS = 0
         self.Y_LINKS = 51
         self.H_LINKS = 665
-        self.W_LINKS = 175
+        self.W_LINKS = 200  # HHG: was 175 - German category names (Gesellschaftsformen, Landschaftsmerkmale) fit in Tahoma
 
         self.X_ITEMS_PANE = self.X_LINKS + self.W_LINKS + 2
         self.Y_ITEMS_PANE = self.Y_LINKS
         self.H_ITEMS_PANE = self.H_LINKS
-        self.W_ITEMS_PANE = 203
+        self.W_ITEMS_PANE = 200  # HHG: was 203 - as wide as the category list
 
         self.X_PEDIA_PAGE = self.X_ITEMS_PANE + self.W_ITEMS_PANE
         self.Y_PEDIA_PAGE = self.Y_LINKS
-        self.W_PEDIA_PAGE = 1024 - self.X_PEDIA_PAGE
+        self.W_PEDIA_PAGE = self.W_SCREEN - self.X_PEDIA_PAGE  # HHG: was 1024 - ...
         self.H_PEDIA_PAGE = self.H_LINKS
 
         self.nWidgetCount = 0
 
-        # screen instances
-        self.pediaTechScreen = CvPediaTech.CvPediaTech(self)
-        self.pediaUnitScreen = CvPediaUnit.CvPediaUnit(self)
-        self.pediaBuildingScreen = CvPediaBuilding.CvPediaBuilding(self)
-        self.pediaPromotionScreen = CvPediaPromotion.CvPediaPromotion(self)
-        self.pediaUnitChart = CvPediaUnitChart.CvPediaUnitChart(self)
-        self.pediaBonus = CvPediaBonus.CvPediaBonus(self)
-        self.pediaTerrain = CvPediaTerrain.CvPediaTerrain(self)
-        self.pediaFeature = CvPediaFeature.CvPediaFeature(self)
-        self.pediaImprovement = CvPediaImprovement.CvPediaImprovement(self)
-        self.pediaCivic = CvPediaCivic.CvPediaCivic(self)
-        self.pediaCivilization = CvPediaCivilization.CvPediaCivilization(self)
-        self.pediaLeader = CvPediaLeader.CvPediaLeader(self)
-        self.pediaSpecialist = CvPediaSpecialist.CvPediaSpecialist(self)
-        self.pediaProjectScreen = CvPediaProject.CvPediaProject(self)
-        self.pediaReligion = CvPediaReligion.CvPediaReligion(self)
-        self.pediaCorporation = CvPediaCorporation.CvPediaCorporation(self)
-        self.pediaHistorical = CvPediaHistory.CvPediaHistory(self)
+        self.createPages()  # HHG: page instances moved to createPages (rebuilt when the width changes)
 
         # used for navigating "forward" and "back" in civilopedia
         self.pediaHistory = []
@@ -168,10 +165,45 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
             CivilopediaPageTypes.CIVILOPEDIA_PAGE_PROJECT: self.placeProjects,
             CivilopediaPageTypes.CIVILOPEDIA_PAGE_CONCEPT: self.placeConcepts,
             CivilopediaPageTypes.CIVILOPEDIA_PAGE_HINTS: self.placeHints,
+            CATEGORY_NATIONAL: self.placeNationalProjects,  # HHG
             # ---------------------- [MOD] UnitUpgrades -----------------------------
             #             CivilopediaPageTypes.CIVILOPEDIA_PAGE_HINTS + 1 : self.placeUpgrades, #Rhye
             # -------------------- END [MOD] UnitUpgrades ---------------------------
         }
+
+    # HHG - start: the Civilopedia grows horizontally with the resolution (was fixed 1024 x 768); height and vertical
+    # layout stay; the page modules take their right edge from W_SCREEN, so they are rebuilt after a width change
+    def setWidth(self, iXResolution):
+        iWidth = max(1024, min(iXResolution, 1280))
+        if iWidth == self.W_SCREEN:
+            return
+        self.W_SCREEN = iWidth
+        self.X_SCREEN = iWidth / 2 - 12
+        self.X_EXIT = iWidth - 30
+        self.W_PEDIA_PAGE = self.W_SCREEN - self.X_PEDIA_PAGE
+        self.createPages()
+
+    def createPages(self):
+        # screen instances
+        self.pediaTechScreen = CvPediaTech.CvPediaTech(self)
+        self.pediaUnitScreen = CvPediaUnit.CvPediaUnit(self)
+        self.pediaBuildingScreen = CvPediaBuilding.CvPediaBuilding(self)
+        self.pediaPromotionScreen = CvPediaPromotion.CvPediaPromotion(self)
+        self.pediaUnitChart = CvPediaUnitChart.CvPediaUnitChart(self)
+        self.pediaBonus = CvPediaBonus.CvPediaBonus(self)
+        self.pediaTerrain = CvPediaTerrain.CvPediaTerrain(self)
+        self.pediaFeature = CvPediaFeature.CvPediaFeature(self)
+        self.pediaImprovement = CvPediaImprovement.CvPediaImprovement(self)
+        self.pediaCivic = CvPediaCivic.CvPediaCivic(self)
+        self.pediaCivilization = CvPediaCivilization.CvPediaCivilization(self)
+        self.pediaLeader = CvPediaLeader.CvPediaLeader(self)
+        self.pediaSpecialist = CvPediaSpecialist.CvPediaSpecialist(self)
+        self.pediaProjectScreen = CvPediaProject.CvPediaProject(self)
+        self.pediaReligion = CvPediaReligion.CvPediaReligion(self)
+        self.pediaCorporation = CvPediaCorporation.CvPediaCorporation(self)
+        self.pediaHistorical = CvPediaHistory.CvPediaHistory(self)
+
+    # HHG - end
 
     def createDictionaries(self):
 
@@ -187,20 +219,21 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
             [2, 9, "UNITS"],
             [3, 10, "UNITS"],
             [4, 2, "BUILDINGS"],
-            [5, 3, "BUILDINGS"],
-            [6, 16, "PROJECTS"],
-            [7, 4, "TERRAINS"],
-            [8, 5, "TERRAINS"],
-            [9, 6, "TERRAINS"],
-            [10, 7, "TERRAINS"],
-            [11, 11, "CIVS"],
-            [12, 12, "CIVS"],
-            [13, 15, "CIVS"],
-            [14, 13, "RELIGIONS"],
-            [15, 14, "CORPS"],
-            [16, 8, "SPECIALISTS"],
-            [17, 17, "HINTS"],
-            [18, 18, "HINTS"],
+            [5, CATEGORY_NATIONAL, "BUILDINGS"],  # HHG: national projects (once per civ) after the buildings
+            [6, 3, "BUILDINGS"],
+            [7, 16, "PROJECTS"],
+            [8, 4, "TERRAINS"],
+            [9, 5, "TERRAINS"],
+            [10, 6, "TERRAINS"],
+            [11, 7, "TERRAINS"],
+            [12, 11, "CIVS"],
+            [13, 12, "CIVS"],
+            [14, 15, "CIVS"],
+            [15, 13, "RELIGIONS"],
+            [16, 14, "CORPS"],
+            [17, 8, "SPECIALISTS"],
+            [18, 17, "HINTS"],
+            [19, 18, "HINTS"],
         ]
 
         self.linkListGraphics = {
@@ -228,7 +261,8 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
         self.szCategoryTech = text("TXT_KEY_PEDIA_CATEGORY_TECH")
         self.szCategoryUnit = text("TXT_KEY_PEDIA_CATEGORY_UNIT")
         self.szCategoryBuilding = text("TXT_KEY_PEDIA_CATEGORY_BUILDING")
-        self.szCategoryWonder = text("TXT_KEY_CONCEPT_WONDERS")
+        self.szCategoryWonder = text("TXT_KEY_PEDIA_CATEGORY_WORLD_WONDER")  # HHG: world wonders only (SoI)
+        self.szCategoryNational = text("TXT_KEY_PEDIA_CATEGORY_NATIONAL_PROJECT")  # HHG: once per civ
         self.szCategoryBonus = text("TXT_KEY_PEDIA_CATEGORY_BONUS")
         self.szCategoryTerrain = text("TXT_KEY_PEDIA_CATEGORY_TERRAIN")
         self.szCategoryFeature = text("TXT_KEY_PEDIA_CATEGORY_FEATURE")
@@ -241,7 +275,7 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
         self.szCategoryReligion = text("TXT_KEY_PEDIA_CATEGORY_RELIGION")
         self.szCategoryCorporation = text("TXT_KEY_CONCEPT_COMPANIES")
         self.szCategoryCivic = text("TXT_KEY_PEDIA_CATEGORY_CIVIC")
-        self.szCategoryProject = text("TXT_KEY_PEDIA_CATEGORY_PROJECT")
+        self.szCategoryProject = text("TXT_KEY_PEDIA_CATEGORY_WORLD_PROJECT")  # HHG: world projects only
         self.szCategoryConcept = text("TXT_KEY_PEDIA_CATEGORY_CONCEPT")
         self.szCategoryHints = text("TXT_KEY_PEDIA_CATEGORY_HINTS")
 
@@ -270,6 +304,7 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
             self.szCategoryConcept,
             self.szCategoryHints,
             #                     self.szCategoryUpgrades,        # [MOD] UnitUpgrades
+            self.szCategoryNational,  # HHG: index CATEGORY_NATIONAL (19), after the stock page types
         ]
 
         # Create a new screen
@@ -314,14 +349,16 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
             55,
             PanelStyles.PANEL_STYLE_BOTTOMBAR,
         )
-        screen.setDimensions(screen.centerX(0), screen.centerY(0), self.W_SCREEN, self.H_SCREEN)
+        screen.setDimensions(
+            max(0, (screen.getXResolution() - self.W_SCREEN) / 2), screen.centerY(0), self.W_SCREEN, self.H_SCREEN
+        )  # HHG: centred for the computed width (centerX assumes 1024)
 
         # Exit button
         screen.setText(
             self.EXIT_ID,
             "Background",
             self.EXIT_TEXT,
-            CvUtil.FONT_LEFT_JUSTIFY,
+            CvUtil.FONT_RIGHT_JUSTIFY,  # HHG: was FONT_LEFT_JUSTIFY
             self.X_EXIT,
             self.Y_EXIT,
             0,
@@ -452,13 +489,13 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
     def placeBuildings(self):
 
         # tList = self.getSortedList( gc.getNumBuildingInfos(), gc.getBuildingInfo )
-        tList = self.pediaBuildingScreen.getBuildingSortedList(False)
+        tList = self.pediaBuildingScreen.getBuildingSortedList(BUILDING_REGULAR)  # HHG
         self.displayTopics(tList, WidgetTypes.WIDGET_PEDIA_JUMP_TO_BUILDING, gc.getBuildingInfo)
 
     def placeWonders(self):
 
         # tList = self.getSortedList( gc.getNumBuildingInfos(), gc.getBuildingInfo )
-        tList = self.pediaBuildingScreen.getBuildingSortedList(True)
+        tList = self.pediaBuildingScreen.getBuildingSortedList(BUILDING_WORLD)  # HHG: world wonders only
         self.displayTopics(tList, WidgetTypes.WIDGET_PEDIA_JUMP_TO_BUILDING, gc.getBuildingInfo)
 
     def placeBoni(self):
@@ -516,8 +553,42 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
 
     def placeProjects(self):
 
-        tList = self.getSortedList(gc.getNumProjectInfos(), gc.getProjectInfo)
+        # HHG (user 2026-12-12): world projects only (colonies, conquests, Encyclopedie); the once-per-civ projects are
+        # national projects
+        tList = []
+        for tEntry in self.getSortedList(gc.getNumProjectInfos(), gc.getProjectInfo):
+            if not isNationalProject(tEntry[1]):
+                tList.append(tEntry)
         self.displayTopics(tList, WidgetTypes.WIDGET_PEDIA_JUMP_TO_PROJECT, gc.getProjectInfo)
+
+    # HHG (user 2026-12-12): national projects = everything a civ can have once - the national wonders (Palace, National
+    # Epic, ...) and the once-per-civ projects (trading companies, India, Far Eastern Treaty Port); each row opens its
+    # own page (building or project)
+    def placeNationalProjects(self):
+        screen = self.getScreen()
+        lItems = []
+        for tEntry in self.pediaBuildingScreen.getBuildingSortedList(BUILDING_NATIONAL):
+            lItems.append((tEntry[0], gc.getBuildingInfo(tEntry[1]).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_BUILDING,
+                           tEntry[1]))
+        for tEntry in self.getSortedList(gc.getNumProjectInfos(), gc.getProjectInfo):
+            if isNationalProject(tEntry[1]):
+                lItems.append((tEntry[0], gc.getProjectInfo(tEntry[1]).getButton(), WidgetTypes.WIDGET_PEDIA_JUMP_TO_PROJECT,
+                               tEntry[1]))
+        lItems.sort()
+        screen.addTableControlGFC(
+            self.SUBLIST_ID, 1, self.X_ITEMS_PANE, self.Y_ITEMS_PANE, self.W_ITEMS_PANE, self.H_ITEMS_PANE, False, False,
+            16, 16, TableStyles.TABLE_STYLE_STANDARD,
+        )
+        screen.enableSelect(self.SUBLIST_ID, True)
+        screen.setStyle(self.SUBLIST_ID, "Table_StandardCiv_Style")
+        screen.setTableColumnHeader(self.SUBLIST_ID, 0, "", self.W_ITEMS_PANE)
+        for i in range(len(lItems)):
+            sName, szButton, eWidget, iData = lItems[i]
+            screen.appendTableRow(self.SUBLIST_ID)
+            screen.setTableText(
+                self.SUBLIST_ID, 0, i, u"<font=3>" + sName + u"</font>", szButton, eWidget, iData, 1,
+                CvUtil.FONT_LEFT_JUSTIFY,
+            )
 
     def placeTerrains(self):
 
@@ -765,12 +836,22 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
         self.nWidgetCount += 1
         return szName
 
+    # HHG - start: a requirement button (user 2026-12-12: plain and always clickable, as in BtS / RFC / SoI; the greying of
+    # unmet requirements was dropped - a disabled button loses its click, a multi-list leaves gaps)
+    def attachRequirement(self, panelName, szArt, eWidget, iData1, iData2):
+        self.getScreen().attachImageButton(
+            panelName, self.getNextWidgetName(), szArt, GenericButtonSizes.BUTTON_SIZE_CUSTOM, eWidget, iData1, iData2, False
+        )
+
+    # HHG - end
+
     def pediaJump(self, iScreen, iEntry, bRemoveFwdList):
 
         if iEntry < 0:
             return
 
         self.iActivePlayer = gc.getGame().getActivePlayer()
+        self.setWidth(self.getScreen().getXResolution())  # HHG
 
         self.pediaHistory.append((iScreen, iEntry))
         if bRemoveFwdList:

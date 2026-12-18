@@ -702,9 +702,13 @@ void CvInitCore::resetPlayer(PlayerTypes eID, CvInitCore *pSource, bool bClear, 
     if (pSource)
     {
       // Civ details
-      setCivDescription(eID, pSource->getCivDescription(eID));
-      setCivShortDesc(eID, pSource->getCivShortDesc(eID));
-      setCivAdjective(eID, pSource->getCivAdjective(eID));
+      // HHG - start: copy the stored keys, not their translated text (a load turned the keys set by
+      // CvPlayer::setCivName into text: grammatical forms lost, Python str() of a "key" with umlauts failed);
+      // a name typed in by a player is stored as text and stays text
+      setCivDescription(eID, pSource->getCivDescriptionKey(eID));
+      setCivShortDesc(eID, pSource->getCivShortDescKey(eID));
+      setCivAdjective(eID, pSource->getCivAdjectiveKey(eID));
+      // HHG - end
 
       setCivPassword(eID, pSource->getCivPassword(eID), false);
       setEmail(eID, pSource->getEmail(eID));

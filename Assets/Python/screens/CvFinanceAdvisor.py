@@ -1,3 +1,4 @@
+# HHG 2026-12-14: stability title and panels carry hover markers 7810-7815 (BUG/WidgetUtil.py -> Stability.getStabilityWidgetHelp)
 ## Sid Meier's Civilization 4
 ## Copyright Firaxis Games 2005
 from CvPythonExtensions import *
@@ -345,8 +346,8 @@ class CvFinanceAdvisor:
             self.Z_CONTROLS,
             FontTypes.TITLE_FONT,
             WidgetTypes.WIDGET_GENERAL,
-            -1,
-            -1,
+            7810,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
+            self.iActiveLeader,
         )
 
         szParametersPanel1 = self.getNextWidgetName()
@@ -372,8 +373,8 @@ class CvFinanceAdvisor:
             self.Z_CONTROLS + self.DZ,
             FontTypes.GAME_FONT,
             WidgetTypes.WIDGET_GENERAL,
+            7811,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
         screen.setLabel(
             self.getNextWidgetName(),
@@ -387,8 +388,8 @@ class CvFinanceAdvisor:
             self.Z_CONTROLS + self.DZ,
             FontTypes.TITLE_FONT,
             WidgetTypes.WIDGET_GENERAL,
+            7811,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
 
         szParametersPanel2 = self.getNextWidgetName()
@@ -414,8 +415,8 @@ class CvFinanceAdvisor:
             self.Z_CONTROLS + self.DZ,
             FontTypes.GAME_FONT,
             WidgetTypes.WIDGET_GENERAL,
+            7812,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
         screen.setLabel(
             self.getNextWidgetName(),
@@ -429,8 +430,8 @@ class CvFinanceAdvisor:
             self.Z_CONTROLS + self.DZ,
             FontTypes.TITLE_FONT,
             WidgetTypes.WIDGET_GENERAL,
+            7812,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
 
         szParametersPanel3 = self.getNextWidgetName()
@@ -456,8 +457,8 @@ class CvFinanceAdvisor:
             self.Z_CONTROLS + self.DZ,
             FontTypes.GAME_FONT,
             WidgetTypes.WIDGET_GENERAL,
+            7813,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
         screen.setLabel(
             self.getNextWidgetName(),
@@ -471,8 +472,8 @@ class CvFinanceAdvisor:
             self.Z_CONTROLS + self.DZ,
             FontTypes.TITLE_FONT,
             WidgetTypes.WIDGET_GENERAL,
+            7813,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
 
         szParametersPanel4 = self.getNextWidgetName()
@@ -498,8 +499,8 @@ class CvFinanceAdvisor:
             self.Z_CONTROLS + self.DZ,
             FontTypes.GAME_FONT,
             WidgetTypes.WIDGET_GENERAL,
+            7814,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
         screen.setLabel(
             self.getNextWidgetName(),
@@ -513,8 +514,8 @@ class CvFinanceAdvisor:
             self.Z_CONTROLS + self.DZ,
             FontTypes.TITLE_FONT,
             WidgetTypes.WIDGET_GENERAL,
+            7814,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
 
         szParametersPanel5 = self.getNextWidgetName()
@@ -540,8 +541,8 @@ class CvFinanceAdvisor:
             self.Z_CONTROLS + self.DZ,
             FontTypes.GAME_FONT,
             WidgetTypes.WIDGET_GENERAL,
+            7815,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
         screen.setLabel(
             self.getNextWidgetName(),
@@ -555,8 +556,8 @@ class CvFinanceAdvisor:
             self.Z_CONTROLS + self.DZ,
             FontTypes.TITLE_FONT,
             WidgetTypes.WIDGET_GENERAL,
+            7815,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
 
         # # Rhye - end

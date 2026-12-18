@@ -1,3 +1,4 @@
+# HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 # Rhye's and Fall of Civilization: Europe - Stability
 
 from CvPythonExtensions import *
@@ -23,7 +24,7 @@ from CoreTypes import (
     Scenario,
     Religion,
     FaithPointBonusCategory,
-    ProvinceType,
+    ProvinceLevel,
     SpecialParameter,
     UniquePower,
     StabilityCategory,
@@ -31,7 +32,6 @@ from CoreTypes import (
     Wonder,
 )
 from PyUtils import percentage_chance, rand
-from ProvinceMapData import PROVINCES_MAP
 from RFCUtils import collapseImmune, getUniqueBuilding, killAndFragmentCiv
 from Provinces import updatePotential
 from Secession import revoltCity
@@ -40,7 +40,26 @@ from Events import handler
 
 gc = CyGlobalContext()
 
-tStabilityPenalty = (-5, -2, 0, 0, 0)  # province type: unstable, border, potential, historic, core
+# HHG 2026-12-14: tStabilityPenalty and the other values per province level moved to CIV4ProvinceLevelInfos.xml
+
+
+def applyFoundingStability(iPlayer, iProv):
+    # HHG 2026-12-14: permanent Expansion change for a city founded (or preplaced) in a province, value per
+    # province level (CIV4ProvinceLevelInfos.xml iFoundingStability; core +1, contested -1, foreign -2)
+    pPlayer = gc.getPlayer(iPlayer)
+    iValue = gc.getProvinceLevelInfo(pPlayer.getProvinceLevel(iProv)).getFoundingStability()
+    if iValue < 0 and gc.hasUP(iPlayer, UniquePower.STABILITY_BONUS_FOUNDING):
+        return  # no instability with the Settler UP
+    if iValue != 0:
+        pPlayer.changeStabilityBase(StabilityCategory.EXPANSION, iValue)
+
+
+def changeLevelStability(pPlayer, iBase, iSwing):
+    # HHG 2026-12-14: permanent Expansion change + short-term swing (city lost/conquered, values per province level)
+    if iBase != 0:
+        pPlayer.changeStabilityBase(StabilityCategory.EXPANSION, iBase)
+    if iSwing != 0:
+        pPlayer.setStabilitySwing(pPlayer.getStabilitySwing() + iSwing)
 
 
 @handler("GameStart")
@@ -68,17 +87,7 @@ def setup():
             iOldStab = pPlayer.getStability()
 
             # Province stability
-            iProv = PROVINCES_MAP[pCity.getY()][pCity.getX()]
-            iProvinceType = pPlayer.getProvinceType(iProv)
-            if iProvinceType == ProvinceType.CORE:
-                pPlayer.changeStabilityBase(StabilityCategory.EXPANSION, 1)
-            elif not gc.hasUP(
-                iPlayer, UniquePower.STABILITY_BONUS_FOUNDING
-            ):  # no instability with the Settler UP
-                if iProvinceType == ProvinceType.CONTESTED:
-                    pPlayer.changeStabilityBase(StabilityCategory.EXPANSION, -1)
-                elif iProvinceType == ProvinceType.NONE:
-                    pPlayer.changeStabilityBase(StabilityCategory.EXPANSION, -2)
+            applyFoundingStability(iPlayer, pCity.getProvinceID())  # HHG: shared with onCityBuilt
 
             # Building stability: only a chance for these, as all the permanent negative stability modifiers are missing up to the start
             if pCity.hasBuilding(
@@ -141,45 +150,89 @@ def setup():
 
 def recalcEpansion(iPlayer):
     pPlayer = gc.getPlayer(iPlayer)
+    pPlayer.setStabilityVary(StabilityCategory.EXPANSION, calcExpansion(iPlayer))
+
+
+def calcExpansion(iPlayer, lDetails=None):
+    # HHG 2026-12-14: calculation split from recalcEpansion (unchanged rules); lDetails collects the F2 hover lines
+    # (label, value), which add up to the result
+    pPlayer = gc.getPlayer(iPlayer)
     iExpStability = 0
     iCivic5 = pPlayer.getCivics(5)
     bIsUPLandStability = gc.hasUP(iPlayer, UniquePower.LESS_INSTABILITY_WITH_FOREIGN_LAND)
     iCivicBonus = 0
     iUPBonus = 0
+    lLevelCities = [0] * gc.getNumProvinceLevelInfos()
     for pCity in cities.owner(iPlayer).entities():
-        iProvType = pPlayer.getProvinceType(pCity.getProvince())
-        iProvNum = pCity.getProvince()
+        iProvType = pPlayer.getProvinceLevel(pCity.getProvince())
         CityName = pCity.getNameKey()
-        assert 0 <= iProvType < len(tStabilityPenalty), (
-            "Bad ProvinceType value for CityName (%s)" % CityName
+        assert 0 <= iProvType < gc.getNumProvinceLevelInfos(), (
+            "Bad ProvinceLevel value for CityName (%s)" % CityName
         )
 
-        iExpStability += tStabilityPenalty[iProvType]
-        if iProvType <= ProvinceType.CONTESTED:
+        iExpStability += gc.getProvinceLevelInfo(iProvType).getCityStability()  # HHG: was tStabilityPenalty
+        lLevelCities[iProvType] += 1
+        if iProvType <= ProvinceLevel.CONTESTED:
             if iCivic5 == Civic.IMPERIALISM:  # Imperialism
                 iCivicBonus += 1
             if bIsUPLandStability:  # French UP
                 iUPBonus += 1
+    if lDetails is not None:
+        for iLevel in range(len(lLevelCities) - 1, -1, -1):
+            if lLevelCities[iLevel] > 0:
+                lDetails.append((
+                    text("TXT_KEY_STABILITY_HELP_LEVEL_CITIES", gc.getProvinceLevelInfo(iLevel).getDescription(), lLevelCities[iLevel]),
+                    lLevelCities[iLevel] * gc.getProvinceLevelInfo(iLevel).getCityStability(),
+                ))
+        if iCivicBonus:
+            lDetails.append((gc.getCivicInfo(Civic.IMPERIALISM).getDescription(), iCivicBonus))
+        if iUPBonus:
+            lDetails.append((text("TXT_KEY_STABILITY_HELP_UP"), iUPBonus))
     iExpStability += iCivicBonus  # Imperialism
     iExpStability += iUPBonus  # French UP
     if pPlayer.getCivics(5) != Civic.OCCUPATION:
-        iExpStability -= 3 * pPlayer.getForeignCitiesInMyProvinceType(
-            ProvinceType.CORE
-        )  # -3 stability for each foreign/enemy city in your core provinces, without the Militarism civic
-        iExpStability -= 1 * pPlayer.getForeignCitiesInMyProvinceType(
-            ProvinceType.HISTORICAL
-        )  # -1 stability for each foreign/enemy city in your natural provinces, without the Militarism civic
+        # HHG: each foreign/enemy city in your provinces, value per province level (iForeignCityStability:
+        # core -3, historical -1), not with the Occupation civic
+        for iLevel in range(gc.getNumProvinceLevelInfos() - 1, -1, -1):
+            iValue = gc.getProvinceLevelInfo(iLevel).getForeignCityStability()
+            if iValue != 0:
+                iForeign = pPlayer.getForeignCitiesInMyProvinceLevel(iLevel)
+                iExpStability += iValue * iForeign
+                if lDetails is not None and iForeign > 0:
+                    lDetails.append((
+                        text("TXT_KEY_STABILITY_HELP_FOREIGN_CITIES", gc.getProvinceLevelInfo(iLevel).getDescription(), iForeign),
+                        iValue * iForeign,
+                    ))
+    elif lDetails is not None:
+        iForeign = 0
+        for iLevel in range(gc.getNumProvinceLevelInfos()):
+            if gc.getProvinceLevelInfo(iLevel).getForeignCityStability() != 0:
+                iForeign += pPlayer.getForeignCitiesInMyProvinceLevel(iLevel)
+        if iForeign > 0:
+            lDetails.append((text("TXT_KEY_STABILITY_HELP_OCCUPATION", gc.getCivicInfo(Civic.OCCUPATION).getDescription()), 0))
     if pPlayer.getMaster() > -1:
         iExpStability += 8
+        if lDetails is not None:
+            lDetails.append((text("TXT_KEY_STABILITY_HELP_MASTER"), 8))
     if iCivic5 == Civic.VASSALAGE:
-        iExpStability += 3 * pPlayer.countVassals()
+        iVassals = 3 * pPlayer.countVassals()
     else:
-        iExpStability += pPlayer.countVassals()
+        iVassals = pPlayer.countVassals()
+    iExpStability += iVassals
+    if lDetails is not None and iVassals:
+        lDetails.append((text("TXT_KEY_STABILITY_HELP_VASSALS", pPlayer.countVassals()), iVassals))
     iNumCities = pPlayer.getNumCities()
     if iPlayer in [Civ.OTTOMAN, Civ.MOSCOW]:  # five free cities for those two
         iNumCities = max(0, iNumCities - 5)
-    iExpStability -= iNumCities * iNumCities / 40
-    pPlayer.setStabilityVary(StabilityCategory.EXPANSION, iExpStability)
+    iSize = iNumCities * iNumCities / 40
+    iExpStability -= iSize
+    if lDetails is not None and iSize:
+        if iNumCities != pPlayer.getNumCities():
+            lDetails.append((text("TXT_KEY_STABILITY_HELP_SIZE_FREE", pPlayer.getNumCities()), -iSize))
+        else:
+            lDetails.append((text("TXT_KEY_STABILITY_HELP_SIZE", pPlayer.getNumCities()), -iSize))
+    return iExpStability
+
 
 
 @handler("BeginGameTurn")
@@ -307,19 +360,9 @@ def onCityBuilt(city):
     iPlayer = city.getOwner()
     if iPlayer < civilizations().majors().len():
         x, y = city.getX(), city.getY()
-        iProv = PROVINCES_MAP[y][x]
+        iProv = gc.getMap().plot(x, y).getProvinceID()
         pPlayer = gc.getPlayer(iPlayer)
-        # Absinthe: +1 for core, -1 for contested, -2 for foreign provinces
-        iProvinceType = pPlayer.getProvinceType(iProv)
-        if iProvinceType == ProvinceType.CORE:
-            pPlayer.changeStabilityBase(StabilityCategory.EXPANSION, 1)
-        elif not gc.hasUP(
-            iPlayer, UniquePower.STABILITY_BONUS_FOUNDING
-        ):  # no instability with the Settler UP
-            if iProvinceType == ProvinceType.CONTESTED:
-                pPlayer.changeStabilityBase(StabilityCategory.EXPANSION, -1)
-            elif iProvinceType == ProvinceType.NONE:
-                pPlayer.changeStabilityBase(StabilityCategory.EXPANSION, -2)
+        applyFoundingStability(iPlayer, iProv)  # HHG: value per province level (iFoundingStability)
         if pPlayer.getNumCities() < 5:  # early boost to small civs
             pPlayer.changeStabilityBase(StabilityCategory.EXPANSION, 1)
         recalcEpansion(iPlayer)
@@ -350,25 +393,28 @@ def onCityAcquired(iOwner, playerType, city, bConquest, bTrade):
     recalcCivicCombos(playerType)
     recalcCivicCombos(iOwner)
     iProv = city.getProvince()
-    iProvOwnerType = pOwner.getProvinceType(iProv)
-    iProvConqType = pConq.getProvinceType(iProv)
+    iProvOwnerType = pOwner.getProvinceLevel(iProv)
+    iProvConqType = pConq.getProvinceLevel(iProv)
 
-    if iProvOwnerType >= ProvinceType.HISTORICAL:
-        if iOwner == Civ.SCOTLAND:  # Scotland UP part 2
+    if iOwner == Civ.SCOTLAND:  # Scotland UP part 2
+        if iProvOwnerType >= ProvinceLevel.HISTORICAL:
             pOwner.changeStabilityBase(StabilityCategory.EXPANSION, -2)
             pOwner.setStabilitySwing(pOwner.getStabilitySwing() - 2)
         else:
-            pOwner.changeStabilityBase(StabilityCategory.EXPANSION, -3)
-            pOwner.setStabilitySwing(pOwner.getStabilitySwing() - 4)
-    elif iProvOwnerType < ProvinceType.HISTORICAL:
-        if iOwner == Civ.SCOTLAND:  # Scotland UP part 2
             pOwner.setStabilitySwing(pOwner.getStabilitySwing() - 1)
-        else:
-            pOwner.setStabilitySwing(pOwner.getStabilitySwing() - 2)
+    else:  # HHG: values per province level (iCityLostStability, iCityLostSwing)
+        changeLevelStability(
+            pOwner,
+            gc.getProvinceLevelInfo(iProvOwnerType).getCityLostStability(),
+            gc.getProvinceLevelInfo(iProvOwnerType).getCityLostSwing(),
+        )
 
-    if iProvConqType >= ProvinceType.HISTORICAL:
-        pConq.changeStabilityBase(StabilityCategory.EXPANSION, 1)
-        pConq.setStabilitySwing(pConq.getStabilitySwing() + 3)
+    # HHG: values per province level (iCityConqueredStability, iCityConqueredSwing)
+    changeLevelStability(
+        pConq,
+        gc.getProvinceLevelInfo(iProvConqType).getCityConqueredStability(),
+        gc.getProvinceLevelInfo(iProvConqType).getCityConqueredSwing(),
+    )
 
     if pConq.getCivics(5) == Civic.OCCUPATION:
         pConq.changeStabilityBase(StabilityCategory.EXPANSION, 1)
@@ -661,6 +707,13 @@ def zeroStability(iPlayer):  # Called by Stability.CheckImplosion
 
 def recalcCity(iPlayer):
     pPlayer = gc.getPlayer(iPlayer)
+    pPlayer.setStabilityVary(StabilityCategory.CITIES, calcCity(iPlayer))
+
+
+def calcCity(iPlayer, lDetails=None):
+    # HHG 2026-12-14: calculation split from recalcCity (unchanged rules); lDetails collects the F2 hover lines
+    # (label, value), which add up to the result
+    pPlayer = gc.getPlayer(iPlayer)
     iCivic4 = pPlayer.getCivics(4)
     iCivic5 = pPlayer.getCivics(5)
     iTotalHappy = pPlayer.calculateTotalCityHappiness() - pPlayer.calculateTotalCityUnhappiness()
@@ -671,6 +724,11 @@ def recalcCity(iPlayer):
         iHappyStability = (
             iTotalHappy / pPlayer.getNumCities()
         )  # +k stability for an average city happiness of at least k
+    iAverageHappy = iHappyStability
+    iAngryCities = 0
+    iUnhealthyCities = 0
+    iHurryCities = 0
+    iNoGarrisonCities = 0
     iCivHealthStability = 0
     iHealthStability = 0
     iHurryStability = 0
@@ -679,7 +737,6 @@ def recalcCity(iPlayer):
     iReligionStability = 0
     iCivicReligionInstability = 0
     iCultureStability = 0
-
     for pCity in cities.owner(iPlayer).entities():
         # Absinthe: if your civ is healthy, bonus stability
         # 			if one of your is cities is unhealthy, -1 stability
@@ -687,11 +744,12 @@ def recalcCity(iPlayer):
         iCivHealthStability -= pCity.badHealth(False)
         if pCity.goodHealth() - pCity.badHealth(False) < 0:
             iHealthStability -= 1
+            iUnhealthyCities += 1
         if pCity.angryPopulation(0) > 0:
             iHappyStability -= 2
-
+            iAngryCities += 1
         # Absinthe: This is the "We desire religious freedom!" unhappiness, from civics - currently from the Religious Law civic
-        # 			also it is a negative counter with the current civic setup, so getReligionBadHappiness() == -1 with one non-state religion in the city
+        # 			also it is a negative counter with the current civic setup, so getReligionBadHappiness() == -1 with one non-state rel
         if pCity.getReligionBadHappiness() < 0:
             if not gc.hasUP(
                 iPlayer, UniquePower.NO_INSTABILITY_WITH_FOREIGN_RELIGION
@@ -699,13 +757,14 @@ def recalcCity(iPlayer):
                 iCivicReligionInstability += 1
         if pCity.getHurryAngerModifier() > 0:
             iHurryStability -= 1
+            iHurryCities += 1
         if pCity.getNoMilitaryPercentAnger() > 0:
             iMilitaryStability -= 1
+            iNoGarrisonCities += 1
         # Absinthe: getWarWearinessPercentAnger is not a local variable for your cities, but a global one for your entire civ
         # 			it would results in 1 instability for each city if there is an ongoing war, thus I added some modifications below
         if pCity.getWarWearinessPercentAnger() > 10:
             iWarWStability -= 1
-
         bJewInstability = False
         if (
             iCivic4 != Civic.FREE_RELIGION
@@ -730,7 +789,6 @@ def recalcCity(iPlayer):
                     pCity.getNumForeignReligions() > 1
                 ):  # additional -1 stability for every further foreign religion
                     iReligionStability -= min(pCity.getNumForeignReligions() - 1, 3)
-
         # Absinthe: Jewish Quarter reduces religion instability if Judaism is present in the city
         if (
             bJewInstability
@@ -738,7 +796,6 @@ def recalcCity(iPlayer):
             and pCity.isHasReligion(Religion.JUDAISM)
         ):  # only if there are some religious penalties present in the city
             iReligionStability += 1
-
         # Absinthe: -1 stability if own culture is less than 40% of total culture in a city, -2 stability if less than 20%
         iTotalCulture = pCity.countTotalCultureTimes100()
         if (
@@ -751,24 +808,24 @@ def recalcCity(iPlayer):
                 iCultureStability -= 1
             if (pCity.getCulture(iPlayer) * 10000) / iTotalCulture < 20:
                 iCultureStability -= 1
-
     # Absinthe: if your civ is healthy, bonus stability
+    iAverageHealth = 0
     if iCivHealthStability > 0:
         iCivHealthStability = (
             iCivHealthStability / pPlayer.getNumCities()
         )  # +k stability for an average city health of at least k
         iHealthStability += iCivHealthStability
-
+        iAverageHealth = iCivHealthStability
     # Absinthe: reduced value for getReligionBadHappiness, shouldn't add -1 for each city if almost all of them has multiple religions
     # 			switching in and out of the civic won't result in that much fluctuation
     iCivicReligionInstability = min(pPlayer.getNumCities() / 2, iCivicReligionInstability)
-
     # Absinthe: persecution counter - cooldown is handled in Religions.checkTurn
     # 			1-3 means 1 instability, 4-6 means 2 instability, 7-9 means 3 instability, etc...
+    iForeignReligions = iReligionStability
     iProsecutionCount = pPlayer.getProsecutionCount()
     if iProsecutionCount > 0:
         iReligionStability -= (iProsecutionCount + 2) / 3
-
+    iPersecution = iReligionStability - iForeignReligions
     # Humans are far more competent then the AI, so the AI won't get all the penalties
     if pPlayer.isHuman():
         iCityStability += (
@@ -780,11 +837,20 @@ def recalcCity(iPlayer):
             + iCultureStability
             + iMilitaryStability
         )
-        iCityStability += max(iWarWStability / 3 - 1, -10)  # max 10 instability from war weariness
+        # HHG: was iWarWStability / 3 - 1 (also r1282): -1 at peace; Python 2 rounds -1/3 down to -1 already, so the
+        # first war-weary city counts without the extra -1 (the AI formula has none)
+        iWarWeariness = max(iWarWStability / 3, -10)
+        iCityStability += iWarWeariness  # max 10 instability from war weariness
+        iUncapped = iCityStability
         iCityStability = min(
             iCityStability, 8
         )  # max 8 extra stability from cities - don't want to add too many bonuses for runaway civs
     else:
+        iWarWeariness = iWarWStability / 3
+        iUncapped = (
+            iHappyStability + iHealthStability + iReligionStability - iCivicReligionInstability
+            + iHurryStability + iCultureStability + iMilitaryStability + iWarWeariness
+        )
         iCityStability += max(iHappyStability, -5) + max(
             iHealthStability, -5
         )  # AI keeps very unhappy cities
@@ -795,20 +861,54 @@ def recalcCity(iPlayer):
             iMilitaryStability + iWarWStability / 3, -3
         )  # AI is also bad at handling war weariness
         iCityStability = min(max(iCityStability, -10), 8)
-    iCityStability += pPlayer.getFaithBenefit(FaithPointBonusCategory.BOOST_STABILITY)
+    if lDetails is not None:
+        for sKey, iValue, iCount in (
+            ("TXT_KEY_STABILITY_HELP_HAPPINESS", iAverageHappy, None),
+            ("TXT_KEY_STABILITY_HELP_ANGRY", -2 * iAngryCities, iAngryCities),
+            ("TXT_KEY_STABILITY_HELP_HEALTH", iAverageHealth, None),
+            ("TXT_KEY_STABILITY_HELP_UNHEALTHY", -iUnhealthyCities, iUnhealthyCities),
+            ("TXT_KEY_STABILITY_HELP_RELIGIONS", iForeignReligions, None),
+            ("TXT_KEY_STABILITY_HELP_CIVIC_RELIGION", -iCivicReligionInstability, None),
+            ("TXT_KEY_STABILITY_HELP_PERSECUTION", iPersecution, None),
+            ("TXT_KEY_STABILITY_HELP_HURRY", iHurryStability, iHurryCities),
+            ("TXT_KEY_STABILITY_HELP_GARRISON", iMilitaryStability, iNoGarrisonCities),
+            ("TXT_KEY_STABILITY_HELP_WAR", iWarWeariness, None),
+            ("TXT_KEY_STABILITY_HELP_CULTURE", iCultureStability, None),
+            ("TXT_KEY_STABILITY_HELP_LIMIT", iCityStability - iUncapped, None),
+        ):
+            if iValue != 0:
+                if iCount is None:
+                    lDetails.append((text(sKey), iValue))
+                else:
+                    lDetails.append((text(sKey, iCount), iValue))
+    iFaith = pPlayer.getFaithBenefit(FaithPointBonusCategory.BOOST_STABILITY)
+    iCityStability += iFaith
+    if lDetails is not None and iFaith:
+        lDetails.append((text("TXT_KEY_STABILITY_HELP_FAITH"), iFaith))
     if pPlayer.getGoldenAgeTurns() > 0:
         iCityStability += 8
+        if lDetails is not None:
+            lDetails.append((text("TXT_KEY_STABILITY_HELP_GOLDEN_AGE"), 8))
     # Absinthe: Westminster Abbey faith-stability effect
     if pPlayer.countNumBuildings(Wonder.WESTMINSTER) > 0:
         # would be better, if the stability bonus was also only applied for Divine Monarchy?
         # if pPlayer.getCivics(0) == Civic.DIVINE_MONARCHY:
         iFaith = pPlayer.getFaith()
         iCityStability += iFaith / 20
+        if lDetails is not None and iFaith / 20:
+            lDetails.append((gc.getBuildingInfo(Wonder.WESTMINSTER).getDescription(), iFaith / 20))
+    return iCityStability
 
-    pPlayer.setStabilityVary(StabilityCategory.CITIES, iCityStability)
 
 
 def recalcCivicCombos(iPlayer):
+    pPlayer = gc.getPlayer(iPlayer)
+    pPlayer.setStabilityVary(StabilityCategory.CIVICS, calcCivicCombos(iPlayer))
+
+
+def calcCivicCombos(iPlayer, lDetails=None):
+    # HHG 2026-12-14: calculation split from recalcCivicCombos (unchanged rules); lDetails collects the F2 hover lines
+    # (label, value), which add up to the result
     # Note: this is more or less the only place where Civics are referenced, yet referring them by number makes this hard to read
     pPlayer = gc.getPlayer(iPlayer)
     iCivicGovernment = pPlayer.getCivics(0)
@@ -817,7 +917,6 @@ def recalcCivicCombos(iPlayer):
     iCivicEconomy = pPlayer.getCivics(3)
     iCivicReligion = pPlayer.getCivics(4)
     iCivicExpansion = pPlayer.getCivics(5)
-
     lCivics = [
         iCivicGovernment,
         iCivicLegal,
@@ -829,18 +928,28 @@ def recalcCivicCombos(iPlayer):
     lCombinations = [
         (iCivic1, iCivic2) for iCivic1 in lCivics for iCivic2 in lCivics if iCivic1 < iCivic2
     ]
-
     iCivicCombo = 0
     # Calculate the combinations
     for lCombination in lCombinations:
         iComboValue = getCivicCombinationStability(lCombination[0], lCombination[1])
+        bMagnaCarta = False
         if (
             iComboValue < 0
             and pPlayer.getPicklefreeParameter(SpecialParameter.HAS_MAGNACARTA) == 1
         ):
             iComboValue = 0
+            bMagnaCarta = True
         iCivicCombo += iComboValue
-
+        if lDetails is not None and (iComboValue != 0 or bMagnaCarta):
+            sLabel = text(
+                "TXT_KEY_STABILITY_HELP_CIVIC_PAIR",
+                gc.getCivicInfo(lCombination[0]).getDescription(),
+                gc.getCivicInfo(lCombination[1]).getDescription(),
+            )
+            if bMagnaCarta:
+                sLabel += u" (" + gc.getBuildingInfo(Wonder.MAGNA_CARTA).getDescription() + u")"
+            lDetails.append((sLabel, iComboValue))
+    lWonders = []
     if pPlayer.getPicklefreeParameter(SpecialParameter.HAS_STEPHANSDOM) == 1:
         if iCivicGovernment in [
             Civic.FEUDAL_MONARCHY,
@@ -848,15 +957,18 @@ def recalcCivicCombos(iPlayer):
             Civic.LIMITE_DMONARCHY,
         ]:
             iCivicCombo += 2
-
+            lWonders.append((Wonder.STEPHANSDOM, 2))
     if pPlayer.getPicklefreeParameter(SpecialParameter.HAS_UPPSALA_SHRINE) == 1:
         if iCivicReligion == Civic.PAGANISM:
             iCivicCombo += 3
-
+            lWonders.append((Wonder.SHRINE_OF_UPPSALA, 3))
     if pPlayer.getPicklefreeParameter(SpecialParameter.HAS_KOUTOUBIA_MOSQUE) == 1:
         if iCivicLegal == Civic.RELIGIOUS_LAW:
             iCivicCombo += 4
-
+            lWonders.append((Wonder.KOUTOUBIA_MOSQUE, 4))
+    if lDetails is not None:
+        for iWonder, iValue in lWonders:
+            lDetails.append((gc.getBuildingInfo(iWonder).getDescription(), iValue))
     if iCivicLegal == Civic.BUREAUCRACY:  # Bureaucracy city cap
         if (
             iPlayer == Civ.NOVGOROD and pPlayer.getNumCities() > 6
@@ -867,7 +979,11 @@ def recalcCivicCombos(iPlayer):
         if not pPlayer.isHuman():  # max -5 penalty for the AI
             iBureaucracyCap = max(-5, iBureaucracyCap)
         iCivicCombo += iBureaucracyCap
-
+        if lDetails is not None and iBureaucracyCap:
+            lDetails.append((
+                text("TXT_KEY_STABILITY_HELP_CITY_LIMIT", gc.getCivicInfo(Civic.BUREAUCRACY).getDescription(), pPlayer.getNumCities()),
+                iBureaucracyCap,
+            ))
     if iCivicGovernment == Civic.MERCHANT_REPUBLIC:  # Merchant Republic city cap
         if (
             iPlayer == Civ.VENECIA and pPlayer.getNumCities() > 5
@@ -878,8 +994,13 @@ def recalcCivicCombos(iPlayer):
         if not pPlayer.isHuman():  # max -5 penalty for the AI
             iMerchantRepublicCap = max(-5, iMerchantRepublicCap)
         iCivicCombo += iMerchantRepublicCap
+        if lDetails is not None and iMerchantRepublicCap:
+            lDetails.append((
+                text("TXT_KEY_STABILITY_HELP_CITY_LIMIT", gc.getCivicInfo(Civic.MERCHANT_REPUBLIC).getDescription(), pPlayer.getNumCities()),
+                iMerchantRepublicCap,
+            ))
+    return iCivicCombo
 
-    pPlayer.setStabilityVary(StabilityCategory.CIVICS, iCivicCombo)
 
 
 def getCivicCombinationStability(iCivic0, iCivic1):
@@ -974,50 +1095,38 @@ def getCivicCombinationStability(iCivic0, iCivic1):
 
 def recalcEconomy(iPlayer):
     pPlayer = gc.getPlayer(iPlayer)
+    pPlayer.setStabilityVary(StabilityCategory.ECONOMY, calcEconomy(iPlayer))
+
+
+def calcEconomy(iPlayer, lDetails=None):
+    # HHG 2026-12-14: calculation split from recalcEconomy (unchanged rules); lDetails collects the F2 hover lines
+    # (label, value), which add up to the result
+    pPlayer = gc.getPlayer(iPlayer)
     iPopNum = pPlayer.getTotalPopulation()
     iImports = pPlayer.calculateTotalImports(YieldTypes.YIELD_COMMERCE)
     iExports = pPlayer.calculateTotalExports(YieldTypes.YIELD_COMMERCE)
-    # Absinthe: removed - why was Cordoba penalized in the first place?
-    # if iPlayer == Civ.CORDOBA:
-    # 	iImports /= 2
-    # 	iExports /= 2
-
     iFinances = pPlayer.getFinancialPower()
     iInflation = pPlayer.calculateInflatedCosts()
     iProduction = pPlayer.calculateTotalYield(YieldTypes.YIELD_PRODUCTION)
-    # Absinthe: removed - Venice no longer has that weak production
-    # if iPlayer == Civ.VENECIA:
-    # 	iProduction += iPopNum # offset their weak production
     iAgriculture = pPlayer.calculateTotalYield(YieldTypes.YIELD_FOOD)
-
     iLargeCities = 0
     for pCity in cities.owner(iPlayer).entities():
-        # Absinthe: production penalty removed - was a mistake to add a city-based modifier to the financial stability which is based on average per population
-        # if pCity.isProductionUnit():
-        # 	iUnit = pCity.getProductionUnit()
-        # 	if iUnit < Unit.WORKER or iUnit > Unit.ISLAMIC_MISSIONARY:
-        # 		iProductionPenalty -= 1
-        # elif pCity.isProductionBuilding():
-        # 	iBuilding = pCity.getProductionBuilding()
-        # 	if isWonder(iBuilding):
-        # 		iProductionPenalty -= 2
-        # else:
-        # 	iProductionPenalty -= 2
         iCityPop = pCity.getPopulation()
         if (
             iCityPop > 10
         ):  # large cities should have production bonus buildings, drop by 10 percent
             iProduction -= pCity.getYieldRate(YieldTypes.YIELD_PRODUCTION) / 10
             iLargeCities += 1
-
     iNumCities = pPlayer.getNumCities()
     if iNumCities > 0:
         iIndustrialStability = min(
             max(2 * (2 * iAgriculture + iProduction) / iPopNum - 14, -3), 3
         )  # this is 0 if the average yield per population is a little more than 2 food and 2 production (with bonuses)
+        bEscorialIndustrial = False
         if (
             pPlayer.getPicklefreeParameter(SpecialParameter.HAS_ESCORIAL) == 1
         ):  # El Escorial no economic instability effect
+            bEscorialIndustrial = iIndustrialStability < 0
             iIndustrialStability = max(iIndustrialStability, 0)
         iFinances = (
             iFinances * (100 - 20 * iLargeCities / iNumCities) / 100
@@ -1025,13 +1134,114 @@ def recalcEconomy(iPlayer):
         iFinancialStability = min(
             max((iFinances - iInflation + iImports + iExports) / iPopNum - 6, -4), 4
         )  # this is 0 if the average financial power per population is around 6
-        # iFinancialPowerPerCity = ( iFinances - iInflation + iImports + iExports ) / iNumCities
+        bEscorialFinancial = False
         if (
             pPlayer.getPicklefreeParameter(SpecialParameter.HAS_ESCORIAL) == 1
         ):  # El Escorial no economic instability effect
+            bEscorialFinancial = iFinancialStability < 0
             iFinancialStability = max(iFinancialStability, 0)
-        pPlayer.setStabilityVary(
-            StabilityCategory.ECONOMY, iFinancialStability + iIndustrialStability
-        )
-    else:
-        pPlayer.setStabilityVary(StabilityCategory.ECONOMY, 0)
+        if lDetails is not None:
+            for sKey, iValue, bEscorial in (
+                ("TXT_KEY_STABILITY_HELP_PRODUCTION", iIndustrialStability, bEscorialIndustrial),
+                ("TXT_KEY_STABILITY_HELP_FINANCES", iFinancialStability, bEscorialFinancial),
+            ):
+                sLabel = text(sKey)
+                if bEscorial:
+                    sLabel += u" (" + gc.getBuildingInfo(Wonder.ESCORIAL).getDescription() + u")"
+                lDetails.append((sLabel, iValue))
+        return iFinancialStability + iIndustrialStability
+    return 0
+
+
+# HHG 2026-12-14 - start: F2 hover help (Finance advisor stability panels, WIDGET_GENERAL markers, BUG/WidgetUtil.py)
+STABILITY_HELP_TITLE = 7810
+STABILITY_HELP_CATEGORIES = {
+    7811: StabilityCategory.CITIES,
+    7812: StabilityCategory.CIVICS,
+    7813: StabilityCategory.ECONOMY,
+    7814: StabilityCategory.EXPANSION,
+}
+STABILITY_HELP_SWING = 7815
+STABILITY_HELP_NAMES = {
+    StabilityCategory.CITIES: "TXT_KEY_STABILITY_PARAMETER_CITIES",
+    StabilityCategory.CIVICS: "TXT_KEY_STABILITY_PARAMETER_CIVICS",
+    StabilityCategory.ECONOMY: "TXT_KEY_STABILITY_PARAMETER_ECONOMY",
+    StabilityCategory.EXPANSION: "TXT_KEY_STABILITY_PARAMETER_EXPANSION",
+}
+STABILITY_HELP_CALCS = {
+    StabilityCategory.CITIES: calcCity,
+    StabilityCategory.CIVICS: calcCivicCombos,
+    StabilityCategory.ECONOMY: calcEconomy,
+    StabilityCategory.EXPANSION: calcExpansion,
+}
+# level thresholds as RFCUtils.stability: (text key, lowest value or None, highest value or None)
+STABILITY_HELP_LEVELS = (
+    ("TXT_KEY_STABILITY_VERYSOLID", 25, None),
+    ("TXT_KEY_STABILITY_SOLID", 15, 24),
+    ("TXT_KEY_STABILITY_STABLE", 5, 14),
+    ("TXT_KEY_STABILITY_SHAKY", -5, 4),
+    ("TXT_KEY_STABILITY_UNSTABLE", -15, -6),
+    ("TXT_KEY_STABILITY_COLLAPSING", None, -16),
+)
+
+
+def formatStabilityValue(iValue):
+    if iValue > 0:
+        return text("TXT_KEY_STABILITY_HELP_POSITIVE", iValue)
+    if iValue < 0:
+        return text("TXT_KEY_STABILITY_HELP_NEGATIVE", iValue)
+    return u"0"
+
+
+def getStabilityHelpLine(sLabel, iValue):
+    return text("[ICON_BULLET]") + sLabel + u": " + formatStabilityValue(iValue)
+
+
+def getCategoryTotal(pPlayer, iCategory):
+    return pPlayer.getStabilityBase(iCategory) + pPlayer.getStabilityVary(iCategory)
+
+
+def getStabilityWidgetHelp(iData1, iPlayer):
+    # hover text of the F2 stability title (7810), the four category panels (7811-7814) and the swing panel (7815)
+    pPlayer = gc.getPlayer(iPlayer)
+    lLines = []
+    if iData1 == STABILITY_HELP_TITLE:
+        iStability = pPlayer.getStability()
+        for iCategory in (
+            StabilityCategory.CITIES,
+            StabilityCategory.CIVICS,
+            StabilityCategory.ECONOMY,
+            StabilityCategory.EXPANSION,
+        ):
+            lLines.append(getStabilityHelpLine(text(STABILITY_HELP_NAMES[iCategory]), getCategoryTotal(pPlayer, iCategory)))
+        lLines.append(getStabilityHelpLine(text("TXT_KEY_STABILITY_PARAMETER_SWING"), pPlayer.getStabilitySwing()))
+        lLines.append(u"")
+        for sKey, iLow, iHigh in STABILITY_HELP_LEVELS:
+            if iHigh is None:
+                sLine = text("TXT_KEY_STABILITY_HELP_LEVEL_ABOVE", text(sKey), iLow)
+            elif iLow is None:
+                sLine = text("TXT_KEY_STABILITY_HELP_LEVEL_BELOW", text(sKey), iHigh + 1)
+            else:
+                sLine = text("TXT_KEY_STABILITY_HELP_LEVEL_RANGE", text(sKey), iLow, iHigh)
+            if (iLow is None or iStability >= iLow) and (iHigh is None or iStability <= iHigh):
+                sLine = text("TXT_KEY_STABILITY_HELP_CURRENT_LEVEL", sLine)
+            lLines.append(sLine)
+        lLines.append(u"")
+        lLines.append(text("TXT_KEY_STABILITY_HELP_SECESSION"))
+    elif iData1 == STABILITY_HELP_SWING:
+        lLines.append(text("TXT_KEY_STABILITY_PARAMETER_SWING") + u": " + formatStabilityValue(pPlayer.getStabilitySwing()))
+        lLines.append(text("TXT_KEY_STABILITY_HELP_SWING"))
+    elif iData1 in STABILITY_HELP_CATEGORIES:
+        iCategory = STABILITY_HELP_CATEGORIES[iData1]
+        iBase = pPlayer.getStabilityBase(iCategory)
+        iVary = pPlayer.getStabilityVary(iCategory)
+        lLines.append(text("TXT_KEY_STABILITY_HELP_SPLIT", text(STABILITY_HELP_NAMES[iCategory]), iBase + iVary, iBase, iVary))
+        lDetails = []
+        STABILITY_HELP_CALCS[iCategory](iPlayer, lDetails)
+        for sLabel, iValue in lDetails:
+            lLines.append(getStabilityHelpLine(sLabel, iValue))
+        lLines.append(getStabilityHelpLine(text("TXT_KEY_STABILITY_HELP_PERMANENT"), iBase))
+    return u"\n".join(lLines)
+
+
+# HHG - end

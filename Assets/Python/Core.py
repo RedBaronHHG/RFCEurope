@@ -28,13 +28,11 @@ from LocationsData import (
     CIV_HOME_LOCATIONS,
     CIV_NEIGHBOURS,
     CIV_NEW_CAPITAL_LOCATIONS,
-    CIV_PROVINCES,
     CIV_REFORMATION_NEIGHBOURS,
     CIV_VISIBLE_AREA,
     COMPANY_REGION,
 )
 from MiscData import COMPANY_LIMIT
-from ProvinceMapData import PROVINCES_MAP
 from PyUtils import (
     all,
     any,
@@ -46,9 +44,10 @@ from PyUtils import (
     permutations,
     product,
     random_entry,
+    shuffle as synced_shuffle,  # HHG
+    sample as synced_sample,  # HHG
 )
 from itertools import groupby
-import random
 from copy import deepcopy
 import CoreTypes
 from DataStructures import (
@@ -108,6 +107,8 @@ try:
         UnitAITypes,
         DirectionTypes,
         EventContextTypes,
+        ButtonPopupTypes,  # HHG
+        CyPopupInfo,  # HHG
         PlayerTypes,
         TeamTypes,
         plotDistance,
@@ -341,11 +342,14 @@ class Collection(list):
 
     def shuffle(self):
         """Return the object with the shuffled items."""
-        return self.copy(*random.shuffle(self))
+        # HHG: synced random; was self.copy(*random.shuffle(self)), which unpacked None (random.shuffle works in place)
+        items = list(self)
+        synced_shuffle(items)
+        return self.copy(*items)
 
     def sample(self, k):
         """Return a sample of the object."""
-        return self.copy(*random.sample(self, k))
+        return self.copy(*synced_sample(self, k))  # HHG: synced random, was random.sample
 
     def product(self, other=None, repeat=1):
         """Return catersian product of the object."""
@@ -1342,6 +1346,24 @@ class Units(EntitiesCollection):
     def _factory(self, key):
         return unit(key)
 
+    # HHG - start: safe loops for code that kills units
+    def live_entities(self):
+        """Like entities(), but each unit is fetched only when the loop reaches it, and a unit deleted meanwhile is
+        skipped. Killing a ship also kills its cargo: entities() would hand out the deleted cargo units, and touching
+        them raises a C++ exception (Cordoba/England civil war crash)."""
+        for key in list.__iter__(self):
+            u = unit(key)
+            if not u.isNone():
+                yield u
+
+    def live(self, index):
+        """The unit at this position if it still exists, else None (see live_entities)."""
+        u = unit(list.__getitem__(self, index))
+        if u.isNone():
+            return None
+        return u
+    # HHG - end
+
     def __contains__(self, item):
         if isinstance(item, CyUnit):
             return UnitItem.of(item) in self
@@ -2261,16 +2283,44 @@ def show(message, *format):
     popup.launch()
 
 
-def event_popup(id, title, message, labels=None):
-    if labels is None:
-        labels = []
+# HHG - start: event popups go into the human player's popup queue (CyPopupInfo, BUTTONPOPUP_PYTHON), which is stored
+# in the save; a PyPopup launched during the turn processing ran before the autosave and was lost when the autosave was
+# reloaded (no flip, no refusal war, no crusade vote, ...). BUTTONPOPUP_PYTHON has no header line, so the title is the
+# first line of the text. The answer reaches the same @popup_handler(id) handler as before (event_popup_callback).
+class EventPopupAnswer:
+    """Stand-in for the popup return object: the handlers only ask for the clicked button."""
 
-    popup = Popup.PyPopup(id, EventContextTypes.EVENTCONTEXT_ALL)
-    popup.setHeaderString(title)
-    popup.setBodyString(message)
+    def __init__(self, iButton):
+        self.iButton = iButton
+
+    def getButtonClicked(self, iGroup=0):
+        return self.iButton
+
+
+def event_popup(id, title, message, labels=None):
+    if not labels:
+        labels = [text("TXT_KEY_MAIN_MENU_OK")]
+
+    popup = CyPopupInfo()
+    popup.setButtonPopupType(ButtonPopupTypes.BUTTONPOPUP_PYTHON)
+    popup.setData1(id)
+    popup.setText(title + u"\n\n" + message)
+    # no module: the DLL then calls CvScreensInterface (the only module it finds), which forwards to Core
+    popup.setOnClickedPythonCallback("event_popup_callback")
     for label in labels:
-        popup.addButton(label)
-    popup.launch(not labels)
+        popup.addPythonButton(label, "")
+    popup.addPopup(human())
+
+
+def event_popup_callback(argsList):
+    """Called by the DLL when a queued event popup is answered: argsList[0] = button, argsList[1] = popup id."""
+    from BugEventManager import g_eventManager
+
+    iButton, iEventID = argsList[0], argsList[1]
+    g_eventManager.applyEvent((iEventID, human(), -1, EventPopupAnswer(iButton)))
+
+
+# HHG - end
 
 
 def message(player_id, text, **settings):
@@ -2302,14 +2352,108 @@ def message(player_id, text, **settings):
     )
 
 
+# HHG - start (2026-12-18): logging as in RFCCW - one line per message in PythonDbg.log:
+# "YYYY-MM-DD hh:mm:ss LEVEL concept   - text"; INFO/WARN/ERROR always, DEBUG only for the concepts switched on below;
+# the text is formatted only when the line is written; the game's logging option stays the master switch
+LOG_CONCEPTS = {
+    "game": False,  # setup and load steps
+    "provinces": False,
+    "birth": False,
+    "stability": False,
+    "uhv": False,
+}
+
+
+def is_logging(concept):
+    return LOG_CONCEPTS.get(concept, False)
+
+
+def log_line(level, concept, message, args=None):
+    if level == "DEBUG" and not is_logging(concept):
+        return
+    if args is not None:
+        try:
+            message = message % args
+        except (TypeError, ValueError):
+            message = "%s %r" % (message, args)
+    if isinstance(message, unicode):
+        message = message.encode("iso8859", "replace")
+    import time
+
+    sys.stdout.write("%s %-5s %-9s - %s\n" % (time.strftime("%Y-%m-%d %H:%M:%S"), level, concept, message))
+
+
+def info(concept, message, args=None):
+    log_line("INFO", concept, message, args)
+
+
+def debug(concept, message, args=None):
+    log_line("DEBUG", concept, message, args)
+
+
+def warn(concept, message, args=None):
+    log_line("WARN", concept, message, args)
+
+
+def error(concept, message, args=None):
+    log_line("ERROR", concept, message, args)
+
+
 def log(message):
-    message = "RFCE - " + message + "\n"
-    sys.stdout.write(message)
+    # old form (kept for callers outside RFCE's own modules)
+    log_line("DEBUG", "game", message)
+
+
+def civ_name(iPlayer):
+    # short name of a player for log lines (current language)
+    if iPlayer is None or iPlayer < 0:
+        return "-"
+    return gc.getPlayer(iPlayer).getCivilizationShortDescription(0)
+
+
+# HHG - end
 
 
 def get_data_from_province_map(plot):
+    # HHG: from the DLL (province map in Maps/CIV4MapInfos.xml); -1 = no province
     x, y = location(plot)
-    return PROVINCES_MAP[y][x]
+    return gc.getMap().plot(x, y).getProvinceID()
+
+
+class ProvinceRegion(object):
+    # HHG: a named province list from Provinces/CIV4RegionInfos.xml (e.g. the provinces of a UHV goal), read from the
+    # DLL on first use (the XML is loaded after the Python modules); iterates like the former tuple of Province ids
+    def __init__(self, sType):
+        self.sType = sType
+        self.lProvinces = None
+
+    def provinces(self):
+        if self.lProvinces is None:
+            iRegion = gc.getInfoTypeForString(self.sType)
+            if iRegion < 0:
+                warn("provinces", "regions: %s is not in CIV4RegionInfos.xml", self.sType)
+                return []
+            self.lProvinces = [
+                gc.getRegionProvince(iRegion, i) for i in range(gc.getRegionNumProvinces(iRegion))
+            ]
+        return self.lProvinces
+
+    def __iter__(self):
+        return iter(self.provinces())
+
+    def __contains__(self, iProvince):
+        return iProvince in self.provinces()
+
+    def __len__(self):
+        return len(self.provinces())
+
+    def __getitem__(self, iIndex):
+        return self.provinces()[iIndex]
+
+
+def region(sType):
+    # HHG: region("REGION_...") -> ProvinceRegion
+    return ProvinceRegion(sType)
 
 
 def get_data_from_upside_down_map(map, civ, plot):
@@ -2389,7 +2533,10 @@ companies = (
     CompaniesFactory()
     .attach("birthdate", COMPANY_BIRTHDATE)
     .attach("deathdate", COMPANY_DEATHDATE)
-    .attach("region", COMPANY_REGION)
+    .attach(
+        "region",
+        CompanyDataMapper(dict((k, region(v)) for k, v in COMPANY_REGION.items())),
+    )  # HHG: region names -> Provinces/CIV4RegionInfos.xml
     .attach("limit", COMPANY_LIMIT)
     .collect()
 )
@@ -2403,7 +2550,6 @@ civilizations_base = (
     .attach("neighbours", CIV_NEIGHBOURS, key="location")
     .attach("reformation_neighbours", CIV_REFORMATION_NEIGHBOURS, key="location")
     .attach("home_colony", CIV_HOME_LOCATIONS, key="location")
-    .attach("provinces", CIV_PROVINCES, key="location")
     .attach("area", CIV_AREAS, key="location")
     .attach("spreading_threshold", CIV_RELIGION_SPREADING_THRESHOLD, key="religion")
     .attach("tolerance", CIV_RELIGIOUS_TOLERANCE, key="religion")

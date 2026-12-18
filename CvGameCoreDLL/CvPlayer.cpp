@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 // player.cpp
 
 #include "CvGameCoreDLL.h"
@@ -42,6 +43,7 @@
 
 CvPlayer::CvPlayer()
 {
+  m_aiDomainExperienceModifiers = NULL; // HHG: never allocated (getDomainFreeExperience read garbage)
   m_aiSeaPlotYield = new int[NUM_YIELD_TYPES];
   m_aiYieldRateModifier = new int[NUM_YIELD_TYPES];
   m_aiCapitalYieldRateModifier = new int[NUM_YIELD_TYPES];
@@ -110,7 +112,7 @@ CvPlayer::CvPlayer()
   m_aiUHV2of3 = false;
   for (int i = 0; i < MAX_NUM_PROVINCES; i++)
   {
-    m_aiProvinceType[i] = 0;
+    m_aiProvinceLevel[i] = 0;
   };
   m_aiStabilityBase[0] = 0;
   m_aiStabilityBase[1] = 0;
@@ -176,6 +178,18 @@ void CvPlayer::init(PlayerTypes eID)
   //--------------------------------
   // Init saved data
   reset(eID);
+
+  // HHG - start: the start province levels of the player's civ (CIV4CivilizationInfos.xml <ProvinceLevels>, 2026-12-14;
+  // formerly set by Python at game start); saved with the game afterwards, history rules change them at runtime
+  if (getCivilizationType() != NO_CIVILIZATION)
+  {
+    CvCivilizationInfo &kCiv = GC.getCivilizationInfo(getCivilizationType());
+    for (int iProvince = 0; (iProvince < GC.getNumProvinceInfos()) && (iProvince < MAX_NUM_PROVINCES); iProvince++)
+    {
+      m_aiProvinceLevel[iProvince] = kCiv.getProvinceLevel(iProvince);
+    }
+  }
+  // HHG - end
 
   //--------------------------------
   // Init containers
@@ -557,6 +571,9 @@ void CvPlayer::reset(PlayerTypes eID, bool bConstructorCall)
   m_bExtendedGame = false;
   m_bFoundedFirstCity = false;
   m_bStrike = false;
+  m_bTurnPlayed = false; // HHG
+  m_bRespawnedAlive = false; // HHG: Absinthe's respawn flags were never initialised (garbage, then saved)
+  m_bEverRespawned = false;  // HHG
 
   // Rhye (jdog) - start ---------------------
   //clear(m_szName);
@@ -876,7 +893,7 @@ void CvPlayer::reset(PlayerTypes eID, bool bConstructorCall)
   m_iCivicUnitProductionModifier = 0;
   for (iI = 0; iI < MAX_NUM_PROVINCES; iI++)
   {
-    m_aiProvinceType[iI] = 0;
+    m_aiProvinceLevel[iI] = 0;
   };
   m_aiStabilityBase[0] = 0;
   m_aiStabilityBase[1] = 0;
@@ -2612,9 +2629,24 @@ const wchar *CvPlayer::getCivilizationDescription(uint uiForm) const
 //Rhye (jdog) -  start ---------------------
 void CvPlayer::setCivName(std::wstring szNewDesc, std::wstring szNewShort, std::wstring szNewAdj)
 {
-  m_szCivDescKey = szNewDesc;
-  m_szCivShort = szNewShort;
-  m_szCivAdj = szNewAdj;
+  // HHG - start: short name and adjective go to the init core, which getCivilizationShortDescription/Adjective read and
+  // the save keeps (as text keys: language and grammatical forms follow the key); empty = unchanged. Was: stored in
+  // m_szCivShort/m_szCivAdj, which nothing reads and nothing saves (and the description key without its text).
+  if (!szNewDesc.empty())
+  {
+    setCivDescription(szNewDesc);
+  }
+  if (!szNewShort.empty())
+  {
+    m_szCivShort = szNewShort;
+    GC.getInitCore().setCivShortDesc(getID(), szNewShort);
+  }
+  if (!szNewAdj.empty())
+  {
+    m_szCivAdj = szNewAdj;
+    GC.getInitCore().setCivAdjective(getID(), szNewAdj);
+  }
+  // HHG - end
   gDLL->getInterfaceIFace()->setDirty(Score_DIRTY_BIT, true);
   gDLL->getInterfaceIFace()->setDirty(Foreign_Screen_DIRTY_BIT, true);
   gDLL->getInterfaceIFace()->setDirty(InfoPane_DIRTY_BIT, true);
@@ -2840,7 +2872,7 @@ void CvPlayer::doTurn()
   PROFILE_FUNC();
 
   //Rhye - start
-  if (turnPlayed[getID()] == 1)
+  if (isTurnPlayed()) // HHG: was turnPlayed[getID()] == 1
   {
     return;
   };
@@ -2897,9 +2929,11 @@ void CvPlayer::doTurn()
 
   doEspionagePoints();
 
-  for (pLoopCity = firstCity(&iLoop); pLoopCity != NULL; pLoopCity = nextCity(&iLoop))
   {
-    pLoopCity->doTurn();
+    for (pLoopCity = firstCity(&iLoop); pLoopCity != NULL; pLoopCity = nextCity(&iLoop))
+    {
+      pLoopCity->doTurn();
+    }
   }
 
   if (getGoldenAgeTurns() > 0)
@@ -2940,7 +2974,7 @@ void CvPlayer::doTurn()
 
   CvEventReporter::getInstance().endPlayerTurn(GC.getGameINLINE().getGameTurn(), getID());
 
-  turnPlayed[getID()] = 1; //Rhye
+  setTurnPlayed(true); //Rhye (HHG: was turnPlayed[getID()] = 1)
 }
 
 void CvPlayer::doTurnUnits()
@@ -11219,6 +11253,20 @@ void CvPlayer::setFoundedFirstCity(bool bNewValue)
   }
 }
 
+// HHG - start: Rhye's turn-end guard (one CvPlayer::doTurn per player and game turn), saved; the unsaved global array kept
+// the live game's values when a save was loaded in the same session, so the players slotted before the human skipped
+// their turn end after loading the autosave (second combat roll, no production)
+bool CvPlayer::isTurnPlayed() const
+{
+  return m_bTurnPlayed;
+}
+
+void CvPlayer::setTurnPlayed(bool bNewValue)
+{
+  m_bTurnPlayed = bNewValue;
+}
+// HHG - end
+
 bool CvPlayer::isStrike() const
 {
   return m_bStrike;
@@ -17344,6 +17392,13 @@ void CvPlayer::read(FDataStreamBase *pStream)
   //pStream->ReadString(m_szName);
   pStream->ReadString(m_szCivDesc);
   pStream->ReadString(m_szCivDescKey);
+  // HHG - start: the long civ name in the current language (the save holds the text of the language it was saved in)
+  if (!m_szCivDescKey.empty())
+  {
+    CvWString szText = gDLL->getText(m_szCivDescKey);
+    m_szCivDesc = szText.substr(0, szText.find_first_of(L":", 0));
+  }
+  // HHG - end
   //pStream->ReadString(m_szCivShort);
   //pStream->ReadString(m_szCivAdj);
   //Rhye (jdog) -  end -----------------------
@@ -17720,7 +17775,7 @@ void CvPlayer::read(FDataStreamBase *pStream)
   pStream->Read(3, m_aiUHV);
   pStream->Read(3, m_aiUHVcounter);
   pStream->Read(&m_aiUHV2of3);
-  pStream->Read(MAX_NUM_PROVINCES, m_aiProvinceType);
+  pStream->Read(MAX_NUM_PROVINCES, m_aiProvinceLevel);
 
   pStream->Read(4, m_aiStabilityBase);
   pStream->Read(4, m_aiStabilityVary);
@@ -17739,6 +17794,15 @@ void CvPlayer::read(FDataStreamBase *pStream)
 
   pStream->Read(&m_iPaganCulture);
   pStream->Read(&m_iInterest);
+
+  // HHG - start: turn-end guard, saved from flag 2 on; older saves were written at the autosave (all false) or in the
+  // human's turn (the finished players are inactive), so false is right for them
+  m_bTurnPlayed = false;
+  if (uiFlag > 1)
+  {
+    pStream->Read(&m_bTurnPlayed);
+  }
+  // HHG - end
 }
 
 //
@@ -17749,7 +17813,7 @@ void CvPlayer::write(FDataStreamBase *pStream)
 {
   int iI;
 
-  uint uiFlag = 1;
+  uint uiFlag = 2; // HHG: was 1 (2 = turn-end guard saved)
   pStream->Write(uiFlag); // flag for expansion
 
   pStream->Write(m_iStartingX);
@@ -18189,7 +18253,7 @@ void CvPlayer::write(FDataStreamBase *pStream)
   pStream->Write(3, m_aiUHVcounter);
   pStream->Write(m_aiUHV2of3);
 
-  pStream->Write(MAX_NUM_PROVINCES, m_aiProvinceType);
+  pStream->Write(MAX_NUM_PROVINCES, m_aiProvinceLevel);
 
   pStream->Write(4, m_aiStabilityBase);
   pStream->Write(4, m_aiStabilityVary);
@@ -18207,6 +18271,8 @@ void CvPlayer::write(FDataStreamBase *pStream)
 
   pStream->Write(m_iPaganCulture);
   pStream->Write(m_iInterest);
+
+  pStream->Write(m_bTurnPlayed); // HHG: flag 2
 }
 
 void CvPlayer::createGreatPeople(UnitTypes eGreatPersonUnit, bool bIncrementThreshold, bool bIncrementExperience,
@@ -23756,7 +23822,7 @@ void CvPlayer::processCivNames()
           iVal3 = 0;
           for (iJ = 0; iJ < MAX_NUM_PROVINCES; iJ++)
           {
-            if ((getProvinceType(iJ) <= iVal) && (getProvinceCurrentState(iJ) >= PROVINCE_CONQUER))
+            if ((getProvinceLevel(iJ) <= iVal) && (getProvinceCurrentState(iJ) >= PROVINCE_CONQUER))
             {
               iVal3++;
               if (iVal3 >= iVal2)
@@ -24041,28 +24107,94 @@ bool CvPlayer::getUHV2of3()
 };
 std::wstring CvPlayer::getUHVDescription(int iUHV) const
 {
+  return getUHVTextKey(getCivilizationType(), iUHV); // HHG: 1200AD variant where one exists
+};
+
+// HHG - start: goal texts of a later scenario. A game whose start turn is above 0 (the 1200AD scenario) uses the key
+// <goal key>_1200AD where that text exists, as the Dawn of Man texts do; start turn from the running game, else from
+// the loaded scenario (civ selection screen)
+std::wstring CvPlayer::getUHVTextKey(CivilizationTypes eCivilization, int iUHV)
+{
+  CvCivilizationInfo &kCiv = GC.getCivilizationInfo(eCivilization);
+  std::wstring szKey;
   if (iUHV == 0)
   {
-    return GC.getCivilizationInfo(getCivilizationType()).getUHV1();
+    szKey = kCiv.getUHV1();
   }
   else if (iUHV == 1)
   {
-    return GC.getCivilizationInfo(getCivilizationType()).getUHV2();
+    szKey = kCiv.getUHV2();
   }
   else
   {
-    return GC.getCivilizationInfo(getCivilizationType()).getUHV3();
-  };
+    szKey = kCiv.getUHV3();
+  }
+  int iScenarioTurn = GC.getGameINLINE().isFinalInitialized() ? GC.getGameINLINE().getStartTurn()
+                                                               : GC.getInitCore().getGameTurn();
+  if (iScenarioTurn > 0)
+  {
+    std::wstring szScenarioKey = szKey + L"_1200AD";
+    CvWString szText = gDLL->getText(szScenarioKey.c_str());
+    if (szText != CvWString(szScenarioKey.c_str()))
+    {
+      return szScenarioKey;
+    }
+  }
+  return szKey;
+}
+
+// HHG - start: goal regions (2026-12-10): the goal text with its province lists filled in (%s1, %s2 = the regions
+// that list the text key, in the order of Provinces/CIV4RegionInfos.xml)
+CvWString CvPlayer::getUHVText(CivilizationTypes eCivilization, int iUHV)
+{
+  CvWString szKey(getUHVTextKey(eCivilization, iUHV).c_str());
+  std::vector<CvWString> aszLists;
+  for (int iRegion = 0; iRegion < GC.getNumRegionInfos(); ++iRegion)
+  {
+    CvRegionInfo &kRegion = GC.getRegionInfo(iRegion);
+    for (int iI = 0; iI < kRegion.getNumTextKeys(); ++iI)
+    {
+      if (kRegion.getTextKey(iI) == szKey)
+      {
+        aszLists.push_back(kRegion.getProvinceList());
+        break;
+      }
+    }
+  }
+  if (aszLists.size() >= 2)
+  {
+    return gDLL->getText(szKey, aszLists[0].GetCString(), aszLists[1].GetCString());
+  }
+  if (aszLists.size() == 1)
+  {
+    return gDLL->getText(szKey, aszLists[0].GetCString());
+  }
+  return gDLL->getText(szKey);
+}
+
+std::wstring CvPlayer::getUHVTextForPython(int iUHV) const
+{
+  return std::wstring(getUHVText(getCivilizationType(), iUHV).GetCString());
+}
+// HHG - end
+// HHG - end
+
+void CvPlayer::setProvinceLevel(int iProvince, int iType)
+{
+  if (iProvince < 0 || iProvince >= MAX_NUM_PROVINCES) // HHG: "no province" (water) is MAX_NUM_PROVINCES
+  {
+    return;
+  }
+  m_aiProvinceLevel[iProvince] = iType;
 };
 
-void CvPlayer::setProvinceType(int iProvince, int iType)
+int CvPlayer::getProvinceLevel(int iProvince) const
 {
-  m_aiProvinceType[iProvince] = iType;
-};
-
-int CvPlayer::getProvinceType(int iProvince) const
-{
-  return m_aiProvinceType[iProvince];
+  if (iProvince < 0 || iProvince >= MAX_NUM_PROVINCES) // HHG: "no province" (water) read past the array
+  {
+    return 0; // ProvinceLevel.NONE
+  }
+  return m_aiProvinceLevel[iProvince];
 };
 
 int CvPlayer::getProvinceCurrentState(int iProvince)
@@ -24144,13 +24276,13 @@ int CvPlayer::getProvinceCityCount(int iProvince)
   };
   return count;
 };
-int CvPlayer::getForeignCitiesInMyProvinceType(int iProvinceType)
+int CvPlayer::getForeignCitiesInMyProvinceLevel(int iProvinceLevel)
 {
   int iProv, iCount = 0, iJ;
   CvPlot *pPlot;
   for (iProv = 0; iProv < MAX_NUM_PROVINCES; iProv++)
   {
-    if (m_aiProvinceType[iProv] == iProvinceType)
+    if (m_aiProvinceLevel[iProv] == iProvinceLevel)
     {
       for (iJ = 0; iJ < provinceSizeList[iProv]; iJ++)
       {
@@ -24266,7 +24398,7 @@ bool CvPlayer::canVassalize(int iWhoTo) const
   // check if iWhoTo wants any of my provinces
   for (pLoopCity = firstCity(&iLoop); pLoopCity != NULL; pLoopCity = nextCity(&iLoop))
   {
-    if (GET_PLAYER((PlayerTypes)iWhoTo).getProvinceType(pLoopCity->getProvince()) >= provinceFlagToVassalize)
+    if (GET_PLAYER((PlayerTypes)iWhoTo).getProvinceLevel(pLoopCity->getProvince()) >= provinceFlagToVassalize)
     {
       return true;
     };
@@ -24275,7 +24407,7 @@ bool CvPlayer::canVassalize(int iWhoTo) const
   for (pLoopCity = GET_PLAYER((PlayerTypes)iWhoTo).firstCity(&iLoop); pLoopCity != NULL;
        pLoopCity = GET_PLAYER((PlayerTypes)iWhoTo).nextCity(&iLoop))
   {
-    if (getProvinceType(pLoopCity->getProvince()) >= provinceFlagToVassalize)
+    if (getProvinceLevel(pLoopCity->getProvince()) >= provinceFlagToVassalize)
     {
       return true;
     };
@@ -24450,6 +24582,10 @@ int CvPlayer::getInterest() const
 // Leoreth
 int CvPlayer::getDomainFreeExperience(DomainTypes eDomainType) const
 {
+  if (m_aiDomainExperienceModifiers == NULL) // HHG: never allocated
+  {
+    return 0;
+  }
   return m_aiDomainExperienceModifiers[(int)eDomainType];
 }
 // BUG - Reminder Mod - start

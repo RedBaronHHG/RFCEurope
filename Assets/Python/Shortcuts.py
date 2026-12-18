@@ -4,7 +4,6 @@ from CoreTypes import Civ, Unit
 import CvMercenaryManager
 import CvScreenEnums
 from Events import events, handler
-from ProvinceMapData import PROVINCES_MAP
 from RFCUtils import getProvinceStabilityLevel
 
 gc = CyGlobalContext()
@@ -64,7 +63,7 @@ def province_highlight(eventType, key, mx, my, px, py):
         plot = gc.getMap().plot(px, py)
         iActivePlayer = gc.getGame().getActivePlayer()
         iActiveTeam = gc.getPlayer(iActivePlayer).getTeam()
-        iProvinceID = PROVINCES_MAP[plot.getY()][plot.getX()]
+        iProvinceID = plot.getProvinceID()
 
         # do not show provinces of unrevealed tiles
         if not plot.isRevealed(iActiveTeam, False) and not gc.getGame().isDebugMode():
@@ -81,10 +80,10 @@ def province_highlight(eventType, key, mx, my, px, py):
         engine.clearAreaBorderPlots(AreaBorderLayers.AREA_BORDER_LAYER_HIGHLIGHT_PLOT)
 
         # cache the plot's coords
-        lastProvinceID = PROVINCES_MAP[plot.getY()][plot.getX()]
+        lastProvinceID = plot.getProvinceID()
 
         # select an appropriate color
-        if PROVINCES_MAP[plot.getY()][plot.getX()] == -1:  # ocean and non-province tiles
+        if plot.getProvinceID() == -1:  # ocean and non-province tiles
             return
         else:
             iLevel = getProvinceStabilityLevel(human(), iProvinceID)
@@ -110,7 +109,7 @@ def province_highlight(eventType, key, mx, my, px, py):
         # apply the highlight
         for i in range(map.numPlots()):
             plot = map.plotByIndex(i)
-            if PROVINCES_MAP[plot.getY()][plot.getX()] == iProvinceID and (
+            if plot.getProvinceID() == iProvinceID and (
                 gc.getGame().isDebugMode() or plot.isRevealed(iActiveTeam, False)
             ):
                 engine.fillAreaBorderPlot(

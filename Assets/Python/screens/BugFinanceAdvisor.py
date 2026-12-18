@@ -1,3 +1,4 @@
+# HHG 2026-12-14: stability title and panels carry hover markers 7810-7815 (BUG/WidgetUtil.py -> Stability.getStabilityWidgetHelp)
 ## Sid Meier's Civilization 4
 ## Copyright Firaxis Games 2005
 from CvPythonExtensions import *
@@ -379,8 +380,8 @@ class BugFinanceAdvisor:
             # WidgetTypes.WIDGET_HELP_STABILITY,
             WidgetTypes.WIDGET_GENERAL,
             # iStabilityLevel,
-            -1,
-            -1,
+            7810,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
+            self.iActiveLeader,
         )
 
         szCategoryPanel1 = self.getNextWidgetName()
@@ -408,8 +409,8 @@ class BugFinanceAdvisor:
             FontTypes.GAME_FONT,
             # WidgetTypes.WIDGET_HELP_STABILITY_EXPANSION,
             WidgetTypes.WIDGET_GENERAL,
+            7811,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
         screen.setLabel(
             self.getNextWidgetName(),
@@ -424,8 +425,8 @@ class BugFinanceAdvisor:
             FontTypes.GAME_FONT,
             # WidgetTypes.WIDGET_HELP_STABILITY_EXPANSION,
             WidgetTypes.WIDGET_GENERAL,
+            7811,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
 
         szCategoryPanel2 = self.getNextWidgetName()
@@ -453,8 +454,8 @@ class BugFinanceAdvisor:
             FontTypes.GAME_FONT,
             # WidgetTypes.WIDGET_HELP_STABILITY_ECONOMY,
             WidgetTypes.WIDGET_GENERAL,
+            7812,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
         screen.setLabel(
             self.getNextWidgetName(),
@@ -469,8 +470,8 @@ class BugFinanceAdvisor:
             FontTypes.GAME_FONT,
             # WidgetTypes.WIDGET_HELP_STABILITY_ECONOMY,
             WidgetTypes.WIDGET_GENERAL,
+            7812,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
 
         szCategoryPanel3 = self.getNextWidgetName()
@@ -498,8 +499,8 @@ class BugFinanceAdvisor:
             FontTypes.GAME_FONT,
             # WidgetTypes.WIDGET_HELP_STABILITY_DOMESTIC,
             WidgetTypes.WIDGET_GENERAL,
+            7813,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
         screen.setLabel(
             self.getNextWidgetName(),
@@ -514,8 +515,8 @@ class BugFinanceAdvisor:
             FontTypes.GAME_FONT,
             # WidgetTypes.WIDGET_HELP_STABILITY_DOMESTIC,
             WidgetTypes.WIDGET_GENERAL,
+            7813,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
 
         szCategoryPanel4 = self.getNextWidgetName()
@@ -543,8 +544,8 @@ class BugFinanceAdvisor:
             FontTypes.GAME_FONT,
             # WidgetTypes.WIDGET_HELP_STABILITY_FOREIGN,
             WidgetTypes.WIDGET_GENERAL,
+            7814,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
         screen.setLabel(
             self.getNextWidgetName(),
@@ -559,8 +560,8 @@ class BugFinanceAdvisor:
             FontTypes.GAME_FONT,
             # WidgetTypes.WIDGET_HELP_STABILITY_FOREIGN,
             WidgetTypes.WIDGET_GENERAL,
+            7814,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
 
         szCategoryPanel5 = self.getNextWidgetName()
@@ -588,8 +589,8 @@ class BugFinanceAdvisor:
             FontTypes.GAME_FONT,
             # WidgetTypes.WIDGET_HELP_STABILITY_MILITARY,
             WidgetTypes.WIDGET_GENERAL,
+            7815,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
         screen.setLabel(
             self.getNextWidgetName(),
@@ -604,8 +605,8 @@ class BugFinanceAdvisor:
             FontTypes.GAME_FONT,
             # WidgetTypes.WIDGET_HELP_STABILITY_MILITARY,
             WidgetTypes.WIDGET_GENERAL,
+            7815,  # HHG: stability hover (Stability.getStabilityWidgetHelp)
             self.iActiveLeader,
-            -1,
         )
 
         # Commerce

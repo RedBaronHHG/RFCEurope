@@ -1,3 +1,4 @@
+// HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 // playerAI.cpp
 
 #include "CvGameCoreDLL.h"
@@ -1849,6 +1850,12 @@ int CvPlayerAI::AI_foundValue(int iX, int iY, int iMinRivalRange, bool bStarting
 
   pPlot = GC.getMapINLINE().plotINLINE(iX, iY);
 
+  if (!canFound(iX, iY))
+  {
+    return 0;
+  }
+
+  // HHG: speed - canFound first (pure, returns 0 at once); the 5x5 city scan below is used only after it
   // Absinthe: checks whether there is a city in 2 distance
   iRange = 2;
   for (iDX = -(iRange); iDX <= iRange; iDX++)
@@ -1870,11 +1877,6 @@ int CvPlayerAI::AI_foundValue(int iX, int iY, int iMinRivalRange, bool bStarting
     }
   }
   // Absinthe: end
-
-  if (!canFound(iX, iY))
-  {
-    return 0;
-  }
 
   bIsCoastal = pPlot->isCoastalLand(GC.getMIN_WATER_SIZE_FOR_OCEAN());
   pArea = pPlot->area();
@@ -8202,8 +8204,8 @@ DenialTypes CvPlayerAI::AI_cityTrade(CvCity *pCity, PlayerTypes ePlayer) const
   {
     if (GET_PLAYER(ePlayer).getStability() < 0)
     {
-      int iProvinceType = GET_PLAYER(ePlayer).getProvinceType(pCity->getProvince());
-      if (iProvinceType < 2) // core == 4, historic == 3, potential == 2
+      int iProvinceLevel = GET_PLAYER(ePlayer).getProvinceLevel(pCity->getProvince());
+      if (iProvinceLevel < GC.getInfoTypeForString("PROVINCELEVEL_POTENTIAL")) // HHG: was < 2 (ranked levels)
       {
         return DENIAL_LOW_STABILITY;
       }
@@ -8251,8 +8253,8 @@ DenialTypes CvPlayerAI::AI_cityTrade(CvCity *pCity, PlayerTypes ePlayer) const
                           pNearestCity->getY_INLINE()) > maxDistance))
         {
           // Absinthe: accept cities in core or historic territory, even if they are far away
-          int iProvinceType = GET_PLAYER(ePlayer).getProvinceType(pCity->getProvince());
-          if (iProvinceType < 2) // core == 4, historic == 3, potential == 2
+          int iProvinceLevel = GET_PLAYER(ePlayer).getProvinceLevel(pCity->getProvince());
+          if (iProvinceLevel < GC.getInfoTypeForString("PROVINCELEVEL_POTENTIAL")) // HHG: was < 2 (ranked levels)
           {
             return DENIAL_TOO_FAR_CITY;
           }

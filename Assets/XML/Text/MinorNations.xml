@@ -4,235 +4,235 @@
 	<TEXT>
 		<Tag>TXT_KEY_MINOR_REBELLION_TITLE</Tag>
 		<English>%s1_CivName are revolting!</English>
-		<French>%s1_CivName are revolting!</French>
+		<French>R&#233;volte : %s1_CivName se soul&#232;vent !</French>
 		<German>%s1_CivName revoltieren!</German>
 		<Italian>%s1_CivName sono in rivolta!</Italian>
-		<Spanish>%s1_CivName are revolting!</Spanish>
+		<Spanish>&#161;%s1_CivName se rebelan!</Spanish>
 		<Portuguese>%s1_CivName are revolting!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MINOR_REBELLION_DESC</Tag>
 		<English>%s1_CivName are trying to form their own country. What shall we do?</English>
-		<French>%s1_CivName are trying to form their own country. What shall we do?</French>
+		<French>%s1_CivName tentent de former leur propre pays. Que faisons-nous ?</French>
 		<German>%s1_CivName versuchen einen selbst&#228;ndigen Staat zu bilden. Was sollen wir tun?</German>
 		<Italian>%s1_CivName stanno provando a formare una loro nazione. Cosa dobbiamo fare?</Italian>
-		<Spanish>%s1_CivName are trying to form their own country. What shall we do?</Spanish>
+		<Spanish>%s1_CivName intentan formar su propio pa&#237;s. &#191;Qu&#233; hacemos?</Spanish>
 		<Portuguese>%s1_CivName are trying to form their own country. What shall we do?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MINOR_REBELLION_DO_NOTHING</Tag>
 		<English>[BOLD]Just ignore them, nobody would want to leave our mighty Empire.[\BOLD][NEWLINE]Do nothing; only rely on your stability and the passive military presence in the city: %d1_RawOdds % chance to stop the rebels.</English>
-		<French>[BOLD]Just ignore them, nobody would want to leave our mighty Empire.[\BOLD][NEWLINE]Do nothing; only rely on your stability and the passive military presence in the city: %d1_RawOdds % chance to stop the rebels.</French>
-		<German>Einfach ignorieren, niemand w&#252;rde unser m&#228;chtiges Reich verlassen wollen. (setzt ausschlie&#223;lich auf die Stabilit&#228;t %d1_RawOdds % Chance die Rebellen aufzuhalten)</German>
-		<Italian>Ignorali, nessuno vorr&#224; davvero abbandonare il nostro potente Impero. (dipende dalla stabilit&#224;, solo il %d1_RawOdds % di chance di fermare i rivoltosi)</Italian>
-		<Spanish>[BOLD]Just ignore them, nobody would want to leave our mighty Empire.[\BOLD][NEWLINE]Do nothing; only rely on your stability and the passive military presence in the city: %d1_RawOdds % chance to stop the rebels.</Spanish>
+		<French>[BOLD]Ignorons-les, personne ne voudrait quitter notre puissant empire.[\BOLD][NEWLINE]Ne rien faire ; comptez seulement sur votre stabilit&#233; et la pr&#233;sence militaire dans la ville : %d1_RawOdds % de chances d'arr&#234;ter les rebelles.</French>
+		<German>[BOLD]Ignoriert sie einfach, niemand w&#252;rde unser m&#228;chtiges Reich verlassen wollen.[\BOLD][NEWLINE]Nichts unternehmen; Ihr verlasst Euch allein auf Eure Stabilit&#228;t und die passive milit&#228;rische Pr&#228;senz in der Stadt: %d1_RawOdds % Chance, die Rebellen aufzuhalten.</German>
+		<Italian>[BOLD]Ignoriamoli, nessuno vorrebbe mai lasciare il nostro potente Impero.[\BOLD][NEWLINE]Non fare nulla; affidati soltanto alla tua stabilit&#224; e alla presenza militare passiva nella citt&#224;: %d1_RawOdds % di probabilit&#224; di fermare i ribelli.</Italian>
+		<Spanish>[BOLD]Ignor&#233;moslos, nadie querr&#237;a abandonar nuestro poderoso imperio.[\BOLD][NEWLINE]No hacer nada; conf&#237;a solo en tu estabilidad y en la presencia militar en la ciudad: %d1_RawOdds % de probabilidad de detener a los rebeldes.</Spanish>
 		<Portuguese>[BOLD]Just ignore them, nobody would want to leave our mighty Empire.[\BOLD][NEWLINE]Do nothing; only rely on your stability and the passive military presence in the city: %d1_RawOdds % chance to stop the rebels.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MINOR_REBELLION_CRACK</Tag>
 		<English>[BOLD]Form a crackdown of the rebellion and subjugate those rebels.[\BOLD][NEWLINE]Suppress with force; your military might and the number of units in the city also greatly contributes to your chances, but this action will anger the general population: %d1_Odds % chance to stop the rebels, but it will generate unhappiness and causes 1 turn of revolt if succeeds.</English>
-		<French>[BOLD]Form a crackdown of the rebellion and subjugate those rebels.[\BOLD][NEWLINE]Suppress with force; your military might and the number of units in the city also greatly contributes to your chances, but this action will anger the general population: %d1_Odds % chance to stop the rebels, but it will generate unhappiness and causes 1 turn of revolt if succeeds.</French>
-		<German>Formiere die Bek&#228;mpfung der Rebellion and bezwinge diese Rebellen. (setzt auf die Anzahl der Einheiten in den St&#228;dten, erzeugt Unzufriedenheit und verursacht 1 Runde Revolte, %d1_Odds % Chance die Rebellen aufzuhalten)</German>
-		<Italian>Sopprimi la rivolta. (dipende dal numero di unit&#224; presenti nelle tue citt&#224;, genera infelicit&#224; e causa un turno di rivolta, %d1_Odds % di chance di fermare i rivoltosi)</Italian>
-		<Spanish>[BOLD]Form a crackdown of the rebellion and subjugate those rebels.[\BOLD][NEWLINE]Suppress with force; your military might and the number of units in the city also greatly contributes to your chances, but this action will anger the general population: %d1_Odds % chance to stop the rebels, but it will generate unhappiness and causes 1 turn of revolt if succeeds.</Spanish>
+		<French>[BOLD]&#201;crasons la r&#233;bellion et soumettons ces rebelles.[\BOLD][NEWLINE]R&#233;primer par la force ; votre puissance militaire et le nombre d'unit&#233;s dans la ville augmentent beaucoup vos chances, mais cela irrite la population : %d1_Odds % de chances d'arr&#234;ter les rebelles, mais cela cr&#233;e du m&#233;contentement et 1 tour de r&#233;volte en cas de succ&#232;s.</French>
+		<German>[BOLD]Schlagt die Rebellion nieder und unterwerft die Rebellen.[\BOLD][NEWLINE]Mit Gewalt unterdr&#252;cken; Eure milit&#228;rische St&#228;rke und die Zahl der Einheiten in der Stadt erh&#246;hen Eure Chancen deutlich, doch die Bev&#246;lkerung wird dar&#252;ber ver&#228;rgert: %d1_Odds % Chance, die Rebellen aufzuhalten, aber das erzeugt Unzufriedenheit und bei Erfolg 1 Runde Revolte.</German>
+		<Italian>[BOLD]Schiacciamo la rivolta e sottomettiamo quei ribelli.[\BOLD][NEWLINE]Reprimi con la forza; la tua potenza militare e il numero di unit&#224; nella citt&#224; aumentano molto le tue probabilit&#224;, ma questa azione irrita la popolazione: %d1_Odds % di probabilit&#224; di fermare i ribelli, ma genera scontento e causa 1 turno di rivolta in caso di successo.</Italian>
+		<Spanish>[BOLD]Aplastemos la rebeli&#243;n y sometamos a esos rebeldes.[\BOLD][NEWLINE]Reprimir por la fuerza; tu poder militar y el n&#250;mero de unidades en la ciudad aumentan mucho tus posibilidades, pero esto irrita a la poblaci&#243;n: %d1_Odds % de probabilidad de detener a los rebeldes, pero genera descontento y 1 turno de revuelta si tiene &#233;xito.</Spanish>
 		<Portuguese>[BOLD]Form a crackdown of the rebellion and subjugate those rebels.[\BOLD][NEWLINE]Suppress with force; your military might and the number of units in the city also greatly contributes to your chances, but this action will anger the general population: %d1_Odds % chance to stop the rebels, but it will generate unhappiness and causes 1 turn of revolt if succeeds.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MINOR_REBELLION_BRIBE</Tag>
 		<English>[BOLD]Bribe the local Lords, the rebels have less chance to take your city without their support.[\BOLD][NEWLINE]Send in your envoys; your financial contribution adjusted by your government form also contributes to your chances, but it will anger the rebel militia further: %d3_Odds % chance to stop the rebels, but it costs you %d1_Gold [ICON_GOLD] (full bribe = %d2_Bribe), and more attacking rebel units appear if succeeds.</English>
-		<French>[BOLD]Bribe the local Lords, the rebels have less chance to take your city without their support.[\BOLD][NEWLINE]Send in your envoys; your financial contribution adjusted by your government form also contributes to your chances, but it will anger the rebel militia further: %d3_Odds % chance to stop the rebels, but it costs you %d1_Gold [ICON_GOLD] (full bribe = %d2_Bribe), and more attacking rebel units appear if succeeds.</French>
-		<German>Besteche die lokalen F&#252;rsten, die Rebellen sind chancenlos ohne deren Unterst&#252;tzung. (setzt auf die Regierungsgesellschaftsform, bezahle %d1_Gold, %d3_Odds % Chance die Rebellen aufzuhalten)</German>
-		<Italian>Corrompi l'aristocrazia locale, i ribelli non hanno possibilit&#224; di sopravvivere senza il loro supporto. (dipende dalla tua forma di governo, paga %d1_Gold, %d3_Odds % di chance di fermare i rivoltosi)</Italian>
-		<Spanish>[BOLD]Bribe the local Lords, the rebels have less chance to take your city without their support.[\BOLD][NEWLINE]Send in your envoys; your financial contribution adjusted by your government form also contributes to your chances, but it will anger the rebel militia further: %d3_Odds % chance to stop the rebels, but it costs you %d1_Gold [ICON_GOLD] (full bribe = %d2_Bribe), and more attacking rebel units appear if succeeds.</Spanish>
+		<French>[BOLD]Soudoyons les seigneurs locaux ; sans leur soutien, les rebelles ont moins de chances de prendre votre ville.[\BOLD][NEWLINE]Envoyer vos &#233;missaires ; votre contribution financi&#232;re, ajust&#233;e selon votre gouvernement, augmente aussi vos chances, mais elle irrite davantage la milice rebelle : %d3_Odds % de chances d'arr&#234;ter les rebelles, mais cela vous co&#251;te %d1_Gold [ICON_GOLD] (pot-de-vin complet = %d2_Bribe), et davantage d'unit&#233;s rebelles attaquent en cas de succ&#232;s.</French>
+		<German>[BOLD]Bestecht die &#246;rtlichen Herren; ohne ihre Unterst&#252;tzung haben die Rebellen weniger Aussicht, Eure Stadt einzunehmen.[\BOLD][NEWLINE]Gesandte schicken; Euer Geldbetrag, angepasst an Eure Sozialform der Regierung, erh&#246;ht ebenfalls Eure Chancen, ver&#228;rgert aber die Rebellenmiliz noch mehr: %d3_Odds % Chance, die Rebellen aufzuhalten, aber es kostet Euch %d1_Gold [ICON_GOLD] (volle Bestechung = %d2_Bribe), und bei Erfolg greifen mehr Rebelleneinheiten an.</German>
+		<Italian>[BOLD]Corrompiamo i signori locali: senza il loro appoggio i ribelli hanno meno possibilit&#224; di prendere la tua citt&#224;.[\BOLD][NEWLINE]Invia i tuoi emissari; anche il tuo contributo finanziario, adeguato alla tua forma di governo, aumenta le tue probabilit&#224;, ma irrita ancora di pi&#249; la milizia ribelle: %d3_Odds % di probabilit&#224; di fermare i ribelli, ma ti costa %d1_Gold [ICON_GOLD] (corruzione completa = %d2_Bribe), e in caso di successo compaiono altre unit&#224; ribelli all'attacco.</Italian>
+		<Spanish>[BOLD]Sobornemos a los se&#241;ores locales; sin su apoyo, los rebeldes tendr&#225;n menos posibilidades de tomar tu ciudad.[\BOLD][NEWLINE]Enviar a tus emisarios; tu contribuci&#243;n econ&#243;mica, ajustada seg&#250;n tu forma de gobierno, tambi&#233;n aumenta tus posibilidades, pero irrita a&#250;n m&#225;s a la milicia rebelde: %d3_Odds % de probabilidad de detener a los rebeldes, pero te cuesta %d1_Gold [ICON_GOLD] (soborno completo = %d2_Bribe), y aparecen m&#225;s unidades rebeldes atacando si tiene &#233;xito.</Spanish>
 		<Portuguese>[BOLD]Bribe the local Lords, the rebels have less chance to take your city without their support.[\BOLD][NEWLINE]Send in your envoys; your financial contribution adjusted by your government form also contributes to your chances, but it will anger the rebel militia further: %d3_Odds % chance to stop the rebels, but it costs you %d1_Gold [ICON_GOLD] (full bribe = %d2_Bribe), and more attacking rebel units appear if succeeds.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MINOR_REBELLION_ALL</Tag>
 		<English>[BOLD]Do whatever it takes to keep them.[\BOLD][NEWLINE]Apply both military and financial measures: %d1_Odds % chance to stop the rebels, with the combined effects of the 2 options above.</English>
-		<French>[BOLD]Do whatever it takes to keep them.[\BOLD][NEWLINE]Apply both military and financial measures: %d1_Odds % chance to stop the rebels, with the combined effects of the 2 options above.</French>
-		<German>Unternimm alles um sie zu behalten. (kombiniere alle oben erw&#228;hnten M&#246;glichkeiten, %d1_Odds % Chance die Rebellen aufzuhalten)</German>
-		<Italian>Fai qualunque cosa per fermarli. (combina tutte le opzioni di sopra, %d1_Odds % di chance di fermare i rivoltosi)</Italian>
-		<Spanish>[BOLD]Do whatever it takes to keep them.[\BOLD][NEWLINE]Apply both military and financial measures: %d1_Odds % chance to stop the rebels, with the combined effects of the 2 options above.</Spanish>
+		<French>[BOLD]Faisons tout ce qu'il faut pour les garder.[\BOLD][NEWLINE]Appliquer des mesures militaires et financi&#232;res : %d1_Odds % de chances d'arr&#234;ter les rebelles, avec les effets combin&#233;s des 2 options ci-dessus.</French>
+		<German>[BOLD]Tut alles, um sie zu halten.[\BOLD][NEWLINE]Milit&#228;rische und finanzielle Ma&#223;nahmen zugleich: %d1_Odds % Chance, die Rebellen aufzuhalten, mit den vereinten Wirkungen der beiden obigen M&#246;glichkeiten.</German>
+		<Italian>[BOLD]Facciamo tutto il necessario per tenerli.[\BOLD][NEWLINE]Applica misure sia militari sia finanziarie: %d1_Odds % di probabilit&#224; di fermare i ribelli, con gli effetti combinati delle 2 opzioni precedenti.</Italian>
+		<Spanish>[BOLD]Hagamos lo que haga falta para conservarlos.[\BOLD][NEWLINE]Aplicar medidas militares y econ&#243;micas: %d1_Odds % de probabilidad de detener a los rebeldes, con los efectos combinados de las 2 opciones anteriores.</Spanish>
 		<Portuguese>[BOLD]Do whatever it takes to keep them.[\BOLD][NEWLINE]Apply both military and financial measures: %d1_Odds % chance to stop the rebels, with the combined effects of the 2 options above.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MINOR_NATION_REVOLT_SUPRESSED</Tag>
 		<English>Thanks to god the revolt was unsuccessful, the city of %s1 remained in our hands. Now we only need to get rid of those barbaric rebels!</English>
-		<French>Thanks to god the revolt was unsuccessful, the city of %s1 remained in our hands. Now we only need to get rid of those barbaric rebels!</French>
-		<German>Thanks to god the revolt was unsuccessful, the city of %s1 remained in our hands. Now we only need to get rid of those barbaric rebels!</German>
-		<Italian>Thanks to god the revolt was unsuccessful, the city of %s1 remained in our hands. Now we only need to get rid of those barbaric rebels!</Italian>
-		<Spanish>Thanks to god the revolt was unsuccessful, the city of %s1 remained in our hands. Now we only need to get rid of those barbaric rebels!</Spanish>
+		<French>Dieu merci, la r&#233;volte a &#233;chou&#233;, la ville de %s1 est rest&#233;e entre nos mains. Il ne reste plus qu'&#224; nous d&#233;barrasser de ces rebelles barbares !</French>
+		<German>Gott sei Dank ist der Aufstand gescheitert, die Stadt %s1 bleibt in unserer Hand. Nun m&#252;ssen wir nur noch diese barbarischen Rebellen loswerden!</German>
+		<Italian>Grazie a Dio la rivolta &#232; fallita, la citt&#224; di %s1 &#232; rimasta nelle nostre mani. Ora dobbiamo solo sbarazzarci di quei ribelli barbari!</Italian>
+		<Spanish>&#161;Gracias a Dios la revuelta ha fracasado, la ciudad de %s1 sigue en nuestras manos! &#161;Ahora solo tenemos que librarnos de esos rebeldes b&#225;rbaros!</Spanish>
 		<Portuguese>Thanks to god the revolt was unsuccessful, the city of %s1 remained in our hands. Now we only need to get rid of those barbaric rebels!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MINOR_NATION_REVOLT_SUCCEEDED</Tag>
 		<English>The %s1 revolt was successful, the city of %s2 has declared it's independence!</English>
-		<French>The %s1 revolt was successful, the city of %s2 has declared it's independence!</French>
-		<German>The %s1 revolt was successful, the city of %s2 has declared it's independence!</German>
-		<Italian>The %s1 revolt was successful, the city of %s2 has declared it's independence!</Italian>
-		<Spanish>The %s1 revolt was successful, the city of %s2 has declared it's independence!</Spanish>
+		<French>La r&#233;volte %s1 a r&#233;ussi, la ville de %s2 a d&#233;clar&#233; son ind&#233;pendance !</French>
+		<German>Der Aufstand der %s1 war erfolgreich, die Stadt %s2 hat ihre Unabh&#228;ngigkeit erkl&#228;rt!</German>
+		<Italian>La rivolta %s1 ha avuto successo, la citt&#224; di %s2 ha dichiarato l'indipendenza!</Italian>
+		<Spanish>&#161;La revuelta %s1 ha triunfado, la ciudad de %s2 ha declarado su independencia!</Spanish>
 		<Portuguese>The %s1 revolt was successful, the city of %s2 has declared it's independence!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_THE_SERBS</Tag>
 		<English>The Serbs</English>
-		<French>The Serbs</French>
+		<French>Les Serbes</French>
 		<German>Die Serben</German>
 		<Italian>I Serbi</Italian>
-		<Spanish>The Serbs</Spanish>
+		<Spanish>Los serbios</Spanish>
 		<Portuguese>The Serbs</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SERBIAN</Tag>
 		<English>Serbian</English>
-		<French>Serbian</French>
+		<French>serbe</French>
 		<German>Serbische</German>
 		<Italian>Serbo</Italian>
-		<Spanish>Serbian</Spanish>
+		<Spanish>serbia</Spanish>
 		<Portuguese>Serbian</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_THE_SCOTS</Tag>
 		<English>The Scots</English>
-		<French>The Scots</French>
+		<French>Les &#201;cossais</French>
 		<German>Die Schotten</German>
 		<Italian>Gli Scozzesi</Italian>
-		<Spanish>The Scots</Spanish>
+		<Spanish>Los escoceses</Spanish>
 		<Portuguese>The Scots</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SCOTTISH</Tag>
 		<English>Scottish</English>
-		<French>Scottish</French>
+		<French>&#233;cossaise</French>
 		<German>Schottische</German>
 		<Italian>Scozzese</Italian>
-		<Spanish>Scottish</Spanish>
+		<Spanish>escocesa</Spanish>
 		<Portuguese>Scottish</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_THE_CATALANS</Tag>
 		<English>The Catalans</English>
-		<French>The Catalans</French>
+		<French>Les Catalans</French>
 		<German>Die Katalanen</German>
 		<Italian>I Catalani</Italian>
-		<Spanish>The Catalans</Spanish>
+		<Spanish>Los catalanes</Spanish>
 		<Portuguese>The Catalans</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CATALAN</Tag>
 		<English>Catalan</English>
-		<French>Catalan</French>
+		<French>catalane</French>
 		<German>Katalanische</German>
 		<Italian>Catalano</Italian>
-		<Spanish>Catalan</Spanish>
+		<Spanish>catalana</Spanish>
 		<Portuguese>Catalan</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_THE_MUSLIMS</Tag>
 		<English>The Muslims</English>
-		<French>The Muslims</French>
+		<French>Les musulmans</French>
 		<German>Die Muslime</German>
 		<Italian>I Musulmani</Italian>
-		<Spanish>The Muslims</Spanish>
+		<Spanish>Los musulmanes</Spanish>
 		<Portuguese>The Muslims</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MUSLIM</Tag>
 		<English>Muslim</English>
-		<French>Muslim</French>
+		<French>musulmane</French>
 		<German>Muslimische</German>
 		<Italian>Musulmano</Italian>
-		<Spanish>Muslim</Spanish>
+		<Spanish>musulmana</Spanish>
 		<Portuguese>Muslim</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_THE_ZIYYANIDS</Tag>
 		<English>The Ziyyanids</English>
-		<French>The Ziyyanids</French>
+		<French>Les Zianides</French>
 		<German>Die Ziyyaniden</German>
 		<Italian>Gli Ziyyanidi</Italian>
-		<Spanish>The Ziyyanids</Spanish>
+		<Spanish>Los ziy&#225;nidas</Spanish>
 		<Portuguese>The Ziyyanids</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ZIYYANID</Tag>
 		<English>Ziyyanid</English>
-		<French>Ziyyanid</French>
+		<French>zianide</French>
 		<German>Ziyyanidische</German>
 		<Italian>Zianide</Italian>
-		<Spanish>Ziyyanid</Spanish>
+		<Spanish>ziy&#225;nida</Spanish>
 		<Portuguese>Ziyyanid</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_THE_WATTASIDS</Tag>
 		<English>The Wattasids</English>
-		<French>The Wattasids</French>
+		<French>Les Wattassides</French>
 		<German>Die Wattasiden</German>
 		<Italian>I Wattasidi</Italian>
-		<Spanish>The Wattasids</Spanish>
+		<Spanish>Los wattas&#237;es</Spanish>
 		<Portuguese>The Wattasids</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_WATTASID</Tag>
 		<English>Wattasid</English>
-		<French>Wattasid</French>
+		<French>wattasside</French>
 		<German>Wattasidische</German>
 		<Italian>Wattasida</Italian>
-		<Spanish>Wattasid</Spanish>
+		<Spanish>wattas&#237;</Spanish>
 		<Portuguese>Wattasid</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_EVENT_BARBARIAN_INVASION_START</Tag>
 		<English>Rumours arrived at your palace that massive barbarian hordes had emerged in the east, and they are already closing to your neighbours.[NEWLINE][NEWLINE]It is said that their first raging armies will probably arrive near your borders in a couple years (5-10 turns).[NEWLINE][NEWLINE]While you are quite sure that those stories must be exaggerated, maybe it would be wise to strengthen your defences, just in case?</English>
-		<French>Rumours arrived at your palace that massive barbarian hordes had emerged in the east, and they are already closing to your neighbours.[NEWLINE][NEWLINE]It is said that their first raging armies will probably arrive near your borders in a couple years (5-10 turns).[NEWLINE][NEWLINE]While you are quite sure that those stories must be exaggerated, maybe it would be wise to strengthen your defences, just in case?</French>
-		<German>Rumours arrived at your palace that massive barbarian hordes had emerged in the east, and they are already closing to your neighbours.[NEWLINE][NEWLINE]It is said that their first raging armies will probably arrive near your borders in a couple years (5-10 turns).[NEWLINE][NEWLINE]While you are quite sure that those stories must be exaggerated, maybe it would be wise to strengthen your defences, just in case?</German>
-		<Italian>Rumours arrived at your palace that massive barbarian hordes had emerged in the east, and they are already closing to your neighbours.[NEWLINE][NEWLINE]It is said that their first raging armies will probably arrive near your borders in a couple years (5-10 turns).[NEWLINE][NEWLINE]While you are quite sure that those stories must be exaggerated, maybe it would be wise to strengthen your defences, just in case?</Italian>
-		<Spanish>Rumours arrived at your palace that massive barbarian hordes had emerged in the east, and they are already closing to your neighbours.[NEWLINE][NEWLINE]It is said that their first raging armies will probably arrive near your borders in a couple years (5-10 turns).[NEWLINE][NEWLINE]While you are quite sure that those stories must be exaggerated, maybe it would be wise to strengthen your defences, just in case?</Spanish>
+		<French>Des rumeurs parviennent &#224; votre palais : d'immenses hordes barbares ont surgi &#224; l'est et approchent d&#233;j&#224; de vos voisins.[NEWLINE][NEWLINE]On dit que leurs premi&#232;res arm&#233;es d&#233;cha&#238;n&#233;es arriveront probablement pr&#232;s de vos fronti&#232;res dans quelques ann&#233;es (5 &#224; 10 tours).[NEWLINE][NEWLINE]Vous &#234;tes presque s&#251;r que ces r&#233;cits sont exag&#233;r&#233;s, mais ne serait-il pas sage de renforcer vos d&#233;fenses, au cas o&#249; ?</French>
+		<German>An Euren Hof dringen Ger&#252;chte, dass im Osten gewaltige Barbarenhorden aufgetaucht sind und sich bereits Euren Nachbarn n&#228;hern.[NEWLINE][NEWLINE]Man sagt, ihre ersten w&#252;tenden Heere k&#246;nnten in wenigen Jahren (5-10 Runden) an Euren Grenzen stehen.[NEWLINE][NEWLINE]Gewiss sind diese Geschichten &#252;bertrieben - doch w&#228;re es nicht klug, Eure Verteidigung vorsorglich zu verst&#228;rken?</German>
+		<Italian>Voci giungono al tuo palazzo: immense orde barbariche sono comparse a est e si avvicinano gi&#224; ai tuoi vicini.[NEWLINE][NEWLINE]Si dice che i loro primi eserciti scatenati arriveranno probabilmente vicino ai tuoi confini tra qualche anno (5-10 turni).[NEWLINE][NEWLINE]Sei quasi certo che queste storie siano esagerate, ma non sarebbe saggio rafforzare le difese, per sicurezza?</Italian>
+		<Spanish>Llegan rumores a tu palacio: inmensas hordas b&#225;rbaras han surgido en el este y ya se acercan a tus vecinos.[NEWLINE][NEWLINE]Se dice que sus primeros ej&#233;rcitos desatados llegar&#225;n probablemente cerca de tus fronteras en unos a&#241;os (5-10 turnos).[NEWLINE][NEWLINE]Est&#225;s casi seguro de que esas historias son exageradas, pero &#191;no ser&#237;a prudente reforzar tus defensas, por si acaso?</Spanish>
 		<Portuguese>Rumours arrived at your palace that massive barbarian hordes had emerged in the east, and they are already closing to your neighbours.[NEWLINE][NEWLINE]It is said that their first raging armies will probably arrive near your borders in a couple years (5-10 turns).[NEWLINE][NEWLINE]While you are quite sure that those stories must be exaggerated, maybe it would be wise to strengthen your defences, just in case?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_EVENT_TIMURID_INVASION_START</Tag>
 		<English>Your spies report that a dangerous warlord called Tamerlane gathers a mighty force in the east, planning huge conquests.[NEWLINE][NEWLINE]It might even bring danger to you too, possibly arriving at your borders in a couple years (5-10 turns). Make sure that your nation is prepared!</English>
-		<French>Your spies report that a dangerous warlord called Tamerlane gathers a mighty force in the east, planning huge conquests.[NEWLINE][NEWLINE]It might even bring danger to you too, possibly arriving at your borders in a couple years (5-10 turns). Make sure that your nation is prepared!</French>
-		<German>Your spies report that a dangerous warlord called Tamerlane gathers a mighty force in the east, planning huge conquests.[NEWLINE][NEWLINE]It might even bring danger to you too, possibly arriving at your borders in a couple years (5-10 turns). Make sure that your nation is prepared!</German>
-		<Italian>Your spies report that a dangerous warlord called Tamerlane gathers a mighty force in the east, planning huge conquests.[NEWLINE][NEWLINE]It might even bring danger to you too, possibly arriving at your borders in a couple years (5-10 turns). Make sure that your nation is prepared!</Italian>
-		<Spanish>Your spies report that a dangerous warlord called Tamerlane gathers a mighty force in the east, planning huge conquests.[NEWLINE][NEWLINE]It might even bring danger to you too, possibly arriving at your borders in a couple years (5-10 turns). Make sure that your nation is prepared!</Spanish>
+		<French>Vos espions rapportent qu'un dangereux chef de guerre appel&#233; Tamerlan rassemble une puissante arm&#233;e &#224; l'est et pr&#233;pare d'immenses conqu&#234;tes.[NEWLINE][NEWLINE]Il pourrait m&#234;me vous menacer et atteindre vos fronti&#232;res dans quelques ann&#233;es (5 &#224; 10 tours). Veillez &#224; ce que votre nation soit pr&#234;te !</French>
+		<German>Eure Spione berichten, dass ein gef&#228;hrlicher Kriegsherr namens Timur im Osten ein gewaltiges Heer f&#252;r gro&#223;e Eroberungen sammelt.[NEWLINE][NEWLINE]Auch Euch k&#246;nnte Gefahr drohen - wom&#246;glich steht er in wenigen Jahren (5-10 Runden) an Euren Grenzen. Sorgt daf&#252;r, dass Euer Reich vorbereitet ist!</German>
+		<Italian>Le tue spie riferiscono che un pericoloso signore della guerra di nome Tamerlano raduna a est una forza potente e prepara enormi conquiste.[NEWLINE][NEWLINE]Potrebbe minacciare anche te e raggiungere i tuoi confini tra qualche anno (5-10 turni). Assicurati che la tua nazione sia pronta!</Italian>
+		<Spanish>Tus esp&#237;as informan de que un peligroso caudillo llamado Tamerl&#225;n re&#250;ne una poderosa fuerza en el este y planea enormes conquistas.[NEWLINE][NEWLINE]Incluso podr&#237;a amenazarte y llegar a tus fronteras en unos a&#241;os (5-10 turnos). &#161;Aseg&#250;rate de que tu naci&#243;n est&#233; preparada!</Spanish>
 		<Portuguese>Your spies report that a dangerous warlord called Tamerlane gathers a mighty force in the east, planning huge conquests.[NEWLINE][NEWLINE]It might even bring danger to you too, possibly arriving at your borders in a couple years (5-10 turns). Make sure that your nation is prepared!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_EVENT_BARBARIAN_INVASION_END</Tag>
 		<English>Good news! It seems that the worst part of the %s1 invasion is finally over.</English>
-		<French>Good news! It seems that the worst part of the %s1 invasion is finally over.</French>
-		<German>Good news! It seems that the worst part of the %s1 invasion is finally over.</German>
-		<Italian>Good news! It seems that the worst part of the %s1 invasion is finally over.</Italian>
-		<Spanish>Good news! It seems that the worst part of the %s1 invasion is finally over.</Spanish>
+		<French>Bonne nouvelle ! Il semble que le pire de l'invasion %s1 soit enfin pass&#233;.</French>
+		<German>Gute Nachrichten! Das Schlimmste der %s1-Invasion scheint endlich &#252;berstanden zu sein.</German>
+		<Italian>Buone notizie! Sembra che il peggio dell'invasione %s1 sia finalmente passato.</Italian>
+		<Spanish>&#161;Buenas noticias! Parece que lo peor de la invasi&#243;n %s1 por fin ha pasado.</Spanish>
 		<Portuguese>Good news! It seems that the worst part of the %s1 invasion is finally over.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_EVENT_CONQUEROR_BELISARIUS</Tag>
 		<English>Our armies, led by Belisarius, arrived at the coasts of the former Western Roman Empire, chasing your dreams: to unite the territories of Rome once again, under Byzantine leadership!</English>
-		<French>Our armies, led by Belisarius, arrived at the coasts of the former Western Roman Empire, chasing your dreams: to unite the territories of Rome once again, under Byzantine leadership!</French>
-		<German>Our armies, led by Belisarius, arrived at the coasts of the former Western Roman Empire, chasing your dreams: to unite the territories of Rome once again, under Byzantine leadership!</German>
-		<Italian>Our armies, led by Belisarius, arrived at the coasts of the former Western Roman Empire, chasing your dreams: to unite the territories of Rome once again, under Byzantine leadership!</Italian>
-		<Spanish>Our armies, led by Belisarius, arrived at the coasts of the former Western Roman Empire, chasing your dreams: to unite the territories of Rome once again, under Byzantine leadership!</Spanish>
+		<French>Nos arm&#233;es, men&#233;es par B&#233;lisaire, ont atteint les c&#244;tes de l'ancien Empire romain d'Occident pour r&#233;aliser votre r&#234;ve : r&#233;unir &#224; nouveau les territoires de Rome sous la direction byzantine !</French>
+		<German>Unsere Heere sind unter Belisar an den K&#252;sten des einstigen Westr&#246;mischen Reiches gelandet, um Euren Traum zu verwirklichen: die Lande Roms erneut zu vereinen, unter byzantinischer F&#252;hrung!</German>
+		<Italian>I nostri eserciti, guidati da Belisario, sono giunti sulle coste dell'antico Impero romano d'Occidente per realizzare il tuo sogno: riunire di nuovo i territori di Roma sotto la guida bizantina!</Italian>
+		<Spanish>&#161;Nuestros ej&#233;rcitos, al mando de Belisario, han llegado a las costas del antiguo Imperio romano de Occidente para cumplir tu sue&#241;o: reunir de nuevo los territorios de Roma bajo direcci&#243;n bizantina!</Spanish>
 		<Portuguese>Our armies, led by Belisarius, arrived at the coasts of the former Western Roman Empire, chasing your dreams: to unite the territories of Rome once again, under Byzantine leadership!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_EVENT_VIKING_CONQUERERS_RUMOURS</Tag>
 		<English>Rumours arrived about an upcoming barbarian attack on Constantinople!</English>
-		<French>Rumours arrived about an upcoming barbarian attack on Constantinople!</French>
-		<German>Rumours arrived about an upcoming barbarian attack on Constantinople!</German>
-		<Italian>Rumours arrived about an upcoming barbarian attack on Constantinople!</Italian>
-		<Spanish>Rumours arrived about an upcoming barbarian attack on Constantinople!</Spanish>
+		<French>Des rumeurs annoncent une prochaine attaque barbare contre Constantinople !</French>
+		<German>Ger&#252;chte &#252;ber einen bevorstehenden Barbarenangriff auf Konstantinopel haben uns erreicht!</German>
+		<Italian>Giungono voci di un imminente attacco barbaro contro Costantinopoli!</Italian>
+		<Spanish>&#161;Llegan rumores de un pr&#243;ximo ataque b&#225;rbaro contra Constantinopla!</Spanish>
 		<Portuguese>Rumours arrived about an upcoming barbarian attack on Constantinople!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_EVENT_VIKING_CONQUERERS_ARRIVE</Tag>
 		<English>A huge Varangian Viking army showed up at the gates of Constantinople!</English>
-		<French>A huge Varangian Viking army showed up at the gates of Constantinople!</French>
-		<German>A huge Varangian Viking army showed up at the gates of Constantinople!</German>
-		<Italian>A huge Varangian Viking army showed up at the gates of Constantinople!</Italian>
-		<Spanish>A huge Varangian Viking army showed up at the gates of Constantinople!</Spanish>
+		<French>Une immense arm&#233;e de Vikings var&#232;gues s'est pr&#233;sent&#233;e aux portes de Constantinople !</French>
+		<German>Ein gewaltiges Heer war&#228;gischer Wikinger ist vor den Toren Konstantinopels aufgetaucht!</German>
+		<Italian>Un enorme esercito di vichinghi variaghi si &#232; presentato alle porte di Costantinopoli!</Italian>
+		<Spanish>&#161;Un enorme ej&#233;rcito de vikingos varegos se ha presentado a las puertas de Constantinopla!</Spanish>
 		<Portuguese>A huge Varangian Viking army showed up at the gates of Constantinople!</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -241,44 +241,107 @@
 		<French>Khazars</French>
 		<German>Chasaren</German>
 		<Italian>Cazari</Italian>
-		<Spanish>Khazars</Spanish>
+		<Spanish>j&#225;zaros</Spanish>
 		<Portuguese>Khazars</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_PECHENEGS</Tag>
 		<English>Pechenegs</English>
-		<French>Pechenegs</French>
+		<French>Petch&#233;n&#232;gues</French>
 		<German>Petschenegen</German>
 		<Italian>Peceneghi</Italian>
-		<Spanish>Pechenegs</Spanish>
+		<Spanish>pechenegos</Spanish>
 		<Portuguese>Pechenegs</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_CUMANS</Tag>
 		<English>Cumans</English>
-		<French>Cumans</French>
-		<German>Kiptschak</German>
+		<French>Coumans</French>
+		<German>Kumanen</German>
 		<Italian>Cumani</Italian>
-		<Spanish>Cumans</Spanish>
+		<Spanish>cumanos</Spanish>
 		<Portuguese>Cumans</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_SOUTHERN_SLAVS</Tag>
 		<English>Southern Slavs</English>
-		<French>Southern Slavs</French>
+		<French>Slaves du Sud</French>
 		<German>S&#252;dslawen</German>
 		<Italian>Slavi Meridionali</Italian>
-		<Spanish>Southern Slavs</Spanish>
+		<Spanish>eslavos del sur</Spanish>
 		<Portuguese>Southern Slavs</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_GERMANIC_TRIBES</Tag>
 		<English>Germanic Tribes</English>
-		<French>Germanic Tribes</French>
+		<French>tribus germaniques</French>
 		<German>Germanenst&#228;mme</German>
 		<Italian>Trib&#249; Germaniche</Italian>
-		<Spanish>Germanic Tribes</Spanish>
+		<Spanish>tribus germ&#225;nicas</Spanish>
 		<Portuguese>Germanic Tribes</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_GROUP_OF</Tag>
+		<English>of the %s1</English>
+		<French>des %s1</French>
+		<German>der %s1</German>
+		<Italian>dei %s1</Italian>
+		<Spanish>de los %s1</Spanish>
+		<Portuguese>of the %s1</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEOPLE_SERBS</Tag>
+		<English>Serbs</English>
+		<French>Serbes</French>
+		<German>Serben</German>
+		<Italian>Serbi</Italian>
+		<Spanish>serbios</Spanish>
+		<Portuguese>Serbs</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEOPLE_SCOTS</Tag>
+		<English>Scots</English>
+		<French>&#201;cossais</French>
+		<German>Schotten</German>
+		<Italian>Scozzesi</Italian>
+		<Spanish>escoceses</Spanish>
+		<Portuguese>Scots</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEOPLE_CATALANS</Tag>
+		<English>Catalans</English>
+		<French>Catalans</French>
+		<German>Katalanen</German>
+		<Italian>Catalani</Italian>
+		<Spanish>catalanes</Spanish>
+		<Portuguese>Catalans</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEOPLE_MUSLIMS</Tag>
+		<English>Muslims</English>
+		<French>musulmans</French>
+		<German>Muslime</German>
+		<Italian>musulmani</Italian>
+		<Spanish>musulmanes</Spanish>
+		<Portuguese>Muslims</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEOPLE_ZIYYANIDS</Tag>
+		<English>Ziyyanids</English>
+		<French>Zianides</French>
+		<German>Ziyyaniden</German>
+		<Italian>Ziyyanidi</Italian>
+		<Spanish>ziy&#225;nidas</Spanish>
+		<Portuguese>Ziyyanids</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PEOPLE_WATTASIDS</Tag>
+		<English>Wattasids</English>
+		<French>Wattassides</French>
+		<German>Wattasiden</German>
+		<Italian>Wattasidi</Italian>
+		<Spanish>wattas&#237;es</Spanish>
+		<Portuguese>Wattasids</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_VIKINGS</Tag>
@@ -286,7 +349,7 @@
 		<French>Vikings</French>
 		<German>Wikinger</German>
 		<Italian>Vichinghi</Italian>
-		<Spanish>Vikings</Spanish>
+		<Spanish>vikingos</Spanish>
 		<Portuguese>Vikings</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -295,16 +358,16 @@
 		<French>Scots</French>
 		<German>Schotten</German>
 		<Italian>Scozzesi</Italian>
-		<Spanish>Scots</Spanish>
+		<Spanish>escotos</Spanish>
 		<Portuguese>Scots</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_WELSH</Tag>
 		<English>Welsh</English>
-		<French>Welsh</French>
+		<French>Gallois</French>
 		<German>Waliser</German>
 		<Italian>Gallesi</Italian>
-		<Spanish>Welsh</Spanish>
+		<Spanish>galeses</Spanish>
 		<Portuguese>Welsh</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -313,7 +376,7 @@
 		<French>Magyars</French>
 		<German>Magyaren</German>
 		<Italian>Magiari</Italian>
-		<Spanish>Magyars</Spanish>
+		<Spanish>magiares</Spanish>
 		<Portuguese>Magyars</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -322,79 +385,79 @@
 		<French>Mongols</French>
 		<German>Mongolen</German>
 		<Italian>Mongoli</Italian>
-		<Spanish>Mongols</Spanish>
+		<Spanish>mongoles</Spanish>
 		<Portuguese>Mongols</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_TIMURIDS</Tag>
 		<English>Timurids</English>
-		<French>Timurids</French>
-		<German>Timurids</German>
-		<Italian>Timurids</Italian>
-		<Spanish>Timurids</Spanish>
+		<French>Timourides</French>
+		<German>Timuriden</German>
+		<Italian>Timuridi</Italian>
+		<Spanish>tim&#250;ridas</Spanish>
 		<Portuguese>Timurids</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_SELJUKS</Tag>
 		<English>Seljuks</English>
-		<French>Seljuks</French>
+		<French>Seldjoukides</French>
 		<German>Seldschuken</German>
 		<Italian>Selgiuchidi</Italian>
-		<Spanish>Seljuks</Spanish>
+		<Spanish>sely&#250;cidas</Spanish>
 		<Portuguese>Seljuks</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_SASSANIDS</Tag>
 		<English>Sassanids</English>
-		<French>Sassanids</French>
+		<French>Sassanides</French>
 		<German>Sassaniden</German>
 		<Italian>Sasanidi</Italian>
-		<Spanish>Sassanids</Spanish>
+		<Spanish>sas&#225;nidas</Spanish>
 		<Portuguese>Sassanids</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_BEDUINS</Tag>
 		<English>Beduin Tribes</English>
-		<French>Beduin Tribes</French>
+		<French>tribus b&#233;douines</French>
 		<German>Beduinenst&#228;mme</German>
 		<Italian>Trib&#249; Beduine</Italian>
-		<Spanish>Beduin Tribes</Spanish>
+		<Spanish>tribus beduinas</Spanish>
 		<Portuguese>Beduin Tribes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_BERBERS</Tag>
 		<English>Berbers</English>
-		<French>Berbers</French>
+		<French>Berb&#232;res</French>
 		<German>Berber</German>
 		<Italian>Berberi</Italian>
-		<Spanish>Berbers</Spanish>
+		<Spanish>bereberes</Spanish>
 		<Portuguese>Berbers</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_VISIGOTHS</Tag>
 		<English>Visigoths</English>
-		<French>Visigoths</French>
-		<German>Visigoths</German>
-		<Italian>Visigoths</Italian>
-		<Spanish>Visigoths</Spanish>
+		<French>Wisigoths</French>
+		<German>Westgoten</German>
+		<Italian>Visigoti</Italian>
+		<Spanish>visigodos</Spanish>
 		<Portuguese>Visigoths</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_BARBARY_PIRATES</Tag>
 		<English>Barbary Pirates</English>
-		<French>Barbary Pirates</French>
-		<German>Barbarische Piraten</German>
+		<French>pirates barbaresques</French>
+		<German>Barbaresken-Korsaren</German>
 		<Italian>Pirati Berberi</Italian>
-		<Spanish>Barbary Pirates</Spanish>
+		<Spanish>piratas berberiscos</Spanish>
 		<Portuguese>Barbary Pirates</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_LONGOBARDS</Tag>
 		<English>Longobards</English>
-		<French>Longobards</French>
+		<French>Lombards</French>
 		<German>Longobarden</German>
 		<Italian>Longobardi</Italian>
-		<Spanish>Longobards</Spanish>
+		<Spanish>longobardos</Spanish>
 		<Portuguese>Longobards</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -403,97 +466,97 @@
 		<French>Avars</French>
 		<German>Awaren</German>
 		<Italian>Avari</Italian>
-		<Spanish>Avars</Spanish>
+		<Spanish>&#225;varos</Spanish>
 		<Portuguese>Avars</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_SWEDES</Tag>
 		<English>Swedes</English>
-		<French>Swedes</French>
+		<French>Su&#233;dois</French>
 		<German>Schweden</German>
 		<Italian>Svevi</Italian>
-		<Spanish>Swedes</Spanish>
+		<Spanish>suecos</Spanish>
 		<Portuguese>Swedes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_CHUDES</Tag>
 		<English>Chudes</English>
-		<French>Chudes</French>
+		<French>Tchoudes</French>
 		<German>Liven</German>
 		<Italian>Ciudi</Italian>
-		<Spanish>Chudes</Spanish>
+		<Spanish>chudos</Spanish>
 		<Portuguese>Chudes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_NOGAIS</Tag>
 		<English>Nogais</English>
-		<French>Nogais</French>
+		<French>Noga&#239;s</French>
 		<German>Nogaier</German>
 		<Italian>Nogai</Italian>
-		<Spanish>Nogais</Spanish>
+		<Spanish>nogayos</Spanish>
 		<Portuguese>Nogais</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_KALMYKS</Tag>
 		<English>Kalmyks</English>
-		<French>Kalmyks</French>
+		<French>Kalmouks</French>
 		<German>Kalm&#252;cken</German>
 		<Italian>Calmucchi</Italian>
-		<Spanish>Kalmyks</Spanish>
+		<Spanish>calmucos</Spanish>
 		<Portuguese>Kalmyks</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_WENDS</Tag>
 		<English>Wends</English>
-		<French>Wends</French>
-		<German>Wends</German>
-		<Italian>Wends</Italian>
-		<Spanish>Wends</Spanish>
+		<French>Wendes</French>
+		<German>Wenden</German>
+		<Italian>Vendi</Italian>
+		<Spanish>vendos</Spanish>
 		<Portuguese>Wends</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_SERBS</Tag>
 		<English>Serbs</English>
-		<French>Serbs</French>
-		<German>Serbs</German>
-		<Italian>Serbs</Italian>
-		<Spanish>Serbs</Spanish>
+		<French>Serbes</French>
+		<German>Serben</German>
+		<Italian>Serbi</Italian>
+		<Spanish>serbios</Spanish>
 		<Portuguese>Serbs</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_BALTICS</Tag>
 		<English>Baltic Heathens</English>
-		<French>Baltic Heathens</French>
-		<German>Baltic Heathens</German>
-		<Italian>Baltic Heathens</Italian>
-		<Spanish>Baltic Heathens</Spanish>
+		<French>pa&#239;ens baltes</French>
+		<German>Heiden des Baltikums</German>
+		<Italian>pagani baltici</Italian>
+		<Spanish>paganos b&#225;lticos</Spanish>
 		<Portuguese>Baltic Heathens</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_SWORD_BRETHEN</Tag>
 		<English>Sword Brethren</English>
-		<French>Sword Brethren</French>
-		<German>Sword Brethren</German>
-		<Italian>Sword Brethren</Italian>
-		<Spanish>Sword Brethren</Spanish>
+		<French>chevaliers Porte-Glaive</French>
+		<German>Schwertbr&#252;der</German>
+		<Italian>Cavalieri portaspada</Italian>
+		<Spanish>Hermanos de la Espada</Spanish>
 		<Portuguese>Sword Brethren</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_ANGLO_SAXONS</Tag>
 		<English>Anglo-Saxons</English>
 		<French>Anglo-Saxons</French>
-		<German>Anglo-Saxons</German>
-		<Italian>Anglo-Saxons</Italian>
-		<Spanish>Anglo-Saxons</Spanish>
+		<German>Angelsachsen</German>
+		<Italian>Anglosassoni</Italian>
+		<Spanish>anglosajones</Spanish>
 		<Portuguese>Anglo-Saxons</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_IRISH</Tag>
 		<English>Irish Warriors</English>
-		<French>Irish Warriors</French>
-		<German>Irish Warriors</German>
-		<Italian>Irish Warriors</Italian>
-		<Spanish>Irish Warriors</Spanish>
+		<French>guerriers irlandais</French>
+		<German>Krieger Irlands</German>
+		<Italian>guerrieri irlandesi</Italian>
+		<Spanish>guerreros irlandeses</Spanish>
 		<Portuguese>Irish Warriors</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -517,19 +580,46 @@
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_DANISHMENDS</Tag>
 		<English>Danishmends</English>
-		<French>Danishmends</French>
-		<German>Danishmends</German>
-		<Italian>Danishmends</Italian>
-		<Spanish>Danishmends</Spanish>
+		<French>Danichmendides</French>
+		<German>Danischmenden</German>
+		<Italian>Danishmendidi</Italian>
+		<Spanish>danism&#233;ndidas</Spanish>
 		<Portuguese>Danishmends</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_BARBARIAN_NAMES_KIPCHAKS</Tag>
 		<English>Kipchaks</English>
-		<French>Kipchaks</French>
-		<German>Kipchaks</German>
-		<Italian>Kipchaks</Italian>
-		<Spanish>Kipchaks</Spanish>
+		<French>Kiptchaks</French>
+		<German>Kiptschaken</German>
+		<Italian>Kipchaki</Italian>
+		<Spanish>kipchakos</Spanish>
 		<Portuguese>Kipchaks</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_INVASION_NAME_SELJUK</Tag>
+		<English>Seljuk</English>
+		<French>seldjoukide</French>
+		<German>Seldschuken</German>
+		<Italian>selgiuchide</Italian>
+		<Spanish>sely&#250;cida</Spanish>
+		<Portuguese>Seljuk</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_INVASION_NAME_TATAR</Tag>
+		<English>Tatar</English>
+		<French>tatare</French>
+		<German>Tataren</German>
+		<Italian>tatara</Italian>
+		<Spanish>t&#225;rtara</Spanish>
+		<Portuguese>Tatar</Portuguese>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_INVASION_NAME_TIMURID</Tag>
+		<English>Timurid</English>
+		<French>timouride</French>
+		<German>Timuriden</German>
+		<Italian>timuride</Italian>
+		<Spanish>tim&#250;rida</Spanish>
+		<Portuguese>Timurid</Portuguese>
 	</TEXT>
 </Civ4GameText>

@@ -7,520 +7,520 @@
 		<French>Pouvoir unique</French>
 		<German>Einzigartige Macht</German>
 		<Italian>Potere unico</Italian>
-		<Spanish>Poder &#239;&#191;&#189;nico:</Spanish>
+		<Spanish>Poder &#218;nico:</Spanish>
 		<Portuguese>Poder &#218;nico</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_BYZ</Tag>
-		<English>The Power of the Emperor:</English>
-		<French>Le Pouvoir de l'Empereur:</French>
-		<German>Die Macht des Kaisers:</German>
-		<Italian>Il Potere dell'Imperatore:</Italian>
-		<Spanish>The Power of the Emperor:</Spanish>
-		<Portuguese>O Poder do Imperador:</Portuguese>
+		<English>The Power of the Emperor</English>
+		<French>Le Pouvoir de l'Empereur</French>
+		<German>Die Macht des Kaisers</German>
+		<Italian>Il Potere dell'Imperatore</Italian>
+		<Spanish>El poder del emperador</Spanish>
+		<Portuguese>O Poder do Imperador</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_BYZ2</Tag>
-		<English>The Imperialism civic is unlocked by default. The core of the Empire cannot collapse and cities in your core territories won't revolt against your rule, while you hold your historic capital.</English>
+		<English>Imperialism civic available from the start[NEWLINE]  [ICON_BULLET]While you hold Constantinople: no collapse and no secession in your core lands</English>
 		<French>Le coeur de l'Empire ne peut pas s'effondrer &#224; cause de l'instabilit&#233;</French>
-		<German>Der Kern des Reiches kann nicht wegen Instabilit&#228;t kollabieren</German>
+		<German>Sozialform Imperialismus von Beginn an verf&#252;gbar[NEWLINE]  [ICON_BULLET]Solange Ihr Konstantinopel haltet: kein Zerfall und keine Abspaltung im Kernland</German>
 		<Italian>Il fulcro dell'Impero non pu&#242; collassare per instabilit&#224;</Italian>
-		<Spanish>The Imperialism civic is unlocked by default. The core of the Empire cannot collapse and cities in your core territories won't revolt against your rule, if you manage to hold on to your historic capital.</Spanish>
+		<Spanish>Principio Imperialismo disponible desde el inicio[NEWLINE]  [ICON_BULLET]Mientras conserves Constantinopla: ni colapso ni secesi&#243;n en tus tierras centrales</Spanish>
 		<Portuguese>O centro do Imp&#233;rio n&#227;o pode colapsar por instabilidade</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_BUL</Tag>
-		<English>The Power of the Khan:</English>
-		<French>Le Pouvoir du Khan:</French>
-		<German>Die Macht des Khans:</German>
-		<Italian>Il Potere del Khan:</Italian>
-		<Spanish>The Power of the Khan:</Spanish>
-		<Portuguese>O Poder do Khan:</Portuguese>
+		<English>The Power of the Khan</English>
+		<French>Le Pouvoir du Khan</French>
+		<German>Die Macht des Khans</German>
+		<Italian>Il Potere del Khan</Italian>
+		<Spanish>El poder del kan</Spanish>
+		<Portuguese>O Poder do Khan</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_BUL2</Tag>
-		<English>No resistance in conquered cities.</English>
+		<English>No resistance in conquered cities</English>
 		<French>Pas de r&#233;sistance dans les villes conquites</French>
-		<German>Keine Anarchy durch Widerstand in eroberten St&#228;dten</German>
+		<German>Kein Widerstand in eroberten St&#228;dten</German>
 		<Italian>Nessuna resistenza nelle citt&#224; conquistate</Italian>
-		<Spanish>No resistance in conquered cities.</Spanish>
+		<Spanish>Sin resistencia en las ciudades conquistadas</Spanish>
 		<Portuguese>Sem resist&#234;ncia em cidades conquistadas</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_FRA</Tag>
-		<English>The Power of Stability:</English>
-		<French>Le Pouvoir de la Stabilit&#233;:</French>
-		<German>Die Macht der Stabilit&#228;t:</German>
-		<Italian>Il Potere della Stabilit&#224;:</Italian>
-		<Spanish>The Power of Stability:</Spanish>
-		<Portuguese>O Poder da Estabilidade:</Portuguese>
+		<English>The Power of Stability</English>
+		<French>Le Pouvoir de la Stabilit&#233;</French>
+		<German>Die Macht der Stabilit&#228;t</German>
+		<Italian>Il Potere della Stabilit&#224;</Italian>
+		<Spanish>El poder de la estabilidad</Spanish>
+		<Portuguese>O Poder da Estabilidade</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_FRA2</Tag>
-		<English>Reduced penalty for expanding into foreign land.</English>
+		<English>Instability per city in contested or foreign provinces reduced by 1</English>
 		<French>P&#233;nalit&#233; r&#233;duite pour l'expension lointaine</French>
-		<German>Reduzierter Expansionsmalus f&#252;r St&#228;dte in fremden L&#228;ndern</German>
+		<German>Um 1 verringerte Instabilit&#228;t je Stadt in umstrittenen oder fremden Provinzen</German>
 		<Italian>Penalit&#224; ridotta per l'espansione nelle terre straniere</Italian>
-		<Spanish>Reduced penalty for expanding into foreign land.</Spanish>
+		<Spanish>Inestabilidad reducida en 1 por ciudad en provincias disputadas o extranjeras</Spanish>
 		<Portuguese>Penalidade reduzida por expandir-se para terras estrangeiras</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_BUR</Tag>
-		<English>The Power of Culture:</English>
-		<French>Le Pouvoir de la Culture:</French>
-		<German>Die Macht der Kultur:</German>
-		<Italian>Il potere della Cultura:</Italian>
-		<Spanish>The Power of Culture:</Spanish>
-		<Portuguese>O Poder da Cultura:</Portuguese>
+		<English>The Power of Culture</English>
+		<French>Le Pouvoir de la Culture</French>
+		<German>Die Macht der Kultur</German>
+		<Italian>Il potere della Cultura</Italian>
+		<Spanish>El poder de la cultura</Spanish>
+		<Portuguese>O Poder da Cultura</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_BUR2</Tag>
-		<English>+2[ICON_CULTURE] and +1[ICON_HAPPY] in every city.</English>
+		<English>+2[ICON_CULTURE] and +1[ICON_HAPPY] in every city</English>
 		<French>+2[ICON_CULTURE] et +1[ICON_HAPPY] dans chaque ville</French>
 		<German>+2[ICON_CULTURE] und +1[ICON_HAPPY] in jeder Stadt</German>
 		<Italian>+2[ICON_CULTURE] e +1[ICON_HAPPY] in ogni citt&#224;</Italian>
-		<Spanish>+2[ICON_CULTURE] and +1[ICON_HAPPY] in every city</Spanish>
+		<Spanish>+2[ICON_CULTURE] y +1[ICON_HAPPY] en cada ciudad</Spanish>
 		<Portuguese>+2[ICON_CULTURE] e +1[ICON_HAPPY] em todas as cidades</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_ARA</Tag>
-		<English>The Power of Faith:</English>
-		<French>Le Pouvoir de la Foi:</French>
-		<German>Die Macht des Glaubens:</German>
-		<Italian>Il Potere della Fede:</Italian>
-		<Spanish>The Power of Faith:</Spanish>
-		<Portuguese>O Poder da F&#233;:</Portuguese>
+		<English>The Power of Faith</English>
+		<French>Le Pouvoir de la Foi</French>
+		<German>Die Macht des Glaubens</German>
+		<Italian>Il Potere della Fede</Italian>
+		<Spanish>El poder de la fe</Spanish>
+		<Portuguese>O Poder da F&#233;</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_ARA2</Tag>
-		<English>If your State Religion is a major religion, it spreads to each newly acquired city and a free Temple is built there.</English>
+		<English>Your state religion (except Judaism) spreads to every city you found or acquire, with a free temple of that religion</English>
 		<French>La religion d'Etat se r&#233;pand dans chaque ville avec un temple</French>
-		<German>Verbreitung der Staatsreligion und Errichtung eines Tempels in jeder gegr&#252;ndeten, eroberten oder &#252;bergelaufenen Stadt</German>
+		<German>Eure Staatsreligion (au&#223;er Judentum) verbreitet sich in jeder gegr&#252;ndeten oder &#252;bernommenen Stadt, zus&#228;tzlich mit einem freien Tempel dieser Religion</German>
 		<Italian>La Religione Ufficiale si diffonde in ogni citt&#224; aquisita, ed un tempio viene costruito automaticamente</Italian>
-		<Spanish>If your State Religion is a major religion, it spreads to each newly acquired city and a free Temple is built there.</Spanish>
+		<Spanish>Tu religi&#243;n de Estado (salvo el juda&#237;smo) se extiende a cada ciudad que fundas o adquieres, con un templo gratuito de esa religi&#243;n</Spanish>
 		<Portuguese>A Religi&#227;o Estatal espalha-se para toda cidade adquirida (fundada, conquistada, reclamada) e um Templo &#233; feito imediatamente</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_COR</Tag>
-		<English>The Power of Medicine:</English>
-		<French>Le Pouvoir de ma M&#233;decine:</French>
-		<German>Die Macht der Medizin:</German>
-		<Italian>Il Potere della Medicina:</Italian>
-		<Spanish>The Power of Medicine:</Spanish>
-		<Portuguese>O Poder da Medicina:</Portuguese>
+		<English>The Power of Medicine</English>
+		<French>Le Pouvoir de ma M&#233;decine</French>
+		<German>Die Macht der Medizin</German>
+		<Italian>Il Potere della Medicina</Italian>
+		<Spanish>El poder de la medicina</Spanish>
+		<Portuguese>O Poder da Medicina</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_COR2</Tag>
-		<English>All units start with the Medic I promotion, excess health in your cities contribute to their growth (with a 2:1 health to food ratio).</English>
+		<English>Eligible units start with the Medic I promotion[NEWLINE]  [ICON_BULLET]Excess health speeds up growth: +1[ICON_FOOD] per 2 surplus [ICON_HEALTHY]</English>
 		<French>Chaque unit&#233; commence avec la promotion Infirmier I</French>
-		<German>Alle Einheiten starten mit der Bef&#246;rderung Sanit&#228;ter I</German>
+		<German>Geeignete Einheiten beginnen mit der Bef&#246;rderung Sanit&#228;ter I[NEWLINE]  [ICON_BULLET]&#220;bersch&#252;ssige Gesundheit f&#246;rdert das Wachstum: +1[ICON_FOOD] je 2 &#252;bersch&#252;ssige [ICON_HEALTHY]</German>
 		<Italian>Tutte le unit&#224; iniziano con la promozione Medico I</Italian>
-		<Spanish>All units start with the Medic I promotion, excess health in your cities contribute to their growth (with a 2:1 health to food ratio).</Spanish>
+		<Spanish>Las unidades aptas empiezan con el ascenso M&#233;dico I[NEWLINE]  [ICON_BULLET]La salud sobrante acelera el crecimiento: +1[ICON_FOOD] por cada 2 [ICON_HEALTHY] sobrantes</Spanish>
 		<Portuguese>Todas as unidades come&#231;am com a promo&#231;&#227;o M&#233;dico I</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_SPN</Tag>
-		<English>The Power of the Inquisition:</English>
-		<French>Le Pouvoir de l'Inquisition:</French>
-		<German>Die Macht der Inquisition:</German>
-		<Italian>Il potere dell'Inquisizione:</Italian>
-		<Spanish>The Power of the Inquisition:</Spanish>
-		<Portuguese>O Poder da Inquisi&#231;&#227;o:</Portuguese>
+		<English>The Power of the Inquisition</English>
+		<French>Le Pouvoir de l'Inquisition</French>
+		<German>Die Macht der Inquisition</German>
+		<Italian>Il potere dell'Inquisizione</Italian>
+		<Spanish>El poder de la Inquisici&#243;n</Spanish>
+		<Portuguese>O Poder da Inquisi&#231;&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_SPN2</Tag>
-		<English>Less stability penalty from Religious Persecution and +2 [ICON_ESPIONAGE] per city.</English>
-		<French>Pas de p&#233;nalit&#233;s pour les Pers&#233;cuteur et +2XP par ville</French>
-		<German>Kein Stabilit&#228;tsmalus durch Inquisition und +2[ICON_ESPIONAGE] pro Stadt</German>
-		<Italian>Nessuna penalit&#224; in punti stabilit&#224; per le Persecuzioni Religiose e +2XP in ogni citt&#224;</Italian>
-		<Spanish>Less stability penalty from Religious Persecution and +2 [ICON_ESPIONAGE] per city.</Spanish>
-		<Portuguese>Sem penalidade na estabilidade por Persegui&#231;&#245;es Religiosas e +2 Pontos de Espionagem por cidade</Portuguese>
+		<English>Less instability from religious persecution[NEWLINE]  [ICON_BULLET]+2[ICON_ESPIONAGE] in every city</English>
+		<French>Moins d'instabilit&#233; due &#224; la pers&#233;cution religieuse[NEWLINE]  [ICON_BULLET]+2[ICON_ESPIONAGE] dans chaque ville</French>
+		<German>Geringere Instabilit&#228;t durch Religionsverfolgung[NEWLINE]  [ICON_BULLET]+2[ICON_ESPIONAGE] in jeder Stadt</German>
+		<Italian>Meno instabilit&#224; per la persecuzione religiosa[NEWLINE]  [ICON_BULLET]+2[ICON_ESPIONAGE] in ogni citt&#224;</Italian>
+		<Spanish>Menos inestabilidad por la persecuci&#243;n religiosa[NEWLINE]  [ICON_BULLET]+2[ICON_ESPIONAGE] en cada ciudad</Spanish>
+		<Portuguese>Less instability from religious persecution[NEWLINE]  [ICON_BULLET]+2[ICON_ESPIONAGE] in every city</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_NOR</Tag>
-		<English>The Power of the Vikings:</English>
-		<French>Le Pouvoir de la Mer:</French>
-		<German>Die Macht der Seefahrt:</German>
-		<Italian>Il Potere del Mare:</Italian>
-		<Spanish>The Power of the Vikings:</Spanish>
-		<Portuguese>O Poder da Mar&#233;:</Portuguese>
+		<English>The Power of the Vikings</English>
+		<French>Le Pouvoir de la Mer</French>
+		<German>Die Macht der Wikinger</German>
+		<Italian>Il Potere del Mare</Italian>
+		<Spanish>El poder de los vikingos</Spanish>
+		<Portuguese>O Poder da Mar&#233;</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_NOR2</Tag>
-		<English>All naval units can enter ocean tiles, trade is possible through oceans by default, less stability penalty for razing cities.</English>
+		<English>Ships can enter ocean tiles[NEWLINE]  [ICON_BULLET]Trade over ocean tiles from the start[NEWLINE]  [ICON_BULLET]Less instability from razing cities[NEWLINE]  [ICON_BULLET]No instability for founding cities in contested or foreign provinces</English>
 		<French>Toutes les unit&#233;s navales peuvent entrer dans l'oc&#233;an</French>
-		<German>Alle Marineeinheiten k&#246;nnen den Ozean befahren</German>
+		<German>Schiffe k&#246;nnen Ozeanfelder befahren[NEWLINE]  [ICON_BULLET]Handel &#252;ber Ozeanfelder von Beginn an[NEWLINE]  [ICON_BULLET]Geringere Instabilit&#228;t durch das Schleifen von St&#228;dten[NEWLINE]  [ICON_BULLET]Keine Instabilit&#228;t durch Stadtgr&#252;ndungen in umstrittenen oder fremden Provinzen</German>
 		<Italian>Tutte le unit&#224; navali possono passare sulle caselle oceaniche</Italian>
-		<Spanish>All naval units can enter ocean tiles, trade is possible through oceans by default, less stability penalty for razing cities.</Spanish>
+		<Spanish>Los barcos pueden entrar en casillas de oc&#233;ano[NEWLINE]  [ICON_BULLET]Comercio por casillas de oc&#233;ano desde el inicio[NEWLINE]  [ICON_BULLET]Menos inestabilidad por arrasar ciudades[NEWLINE]  [ICON_BULLET]Sin inestabilidad por fundar ciudades en provincias disputadas o extranjeras</Spanish>
 		<Portuguese>Todas as unidades navais podem entrar nas casas de oceano</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_VEN</Tag>
-		<English>The Power of Trade:</English>
-		<French>Le Pouvoir des &#233;changes:</French>
-		<German>Die Macht der H&#228;ndler:</German>
-		<Italian>Il Potere del Commercio:</Italian>
-		<Spanish>The Power of Trade:</Spanish>
-		<Portuguese>O Poder do Com&#233;rcio:</Portuguese>
+		<English>The Power of Trade</English>
+		<French>Le Pouvoir des &#233;changes</French>
+		<German>Die Macht der H&#228;ndler</German>
+		<Italian>Il Potere del Commercio</Italian>
+		<Spanish>El poder del comercio</Spanish>
+		<Portuguese>O Poder do Com&#233;rcio</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_VEN2</Tag>
-		<English>The Merchant Republic civic is unlocked by default, Merchant Republic's too many cities stability penalty is decreased.</English>
+		<English>Merchant Republic civic available from the start[NEWLINE]  [ICON_BULLET]Merchant Republic instability for more than 5 cities halved</English>
 		<French>Commence avec la Republique Marchande</French>
-		<German>Beginnt mit Handelsrepublik</German>
+		<German>Sozialform Handelsrepublik von Beginn an verf&#252;gbar[NEWLINE]  [ICON_BULLET]Halbierte Instabilit&#228;t der Handelsrepublik bei mehr als 5 St&#228;dten</German>
 		<Italian>All'avvio &#232; abilitata Repubblica Mercantile</Italian>
-		<Spanish>Starts with Merchant Republic, less stability penalty for having too many cities in a Merchant Republic.</Spanish>
+		<Spanish>Principio Rep&#250;blica mercantil disponible desde el inicio[NEWLINE]  [ICON_BULLET]Inestabilidad de la Rep&#250;blica mercantil con m&#225;s de 5 ciudades reducida a la mitad</Spanish>
 		<Portuguese>Come&#231;a como Rep&#250;blica Mercante</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_KIE</Tag>
-		<English>The Power of Growth:</English>
-		<French>Le Pouvoir de la Croissance:</French>
-		<German>Die Macht des Wachstums:</German>
-		<Italian>Il Potere della Crescita:</Italian>
-		<Spanish>The Power of Growth:</Spanish>
-		<Portuguese>O Poder do Crescimento:</Portuguese>
+		<English>The Power of Growth</English>
+		<French>Le Pouvoir de la Croissance</French>
+		<German>Die Macht des Wachstums</German>
+		<Italian>Il Potere della Crescita</Italian>
+		<Spanish>El poder del crecimiento</Spanish>
+		<Portuguese>O Poder do Crescimento</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_KIE2</Tag>
-		<English>Your cities yield +2[ICON_FOOD].</English>
+		<English>+2[ICON_FOOD] in every city</English>
 		<French>+2 [ICON_FOOD] par ville</French>
-		<German>+2 [ICON_FOOD] in jeder Stadt</German>
+		<German>+2[ICON_FOOD] in jeder Stadt</German>
 		<Italian>+2 [ICON_FOOD] Extra per citt&#224;</Italian>
-		<Spanish>Your cities yield +2[ICON_FOOD].</Spanish>
+		<Spanish>+2[ICON_FOOD] en cada ciudad</Spanish>
 		<Portuguese>+2 [ICON_FOOD] por cidade</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_LIT</Tag>
-		<English>The Power of the Pagans:</English>
-		<French>The Power of the Pagans:</French>
-		<German>Die Macht der Heiden:</German>
-		<Italian>Il Potere dei Pagani:</Italian>
-		<Spanish>The Power of the Pagans:</Spanish>
+		<English>The Power of the Pagans</English>
+		<French>Le pouvoir des pa&#239;ens</French>
+		<German>Die Macht der Heiden</German>
+		<Italian>Il Potere dei Pagani</Italian>
+		<Spanish>El poder de los paganos</Spanish>
 		<Portuguese>O Poder dos Pag&#227;os</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_LIT2</Tag>
-		<English>+2[ICON_CULTURE] and +1[ICON_HAPPY] in your cities, if you do not have a state religion.</English>
-		<French>+2[ICON_CULTURE] and +1[ICON_HAPPY] in cities without state religion</French>
-		<German>+2[ICON_CULTURE] und +1[ICON_HAPPY] in jeder Stadt ohne Staatsreligion</German>
+		<English>+2[ICON_CULTURE] and +1[ICON_HAPPY] in every city while you have no state religion</English>
+		<French>+2[ICON_CULTURE] et +1[ICON_HAPPY] dans chaque ville tant que vous n'avez pas de religion d'&#201;tat</French>
+		<German>+2[ICON_CULTURE] und +1[ICON_HAPPY] in jeder Stadt, solange Ihr keine Staatsreligion habt</German>
 		<Italian>+2[ICON_CULTURE] e +1[ICON_HAPPY] per ogni citt&#224; senza Religione Ufficiale</Italian>
-		<Spanish>+2[ICON_CULTURE] and +1[ICON_HAPPY] in cities without state religion</Spanish>
+		<Spanish>+2[ICON_CULTURE] y +1[ICON_HAPPY] en cada ciudad mientras no tengas religi&#243;n de Estado</Spanish>
 		<Portuguese>+2[ICON_CULTURE] e +1[ICON_HAPPY] em cidades sem religi&#227;o estatal</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_HUN</Tag>
-		<English>The Power of Tolerance:</English>
-		<French>Le Pouvoir de la Tol&#233;rance:</French>
-		<German>Die Macht der Toleranz:</German>
-		<Italian>Il Potere della Tolleranza:</Italian>
-		<Spanish>The Power of Tolerance:</Spanish>
-		<Portuguese>O Poder da Toler&#226;ncia:</Portuguese>
+		<English>The Power of Tolerance</English>
+		<French>Le Pouvoir de la Tol&#233;rance</French>
+		<German>Die Macht der Toleranz</German>
+		<Italian>Il Potere della Tolleranza</Italian>
+		<Spanish>El poder de la tolerancia</Spanish>
+		<Portuguese>O Poder da Toler&#226;ncia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_HUN2</Tag>
-		<English>No unhappiness or instability from foreign culture, and +1[ICON_HAPPY] in all cities.</English>
+		<English>No unhappiness or instability from foreign culture[NEWLINE]  [ICON_BULLET]+1[ICON_HAPPY] in every city</English>
 		<French>Pas de m&#233;contentement ou d'instabilit&#233; pour une cuture &#233;trang&#232;re. +1[ICON_HAPPY] dans les villes</French>
-		<German>Keine Unzufriedenheit oder Instabilit&#228;t durch fremde Kultur und +1[ICON_HAPPY] in allen St&#228;dten</German>
+		<German>Keine Unzufriedenheit oder Instabilit&#228;t durch fremde Kultur[NEWLINE]  [ICON_BULLET]+1[ICON_HAPPY] in jeder Stadt</German>
 		<Italian>Nessuna infelicit&#224; o instabilit&#224; dalla cultura straniera, e +1[ICON_HAPPY] in ogni citt&#224;</Italian>
-		<Spanish>No unhappiness or instability from foreign culture, and +1[ICON_HAPPY] in all cities</Spanish>
+		<Spanish>Sin descontento ni inestabilidad por la cultura extranjera[NEWLINE]  [ICON_BULLET]+1[ICON_HAPPY] en cada ciudad</Spanish>
 		<Portuguese>Sem infelicidade ou instabilidade por cultura estrangeira, e +1[ICON_HAPPY] em todas as cidades</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_GER</Tag>
-		<English>The Power of Industry:</English>
-		<French>Le Pouvoir de l'Industrie:</French>
-		<German>Die Macht der Industrie:</German>
-		<Italian>Il potere delle Industrie:</Italian>
-		<Spanish>The Power of Industry:</Spanish>
-		<Portuguese>O Poder da Ind&#250;stria:</Portuguese>
+		<English>The Power of the Gunsmiths</English>
+		<French>Le Pouvoir de l'Industrie</French>
+		<German>Die Macht der B&#252;chsenmacher</German>
+		<Italian>Il potere delle Industrie</Italian>
+		<Spanish>El poder de los armeros</Spanish>
+		<Portuguese>O Poder da Ind&#250;stria</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_GER2</Tag>
-		<English>25% faster unit production after the discovery of Gunpowder.</English>
+		<English>Units cost 25% less [ICON_PRODUCTION] after the discovery of Gunpowder</English>
 		<French>Production d'unit&#233;s 25%% plus rapide apr&#232;s la d&#233;couverte de la Poudre &#224; Canon</French>
-		<German>Steigert die Produktion von Einheiten um 25% nach der Erfindung des Schie&#223;pulvers</German>
+		<German>Einheiten kosten nach der Entdeckung des Schie&#223;pulvers 25% weniger [ICON_PRODUCTION]</German>
 		<Italian>L'addestramento di unit&#224; &#232; il 25% pi&#249; veloce dopo la scoperta della Polvere da Sparo</Italian>
-		<Spanish>25% faster unit production after the discovery of Gunpowder.</Spanish>
+		<Spanish>Las unidades cuestan un 25% menos de [ICON_PRODUCTION] tras descubrir la p&#243;lvora</Spanish>
 		<Portuguese>Produ&#231;&#227;o militar incrementada em 25% depois da descoberta da P&#243;lvora</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_POL</Tag>
-		<English>The Power of Golden Liberty:</English>
-		<French>Le Pouvoir de la Libert&#233;:</French>
-		<German>Die Macht der goldenen Freiheit:</German>
-		<Italian>Il potere della Libert&#224; Dorata:</Italian>
-		<Spanish>The Power of Golden Liberty:</Spanish>
-		<Portuguese>O Poder da Liberdade Dourada:</Portuguese>
+		<English>The Power of Golden Liberty</English>
+		<French>Le Pouvoir de la Libert&#233;</French>
+		<German>Die Macht der goldenen Freiheit</German>
+		<Italian>Il potere della Libert&#224; Dorata</Italian>
+		<Spanish>El poder de la libertad dorada</Spanish>
+		<Portuguese>O Poder da Liberdade Dourada</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_POL2</Tag>
-		<English>No unhappiness or instability from non-state religions. Religions spread more easily to your cities.</English>
-		<French>No unhappiness or instability from non-state religions</French>
-		<German>Keine Unzufriedenheit oder Instabilit&#228;t durch nicht-Staatsreligionen</German>
-		<Italian>Nessuna infelicit&#224; o instabilit&#224; dalle religioni non-ufficiali</Italian>
-		<Spanish>No unhappiness or instability from non-state religions</Spanish>
-		<Portuguese>Sem infelicidade ou instabilidade por religi&#227;o estrangeira</Portuguese>
+		<English>No instability from non-state religions[NEWLINE]  [ICON_BULLET]Missionaries have a higher chance of success in your cities</English>
+		<French>Aucune instabilit&#233; due aux religions non officielles[NEWLINE]  [ICON_BULLET]Les missionnaires ont plus de chances de r&#233;ussir dans vos villes</French>
+		<German>Keine Instabilit&#228;t durch nichtstaatliche Religionen[NEWLINE]  [ICON_BULLET]Missionare haben in Euren St&#228;dten eine h&#246;here Erfolgswahrscheinlichkeit</German>
+		<Italian>Nessuna instabilit&#224; per le religioni non di Stato[NEWLINE]  [ICON_BULLET]I missionari hanno pi&#249; probabilit&#224; di successo nelle tue citt&#224;</Italian>
+		<Spanish>Sin inestabilidad por religiones no oficiales[NEWLINE]  [ICON_BULLET]Los misioneros tienen m&#225;s probabilidad de &#233;xito en tus ciudades</Spanish>
+		<Portuguese>No instability from non-state religions[NEWLINE]  [ICON_BULLET]Missionaries have a higher chance of success in your cities</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_MOS</Tag>
-		<English>The Power of the Endless Land:</English>
-		<French>Le Pouvoir de l'Expension:</French>
-		<German>Die Macht des endlosen Landes:</German>
-		<Italian>Il Potere delle Terre Infinite:</Italian>
-		<Spanish>The Power of the Endless Land:</Spanish>
-		<Portuguese>O Poder da Terra Infinita:</Portuguese>
+		<English>The Power of the Endless Land</English>
+		<French>Le Pouvoir de l'Expension</French>
+		<German>Die Macht des unendlichen Landes</German>
+		<Italian>Il Potere delle Terre Infinite</Italian>
+		<Spanish>El poder de la tierra sin fin</Spanish>
+		<Portuguese>O Poder da Terra Infinita</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_MOS2</Tag>
-		<English>50% decrease in all city maintenance costs from both number of cities and city distance, and also in all civic costs associated with cities.</English>
+		<English>City upkeep for distance and number of cities halved, as is the city-based part of civic upkeep[NEWLINE]  [ICON_BULLET]Less instability with many cities</English>
 		<French>-50% de co&#251;t de maintenance pour le nombre de villes</French>
-		<German>50% reduzierte Unterhaltskosten f&#252;r die Anzahl an St&#228;dten</German>
+		<German>Halbierter St&#228;dteunterhalt f&#252;r Entfernung und Anzahl sowie halbierter st&#228;dteabh&#228;ngiger Unterhalt der Sozialformen[NEWLINE]  [ICON_BULLET]Geringere Instabilit&#228;t bei vielen St&#228;dten</German>
 		<Italian>-50% costo di mantenimento per il numero delle citt&#224;</Italian>
-		<Spanish>50% decrease in all city maintenance costs from both number of cities and city distance, and also in all civic costs associated with cities.</Spanish>
+		<Spanish>Mantenimiento de ciudades por distancia y n&#250;mero reducido a la mitad, igual que la parte del mantenimiento de principios que depende de las ciudades[NEWLINE]  [ICON_BULLET]Menos inestabilidad con muchas ciudades</Spanish>
 		<Portuguese>Redu&#231;&#227;o de 50% em todo custo de manuten&#231;&#227;o associado com o n&#250;mero de cidades</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_GEN</Tag>
-		<English>The Power of Banking:</English>
-		<French>Le Pouvoir des Banques:</French>
-		<German>Die Macht des Bankwesens:</German>
-		<Italian>Il Potere delle Banche:</Italian>
-		<Spanish>The Power of Banking:</Spanish>
-		<Portuguese>O Poder dos Bancos:</Portuguese>
+		<English>The Power of Banking</English>
+		<French>Le Pouvoir des Banques</French>
+		<German>Die Macht des Bankwesens</German>
+		<Italian>Il Potere delle Banche</Italian>
+		<Spanish>El poder de la banca</Spanish>
+		<Portuguese>O Poder dos Bancos</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_GEN2</Tag>
-		<English>All mercenary costs are halved, companies are more likely to spread to your cities.</English>
+		<English>Mercenary hire and upkeep costs halved[NEWLINE]  [ICON_BULLET]Companies spread more easily to your cities</English>
 		<French>Co&#251;t des Mercenaires divis&#233; par 2</French>
-		<German>Halbierte S&#246;ldernkosten</German>
+		<German>Halbierte S&#246;ldnerkosten f&#252;r Anwerbung und Unterhalt[NEWLINE]  [ICON_BULLET]Kompanien breiten sich leichter in Eure St&#228;dte aus</German>
 		<Italian>Dimezza il costo dei Mercenari</Italian>
-		<Spanish>All mercenary costs are halved, companies are more likely to spread to your cities.</Spanish>
+		<Spanish>Coste de contrataci&#243;n y mantenimiento de mercenarios reducido a la mitad[NEWLINE]  [ICON_BULLET]Las compa&#241;&#237;as se extienden m&#225;s f&#225;cilmente a tus ciudades</Spanish>
 		<Portuguese>Os custos de Mercen&#225;rios s&#227;o cortados pela metade</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_ENG</Tag>
-		<English>The Power of Cottage Economy:</English>
-		<French>Le Pouvoir des Cottages:</French>
-		<German>Die Macht der Bewirtschaftung:</German>
-		<Italian>Il Potere dell'Economia dei Cottage:</Italian>
-		<Spanish>The Power of Cottage Economy:</Spanish>
+		<English>The Power of Cottage Economy</English>
+		<French>Le Pouvoir des Cottages</French>
+		<German>Die Macht der Bewirtschaftung</German>
+		<Italian>Il Potere dell'Economia dei Cottage</Italian>
+		<Spanish>El poder de la econom&#237;a rural</Spanish>
 		<Portuguese>O Poder da Economia das Cabanas</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_ENG2</Tag>
-		<English>Cottages, Hamlets, Villages and Towns produce +1[ICON_PRODUCTION], Workshops produce +1[ICON_COMMERCE].</English>
-		<French>Atelier ont +1[ICON_PRODUCTION] and +1[ICON_COMMERCE]</French>
-		<German>Werkst&#228;tten ergeben +1[ICON_PRODUCTION] and +1[ICON_COMMERCE]</German>
-		<Italian>Le Botteghe danno +1[ICON_PRODUCTION] and +1[ICON_COMMERCE]</Italian>
-		<Spanish>Workshops give +1[ICON_PRODUCTION] and +1[ICON_COMMERCE]</Spanish>
-		<Portuguese>Oficinas d&#227;o +1[ICON_PRODUCTION] and +1[ICON_COMMERCE]</Portuguese>
+		<English>Cottages, Hamlets, Villages and Towns +1[ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Workshops +1[ICON_COMMERCE]</English>
+		<French>Cottages, hameaux, villages et bourgs +1[ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Ateliers +1[ICON_COMMERCE]</French>
+		<German>Geh&#246;fte, Weiler, D&#246;rfer und Kleinst&#228;dte +1[ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Werkst&#228;tten +1[ICON_COMMERCE]</German>
+		<Italian>Cottage, frazioni, villaggi e cittadine +1[ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Laboratori +1[ICON_COMMERCE]</Italian>
+		<Spanish>Casas de campo, aldeas, pueblos y villas +1[ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Talleres +1[ICON_COMMERCE]</Spanish>
+		<Portuguese>Cottages, Hamlets, Villages and Towns +1[ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Workshops +1[ICON_COMMERCE]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_POR</Tag>
-		<English>The Power of Discovery:</English>
-		<French>Le Pouvoir de la d&#233;couverte:</French>
-		<German>Die Macht der Erkundung:</German>
-		<Italian>Il Potere delle Scoperte:</Italian>
-		<Spanish>The Power of Discovery:</Spanish>
-		<Portuguese>O Poder da Descoberta:</Portuguese>
+		<English>The Power of Discovery</English>
+		<French>Le Pouvoir de la d&#233;couverte</French>
+		<German>Die Macht der Erkundung</German>
+		<Italian>Il Potere delle Scoperte</Italian>
+		<Spanish>El poder del descubrimiento</Spanish>
+		<Portuguese>O Poder da Descoberta</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_POR2</Tag>
-		<English>Colonial Projects are 30% cheaper to build, free Feitoria in your newly founded cities after the discovery of Astronomy.</English>
-		<French>Les projets coloniaux co&#251;te 30%% moins cher &#224; produire</French>
-		<German>30% reduzierte Kosten f&#252;r Kolonien</German>
-		<Italian>I Progetti Coloniali vengono costruiti il 30% pi&#249; velocemente</Italian>
-		<Spanish>Colonial Projects are 30% cheaper to build, free Feitoria in your newly founded cities after the discovery of Astronomy.</Spanish>
-		<Portuguese>Projetos Coloniais s&#227;o 30% mais baratos</Portuguese>
+		<English>Colonial projects cost 70% less [ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Free Feitoria in every city founded after the discovery of Astronomy[NEWLINE]  [ICON_BULLET]No instability for founding cities in contested or foreign provinces</English>
+		<French>Les projets coloniaux co&#251;tent 70% de [ICON_PRODUCTION] en moins[NEWLINE]  [ICON_BULLET]Feitoria gratuite dans chaque ville fond&#233;e apr&#232;s la d&#233;couverte de l'astronomie[NEWLINE]  [ICON_BULLET]Aucune instabilit&#233; pour la fondation de villes en province contest&#233;e ou &#233;trang&#232;re</French>
+		<German>Koloniale Projekte kosten 70% weniger [ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Freie Feitoria in jeder nach der Entdeckung der Astronomie gegr&#252;ndeten Stadt[NEWLINE]  [ICON_BULLET]Keine Instabilit&#228;t durch Stadtgr&#252;ndungen in umstrittenen oder fremden Provinzen</German>
+		<Italian>I progetti coloniali costano il 70% di [ICON_PRODUCTION] in meno[NEWLINE]  [ICON_BULLET]Feitoria gratuita in ogni citt&#224; fondata dopo la scoperta dell'astronomia[NEWLINE]  [ICON_BULLET]Nessuna instabilit&#224; per la fondazione di citt&#224; in province contese o straniere</Italian>
+		<Spanish>Los proyectos coloniales cuestan un 70% menos de [ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Factor&#237;a gratuita en cada ciudad fundada tras descubrir la astronom&#237;a[NEWLINE]  [ICON_BULLET]Sin inestabilidad por fundar ciudades en provincias disputadas o extranjeras</Spanish>
+		<Portuguese>Colonial projects cost 70% less [ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Free Feitoria in every city founded after the discovery of Astronomy[NEWLINE]  [ICON_BULLET]No instability for founding cities in contested or foreign provinces</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_AUS</Tag>
-		<English>The Power of Alliances:</English>
-		<French>Le Pouvoir des Alliances:</French>
-		<German>Die Macht der Allianz:</German>
-		<Italian>Il Potere delle Alleanze:</Italian>
-		<Spanish>The Power of Alliances:</Spanish>
-		<Portuguese>O Poder das Alian&#231;as:</Portuguese>
+		<English>The Power of Alliances</English>
+		<French>Le Pouvoir des Alliances</French>
+		<German>Die Macht der Allianzen</German>
+		<Italian>Il Potere delle Alleanze</Italian>
+		<Spanish>El poder de las alianzas</Spanish>
+		<Portuguese>O Poder das Alian&#231;as</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_AUS2</Tag>
-		<English>Foreign nations are generally friendlier.</English>
+		<English>Other civilizations are friendlier towards you[NEWLINE]  [ICON_BULLET]+2[ICON_CULTURE] in every city</English>
 		<French>Les nations lointaines sont plus amicale</French>
-		<German>Andere Zivilisationen sind im allgmeinen wohlgesinnter</German>
+		<German>Andere Zivilisationen sind Euch wohlgesinnter[NEWLINE]  [ICON_BULLET]+2[ICON_CULTURE] in jeder Stadt</German>
 		<Italian>Le nazioni straniere sono generalmente amichevoli</Italian>
-		<Spanish>Foreign nations are generally friendlier.</Spanish>
+		<Spanish>Las dem&#225;s civilizaciones son m&#225;s amistosas contigo[NEWLINE]  [ICON_BULLET]+2[ICON_CULTURE] en cada ciudad</Spanish>
 		<Portuguese>Na&#231;&#245;es estrangeiras s&#227;o geralmente mais amig&#225;veis</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_TUR</Tag>
-		<English>The Power of Janissaries:</English>
-		<French>Le Pouvoir des Janissaires:</French>
-		<German>Die Macht der Janitscharen:</German>
-		<Italian>Il Potere dei Giannizzeri:</Italian>
-		<Spanish>The Power of Janissaries:</Spanish>
-		<Portuguese>O Poder dos Jan&#237;zaros:</Portuguese>
+		<English>The Power of Janissaries</English>
+		<French>Le Pouvoir des Janissaires</French>
+		<German>Die Macht der Janitscharen</German>
+		<Italian>Il Potere dei Giannizzeri</Italian>
+		<Spanish>El poder de los jen&#237;zaros</Spanish>
+		<Portuguese>O Poder dos Jan&#237;zaros</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_TUR2</Tag>
-		<English>Less stability penalty from non-state religions. Janissary Units are recruited for your service for free, their generation rate is based on the infidel populace in your cities. Newly conquered cities highly contribute to the generation of the next Janissary.</English>
-		<French>Every turn you generate Janissary points for foreign religion in your cities, this gives you free units every few turns</French>
-		<German>Fremde Religionen erzeugen in jeder Runde Janitscharen-Punkte in euren St&#228;dten, dadurch erhaltet ihr alle paar Runden freie Einheiten</German>
-		<Italian>Ogni turno generi punti Giannizzeri per le religioni straniere nelle tue citt&#224;, che ti forniscono dei Giannizzeri ogni tanto</Italian>
-		<Spanish>Every turn you generate Janissary points for foreign religion in your cities, this gives you free units every few turns</Spanish>
+		<English>Less instability from non-state religions[NEWLINE]  [ICON_BULLET]Less instability with many cities[NEWLINE]  [ICON_BULLET]Free Janissaries; how often depends on the population of other faiths in your cities[NEWLINE]  [ICON_BULLET]Acquired and especially conquered cities of other faiths speed up the next Janissary</English>
+		<French>Moins d'instabilit&#233; due aux religions non officielles[NEWLINE]  [ICON_BULLET]Moins d'instabilit&#233; avec beaucoup de villes[NEWLINE]  [ICON_BULLET]Janissaires gratuits ; leur fr&#233;quence d&#233;pend de la population d'autres confessions dans vos villes[NEWLINE]  [ICON_BULLET]Les villes d'autres confessions acquises, et surtout conquises, acc&#233;l&#232;rent l'arriv&#233;e du prochain janissaire</French>
+		<German>Geringere Instabilit&#228;t durch nichtstaatliche Religionen[NEWLINE]  [ICON_BULLET]Geringere Instabilit&#228;t bei vielen St&#228;dten[NEWLINE]  [ICON_BULLET]Freie Janitscharen; wie oft, h&#228;ngt von der andersgl&#228;ubigen Bev&#246;lkerung Eurer St&#228;dte ab[NEWLINE]  [ICON_BULLET]&#220;bernommene und besonders eroberte andersgl&#228;ubige St&#228;dte beschleunigen den n&#228;chsten Janitscharen</German>
+		<Italian>Meno instabilit&#224; dovuta alle religioni non di Stato[NEWLINE]  [ICON_BULLET]Meno instabilit&#224; con molte citt&#224;[NEWLINE]  [ICON_BULLET]Giannizzeri gratuiti; la loro frequenza dipende dalla popolazione di altre fedi nelle tue citt&#224;[NEWLINE]  [ICON_BULLET]Le citt&#224; di altre fedi acquisite, e soprattutto conquistate, accelerano il prossimo giannizzero</Italian>
+		<Spanish>Menos inestabilidad por religiones no oficiales[NEWLINE]  [ICON_BULLET]Menos inestabilidad con muchas ciudades[NEWLINE]  [ICON_BULLET]Jen&#237;zaros gratuitos; su frecuencia depende de la poblaci&#243;n de otras confesiones en tus ciudades[NEWLINE]  [ICON_BULLET]Las ciudades de otras confesiones adquiridas, y sobre todo conquistadas, aceleran el siguiente jen&#237;zaro</Spanish>
 		<Portuguese>Todo turno voc&#234; gera pontos de Jan&#237;zaro por religi&#227;o estrangeira nas suas cidades, isso lhe d&#225; unidades de gra&#231;a periodicamente</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_SWE</Tag>
-		<English>The Power of Military Formation:</English>
-		<French>Le Pouvoir de la Formation Militaire:</French>
-		<German>Die Macht der milit&#228;rischen Formation:</German>
-		<Italian>Il Potere della Formazione Militare:</Italian>
-		<Spanish>The Power of Military Formation:</Spanish>
-		<Portuguese>O Poder da Forma&#231;&#227;o Militar:</Portuguese>
+		<English>The Power of Military Formation</English>
+		<French>Le Pouvoir de la Formation Militaire</French>
+		<German>Die Macht der milit&#228;rischen Formation</German>
+		<Italian>Il Potere della Formazione Militare</Italian>
+		<Spanish>El poder de la formaci&#243;n militar</Spanish>
+		<Portuguese>O Poder da Forma&#231;&#227;o Militar</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_SWE2</Tag>
-		<English>All units start with the Formation promotion.</English>
+		<English>Eligible units start with the Formation promotion</English>
 		<French>Toute les unit&#233;s commence avec la promotion Formation</French>
-		<German>Alle Einheiten starten mit der Bef&#246;rderung Formation</German>
+		<German>Geeignete Einheiten beginnen mit der Bef&#246;rderung Formation</German>
 		<Italian>Tutte le unit&#224; cominciano con la promozione Formazione</Italian>
-		<Spanish>All units start with the Formation promotion.</Spanish>
+		<Spanish>Las unidades aptas empiezan con el ascenso Formaci&#243;n</Spanish>
 		<Portuguese>Todas as unidades come&#231;am com a promo&#231;&#227;o Forma&#231;&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_DUT</Tag>
-		<English>The Power of Commerce:</English>
-		<French>Le Pouvoir du Commerce:</French>
-		<German>Die Macht der Wirtschaft:</German>
-		<Italian>Il Potere del Commercio:</Italian>
-		<Spanish>The Power of Commerce:</Spanish>
-		<Portuguese>O Poder do Com&#233;rcio:</Portuguese>
+		<English>The Power of Commerce</English>
+		<French>Le Pouvoir du Commerce</French>
+		<German>Die Macht der Wirtschaft</German>
+		<Italian>Il Potere del Commercio</Italian>
+		<Spanish>El poder del comercio mar&#237;timo</Spanish>
+		<Portuguese>O Poder do Com&#233;rcio</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_DUT2</Tag>
-		<English>+2 Trade Routes in your cities.</English>
+		<English>+2 trade routes in every city[NEWLINE]  [ICON_BULLET]Colonial projects cost 70% less [ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Faith point changes doubled</English>
 		<French>+2 Routes Commerciale par ville</French>
-		<German>+2 Handelsverbindungen in jeder Stadt</German>
+		<German>+2 Handelswege in jeder Stadt[NEWLINE]  [ICON_BULLET]Koloniale Projekte kosten 70% weniger [ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]&#196;nderungen der Glaubenspunkte verdoppelt</German>
 		<Italian>+2 Rotte Commerciali per citt&#224;</Italian>
-		<Spanish>+2 Trade Routes in your cities.</Spanish>
+		<Spanish>+2 rutas comerciales en cada ciudad[NEWLINE]  [ICON_BULLET]Los proyectos coloniales cuestan un 70% menos de [ICON_PRODUCTION][NEWLINE]  [ICON_BULLET]Los cambios de puntos de fe se duplican</Spanish>
 		<Portuguese>+2 Rotas Comerciais em cada cidade</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_DEN</Tag>
-		<English>The Power of Sound Dues:</English>
-		<French>The Power of Sound Dues:</French>
-		<German>The Power of Sound Dues:</German>
-		<Italian>The Power of Sound Dues:</Italian>
-		<Spanish>The Power of Sound Dues:</Spanish>
-		<Portuguese>The Power of Sound Dues:</Portuguese>
+		<English>The Power of Sound Dues</English>
+		<French>Le pouvoir du p&#233;age du Sund</French>
+		<German>Die Macht des Sundzolls</German>
+		<Italian>Il potere del pedaggio del Sund</Italian>
+		<Spanish>El poder del peaje del Sund</Spanish>
+		<Portuguese>The Power of Sound Dues</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_DEN2</Tag>
-		<English>+2 gold per turn for every foreign city on the coast of the Baltic Sea.</English>
-		<French>You get 2 gold per turn for every foreign coastal city in the Baltic.</French>
-		<German>You get 2 gold per turn for every foreign coastal city in the Baltic.</German>
-		<Italian>You get 2 gold per turn for every foreign coastal city in the Baltic.</Italian>
-		<Spanish>You get 2 gold per turn for every foreign coastal city in the Baltic.</Spanish>
-		<Portuguese>You get 2 gold per turn for every foreign coastal city in the Baltic.</Portuguese>
+		<English>+2[ICON_GOLD] per turn for every foreign coastal city on the Baltic Sea, as long as you control the Sound</English>
+		<French>+2[ICON_GOLD] par tour pour chaque ville c&#244;ti&#232;re &#233;trang&#232;re de la Baltique, tant que vous contr&#244;lez le Sund</French>
+		<German>+2[ICON_GOLD] pro Runde f&#252;r jede fremde K&#252;stenstadt an der Ostsee, solange Ihr den &#214;resund kontrolliert</German>
+		<Italian>+2[ICON_GOLD] per turno per ogni citt&#224; costiera straniera sul Baltico, finch&#233; controlli il Sund</Italian>
+		<Spanish>+2[ICON_GOLD] por turno por cada ciudad costera extranjera del B&#225;ltico, mientras controles el Sund</Spanish>
+		<Portuguese>+2[ICON_GOLD] per turn for every foreign coastal city on the Baltic Sea, as long as you control the Sound</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_PRU</Tag>
-		<English>The Power of Cameralism:</English>
-		<French>The Power of Cameralism:</French>
-		<German>The Power of Cameralism:</German>
-		<Italian>The Power of Cameralism:</Italian>
-		<Spanish>The Power of Cameralism:</Spanish>
-		<Portuguese>The Power of Cameralism:</Portuguese>
+		<English>The Power of Cameralism</English>
+		<French>Le pouvoir du cam&#233;ralisme</French>
+		<German>Die Macht des Kameralismus</German>
+		<Italian>Die Macht des Kameralismus</Italian>
+		<Spanish>El poder del cameralismo</Spanish>
+		<Portuguese>The Power of Cameralism</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_PRU2</Tag>
-		<English>The Theocracy civic is unlocked by default, no stability penalties from anarchy.</English>
-		<French>Starts with Theocracy and no stability penalties from anarchy.</French>
-		<German>Starts with Theocracy and no stability penalties from anarchy.</German>
-		<Italian>Starts with Theocracy and no stability penalties from anarchy.</Italian>
-		<Spanish>Starts with Theocracy and no stability penalties from anarchy.</Spanish>
-		<Portuguese>Starts with Theocracy and no stability penalties from anarchy.</Portuguese>
+		<English>Theocracy civic available from the start[NEWLINE]  [ICON_BULLET]No instability from anarchy</English>
+		<French>R&#233;gime Th&#233;ocratie disponible d&#232;s le d&#233;but[NEWLINE]  [ICON_BULLET]Aucune instabilit&#233; due &#224; l'anarchie</French>
+		<German>Sozialform Theokratie von Beginn an verf&#252;gbar[NEWLINE]  [ICON_BULLET]Keine Instabilit&#228;t durch Anarchie</German>
+		<Italian>Ordinamento Teocrazia disponibile fin dall'inizio[NEWLINE]  [ICON_BULLET]Nessuna instabilit&#224; per l'anarchia</Italian>
+		<Spanish>Principio Teocracia disponible desde el inicio[NEWLINE]  [ICON_BULLET]Sin inestabilidad por la anarqu&#237;a</Spanish>
+		<Portuguese>Theocracy civic available from the start[NEWLINE]  [ICON_BULLET]No instability from anarchy</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_NOV</Tag>
-		<English>The Power of the Lord City:</English>
-		<French>The Power of the Lord City:</French>
-		<German>The Power of the Lord City:</German>
-		<Italian>Il potere del faraone:</Italian>
-		<Spanish>El poder del fara&#243;n:</Spanish>
-		<Portuguese>The Power of the Lord City:</Portuguese>
+		<English>The Power of the Lord City</English>
+		<French>Le pouvoir du Seigneur Novgorod</French>
+		<German>Die Macht der Hauptstadt</German>
+		<Italian>Il potere del faraone</Italian>
+		<Spanish>El poder del fara&#243;n</Spanish>
+		<Portuguese>The Power of the Lord City</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_NOV2</Tag>
-		<English>The Bureaucracy civic is unlocked by default, Bureaucracy's too many cities stability penalty is decreased.</English>
-		<French>Starts with Bureaucracy, less stability penalty for having too many cities in a bureaucratic government.</French>
-		<German>Starts with Bureaucracy, less stability penalty for having too many cities in a bureaucratic government.</German>
-		<Italian>All'avvio sono abilitati governo ereditario e schiavit&#239;&#191;&#189;</Italian>
-		<Spanish>Gobierno hereditario y Esclavitud est&#225;n activados al principio</Spanish>
-		<Portuguese>Starts with Bureaucracy, less stability penalty for having too many cities in a bureaucratic government.</Portuguese>
+		<English>Bureaucracy civic available from the start[NEWLINE]  [ICON_BULLET]Bureaucracy instability for more than 6 cities halved</English>
+		<French>R&#233;gime Bureaucratie disponible d&#232;s le d&#233;but[NEWLINE]  [ICON_BULLET]Instabilit&#233; de la Bureaucratie avec plus de 6 villes r&#233;duite de moiti&#233;</French>
+		<German>Sozialform B&#252;rokratie von Beginn an verf&#252;gbar[NEWLINE]  [ICON_BULLET]Halbierte Instabilit&#228;t der B&#252;rokratie bei mehr als 6 St&#228;dten</German>
+		<Italian>All'avvio sono abilitati governo ereditario e schiavit&#249;</Italian>
+		<Spanish>Principio Burocracia disponible desde el inicio[NEWLINE]  [ICON_BULLET]Inestabilidad de la Burocracia con m&#225;s de 6 ciudades reducida a la mitad</Spanish>
+		<Portuguese>Bureaucracy civic available from the start[NEWLINE]  [ICON_BULLET]Bureaucracy instability for more than 6 cities halved</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_SCO</Tag>
-		<English>The Power of Defiance:</English>
-		<French>The Power of Defiance:</French>
-		<German>The Power of Defiance:</German>
-		<Italian>The Power of Defiance:</Italian>
-		<Spanish>The Power of Defiance:</Spanish>
-		<Portuguese>The Power of Defiance:</Portuguese>
+		<English>The Power of Defiance</English>
+		<French>Le pouvoir de la r&#233;sistance</French>
+		<German>Die Macht des Widerstands</German>
+		<Italian>Il potere della resistenza</Italian>
+		<Spanish>El poder de la resistencia</Spanish>
+		<Portuguese>The Power of Defiance</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_SCO2</Tag>
-		<English>When one of your cities with a significant Scottish population is conquered, all your other Scottish cities get free defenders. Lower stability hit from losing a city. Forts add +2[ICON_COMMERCE].</English>
-		<French>When one of your cities with a significant Scottish population is conquered, all your other Scottish cities get free defenders. Lower stability hit from losing a city. Forts add +2[ICON_COMMERCE].</French>
-		<German>When one of your cities with a significant Scottish population is conquered, all your other Scottish cities get free defenders. Lower stability hit from losing a city. Forts add +2[ICON_COMMERCE].</German>
-		<Italian>When one of your cities with a significant Scottish population is conquered, all your other Scottish cities get free defenders. Lower stability hit from losing a city. Forts add +2[ICON_COMMERCE].</Italian>
-		<Spanish>When one of your cities with a significant Scottish population is conquered, all your other Scottish cities get free defenders. Lower stability hit from losing a city. Forts add +2[ICON_COMMERCE].</Spanish>
-		<Portuguese>When one of your cities with a significant Scottish population is conquered, all your other Scottish cities get free defenders. Lower stability hit from losing a city. Forts add +2[ICON_COMMERCE].</Portuguese>
+		<English>When an enemy conquers one of your cities with more than 20% Scottish culture, each of your other such cities gets a free defender[NEWLINE]  [ICON_BULLET]Less instability from losing cities[NEWLINE]  [ICON_BULLET]Forts +2[ICON_COMMERCE]</English>
+		<French>Quand un ennemi conquiert une de vos villes ayant plus de 20% de culture &#233;cossaise, chacune de vos autres villes dans ce cas re&#231;oit un d&#233;fenseur gratuit[NEWLINE]  [ICON_BULLET]Moins d'instabilit&#233; due &#224; la perte de villes[NEWLINE]  [ICON_BULLET]Forts +2[ICON_COMMERCE]</French>
+		<German>Erobert ein Feind eine Eurer St&#228;dte mit mehr als 20% schottischer Kultur, erhalten alle Eure &#252;brigen St&#228;dte mit mehr als 20% schottischer Kultur je einen freien Verteidiger[NEWLINE]  [ICON_BULLET]Geringere Instabilit&#228;t durch den Verlust von St&#228;dten[NEWLINE]  [ICON_BULLET]Festungen +2[ICON_COMMERCE]</German>
+		<Italian>Quando un nemico conquista una tua citt&#224; con pi&#249; del 20% di cultura scozzese, ognuna delle altre tue citt&#224; con pi&#249; del 20% di cultura scozzese riceve un difensore gratuito[NEWLINE]  [ICON_BULLET]Meno instabilit&#224; per la perdita di citt&#224;[NEWLINE]  [ICON_BULLET]Forti +2[ICON_COMMERCE]</Italian>
+		<Spanish>Cuando un enemigo conquista una de tus ciudades con m&#225;s del 20% de cultura escocesa, cada una de tus otras ciudades con m&#225;s del 20% de cultura escocesa recibe un defensor gratuito[NEWLINE]  [ICON_BULLET]Menos inestabilidad por perder ciudades[NEWLINE]  [ICON_BULLET]Fuertes +2[ICON_COMMERCE]</Spanish>
+		<Portuguese>When an enemy conquers one of your cities with more than 20% Scottish culture, each of your other such cities gets a free defender[NEWLINE]  [ICON_BULLET]Less instability from losing cities[NEWLINE]  [ICON_BULLET]Forts +2[ICON_COMMERCE]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_ARG</Tag>
-		<English>The Power of Confederation:</English>
-		<French>The Power of Confederation:</French>
-		<German>The Power of Confederation:</German>
-		<Italian>The Power of Confederation:</Italian>
-		<Spanish>The Power of Confederation:</Spanish>
-		<Portuguese>The Power of Confederation:</Portuguese>
+		<English>The Power of Confederation</English>
+		<French>Le pouvoir de la conf&#233;d&#233;ration</French>
+		<German>Die Macht der Konf&#246;deration</German>
+		<Italian>Il potere della confederazione</Italian>
+		<Spanish>El poder de la confederaci&#243;n</Spanish>
+		<Portuguese>The Power of Confederation</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_ARG2</Tag>
-		<English>Extra commerce in your capital for every province you have a city in.</English>
-		<French>Extra commerce in your capital for every province you have a city in.</French>
-		<German>Extra commerce in your capital for every province you have a city in.</German>
-		<Italian>Extra commerce in your capital for every province you have a city in.</Italian>
-		<Spanish>Extra commerce in your capital for every province you have a city in.</Spanish>
-		<Portuguese>Extra commerce in your capital for every province you have a city in.</Portuguese>
+		<English>Extra commerce in your capital for every province you have a city in</English>
+		<French>Commerce suppl&#233;mentaire dans votre capitale pour chaque province o&#249; vous avez une ville</French>
+		<German>Zus&#228;tzlicher Kommerz in Eurer Hauptstadt f&#252;r jede Provinz, in der Ihr eine Stadt habt</German>
+		<Italian>Commercio aggiuntivo nella tua capitale per ogni provincia in cui hai una citt&#224;</Italian>
+		<Spanish>Comercio adicional en tu capital por cada provincia en la que tienes una ciudad</Spanish>
+		<Portuguese>Extra commerce in your capital for every province you have a city in</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_MOR</Tag>
-		<English>The Power of Saharan Trade:</English>
-		<French>The Power of Saharan Trade:</French>
-		<German>The Power of Saharan Trade:</German>
-		<Italian>The Power of Saharan Trade:</Italian>
-		<Spanish>The Power of Saharan Trade:</Spanish>
-		<Portuguese>The Power of Saharan Trade:</Portuguese>
+		<English>The Power of Saharan Trade</English>
+		<French>Le pouvoir du commerce saharien</French>
+		<German>Die Macht des Saharahhandels</German>
+		<Italian>Il potere del commercio sahariano</Italian>
+		<Spanish>El poder del comercio sahariano</Spanish>
+		<Portuguese>The Power of Saharan Trade</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_MOR2</Tag>
-		<English>Deserts and particularly oases have improved yield.</English>
-		<French>Deserts and particularly oases have improved yield.</French>
-		<German>Deserts and particularly oases have improved yield.</German>
-		<Italian>Deserts and particularly oases have improved yield.</Italian>
-		<Spanish>Deserts and particularly oases have improved yield.</Spanish>
-		<Portuguese>Deserts and particularly oases have improved yield.</Portuguese>
+		<English>Deserts and particularly oases have improved yield</English>
+		<French>Les d&#233;serts et surtout les oasis ont un rendement accru</French>
+		<German>W&#252;sten und insbesondere Oasen haben erh&#246;hten Ertrag</German>
+		<Italian>Deserti e soprattutto oasi hanno una resa maggiore</Italian>
+		<Spanish>Los desiertos y sobre todo los oasis tienen mayor rendimiento</Spanish>
+		<Portuguese>Deserts and particularly oases have improved yield</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UP_POP</Tag>
 		<English>The Power of Infallibility</English>
-		<French>The Power of Infallibility</French>
+		<French>Le pouvoir de l'infaillibilit&#233;</French>
 		<German>Die Macht der Unfehlbarkeit</German>
 		<Italian>Il Potere dell'Infallibilit&#224;</Italian>
-		<Spanish>The Power of Infallibility</Spanish>
+		<Spanish>El poder de la infalibilidad</Spanish>
 		<Portuguese>O Poder da Infalibilidade</Portuguese>
 	</TEXT>
 	<TEXT>
@@ -544,7 +544,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_UP_TERROR2</Tag>
 		<English>fear the same fate of their neighbour inhabitants and surrender!</English>
-		<French>craignent de subir le m&#239;&#191;&#189;me sort que leurs voisins et se rendent!</French>
+		<French>craignent de subir le m&#234;me sort que leurs voisins et se rendent!</French>
 		<German>bef&#252;rchten dass sie dasselbe Schicksal ereilt wie ihre Nachbarn und kapitulieren!</German>
 		<Italian>temono di subire lo stesso fato dei vicini e si arrendono!</Italian>
 		<Spanish>temen sufrir el mismo destino que sus vecinos y se rinden.</Spanish>
@@ -553,28 +553,28 @@
 	<TEXT>
 		<Tag>TXT_KEY_UP_SOUND_TOLL</Tag>
 		<English>You got %d1_Gold gold income from the Sound Toll.</English>
-		<French>You got %d1_Gold gold income from the Sound Toll.</French>
-		<German>You got %d1_Gold gold income from the Sound Toll.</German>
-		<Italian>You got %d1_Gold gold income from the Sound Toll.</Italian>
-		<Spanish>You got %d1_Gold gold income from the Sound Toll.</Spanish>
+		<French>Vous avez re&#231;u %d1_Gold pi&#232;ces d'or du p&#233;age du Sund.</French>
+		<German>Ihr erhaltet %d1_Gold Gold Einkommen vom Sundzoll.</German>
+		<Italian>Hai ricevuto %d1_Gold monete d'oro dal pedaggio del Sund.</Italian>
+		<Spanish>Has recibido %d1_Gold de oro del peaje del Sund.</Spanish>
 		<Portuguese>You got %d1_Gold gold income from the Sound Toll.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNIT_NEW_JANISSARY</Tag>
 		<English>A new Janissary unit reports for service in</English>
-		<French>A new Janissary unit reports for service in</French>
-		<German>A new Janissary unit reports for service in</German>
-		<Italian>A new Janissary unit reports for service in</Italian>
-		<Spanish>A new Janissary unit reports for service in</Spanish>
+		<French>Une nouvelle unit&#233; de janissaires se pr&#233;sente pour servir &#224;</French>
+		<German>Ein neuer Janitschar meldet sich zum Dienst</German>
+		<Italian>Una nuova unit&#224; di giannizzeri si presenta in servizio a</Italian>
+		<Spanish>Una nueva unidad de jen&#237;zaros se presenta al servicio en</Spanish>
 		<Portuguese>A new Janissary unit reports for service in</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNIT_NEW_DEFENDER</Tag>
 		<English>Your proud nation comes to your aid, a new military unit forms in</English>
-		<French>Your proud nation comes to your aid, a new military unit forms in</French>
-		<German>Your proud nation comes to your aid, a new military unit forms in</German>
-		<Italian>Your proud nation comes to your aid, a new military unit forms in</Italian>
-		<Spanish>Your proud nation comes to your aid, a new military unit forms in</Spanish>
+		<French>Votre fi&#232;re nation vous vient en aide : une nouvelle unit&#233; militaire se forme &#224;</French>
+		<German>Ihre stolze Nation kommt zu Hilfe, eine neue Milit&#228;reinheit bildet sich in</German>
+		<Italian>La tua fiera nazione viene in tuo aiuto: una nuova unit&#224; militare si forma a</Italian>
+		<Spanish>Tu orgullosa naci&#243;n acude en tu ayuda: una nueva unidad militar se forma en</Spanish>
 		<Portuguese>Your proud nation comes to your aid, a new military unit forms in</Portuguese>
 	</TEXT>
 </Civ4GameText>

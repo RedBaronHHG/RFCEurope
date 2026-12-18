@@ -24,36 +24,49 @@ class CvPediaCivic:
         self.iCivic = -1
         self.top = main
 
-        self.X_MAIN_PANE = self.top.X_PEDIA_PAGE + 20  # 470
-        self.Y_MAIN_PANE = self.top.Y_PEDIA_PAGE + 10  # 65
-        self.W_MAIN_PANE = 290
-        self.H_MAIN_PANE = 150
+        # HHG - start: common page layout (picture + category / effects / requires / Civilopedia text; was requires beside the 290 wide top block, icon 125), every block as wide as the page
+        X0 = self.top.X_PEDIA_PAGE + 20
+        R = self.top.W_SCREEN - 24
+        GAP = 5
+        HALF = (R - X0 - GAP) / 2
 
-        self.X_ICON = self.X_MAIN_PANE + 10
-        self.Y_ICON = self.Y_MAIN_PANE + 17
-        self.W_ICON = 125
-        self.H_ICON = 125
+        self.X_MAIN_PANE = X0
+        self.Y_MAIN_PANE = 55
+        self.W_MAIN_PANE = R - X0
+        self.H_MAIN_PANE = 116
+
+        self.X_ICON = self.X_MAIN_PANE + 8
+        self.Y_ICON = self.Y_MAIN_PANE + 8
+        self.W_ICON = 100
+        self.H_ICON = 100
         self.ICON_SIZE = 64
 
-        self.X_STATS_PANE = self.X_ICON + self.W_ICON
-        self.Y_STATS_PANE = 105
-        self.W_STATS_PANE = 250
-        self.H_STATS_PANE = 200
+        self.X_STATS_PANE = self.X_ICON + self.W_ICON + 10
+        self.Y_STATS_PANE = self.Y_MAIN_PANE + 20
+        self.W_STATS_PANE = R - 10 - self.X_STATS_PANE
+        self.H_STATS_PANE = 90
 
-        self.X_REQUIRES = self.X_MAIN_PANE + self.W_MAIN_PANE + 10
-        self.W_REQUIRES = 1000 - self.X_REQUIRES
-        self.H_REQUIRES = 110
-        self.Y_REQUIRES = self.Y_MAIN_PANE + self.H_MAIN_PANE - self.H_REQUIRES
-
-        self.X_SPECIAL = self.X_MAIN_PANE
-        self.Y_SPECIAL = self.Y_MAIN_PANE + self.H_MAIN_PANE
-        self.W_SPECIAL = 1000 - self.X_SPECIAL
+        self.X_SPECIAL = X0
+        self.Y_SPECIAL = self.Y_MAIN_PANE + self.H_MAIN_PANE + GAP
+        self.W_SPECIAL = R - X0
         self.H_SPECIAL = 160
 
-        self.X_TEXT = self.X_MAIN_PANE
-        self.Y_TEXT = self.Y_SPECIAL + self.H_SPECIAL + 10
-        self.W_TEXT = 1000 - self.X_TEXT
+        # HHG: requires left | leaders who prefer the civic right
+        self.X_REQUIRES = X0
+        self.Y_REQUIRES = self.Y_SPECIAL + self.H_SPECIAL + GAP
+        self.W_REQUIRES = HALF
+        self.H_REQUIRES = 110
+
+        self.X_LEADERS = X0 + HALF + GAP
+        self.Y_LEADERS = self.Y_REQUIRES
+        self.W_LEADERS = R - self.X_LEADERS
+        self.H_LEADERS = self.H_REQUIRES
+
+        self.X_TEXT = X0
+        self.Y_TEXT = self.Y_REQUIRES + self.H_REQUIRES + GAP
+        self.W_TEXT = R - X0
         self.H_TEXT = 700 - self.Y_TEXT
+        # HHG - end
 
     # Screen construction function
     def interfaceScreen(self, iCivic):
@@ -147,6 +160,7 @@ class CvPediaCivic:
         self.placeStats()
         self.placeSpecial()
         self.placeRequires()
+        self.placeLeaders()
         self.placeText()
 
     def placeStats(self):
@@ -227,6 +241,38 @@ class CvPediaCivic:
                 False,
             )
 
+    # HHG - start: leaders whose preferred civic this is (the leader page links the other way)
+    def placeLeaders(self):
+        screen = self.top.getScreen()
+        panelName = self.top.getNextWidgetName()
+        screen.addPanel(
+            panelName,
+            text("TXT_KEY_PEDIA_PREFERRED_BY"),
+            "",
+            False,
+            True,
+            self.X_LEADERS,
+            self.Y_LEADERS,
+            self.W_LEADERS,
+            self.H_LEADERS,
+            PanelStyles.PANEL_STYLE_BLUE50,
+        )
+        screen.attachLabel(panelName, "", "  ")
+        for iLeader in range(gc.getNumLeaderHeadInfos()):
+            if gc.getLeaderHeadInfo(iLeader).getFavoriteCivic() == self.iCivic:
+                screen.attachImageButton(
+                    panelName,
+                    "",
+                    gc.getLeaderHeadInfo(iLeader).getButton(),
+                    GenericButtonSizes.BUTTON_SIZE_CUSTOM,
+                    WidgetTypes.WIDGET_PEDIA_JUMP_TO_LEADER,
+                    iLeader,
+                    1,
+                    False,
+                )
+
+    # HHG - end
+
     def placeSpecial(self):
 
         screen = self.top.getScreen()
@@ -272,7 +318,7 @@ class CvPediaCivic:
         panelName = self.top.getNextWidgetName()
         screen.addPanel(
             panelName,
-            "",
+            text("TXT_KEY_CIVILOPEDIA_HISTORY"),  # HHG: block title (was untitled)
             "",
             True,
             True,

@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<!-- HHG: province model schema (2026-11-17) -->
+<Schema xmlns="urn:schemas-microsoft-com:xml-data" xmlns:dt="urn:schemas-microsoft-com:datatypes">
+	<ElementType name="Type" content="textOnly"/>
+	<ElementType name="ProvinceType" content="textOnly"/>
+	<ElementType name="CivilizationType" content="textOnly"/>
+	<ElementType name="ProvinceRow" content="textOnly"/>
+	<ElementType name="MapType" content="textOnly"/>
+	<ElementType name="MapScriptName" content="textOnly"/>
+	<ElementType name="iStartTurn" content="textOnly" dt:type="int"/>
+	<ElementType name="Provinces" content="eltOnly">
+		<element type="ProvinceType" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="ProvinceRows" content="eltOnly">
+		<element type="ProvinceRow" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="CoreProvinces" content="eltOnly">
+		<element type="ProvinceType" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="HistoricalProvinces" content="eltOnly">
+		<element type="ProvinceType" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="PotentialProvinces" content="eltOnly">
+		<element type="ProvinceType" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="TargetProvinces" content="eltOnly">
+		<element type="ProvinceType" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="RevealProvinces" content="eltOnly">
+		<element type="ProvinceType" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="SpecialProvinces" content="eltOnly">
+		<element type="ProvinceType" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="CivProvinceList" content="eltOnly">
+		<element type="CivilizationType"/>
+		<element type="CoreProvinces"/>
+		<element type="HistoricalProvinces"/>
+		<element type="PotentialProvinces"/>
+		<element type="TargetProvinces"/>
+		<element type="RevealProvinces"/>
+		<element type="SpecialProvinces"/>
+	</ElementType>
+	<ElementType name="CivProvinceLists" content="eltOnly">
+		<element type="CivProvinceList" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="MapInfo" content="eltOnly">
+		<element type="Type"/>
+		<element type="Provinces"/>
+		<element type="ProvinceRows"/>
+		<element type="CivProvinceLists" minOccurs="0"/>
+	</ElementType>
+	<ElementType name="MapInfos" content="eltOnly">
+		<element type="MapInfo" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="Civ4MapInfos" content="eltOnly">
+		<element type="MapInfos"/>
+	</ElementType>
+	<ElementType name="ScenarioInfo" content="eltOnly">
+		<element type="Type"/>
+		<element type="MapScriptName" minOccurs="0"/>
+		<element type="MapType"/>
+		<element type="iStartTurn"/>
+	</ElementType>
+	<ElementType name="ScenarioInfos" content="eltOnly">
+		<element type="ScenarioInfo" minOccurs="0" maxOccurs="*"/>
+	</ElementType>
+	<ElementType name="Civ4ScenarioInfos" content="eltOnly">
+		<element type="ScenarioInfos"/>
+	</ElementType>
+</Schema>
