@@ -33,6 +33,18 @@
 
 #include "CvRhyes.h" //Rhye
 
+// HHG - start: Great General points from a battle: not against barbarians (stock BtS), except for owners with
+// UP_GREAT_GENERAL_FROM_BARBARIANS (Byzantium in the 1200AD scenario, user 2026-12-27)
+static bool isGreatGeneralCombat(PlayerTypes eOwner, const CvUnit *pOpponent)
+{
+  if (!pOpponent->isBarbarian())
+  {
+    return true;
+  }
+  return (eOwner >= 0 && eOwner < NUM_ALL_PLAYERS_B && UniquePowers[eOwner * UP_TOTAL_NUM + UP_GREAT_GENERAL_FROM_BARBARIANS] > 0);
+}
+// HHG - end
+
 // Public Functions...
 
 CvUnit::CvUnit()
@@ -969,7 +981,7 @@ void CvUnit::resolveAirCombat(CvUnit *pInterceptor, CvPlot *pPlot, CvAirMissionD
       iExperience = range(iExperience, GC.getDefineINT("MIN_EXPERIENCE_PER_COMBAT"),
                           GC.getDefineINT("MAX_EXPERIENCE_PER_COMBAT"));
       pInterceptor->changeExperience(iExperience, maxXPValue(), true,
-                                     pPlot->getOwnerINLINE() == pInterceptor->getOwnerINLINE(), !isBarbarian());
+                                     pPlot->getOwnerINLINE() == pInterceptor->getOwnerINLINE(), isGreatGeneralCombat(pInterceptor->getOwnerINLINE(), this));
     }
   }
   else if (pInterceptor->isDead())
@@ -979,20 +991,20 @@ void CvUnit::resolveAirCombat(CvUnit *pInterceptor, CvPlot *pPlot, CvAirMissionD
     iExperience =
         range(iExperience, GC.getDefineINT("MIN_EXPERIENCE_PER_COMBAT"), GC.getDefineINT("MAX_EXPERIENCE_PER_COMBAT"));
     changeExperience(iExperience, pInterceptor->maxXPValue(), true, pPlot->getOwnerINLINE() == getOwnerINLINE(),
-                     !pInterceptor->isBarbarian());
+                     isGreatGeneralCombat(getOwnerINLINE(), pInterceptor));
   }
   else if (iOurDamage > 0)
   {
     if (iTheirRoundDamage > 0)
     {
       pInterceptor->changeExperience(GC.getDefineINT("EXPERIENCE_FROM_WITHDRAWL"), maxXPValue(), true,
-                                     pPlot->getOwnerINLINE() == pInterceptor->getOwnerINLINE(), !isBarbarian());
+                                     pPlot->getOwnerINLINE() == pInterceptor->getOwnerINLINE(), isGreatGeneralCombat(pInterceptor->getOwnerINLINE(), this));
     }
   }
   else if (iTheirDamage > 0)
   {
     changeExperience(GC.getDefineINT("EXPERIENCE_FROM_WITHDRAWL"), pInterceptor->maxXPValue(), true,
-                     pPlot->getOwnerINLINE() == getOwnerINLINE(), !pInterceptor->isBarbarian());
+                     pPlot->getOwnerINLINE() == getOwnerINLINE(), isGreatGeneralCombat(getOwnerINLINE(), pInterceptor));
   }
 
   kBattle.setDamage(BATTLE_UNIT_ATTACKER, iOurDamage);
@@ -1246,7 +1258,7 @@ void CvUnit::resolveCombat(CvUnit *pDefender, CvPlot *pPlot, CvBattleDefinition 
                                pDefender);
 
           changeExperience(GC.getDefineINT("EXPERIENCE_FROM_WITHDRAWL"), pDefender->maxXPValue(), true,
-                           pPlot->getOwnerINLINE() == getOwnerINLINE(), !pDefender->isBarbarian());
+                           pPlot->getOwnerINLINE() == getOwnerINLINE(), isGreatGeneralCombat(getOwnerINLINE(), pDefender));
           // BUG - Combat Events - start
           CvEventReporter::getInstance().combatRetreat(this, pDefender);
           // BUG - Combat Events - end
@@ -1281,7 +1293,7 @@ void CvUnit::resolveCombat(CvUnit *pDefender, CvPlot *pPlot, CvBattleDefinition 
         if (std::min(GC.getMAX_HIT_POINTS(), pDefender->getDamage() + iDefenderDamage) > combatLimit())
         {
           changeExperience(GC.getDefineINT("EXPERIENCE_FROM_WITHDRAWL"), pDefender->maxXPValue(), true,
-                           pPlot->getOwnerINLINE() == getOwnerINLINE(), !pDefender->isBarbarian());
+                           pPlot->getOwnerINLINE() == getOwnerINLINE(), isGreatGeneralCombat(getOwnerINLINE(), pDefender));
           pDefender->setDamage(combatLimit(), getOwnerINLINE());
           // BUG - Combat Events - start
           CvEventReporter::getInstance().combatWithdrawal(this, pDefender);
@@ -1330,7 +1342,7 @@ void CvUnit::resolveCombat(CvUnit *pDefender, CvPlot *pPlot, CvBattleDefinition 
         iExperience = range(iExperience, GC.getDefineINT("MIN_EXPERIENCE_PER_COMBAT"),
                             GC.getDefineINT("MAX_EXPERIENCE_PER_COMBAT"));
         pDefender->changeExperience(iExperience, maxXPValue(), true,
-                                    pPlot->getOwnerINLINE() == pDefender->getOwnerINLINE(), !isBarbarian());
+                                    pPlot->getOwnerINLINE() == pDefender->getOwnerINLINE(), isGreatGeneralCombat(pDefender->getOwnerINLINE(), this));
       }
       else
       {
@@ -1342,7 +1354,7 @@ void CvUnit::resolveCombat(CvUnit *pDefender, CvPlot *pPlot, CvBattleDefinition 
         iExperience = range(iExperience, GC.getDefineINT("MIN_EXPERIENCE_PER_COMBAT"),
                             GC.getDefineINT("MAX_EXPERIENCE_PER_COMBAT"));
         changeExperience(iExperience, pDefender->maxXPValue(), true, pPlot->getOwnerINLINE() == getOwnerINLINE(),
-                         !pDefender->isBarbarian());
+                         isGreatGeneralCombat(getOwnerINLINE(), pDefender));
       }
 
       break;
@@ -3439,10 +3451,11 @@ bool CvUnit::canLoadUnit(const CvUnit *pUnit, const CvPlot *pPlot) const
   /* Bugfix                                                                                       */
   /************************************************************************************************/
   // From Mongoose SDK
-  /*if (isCargo())
-	{
-		return false;
-	}*/
+  // HHG: Unofficial Patch 1.6 (06/23/10): a unit already aboard this ship cannot load into it again
+  if (isCargo() && getTransportUnit() == pUnit)
+  {
+    return false;
+  }
   /************************************************************************************************/
   /* UNOFFICIAL_PATCH                        END                                                  */
   /************************************************************************************************/
@@ -3818,6 +3831,12 @@ bool CvUnit::canHeal(const CvPlot *pPlot) const
     return false;
   }
 
+  // HHG: Unofficial Patch 1.6 (LunarMongoose): no healing where the feature damage is at least the healing
+  if (healTurns(pPlot) == MAX_INT)
+  {
+    return false;
+  }
+
   if (healRate(pPlot) <= 0)
   {
     return false;
@@ -3954,6 +3973,13 @@ int CvUnit::healTurns(const CvPlot *pPlot) const
   }
 
   iHeal = healRate(pPlot);
+
+  // HHG: Unofficial Patch 1.6 (LunarMongoose): feature damage (Marsh, Reef) reduces the healing
+  FeatureTypes eFeature = pPlot->getFeatureType();
+  if (eFeature != NO_FEATURE)
+  {
+    iHeal -= GC.getFeatureInfo(eFeature).getTurnDamage();
+  }
 
   if (iHeal > 0)
   {
@@ -4845,6 +4871,12 @@ bool CvUnit::canPillage(const CvPlot *pPlot) const
   }
 
   if (pPlot->isCity())
+  {
+    return false;
+  }
+
+  // HHG: Unofficial Patch 1.6 (Mongoose): a unit still loaded as cargo cannot pillage
+  if (isCargo())
   {
     return false;
   }
@@ -6708,8 +6740,8 @@ bool CvUnit::testSpyIntercepted(PlayerTypes eTargetPlayer, int iModifier)
 {
   CvPlayer &kTargetPlayer = GET_PLAYER(eTargetPlayer);
 
-  if (kTargetPlayer.isBarbarian())                                 //Rhye
-    if (kTargetPlayer.isBarbarian() || kTargetPlayer.isMinorCiv()) //Rhye
+  // HHG: the stock barbarian-only line left in front made the minor-civ (independents) exemption dead (as RFCCW)
+  if (kTargetPlayer.isBarbarian() || kTargetPlayer.isMinorCiv()) //Rhye
     {
       return false;
     }

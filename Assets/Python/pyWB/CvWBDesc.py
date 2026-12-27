@@ -1189,7 +1189,7 @@ class CvCityDesc:
         self.iOccupation = 0
         self.iExtraHappiness = 0
         self.iExtraHealth = 0
-        self.iExtraTrade = 0
+        self.iExtraTrade = None  # HHG: None = no ExtraTrade entry; the routes of the city's buildings stay (was 0, which cleared them)
         self.lBuildingYield = []
         self.lBuildingCommerce = []
         self.lBuildingHappy = []
@@ -1566,7 +1566,9 @@ class CvCityDesc:
         if bSpecial:
             self.city.changeExtraHappiness(self.iExtraHappiness - self.city.getExtraHappiness())
             self.city.changeExtraHealth(self.iExtraHealth - self.city.getExtraHealth())
-            self.city.changeExtraTradeRoutes(self.iExtraTrade - self.city.getExtraTradeRoutes())
+            # HHG: only with an ExtraTrade entry - the counter also holds the routes of the buildings placed above (Market, Kontor ...)
+            if self.iExtraTrade is not None:
+                self.city.changeExtraTradeRoutes(self.iExtraTrade - self.city.getExtraTradeRoutes())
             for item in self.lBuildingYield:
                 self.city.setBuildingYieldChange(
                     item[0], item[1], item[2] - self.city.getBuildingYieldChange(item[0], item[1])

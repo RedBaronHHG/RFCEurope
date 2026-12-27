@@ -59,6 +59,8 @@ void CyTeamPythonInterface()
       .def("countEnemyDangerByArea", &CyTeam::countEnemyDangerByArea, "int (CyArea* pArea)")
 
       .def("getResearchCost", &CyTeam::getResearchCost, "int (TechID) - total cost of Tech")
+      .def("getResearchCostForTurn", &CyTeam::getResearchCostForTurn,
+           "int (TechID, iTurn) - cost of Tech in that turn (timeline)") // HHG
       .def("getResearchLeft", &CyTeam::getResearchLeft, "int (TechID) - Amount of remaining research necessary")
 
       .def("hasHolyCity", &CyTeam::hasHolyCity,

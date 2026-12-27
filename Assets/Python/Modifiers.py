@@ -1,12 +1,13 @@
 # HHG: "province type" renamed to "province level" (2026-12-10, names only: ProvinceLevel, get/setProvinceLevel, ...)
 from CvPythonExtensions import *
-from Core import civilizations, debug, year
+from Core import civilizations, debug, get_scenario, year  # HHG: get_scenario for the 1200AD Byzantine power
 from CoreTypes import (
     Modifier,
     City,
     Civ,
     Civic,
     Colony,
+    Scenario,
     Feature,
     Promotion,
     Terrain,
@@ -31,6 +32,26 @@ from LocationsData import CITIES
 from Events import handler
 
 gc = CyGlobalContext()
+
+PEACE_TURNS_AFTER_SPAWN = 5  # HHG: turns after a birth in which no war can be declared on the newborn civ (DLL rule)
+
+
+def getBirthGraceTurns():
+    # HHG: the grace period after a birth (or respawn) in real turns, scaled like the DLL's getTurns
+    # (CvTeam::canDeclareWar): it treats game speed index 0 as Marathon (x3), index 1 as Epic (x1.5); RFCE's only
+    # speed sits at index 0, so the 5 turns last 15. Shared by the war protection tooltip and the crusades.
+    iTurns = PEACE_TURNS_AFTER_SPAWN
+    iSpeed = int(gc.getGame().getGameSpeedType())
+    if iSpeed == 0:
+        return 3 * iTurns
+    if iSpeed == 1:
+        return {3: 5, 6: 10}.get(iTurns, iTurns * 3 / 2)
+    return iTurns
+
+
+def getBirthGraceTurnsLeft(iPlayer):
+    # HHG: turns of the grace period left for a player (0 or less = over)
+    return gc.getPlayer(iPlayer).getLastBirthTurn() + getBirthGraceTurns() - gc.getGame().getGameTurn()
 
 
 @handler("GameStart")
@@ -218,7 +239,14 @@ def set_unique_powers():
     gc.setUP(Civ.BURGUNDY, UniquePower.PER_CITY_COMMERCE_BONUS, 200)
 
     gc.setUP(Civ.BYZANTIUM, UniquePower.NO_COLLAPSE_IN_CORE_AND_NORMAL_AREAS, 1)
-    gc.setUP(Civ.BYZANTIUM, UniquePower.PRE_ACCESS_CIVICS, Civic.IMPERIALISM)
+    # HHG: 1200AD (user 2026-12-27, tester): Great General points from battles against barbarians instead of early
+    # Imperialism (made for the 500AD reconquest goal); both set in each branch, as the values outlive a game in the session
+    if get_scenario() == Scenario.i1200AD:
+        gc.setUP(Civ.BYZANTIUM, UniquePower.PRE_ACCESS_CIVICS, -1)
+        gc.setUP(Civ.BYZANTIUM, UniquePower.GREAT_GENERAL_FROM_BARBARIANS, 1)
+    else:
+        gc.setUP(Civ.BYZANTIUM, UniquePower.PRE_ACCESS_CIVICS, Civic.IMPERIALISM)
+        gc.setUP(Civ.BYZANTIUM, UniquePower.GREAT_GENERAL_FROM_BARBARIANS, -1)
 
     gc.setUP(Civ.FRANCE, UniquePower.LESS_INSTABILITY_WITH_FOREIGN_LAND, 1)
 
@@ -447,7 +475,7 @@ def set_other_parameters():
     gc.setParentSchismReligions(Religion.CATHOLICISM, Religion.PROTESTANTISM)
 
     # block declaration of war against newly spawning nations for this many turns (pre-set wars are not affected)
-    gc.setPaceTurnsAfterSpawn(5)
+    gc.setPaceTurnsAfterSpawn(PEACE_TURNS_AFTER_SPAWN)  # HHG: constant, also read by the scoreboard tooltip
 
     gc.setProsecutorReligions(Unit.PROSECUTOR, PROSECUTOR_UNITCLASS)
     gc.setSaintParameters(

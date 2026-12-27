@@ -161,7 +161,9 @@ bool isPotentialEnemy(TeamTypes eOurTeam, TeamTypes eTheirTeam)
     return false;
   }
 
-  return (atWar(eOurTeam, eTheirTeam) || GET_TEAM(eOurTeam).AI_isSneakAttackReady(eTheirTeam));
+  // HHG: Unofficial Patch 1.6: no invasion while a peace treaty forbids the war (units were bumped out when it ended)
+  return (atWar(eOurTeam, eTheirTeam) ||
+          (GET_TEAM(eOurTeam).AI_isSneakAttackReady(eTheirTeam) && GET_TEAM(eOurTeam).canDeclareWar(eTheirTeam)));
 }
 
 CvCity *getCity(IDInfo city)

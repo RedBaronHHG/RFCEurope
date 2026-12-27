@@ -184,6 +184,8 @@ void CyPlayerPythonInterface1(python::class_<CyPlayer> &x)
       .def("isCurrentResearchRepeat", &CyPlayer::isCurrentResearchRepeat, "bool ()")
       .def("isNoResearchAvailable", &CyPlayer::isNoResearchAvailable, "bool ()")
       .def("getResearchTurnsLeft", &CyPlayer::getResearchTurnsLeft, "int (int /*TechTypes*/ eTech, bool bOverflow)")
+      .def("getResearchTurnsLeftTimes100", &CyPlayer::getResearchTurnsLeftTimes100,
+           "int (int /*TechTypes*/ eTech, bool bOverflow) - turns left in hundredths") // HHG
 
       .def("isCivic", &CyPlayer::isCivic, "bool (int (CivicTypes) eCivic)")
       .def("canDoCivics", &CyPlayer::canDoCivics, "bool (int (CivicTypes) eCivic)")

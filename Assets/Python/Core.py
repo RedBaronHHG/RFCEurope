@@ -60,6 +60,7 @@ from Enum import Enum
 from TimelineData import (
     CIV_BIRTHDATE,
     CIV_COLLAPSE_DATE,
+    CIV_RESPAWN_END,
     CIV_RESPAWNING_DATE,
     COMPANY_BIRTHDATE,
     COMPANY_DEATHDATE,
@@ -1798,9 +1799,11 @@ class PlotFactory:
             *sort(
                 list(
                     set(
-                        wrap(x + i, y + j)
+                        # HHG: tiles inside the map only (the map does not wrap; x was wrapped to the opposite edge)
+                        (x + i, y + j)
                         for i in range(-radius, radius + 1)
                         for j in range(-radius, radius + 1)
+                        if 0 <= x + i < WORLD_WIDTH and 0 <= y + j < WORLD_HEIGHT
                     )
                 )
             )
@@ -2561,6 +2564,7 @@ civilizations_base = (
     .attach("hire_mercenary_threshold", CIV_HIRE_MERCENARY_THRESHOLD, key="misc")
     .attach("birth", CIV_BIRTHDATE, key="date")
     .attach("collapse", CIV_COLLAPSE_DATE, key="date")
+    .attach("respawn_end", CIV_RESPAWN_END, key="date")  # HHG
     .attach("respawning", CIV_RESPAWNING_DATE, key="date")
     .attach("buildings", CIV_INITIAL_BUILDINGS, key="initial")
     .attach("tech", CIV_INITIAL_TECH, key="initial")

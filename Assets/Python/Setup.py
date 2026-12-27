@@ -1,5 +1,5 @@
 from CvPythonExtensions import CyGlobalContext
-from CoreTypes import Area, AreaType, Province, ProvinceLevel
+from CoreTypes import Area, AreaType, Civ, Province, ProvinceLevel
 from Events import handler
 from Core import (
     civilizations,
@@ -69,20 +69,21 @@ def check_provinces():
 
 
 def update_city_name():
-    for civ in civilizations().main():
+    for civ in civilizations().majors().filter(lambda c: c.id != Civ.POPE):  # HHG: was main() (playable civs only)
         for plot in plots.all().entities():
             value = get_data_from_upside_down_map(CITIES_MAP, civ.id, plot)
             _plot(plot).setCityNameMap(civ.id, value)
 
 
 def update_lake_id():
+    # HHG: one value per tile (was set once per lake, so every lake but the last of the table was overwritten with -1)
     for plot in plots.all().entities():
+        value = -1
         for name, locations in LAKE_LOCATIONS.items():
             if _location(plot) in locations:
                 value = name
-            else:
-                value = -1
-            plot.setLakeNameID(value)
+                break
+        plot.setLakeNameID(value)
 
 
 def update_core():

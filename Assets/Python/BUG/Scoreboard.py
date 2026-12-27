@@ -251,6 +251,11 @@ class Scoreboard:
     def setPeace(self):
         self._set(WAR, PEACE_ICON, self._getDealWidget(TradeableItems.TRADE_PEACE_TREATY))
 
+    # HHG (user 2026-12-23): no war declarable without a peace treaty (e.g. the protection of a newborn civ); the tooltip
+    # comes from BUG/WidgetUtil.py (WIDGET_GENERAL 7803, data2 = the player)
+    def setPeaceNoTreaty(self, ePlayer):
+        self._set(WAR, PEACE_ICON, (WidgetTypes.WIDGET_GENERAL, 7803, ePlayer))
+
     def setPower(self, value):
         self._set(POWER, smallText(value))
 

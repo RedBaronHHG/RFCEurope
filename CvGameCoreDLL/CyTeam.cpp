@@ -199,6 +199,12 @@ int CyTeam::getResearchCost(int /*TechTypes*/ eTech)
   return m_pTeam ? m_pTeam->getResearchCost((TechTypes)eTech) : -1;
 }
 
+// HHG: the tech cost of the given turn (3Miro timeline) - the research bar draws against the cost of the finishing turn
+int CyTeam::getResearchCostForTurn(int /*TechTypes*/ eTech, int iTurn)
+{
+  return m_pTeam ? m_pTeam->getResearchCostForTurn((TechTypes)eTech, iTurn) : -1;
+}
+
 int CyTeam::getResearchLeft(int /*TechTypes*/ eTech)
 {
   return m_pTeam ? m_pTeam->getResearchLeft((TechTypes)eTech) : -1;

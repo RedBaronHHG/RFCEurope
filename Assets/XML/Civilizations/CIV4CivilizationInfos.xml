@@ -21055,7 +21055,7 @@
 			<Adjective>TXT_KEY_CIV_AUSTRIA_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_AUSTRIA_PEDIA</Civilopedia>
 			<StartingYear>1282AD</StartingYear>
-			<LoadingTime500>3</LoadingTime500>
+			<LoadingTime500>4</LoadingTime500>
 			<LoadingTime1200>1</LoadingTime1200>
 			<UP1>TXT_KEY_UP_AUS</UP1>
 			<UP2>TXT_KEY_UP_AUS2</UP2>
@@ -21862,8 +21862,8 @@
 			<Adjective>TXT_KEY_CIV_OTTOMAN_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_OTTOMAN_PEDIA</Civilopedia>
 			<StartingYear>1356AD</StartingYear>
-			<LoadingTime500>3</LoadingTime500>
-			<LoadingTime1200>1</LoadingTime1200>
+			<LoadingTime500>5</LoadingTime500>
+			<LoadingTime1200>2</LoadingTime1200>
 			<UP1>TXT_KEY_UP_TUR</UP1>
 			<UP2>TXT_KEY_UP_TUR2</UP2>
 			<UHV1>TXT_KEY_UHV_TUR1</UHV1>
@@ -22483,8 +22483,8 @@
 			<Adjective>TXT_KEY_CIV_MOSCOW_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_MOSCOW_PEDIA</Civilopedia>
 			<StartingYear>1380AD</StartingYear>
-			<LoadingTime500>4</LoadingTime500>
-			<LoadingTime1200>1</LoadingTime1200>
+			<LoadingTime500>6</LoadingTime500>
+			<LoadingTime1200>3</LoadingTime1200>
 			<UP1>TXT_KEY_UP_MOS</UP1>
 			<UP2>TXT_KEY_UP_MOS2</UP2>
 			<UHV1>TXT_KEY_UHV_MOS1</UHV1>
@@ -23363,8 +23363,8 @@
 			<Adjective>TXT_KEY_CIV_DUTCH_ADJECTIVE</Adjective>
 			<Civilopedia>TXT_KEY_CIV_DUTCH_PEDIA</Civilopedia>
 			<StartingYear>1581AD</StartingYear>
-			<LoadingTime500>5</LoadingTime500>
-			<LoadingTime1200>2</LoadingTime1200>
+			<LoadingTime500>13</LoadingTime500>
+			<LoadingTime1200>10</LoadingTime1200>
 			<UP1>TXT_KEY_UP_DUT</UP1>
 			<UP2>TXT_KEY_UP_DUT2</UP2>
 			<UHV1>TXT_KEY_UHV_DUT1</UHV1>

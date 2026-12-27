@@ -1,6 +1,7 @@
 from CvPythonExtensions import *
 from CvPlatyBuilderSettings import *
 from CityMapData import CITIES_MAP
+from CityNameManager import decode_entities  # HHG
 from Core import (
     get_data_from_upside_down_map,
     is_major_civ,
@@ -681,7 +682,7 @@ class CvWorldBuilderScreen:
                 )
                 if cityName is not None:
                     city = _city(self.m_pCurrentPlot)
-                    city.setName(unicode(cityName), False)
+                    city.setName(decode_entities(cityName), False)  # HHG: real letters, not the entity text (as CityNameManager)
             if bPython:
                 CvEventManager.CvEventManager().onCityBuilt([pCity])
         ## Python Effects ##
@@ -3432,7 +3433,7 @@ class CvWorldBuilderScreen:
                     )
                     if cityName is not None:
                         city = _city(self.m_pCurrentPlot)
-                        city.setName(unicode(cityName), False)
+                        city.setName(decode_entities(cityName), False)  # HHG: real letters, not the entity text (as CityNameManager)
 
                 self.copyCityStats(pOldCity, pNewCity, False)
                 if self.iPlayerAddMode == "DuplicateCityPlus":

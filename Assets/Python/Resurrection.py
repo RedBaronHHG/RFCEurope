@@ -79,6 +79,7 @@ def findCivToResurect(iGameTurn, bSpecialRespawn, iDeadCiv):
             not gc.getPlayer(iDeadCiv).isAlive()
             and iGameTurn > year(civilization(iDeadCiv).date.birth) + turns(25)
             and iGameTurn > data.players[iDeadCiv].last_turn_alive + turns(10)
+            and iGameTurn <= year(civilization(iDeadCiv).date.respawn_end)  # HHG: no respawn after the respawn end
         ):
             tile_min = civilization(iDeadCiv).location.area[AreaType.NORMAL][Area.TILE_MIN]
             tile_max = civilization(iDeadCiv).location.area[AreaType.NORMAL][Area.TILE_MAX]
@@ -86,7 +87,7 @@ def findCivToResurect(iGameTurn, bSpecialRespawn, iDeadCiv):
             for city in (
                 plots.rectangle(tile_min, tile_max)
                 .filter(
-                    lambda p: p
+                    lambda p: location(p)  # HHG: compare coordinates (a plot never equals an (x, y) tuple)
                     not in civilization(iDeadCiv).location.area[AreaType.NORMAL][
                         Area.EXCEPTION_TILES
                     ]
@@ -464,8 +465,8 @@ def convertBackCulture(iCiv):
         iCivCulture = city.getCulture(iCiv)
         iLoopCivCulture = 0
         for civ in civilizations().minors().ids():
-            iLoopCivCulture += plot.getCulture(civ)
-            plot.setCulture(civ, 0, True)
+            iLoopCivCulture += city.getCulture(civ)  # HHG: was plot (the last tile of the loop above)
+            city.setCulture(civ, 0, True)
         city.setCulture(iCiv, iCivCulture + iLoopCivCulture, True)
 
 

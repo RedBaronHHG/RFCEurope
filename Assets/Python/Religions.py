@@ -899,7 +899,7 @@ def reformationReformCity(pCity, iCiv):
     # civ-specific modifier, between 3 and 27
     iCivRef = (civilization(pCity).ai.reformation_threshold / 10) * 3
     # AI bonus
-    if human() == iCiv:
+    if human() != iCiv:  # HHG: was == (the AI bonus went to the human)
         iAIBonus = 10
 
     # spread the religion: range goes from 48-68% (Catholicism-lovers) to 72-92% (Protestantism-lovers), based on lReformationMatrix

@@ -2972,6 +2972,14 @@ void CvDLLWidgetData::parseActionHelp(CvWidgetDataStruct &widgetDataStruct, CvWS
             szBuffer.append(NEWLINE);
             szBuffer.append(gDLL->getText("TXT_KEY_ACTION_REMOVE_FEATURE",
                                           GC.getFeatureInfo(pMissionPlot->getFeatureType()).getTextKeyWide()));
+            // HHG: Unofficial Patch 1.6 (EmperorFool): warn that the improvement needing the feature (Lumbermill) is lost
+            if (eImprovement == NO_IMPROVEMENT && pMissionPlot->getImprovementType() != NO_IMPROVEMENT &&
+                GC.getImprovementInfo(pMissionPlot->getImprovementType()).getFeatureMakesValid(pMissionPlot->getFeatureType()))
+            {
+              szBuffer.append(NEWLINE);
+              szBuffer.append(gDLL->getText("TXT_KEY_ACTION_WILL_DESTROY_IMP",
+                                            GC.getImprovementInfo(pMissionPlot->getImprovementType()).getTextKeyWide()));
+            }
           }
         }
 

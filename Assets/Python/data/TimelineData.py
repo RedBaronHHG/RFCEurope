@@ -57,6 +57,28 @@ CIV_COLLAPSE_DATE = CivDataMapper(
     }
 ).fill_missing_members(999)
 
+# HHG: no respawn after this year (general and special respawns); the existing end dates of CIV_COLLAPSE_DATE,
+# except Cordoba (end of the Caliphate, 1031; its collapse date 1492 stays for the AI stability penalty)
+CIV_RESPAWN_END = CivDataMapper(
+    {
+        Civ.BYZANTIUM: 1453,
+        Civ.ARABIA: 1517,
+        Civ.BULGARIA: 1396,
+        Civ.CORDOBA: 1031,
+        Civ.BURGUNDY: 1473,
+        Civ.GERMANY: 1648,
+        Civ.NOVGOROD: 1478,
+        Civ.NORWAY: 1523,
+        Civ.KIEV: 1300,
+        Civ.HUNGARY: 1542,
+        Civ.SCOTLAND: 1650,
+        Civ.POLAND: 1780,
+        Civ.GENOA: 1500,
+        Civ.ARAGON: 1474,
+        Civ.LITHUANIA: 1569,
+    }
+).fill_missing_members(999)
+
 # TODO unused
 CIV_RESPAWNING_DATE = CivDataMapper(
     {

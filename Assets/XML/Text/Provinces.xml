@@ -8,7 +8,6 @@
 		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Stadtname:[SPACE][COLOR_REVERT]</German>
 		<Italian>City name: </Italian>
 		<Spanish>City name: </Spanish>
-		<Portuguese>City name: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_COORDINATES_TILE_HELP</Tag>
@@ -17,7 +16,6 @@
 		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Koordinaten:[SPACE][COLOR_REVERT]%d1_X_coordinate, %d2_Y_coordinate</German>
 		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Coordinate:[SPACE][COLOR_REVERT]%d1_X_coordinate, %d2_Y_coordinate</Italian>
 		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Coordenadas:[SPACE][COLOR_REVERT]%d1_X_coordinate, %d2_Y_coordinate</Spanish>
-		<Portuguese>Coordinates: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_0</Tag>
@@ -26,7 +24,6 @@
 		<German>[COLOR_WATER_TEXT]Lough Neagh[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lough Neagh[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lough Neagh[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lough Neagh[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_1</Tag>
@@ -35,7 +32,6 @@
 		<German>[COLOR_WATER_TEXT]Plattensee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Balaton[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Balaton[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Balaton[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_2</Tag>
@@ -44,7 +40,6 @@
 		<German>[COLOR_WATER_TEXT]Totes Meer[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Mar Morto[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Mar Muerto[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Dead Sea[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_3</Tag>
@@ -53,7 +48,6 @@
 		<German>[COLOR_WATER_TEXT]See Genezareth[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago di Tiberiade[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Mar de Galilea[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Sea of Galilee[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_4</Tag>
@@ -62,7 +56,6 @@
 		<German>[COLOR_WATER_TEXT]Tuz-See[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Tuz[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Tuz[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Tuz[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_5</Tag>
@@ -71,7 +64,6 @@
 		<German>[COLOR_WATER_TEXT]Egirdir-See[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago di Egirdir[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Egirdir[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Egirdir[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_6</Tag>
@@ -80,7 +72,6 @@
 		<German>[COLOR_WATER_TEXT]Beysehir-See[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago di Beysehir[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Beysehir[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Beysehir[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_7</Tag>
@@ -89,7 +80,6 @@
 		<German>[COLOR_WATER_TEXT]Gardasee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago di Garda[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago de Garda[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Garda[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_8</Tag>
@@ -98,7 +88,6 @@
 		<German>[COLOR_WATER_TEXT]Genfer See[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Lemano[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Lem&#225;n[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Geneva[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_9</Tag>
@@ -107,7 +96,6 @@
 		<German>[COLOR_WATER_TEXT]Bodensee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago di Costanza[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago de Constanza[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Constance[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_10</Tag>
@@ -116,7 +104,6 @@
 		<German>[COLOR_WATER_TEXT]Skutarisee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago di Scutari[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Esc&#250;tari[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Scutari[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_11</Tag>
@@ -125,7 +112,6 @@
 		<German>[COLOR_WATER_TEXT]Ohridsee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago di Ocrida[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Ohrid[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Ohrid[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_12</Tag>
@@ -134,7 +120,6 @@
 		<German>[COLOR_WATER_TEXT]Spirdingsee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Sniardwy[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Sniardwy[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Sniardwy[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_13</Tag>
@@ -143,7 +128,6 @@
 		<German>[COLOR_WATER_TEXT]V&#228;ttersee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago V&#228;ttern[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago V&#228;ttern[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake V&#228;ttern[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_14</Tag>
@@ -152,7 +136,6 @@
 		<German>[COLOR_WATER_TEXT]V&#228;nersee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago V&#228;nern[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago V&#228;nern[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake V&#228;nern[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_15</Tag>
@@ -161,7 +144,6 @@
 		<German>[COLOR_WATER_TEXT]M&#228;larsee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago M&#228;laren[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago M&#228;laren[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake M&#228;laren[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_16</Tag>
@@ -170,7 +152,6 @@
 		<German>[COLOR_WATER_TEXT]Storsj&#246;n[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Storsj&#246;n[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Storsj&#246;n[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Storsj&#246;n[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_17</Tag>
@@ -179,7 +160,6 @@
 		<German>[COLOR_WATER_TEXT]Peipussee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago dei Ciudi[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Peipus[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Peipus[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_18</Tag>
@@ -188,7 +168,6 @@
 		<German>[COLOR_WATER_TEXT]Ilmensee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Il'men'[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Ilmen[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Ilmen[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_19</Tag>
@@ -197,7 +176,6 @@
 		<German>[COLOR_WATER_TEXT]Ladogasee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Ladoga[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago L&#225;doga[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Ladoga[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_20</Tag>
@@ -206,7 +184,6 @@
 		<German>[COLOR_WATER_TEXT]Onegasee[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Onega[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Onega[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Onega[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_21</Tag>
@@ -215,7 +192,6 @@
 		<German>[COLOR_WATER_TEXT]Wei&#223;er See[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Bianco[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Blanco[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Beloye[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_22</Tag>
@@ -224,7 +200,6 @@
 		<German>[COLOR_WATER_TEXT]Saimaa[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Saimaa[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Saimaa[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Saimaa[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_23</Tag>
@@ -233,7 +208,6 @@
 		<German>[COLOR_WATER_TEXT]P&#228;ij&#228;nne[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago P&#228;ij&#228;nne[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago P&#228;ij&#228;nne[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake P&#228;ij&#228;nne[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_24</Tag>
@@ -242,7 +216,6 @@
 		<German>[COLOR_WATER_TEXT]Wygosero[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Vygozero[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Vyg&#243;zero[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Vygozero[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_25</Tag>
@@ -251,7 +224,6 @@
 		<German>[COLOR_WATER_TEXT]Segosero[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Segozero[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Seg&#243;zero[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Segozero[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_26</Tag>
@@ -260,7 +232,6 @@
 		<German>[COLOR_WATER_TEXT]Kallavesi[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Kallavesi[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Kallavesi[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Kallavesi[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_27</Tag>
@@ -269,7 +240,6 @@
 		<German>[COLOR_WATER_TEXT]Keitele[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Keitele[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Keitele[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Keitele[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_28</Tag>
@@ -278,7 +248,6 @@
 		<German>[COLOR_WATER_TEXT]Pielinen[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago Pielinen[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago Pielinen[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake Pielinen[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_29</Tag>
@@ -287,7 +256,6 @@
 		<German>[COLOR_WATER_TEXT]N&#228;sij&#228;rvi[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Lago N&#228;sij&#228;rvi[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Lago N&#228;sij&#228;rvi[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Lake N&#228;sij&#228;rvi[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_30</Tag>
@@ -296,7 +264,6 @@
 		<German>[COLOR_WATER_TEXT]Limfjord[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Limfjord[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Limfjord[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Limfjorden[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LAKE_NAME_31</Tag>
@@ -305,7 +272,6 @@
 		<German>[COLOR_WATER_TEXT]Trondheimfjord[COLOR_REVERT]</German>
 		<Italian>[COLOR_WATER_TEXT]Fiordo di Trondheim[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WATER_TEXT]Fiordo de Trondheim[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WATER_TEXT]Trondheimsfjorden[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_STABILITY_HELP</Tag>
@@ -314,7 +280,6 @@
 		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Stabilit&#228;t:[SPACE][COLOR_REVERT]</German>
 		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Stabilit&#224;:[SPACE][COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Estabilidad:[SPACE][COLOR_REVERT]</Spanish>
-		<Portuguese>Estabilidade: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TYPE_0</Tag>
@@ -323,7 +288,6 @@
 		<German>[COLOR_HIGHLIGHT_FOREIGN]Fremde Provinz[COLOR_REVERT]</German>
 		<Italian>[COLOR_HIGHLIGHT_FOREIGN]Provincia straniera[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_HIGHLIGHT_FOREIGN]Provincia extranjera[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_HIGHLIGHT_FOREIGN]Foreign province[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TYPE_1</Tag>
@@ -332,7 +296,6 @@
 		<German>[COLOR_HIGHLIGHT_BORDER]Umstrittene Provinz[COLOR_REVERT]</German>
 		<Italian>[COLOR_HIGHLIGHT_BORDER]Provincia contesa[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_HIGHLIGHT_BORDER]Provincia disputada[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_HIGHLIGHT_BORDER]Contested province[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TYPE_2</Tag>
@@ -341,7 +304,6 @@
 		<German>[COLOR_HIGHLIGHT_POTENTIAL]Potenzielle Provinz[COLOR_REVERT]</German>
 		<Italian>[COLOR_HIGHLIGHT_POTENTIAL]Provincia potenziale[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_HIGHLIGHT_POTENTIAL]Provincia potencial[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_HIGHLIGHT_POTENTIAL]Potential province[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TYPE_3</Tag>
@@ -350,7 +312,6 @@
 		<German>[COLOR_HIGHLIGHT_NATURAL]Historische Provinz[COLOR_REVERT]</German>
 		<Italian>[COLOR_HIGHLIGHT_NATURAL]Provincia storica[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_HIGHLIGHT_NATURAL]Provincia hist&#243;rica[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_HIGHLIGHT_NATURAL]Historical province[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TYPE_4</Tag>
@@ -359,7 +320,6 @@
 		<German>[COLOR_HIGHLIGHT_CORE]Kernprovinz[COLOR_REVERT]</German>
 		<Italian>[COLOR_HIGHLIGHT_CORE]Provincia centrale[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_HIGHLIGHT_CORE]Provincia central[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_HIGHLIGHT_CORE]Core province[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_TILE_HELP</Tag>
@@ -368,7 +328,6 @@
 		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Provinz:[SPACE][COLOR_REVERT]</German>
 		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Provincia:[SPACE][COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Provincia:[SPACE][COLOR_REVERT]</Spanish>
-		<Portuguese>Provincia: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_0</Tag>
@@ -377,7 +336,6 @@
 		<German>Galizien</German>
 		<Italian>Galizia</Italian>
 		<Spanish>Galicia</Spanish>
-		<Portuguese>Galicia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_1</Tag>
@@ -386,7 +344,6 @@
 		<German>Kastilien</German>
 		<Italian>Castiglia</Italian>
 		<Spanish>Castilla</Spanish>
-		<Portuguese>Castela</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_2</Tag>
@@ -395,7 +352,6 @@
 		<German>Navarra</German>
 		<Italian>Navarra</Italian>
 		<Spanish>Navarra</Spanish>
-		<Portuguese>Navarra</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_3</Tag>
@@ -404,7 +360,6 @@
 		<German>Le&#243;n</German>
 		<Italian>Le&#243;n</Italian>
 		<Spanish>Le&#243;n</Spanish>
-		<Portuguese>Le&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_4</Tag>
@@ -413,7 +368,6 @@
 		<German>Lusitanien</German>
 		<Italian>Lusitania</Italian>
 		<Spanish>Lusitania</Spanish>
-		<Portuguese>Lusit&#226;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_5</Tag>
@@ -422,7 +376,6 @@
 		<German>La Mancha</German>
 		<Italian>La Mancia</Italian>
 		<Spanish>La Mancha</Spanish>
-		<Portuguese>Mancha</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_6</Tag>
@@ -431,7 +384,6 @@
 		<German>Katalonien</German>
 		<Italian>Catalogna</Italian>
 		<Spanish>Catalu&#241;a</Spanish>
-		<Portuguese>Catalunha</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_7</Tag>
@@ -440,7 +392,6 @@
 		<German>Aragonien</German>
 		<Italian>Aragona</Italian>
 		<Spanish>Arag&#243;n</Spanish>
-		<Portuguese>Arag&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_8</Tag>
@@ -449,7 +400,6 @@
 		<German>Valenzia</German>
 		<Italian>Valencia</Italian>
 		<Spanish>Valencia</Spanish>
-		<Portuguese>Val&#234;ncia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_9</Tag>
@@ -458,7 +408,6 @@
 		<German>Andalusien</German>
 		<Italian>Andalusia</Italian>
 		<Spanish>Andaluc&#237;a</Spanish>
-		<Portuguese>Andaluzia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_10</Tag>
@@ -467,7 +416,6 @@
 		<German>Bretagne</German>
 		<Italian>Bretagna</Italian>
 		<Spanish>Breta&#241;a</Spanish>
-		<Portuguese>Bretanha</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_11</Tag>
@@ -476,7 +424,6 @@
 		<German>Normandie</German>
 		<Italian>Normandia</Italian>
 		<Spanish>Normand&#237;a</Spanish>
-		<Portuguese>Normandia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_12</Tag>
@@ -485,7 +432,6 @@
 		<German>Aquitanien</German>
 		<Italian>Aquitania</Italian>
 		<Spanish>Aquitania</Spanish>
-		<Portuguese>Aquit&#226;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_13</Tag>
@@ -494,7 +440,6 @@
 		<German>&#206;le-de-France</German>
 		<Italian>&#206;le-de-France</Italian>
 		<Spanish>Isla de Francia</Spanish>
-		<Portuguese>Ilha de Fran&#231;a</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_14</Tag>
@@ -503,7 +448,6 @@
 		<German>Provence</German>
 		<Italian>Provenza</Italian>
 		<Spanish>Provenza</Spanish>
-		<Portuguese>Proven&#231;a</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_15</Tag>
@@ -512,7 +456,6 @@
 		<German>Burgund</German>
 		<Italian>Borgogna</Italian>
 		<Spanish>Borgo&#241;a</Spanish>
-		<Portuguese>Borgonha</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_16</Tag>
@@ -521,7 +464,6 @@
 		<German>Orl&#233;ans</German>
 		<Italian>Orl&#233;anais</Italian>
 		<Spanish>Orlean&#233;s</Spanish>
-		<Portuguese>Orleans</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_17</Tag>
@@ -530,7 +472,6 @@
 		<German>Champagne</German>
 		<Italian>Champagne</Italian>
 		<Spanish>Champa&#241;a</Spanish>
-		<Portuguese>Champagne</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_18</Tag>
@@ -539,7 +480,6 @@
 		<German>Flandern</German>
 		<Italian>Fiandre</Italian>
 		<Spanish>Flandes</Spanish>
-		<Portuguese>Flandres</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_19</Tag>
@@ -548,7 +488,6 @@
 		<German>Holland</German>
 		<Italian>Olanda</Italian>
 		<Spanish>Holanda</Spanish>
-		<Portuguese>Holanda</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_20</Tag>
@@ -557,7 +496,6 @@
 		<German>London</German>
 		<Italian>Londra</Italian>
 		<Spanish>Londres</Spanish>
-		<Portuguese>Londres</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_21</Tag>
@@ -566,7 +504,6 @@
 		<German>Wessex</German>
 		<Italian>Wessex</Italian>
 		<Spanish>Wessex</Spanish>
-		<Portuguese>Wessex</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_22</Tag>
@@ -575,7 +512,6 @@
 		<German>Wales</German>
 		<Italian>Galles</Italian>
 		<Spanish>Gales</Spanish>
-		<Portuguese>Gales</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_23</Tag>
@@ -584,7 +520,6 @@
 		<German>Schottland</German>
 		<Italian>Scozia</Italian>
 		<Spanish>Escocia</Spanish>
-		<Portuguese>Esc&#243;cia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_24</Tag>
@@ -593,7 +528,6 @@
 		<German>Irland</German>
 		<Italian>Irlanda</Italian>
 		<Spanish>Irlanda</Spanish>
-		<Portuguese>Irlanda</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_25</Tag>
@@ -602,7 +536,6 @@
 		<German>Mercien</German>
 		<Italian>Mercia</Italian>
 		<Spanish>Mercia</Spanish>
-		<Portuguese>M&#233;rcia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_26</Tag>
@@ -611,7 +544,6 @@
 		<German>Ostanglien</German>
 		<Italian>Anglia orientale</Italian>
 		<Spanish>Anglia Oriental</Spanish>
-		<Portuguese>&#194;nglia Oriental</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_27</Tag>
@@ -620,7 +552,6 @@
 		<German>Northumbrien</German>
 		<Italian>Northumbria</Italian>
 		<Spanish>Northumbria</Spanish>
-		<Portuguese>Nort&#250;mbria</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_28</Tag>
@@ -629,7 +560,6 @@
 		<German>Die Inseln</German>
 		<Italian>Le Isole</Italian>
 		<Spanish>Las Islas</Spanish>
-		<Portuguese>As Ilhas</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_29</Tag>
@@ -638,7 +568,6 @@
 		<German>Island</German>
 		<Italian>Islanda</Italian>
 		<Spanish>Islandia</Spanish>
-		<Portuguese>Islandia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_30</Tag>
@@ -647,7 +576,6 @@
 		<German>D&#228;nemark</German>
 		<Italian>Danimarca</Italian>
 		<Spanish>Dinamarca</Spanish>
-		<Portuguese>Dinamarca</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_31</Tag>
@@ -656,7 +584,6 @@
 		<German>&#214;sterland</German>
 		<Italian>&#214;sterland</Italian>
 		<Spanish>&#214;sterland</Spanish>
-		<Portuguese>&#214;sterland</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_32</Tag>
@@ -665,7 +592,6 @@
 		<German>Norwegen</German>
 		<Italian>Norvegia</Italian>
 		<Spanish>Noruega</Spanish>
-		<Portuguese>Noruega</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_33</Tag>
@@ -674,7 +600,6 @@
 		<German>Vestfold</German>
 		<Italian>Vestfold</Italian>
 		<Spanish>Vestfold</Spanish>
-		<Portuguese>Vestfold</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_34</Tag>
@@ -683,7 +608,6 @@
 		<German>G&#246;taland</German>
 		<Italian>G&#246;taland</Italian>
 		<Spanish>G&#246;taland</Spanish>
-		<Portuguese>G&#246;taland</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_35</Tag>
@@ -692,7 +616,6 @@
 		<German>Svealand</German>
 		<Italian>Svealand</Italian>
 		<Spanish>Svealand</Spanish>
-		<Portuguese>Svealand</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_36</Tag>
@@ -701,7 +624,6 @@
 		<German>Norrland</German>
 		<Italian>Norrland</Italian>
 		<Spanish>Norrland</Spanish>
-		<Portuguese>Norrland</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_37</Tag>
@@ -710,7 +632,6 @@
 		<German>J&#228;mtland</German>
 		<Italian>J&#228;mtland</Italian>
 		<Spanish>J&#228;mtland</Spanish>
-		<Portuguese>J&#228;mtland</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_38</Tag>
@@ -719,7 +640,6 @@
 		<German>Schonen</German>
 		<Italian>Scania</Italian>
 		<Spanish>Escania</Spanish>
-		<Portuguese>Skaneland</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_39</Tag>
@@ -728,7 +648,6 @@
 		<German>Gotland</German>
 		<Italian>Gotland</Italian>
 		<Spanish>Gotland</Spanish>
-		<Portuguese>Gotland</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_40</Tag>
@@ -737,7 +656,6 @@
 		<German>Schwaben</German>
 		<Italian>Svevia</Italian>
 		<Spanish>Suabia</Spanish>
-		<Portuguese>Su&#225;bia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_41</Tag>
@@ -746,7 +664,6 @@
 		<German>Bayern</German>
 		<Italian>Baviera</Italian>
 		<Spanish>Baviera</Spanish>
-		<Portuguese>Baviera</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_42</Tag>
@@ -755,7 +672,6 @@
 		<German>B&#246;hmen</German>
 		<Italian>Boemia</Italian>
 		<Spanish>Bohemia</Spanish>
-		<Portuguese>Bo&#234;mia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_43</Tag>
@@ -764,7 +680,6 @@
 		<German>Sachsen</German>
 		<Italian>Sassonia</Italian>
 		<Spanish>Sajonia</Spanish>
-		<Portuguese>Sax&#244;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_44</Tag>
@@ -773,7 +688,6 @@
 		<German>Lothringen</German>
 		<Italian>Lorena</Italian>
 		<Spanish>Lorena</Spanish>
-		<Portuguese>Lorena</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_45</Tag>
@@ -782,7 +696,6 @@
 		<German>Franken</German>
 		<Italian>Franconia</Italian>
 		<Spanish>Franconia</Spanish>
-		<Portuguese>Franc&#244;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_46</Tag>
@@ -791,7 +704,6 @@
 		<German>Brandenburg</German>
 		<Italian>Brandeburgo</Italian>
 		<Spanish>Brandeburgo</Spanish>
-		<Portuguese>Brandemburgo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_47</Tag>
@@ -800,7 +712,6 @@
 		<German>Holstein</German>
 		<Italian>Holstein</Italian>
 		<Spanish>Holstein</Spanish>
-		<Portuguese>Holstein</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_48</Tag>
@@ -809,7 +720,6 @@
 		<German>Preu&#223;en</German>
 		<Italian>Prussia</Italian>
 		<Spanish>Prusia</Spanish>
-		<Portuguese>Prussia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_49</Tag>
@@ -818,7 +728,6 @@
 		<German>Province_49</German>
 		<Italian>Province_49</Italian>
 		<Spanish>Province_49</Spanish>
-		<Portuguese>Province_49</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_50</Tag>
@@ -827,7 +736,6 @@
 		<German>Pommern</German>
 		<Italian>Pomerania</Italian>
 		<Spanish>Pomerania</Spanish>
-		<Portuguese>Pomer&#226;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_51</Tag>
@@ -836,7 +744,6 @@
 		<German>Halitsch</German>
 		<Italian>Halych</Italian>
 		<Spanish>H&#225;lych</Spanish>
-		<Portuguese>Halych</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_52</Tag>
@@ -845,7 +752,6 @@
 		<German>Gro&#223;polen</German>
 		<Italian>Grande Polonia</Italian>
 		<Spanish>Gran Polonia</Spanish>
-		<Portuguese>Grande Pol&#244;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_53</Tag>
@@ -854,7 +760,6 @@
 		<German>Masowien</German>
 		<Italian>Masovia</Italian>
 		<Spanish>Mazovia</Spanish>
-		<Portuguese>Maz&#243;via</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_54</Tag>
@@ -863,7 +768,6 @@
 		<German>Kleinpolen</German>
 		<Italian>Piccola Polonia</Italian>
 		<Spanish>Peque&#241;a Polonia</Spanish>
-		<Portuguese>Pequena Pol&#244;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_55</Tag>
@@ -872,7 +776,6 @@
 		<German>Sudauen</German>
 		<Italian>Sudovia</Italian>
 		<Spanish>Sudovia</Spanish>
-		<Portuguese>Sudovia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_56</Tag>
@@ -881,7 +784,6 @@
 		<German>Litauen</German>
 		<Italian>Lituania</Italian>
 		<Spanish>Lituania</Spanish>
-		<Portuguese>Litu&#226;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_57</Tag>
@@ -890,7 +792,6 @@
 		<German>Livland</German>
 		<Italian>Livonia</Italian>
 		<Spanish>Livonia</Spanish>
-		<Portuguese>Liv&#244;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_58</Tag>
@@ -899,7 +800,6 @@
 		<German>Estland</German>
 		<Italian>Estonia</Italian>
 		<Spanish>Estonia</Spanish>
-		<Portuguese>Est&#244;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_59</Tag>
@@ -908,7 +808,6 @@
 		<German>Province_59</German>
 		<Italian>Province_59</Italian>
 		<Spanish>Province_59</Spanish>
-		<Portuguese>Province_59</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_60</Tag>
@@ -917,7 +816,6 @@
 		<German>K&#228;rnten</German>
 		<Italian>Carinzia</Italian>
 		<Spanish>Carintia</Spanish>
-		<Portuguese>Car&#237;ntia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_61</Tag>
@@ -926,7 +824,6 @@
 		<German>&#214;sterreich</German>
 		<Italian>Austria</Italian>
 		<Spanish>Austria</Spanish>
-		<Portuguese>&#193;ustria</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_62</Tag>
@@ -935,7 +832,6 @@
 		<German>Slawonien</German>
 		<Italian>Slavonia</Italian>
 		<Spanish>Eslavonia</Spanish>
-		<Portuguese>Eslav&#244;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_63</Tag>
@@ -944,7 +840,6 @@
 		<German>Province_63</German>
 		<Italian>Province_63</Italian>
 		<Spanish>Province_63</Spanish>
-		<Portuguese>Province_63</Portuguese>
 	</TEXT>
 	<TEXT> <!-- Currently unused -->
 		<Tag>TXT_KEY_PROVINCE_NAME_63_2</Tag>
@@ -953,7 +848,6 @@
 		<German>Tirol</German>
 		<Italian>Tirolo</Italian>
 		<Spanish>Tirol</Spanish>
-		<Portuguese>Tirol</Portuguese>
 	</TEXT>
 	<TEXT> <!-- Currently unused -->
 		<Tag>TXT_KEY_PROVINCE_NAME_63_3</Tag>
@@ -962,7 +856,6 @@
 		<German>Salzburg</German>
 		<Italian>Salisburgo</Italian>
 		<Spanish>Salzburgo</Spanish>
-		<Portuguese>Salzburgo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_64</Tag>
@@ -971,7 +864,6 @@
 		<German>Siebenb&#252;rgen</German>
 		<Italian>Transilvania</Italian>
 		<Spanish>Transilvania</Spanish>
-		<Portuguese>Transilv&#226;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_65</Tag>
@@ -980,7 +872,6 @@
 		<German>Ungarn</German>
 		<Italian>Ungheria</Italian>
 		<Spanish>Hungr&#237;a</Spanish>
-		<Portuguese>Hungria</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_66</Tag>
@@ -989,7 +880,6 @@
 		<German>M&#228;hren</German>
 		<Italian>Moravia</Italian>
 		<Spanish>Moravia</Spanish>
-		<Portuguese>Mor&#225;via</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_67</Tag>
@@ -998,7 +888,6 @@
 		<German>Schlesien</German>
 		<Italian>Slesia</Italian>
 		<Spanish>Silesia</Spanish>
-		<Portuguese>Sil&#233;sia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_68</Tag>
@@ -1007,7 +896,6 @@
 		<German>Pannonien</German>
 		<Italian>Pannonia</Italian>
 		<Spanish>Panonia</Spanish>
-		<Portuguese>Pan&#244;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_69</Tag>
@@ -1016,7 +904,6 @@
 		<German>Oberungarn</German>
 		<Italian>Alta Ungheria</Italian>
 		<Spanish>Alta Hungr&#237;a</Spanish>
-		<Portuguese>Alta Hungria</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_70</Tag>
@@ -1025,7 +912,6 @@
 		<German>Lombardei</German>
 		<Italian>Lombardia</Italian>
 		<Spanish>Lombard&#237;a</Spanish>
-		<Portuguese>Lombardia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_71</Tag>
@@ -1034,7 +920,6 @@
 		<German>Verona</German>
 		<Italian>Verona</Italian>
 		<Spanish>Verona</Spanish>
-		<Portuguese>Verona</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_72</Tag>
@@ -1043,7 +928,6 @@
 		<German>Toskana</German>
 		<Italian>Toscana</Italian>
 		<Spanish>Toscana</Spanish>
-		<Portuguese>Toscana</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_73</Tag>
@@ -1052,7 +936,6 @@
 		<German>Latium</German>
 		<Italian>Lazio</Italian>
 		<Spanish>Lacio</Spanish>
-		<Portuguese>L&#225;cio</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_74</Tag>
@@ -1061,7 +944,6 @@
 		<German>Kalabrien</German>
 		<Italian>Calabria</Italian>
 		<Spanish>Calabria</Spanish>
-		<Portuguese>Cal&#225;bria</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_75</Tag>
@@ -1070,7 +952,6 @@
 		<German>Apulien</German>
 		<Italian>Puglia</Italian>
 		<Spanish>Apulia</Spanish>
-		<Portuguese>Ap&#250;lia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_76</Tag>
@@ -1079,7 +960,6 @@
 		<German>Ligurien</German>
 		<Italian>Liguria</Italian>
 		<Spanish>Liguria</Spanish>
-		<Portuguese>Liguria</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_77</Tag>
@@ -1088,7 +968,6 @@
 		<German>Arberia</German>
 		<Italian>Arberia</Italian>
 		<Spanish>Arberia</Spanish>
-		<Portuguese>Arberia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_78</Tag>
@@ -1097,7 +976,6 @@
 		<German>Dalmatien</German>
 		<Italian>Dalmazia</Italian>
 		<Spanish>Dalmacia</Spanish>
-		<Portuguese>Dalm&#225;cia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_79</Tag>
@@ -1106,7 +984,6 @@
 		<German>Banat</German>
 		<Italian>Banato</Italian>
 		<Spanish>Banato</Spanish>
-		<Portuguese>Banat</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_80</Tag>
@@ -1115,7 +992,6 @@
 		<German>M&#246;sien</German>
 		<Italian>Mesia</Italian>
 		<Spanish>Mesia</Spanish>
-		<Portuguese>M&#233;sia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_81</Tag>
@@ -1124,7 +1000,6 @@
 		<German>Konstantinopel</German>
 		<Italian>Costantinopoli</Italian>
 		<Spanish>Constantinopla</Spanish>
-		<Portuguese>Constantinopla</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_82</Tag>
@@ -1133,7 +1008,6 @@
 		<German>Thrakien</German>
 		<Italian>Tracia</Italian>
 		<Spanish>Tracia</Spanish>
-		<Portuguese>Tr&#225;cia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_83</Tag>
@@ -1142,7 +1016,6 @@
 		<German>Thessalien</German>
 		<Italian>Tessaglia</Italian>
 		<Spanish>Tesalia</Spanish>
-		<Portuguese>Tess&#225;lia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_84</Tag>
@@ -1151,7 +1024,6 @@
 		<German>Makedonien</German>
 		<Italian>Macedonia</Italian>
 		<Spanish>Macedonia</Spanish>
-		<Portuguese>Maced&#244;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_85</Tag>
@@ -1160,7 +1032,6 @@
 		<German>Serbien</German>
 		<Italian>Serbia</Italian>
 		<Spanish>Serbia</Spanish>
-		<Portuguese>S&#233;rvia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_86</Tag>
@@ -1169,7 +1040,6 @@
 		<German>Bosnien</German>
 		<Italian>Bosnia</Italian>
 		<Spanish>Bosnia</Spanish>
-		<Portuguese>B&#243;snia</Portuguese>
 	</TEXT>
 	<TEXT> <!-- Currently unused -->
 		<Tag>TXT_KEY_PROVINCE_NAME_86_2</Tag>
@@ -1178,7 +1048,6 @@
 		<German>Kroatien</German>
 		<Italian>Croazia</Italian>
 		<Spanish>Croacia</Spanish>
-		<Portuguese>Cro&#225;cia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_87</Tag>
@@ -1187,7 +1056,6 @@
 		<German>Epirus</German>
 		<Italian>Epiro</Italian>
 		<Spanish>Epiro</Spanish>
-		<Portuguese>&#201;piro</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_88</Tag>
@@ -1196,7 +1064,6 @@
 		<German>Morea</German>
 		<Italian>Morea</Italian>
 		<Spanish>Morea</Spanish>
-		<Portuguese>Moreia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_89</Tag>
@@ -1205,7 +1072,6 @@
 		<German>Walachei</German>
 		<Italian>Valacchia</Italian>
 		<Spanish>Valaquia</Spanish>
-		<Portuguese>Val&#225;quia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_90</Tag>
@@ -1214,7 +1080,6 @@
 		<German>Jerusalem</German>
 		<Italian>Gerusalemme</Italian>
 		<Spanish>Jerusal&#233;n</Spanish>
-		<Portuguese>Jerusal&#233;m</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_91</Tag>
@@ -1223,7 +1088,6 @@
 		<German>Paphlagonien</German>
 		<Italian>Paflagonia</Italian>
 		<Spanish>Paflagonia</Spanish>
-		<Portuguese>Paflag&#244;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_92</Tag>
@@ -1232,7 +1096,6 @@
 		<German>Opsikion</German>
 		<Italian>Opsikion</Italian>
 		<Spanish>Opsikion</Spanish>
-		<Portuguese>Opsikion</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_93</Tag>
@@ -1241,7 +1104,6 @@
 		<German>Thrakesion</German>
 		<Italian>Tracesi</Italian>
 		<Spanish>Tracesianos</Spanish>
-		<Portuguese>Thrakesion</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_94</Tag>
@@ -1250,7 +1112,6 @@
 		<German>Kilikien</German>
 		<Italian>Cilicia</Italian>
 		<Spanish>Cilicia</Spanish>
-		<Portuguese>Cil&#237;cia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_95</Tag>
@@ -1259,7 +1120,6 @@
 		<German>Anatolikon</German>
 		<Italian>Anatolici</Italian>
 		<Spanish>Anat&#243;licos</Spanish>
-		<Portuguese>Anat&#243;lico</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_96</Tag>
@@ -1268,7 +1128,6 @@
 		<German>Armeniakon</German>
 		<Italian>Armeniaci</Italian>
 		<Spanish>Armen&#237;acos</Spanish>
-		<Portuguese>Armeniakon</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_97</Tag>
@@ -1277,7 +1136,6 @@
 		<German>Charsianon</German>
 		<Italian>Charsianon</Italian>
 		<Spanish>Carsiano</Spanish>
-		<Portuguese>Charsianon</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_98</Tag>
@@ -1286,7 +1144,6 @@
 		<German>Colonea</German>
 		<Italian>Colonea</Italian>
 		<Spanish>Colonea</Spanish>
-		<Portuguese>Colonea</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_99</Tag>
@@ -1295,7 +1152,6 @@
 		<German>Antiochia</German>
 		<Italian>Antiochia</Italian>
 		<Spanish>Antioqu&#237;a</Spanish>
-		<Portuguese>Antioquia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_100</Tag>
@@ -1304,7 +1160,6 @@
 		<German>Syrien</German>
 		<Italian>Siria</Italian>
 		<Spanish>Siria</Spanish>
-		<Portuguese>S&#237;ria</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_101</Tag>
@@ -1313,7 +1168,6 @@
 		<German>Libanon</German>
 		<Italian>Libano</Italian>
 		<Spanish>L&#237;bano</Spanish>
-		<Portuguese>L&#237;bano</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_102</Tag>
@@ -1322,7 +1176,6 @@
 		<German>Arabien</German>
 		<Italian>Arabia</Italian>
 		<Spanish>Arabia</Spanish>
-		<Portuguese>Ar&#225;bia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_103</Tag>
@@ -1331,7 +1184,6 @@
 		<German>&#196;gypten</German>
 		<Italian>Egitto</Italian>
 		<Spanish>Egipto</Spanish>
-		<Portuguese>Egito</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_104</Tag>
@@ -1340,7 +1192,6 @@
 		<German>Kyrenaika</German>
 		<Italian>Cirenaica</Italian>
 		<Spanish>Cirenaica</Spanish>
-		<Portuguese>Cirenaica</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_105</Tag>
@@ -1349,7 +1200,6 @@
 		<German>Tripolitanien</German>
 		<Italian>Tripolitania</Italian>
 		<Spanish>Tripolitania</Spanish>
-		<Portuguese>Tripolit&#226;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_106</Tag>
@@ -1358,7 +1208,6 @@
 		<German>Ifrikija</German>
 		<Italian>Ifriqiya</Italian>
 		<Spanish>Ifriqiya</Spanish>
-		<Portuguese>Ifriqiya</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_107</Tag>
@@ -1367,7 +1216,6 @@
 		<German>Algier</German>
 		<Italian>Algeri</Italian>
 		<Spanish>Argel</Spanish>
-		<Portuguese>Argel</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_108</Tag>
@@ -1376,7 +1224,6 @@
 		<German>T&#233;touan</German>
 		<Italian>Tetuan</Italian>
 		<Spanish>Tetu&#225;n</Spanish>
-		<Portuguese>Tetu&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_109</Tag>
@@ -1385,7 +1232,6 @@
 		<German>Oran</German>
 		<Italian>Orano</Italian>
 		<Spanish>Or&#225;n</Spanish>
-		<Portuguese>Or&#227;</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_110</Tag>
@@ -1394,7 +1240,6 @@
 		<German>Sizilien</German>
 		<Italian>Sicilia</Italian>
 		<Spanish>Sicilia</Spanish>
-		<Portuguese>Sic&#237;lia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_111</Tag>
@@ -1403,7 +1248,6 @@
 		<German>Kreta</German>
 		<Italian>Creta</Italian>
 		<Spanish>Creta</Spanish>
-		<Portuguese>Creta</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_112</Tag>
@@ -1412,7 +1256,6 @@
 		<German>Zypern</German>
 		<Italian>Cipro</Italian>
 		<Spanish>Chipre</Spanish>
-		<Portuguese>Chipre</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_113</Tag>
@@ -1421,7 +1264,6 @@
 		<German>Rhodos</German>
 		<Italian>Rodi</Italian>
 		<Spanish>Rodas</Spanish>
-		<Portuguese>Rodes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_114</Tag>
@@ -1430,7 +1272,6 @@
 		<German>Korsika</German>
 		<Italian>Corsica</Italian>
 		<Spanish>C&#243;rcega</Spanish>
-		<Portuguese>C&#243;rsega</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_115</Tag>
@@ -1439,7 +1280,6 @@
 		<German>Sardinien</German>
 		<Italian>Sardegna</Italian>
 		<Spanish>Cerde&#241;a</Spanish>
-		<Portuguese>Sardenha</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_116</Tag>
@@ -1448,7 +1288,6 @@
 		<German>Balearen</German>
 		<Italian>Baleari</Italian>
 		<Spanish>Baleares</Spanish>
-		<Portuguese>Baleares</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_117</Tag>
@@ -1457,7 +1296,6 @@
 		<German>Kanaren</German>
 		<Italian>Canarie</Italian>
 		<Spanish>Canarias</Spanish>
-		<Portuguese>Can&#225;rias</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_118</Tag>
@@ -1466,7 +1304,6 @@
 		<German>Azoren</German>
 		<Italian>Azzorre</Italian>
 		<Spanish>Azores</Spanish>
-		<Portuguese>A&#231;ores</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_119</Tag>
@@ -1475,7 +1312,6 @@
 		<German>Marokko</German>
 		<Italian>Marocco</Italian>
 		<Spanish>Marruecos</Spanish>
-		<Portuguese>Marrocos</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_120</Tag>
@@ -1484,7 +1320,6 @@
 		<German>Moldawien</German>
 		<Italian>Moldavia</Italian>
 		<Spanish>Moldavia</Spanish>
-		<Portuguese>Mold&#225;via</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_121</Tag>
@@ -1493,7 +1328,6 @@
 		<German>Krim</German>
 		<Italian>Crimea</Italian>
 		<Spanish>Crimea</Spanish>
-		<Portuguese>Crimeia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_122</Tag>
@@ -1502,7 +1336,6 @@
 		<German>Nowgorod</German>
 		<Italian>Novgorod</Italian>
 		<Spanish>N&#243;vgorod</Spanish>
-		<Portuguese>Novgorod</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_123</Tag>
@@ -1511,7 +1344,6 @@
 		<German>Kuban</German>
 		<Italian>Kuban</Italian>
 		<Spanish>Kub&#225;n</Spanish>
-		<Portuguese>Kuban</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_124</Tag>
@@ -1520,7 +1352,6 @@
 		<German>Saporischschja</German>
 		<Italian>Zaporizzja</Italian>
 		<Spanish>Zaporiyia</Spanish>
-		<Portuguese>Zaporizhia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_125</Tag>
@@ -1529,7 +1360,6 @@
 		<German>Rostow</German>
 		<Italian>Rostov</Italian>
 		<Spanish>Rostov</Spanish>
-		<Portuguese>Rostov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_126</Tag>
@@ -1538,7 +1368,6 @@
 		<German>Moskau</German>
 		<Italian>Mosca</Italian>
 		<Spanish>Mosc&#250;</Spanish>
-		<Portuguese>Moscou</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_127</Tag>
@@ -1547,7 +1376,6 @@
 		<German>Wologda</German>
 		<Italian>Vologda</Italian>
 		<Spanish>V&#243;logda</Spanish>
-		<Portuguese>Vologda</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_128</Tag>
@@ -1556,7 +1384,6 @@
 		<German>Smolensk</German>
 		<Italian>Smolensk</Italian>
 		<Spanish>Smolensk</Spanish>
-		<Portuguese>Smolensk</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_129</Tag>
@@ -1565,7 +1392,6 @@
 		<German>Polazk</German>
 		<Italian>Polack</Italian>
 		<Spanish>P&#243;latsk</Spanish>
-		<Portuguese>Polatsk</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_130</Tag>
@@ -1574,7 +1400,6 @@
 		<German>Murom</German>
 		<Italian>Murom</Italian>
 		<Spanish>M&#250;rom</Spanish>
-		<Portuguese>Murom</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_131</Tag>
@@ -1583,7 +1408,6 @@
 		<German>Tschernigov</German>
 		<Italian>Chernihiv</Italian>
 		<Spanish>Chern&#237;gov</Spanish>
-		<Portuguese>Chernigov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_132</Tag>
@@ -1592,7 +1416,6 @@
 		<German>Pereyaslawl</German>
 		<Italian>Perejaslav</Italian>
 		<Spanish>Perey&#225;slav</Spanish>
-		<Portuguese>Pereyaslavl</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_133</Tag>
@@ -1601,7 +1424,6 @@
 		<German>Sloboda</German>
 		<Italian>Sloboda</Italian>
 		<Spanish>Sloboda</Spanish>
-		<Portuguese>Sloboda</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_134</Tag>
@@ -1610,7 +1432,6 @@
 		<German>Donez</German>
 		<Italian>Donec</Italian>
 		<Spanish>Donets</Spanish>
-		<Portuguese>Donets</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_135</Tag>
@@ -1619,7 +1440,6 @@
 		<German>Kiew</German>
 		<Italian>Kiev</Italian>
 		<Spanish>Kiev</Spanish>
-		<Portuguese>Kiev</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_136</Tag>
@@ -1628,7 +1448,6 @@
 		<German>Podolien</German>
 		<Italian>Podolia</Italian>
 		<Spanish>Podolia</Spanish>
-		<Portuguese>Pod&#243;lia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_137</Tag>
@@ -1637,7 +1456,6 @@
 		<German>Minsk</German>
 		<Italian>Minsk</Italian>
 		<Spanish>Minsk</Spanish>
-		<Portuguese>Minsk</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_138</Tag>
@@ -1646,7 +1464,6 @@
 		<German>Brest</German>
 		<Italian>Brest</Italian>
 		<Spanish>Brest</Spanish>
-		<Portuguese>Brest</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_139</Tag>
@@ -1655,7 +1472,6 @@
 		<German>Simbirsk</German>
 		<Italian>Simbirsk</Italian>
 		<Spanish>Simbirsk</Spanish>
-		<Portuguese>Simbirsk</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_140</Tag>
@@ -1664,7 +1480,6 @@
 		<German>Nischni Nowgorod</German>
 		<Italian>Niznij Novgorod</Italian>
 		<Spanish>Nizhni N&#243;vgorod</Spanish>
-		<Portuguese>N&#237;jni Novgorod</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_141</Tag>
@@ -1673,7 +1488,6 @@
 		<German>Karelien</German>
 		<Italian>Carelia</Italian>
 		<Spanish>Carelia</Spanish>
-		<Portuguese>Car&#233;lia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_142</Tag>
@@ -1682,7 +1496,6 @@
 		<German>Wolhynien</German>
 		<Italian>Volinia</Italian>
 		<Spanish>Volinia</Spanish>
-		<Portuguese>Vol&#237;nia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_143</Tag>
@@ -1691,7 +1504,6 @@
 		<German>Sahara</German>
 		<Italian>Sahara</Italian>
 		<Spanish>Sahara</Spanish>
-		<Portuguese>Sahara</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_144</Tag>
@@ -1700,7 +1512,6 @@
 		<German>Thessaloniki</German>
 		<Italian>Salonicco</Italian>
 		<Spanish>Sal&#243;nica</Spanish>
-		<Portuguese>Tessalonica</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_145</Tag>
@@ -1709,7 +1520,6 @@
 		<German>Marrakesch</German>
 		<Italian>Marrakech</Italian>
 		<Spanish>Marrakech</Spanish>
-		<Portuguese>Marrakech</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_146</Tag>
@@ -1718,7 +1528,6 @@
 		<German>Madeira</German>
 		<Italian>Madera</Italian>
 		<Spanish>Madeira</Spanish>
-		<Portuguese>Madeira</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_147</Tag>
@@ -1727,7 +1536,6 @@
 		<German>Malta</German>
 		<Italian>Malta</Italian>
 		<Spanish>Malta</Spanish>
-		<Portuguese>Malta</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_148</Tag>
@@ -1736,7 +1544,6 @@
 		<German>F&#232;s</German>
 		<Italian>F&#232;s</Italian>
 		<Spanish>Fez</Spanish>
-		<Portuguese>Fez</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROVINCE_NAME_149</Tag>
@@ -1745,7 +1552,6 @@
 		<German>Picardie</German>
 		<Italian>Piccardia</Italian>
 		<Spanish>Picard&#237;a</Spanish>
-		<Portuguese>Picardia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPAWN_ZONE_CIV</Tag>
@@ -1754,7 +1560,6 @@
 		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Wiege:[SPACE][COLOR_REVERT]%s1 (%d2)</German>
 		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Culla:[SPACE][COLOR_REVERT]%s1 (%d2)</Italian>
 		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Cuna:[SPACE][COLOR_REVERT]%s1 (%d2)</Spanish>
-		<Portuguese>[COLOR_PLAYER_DARK_GRAY_TEXT]Spawn zone:[SPACE][COLOR_REVERT]%s1 (%d2)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPAWN_ZONE_CIV_BORN</Tag>
@@ -1763,7 +1568,6 @@
 		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Wiege:[SPACE][COLOR_REVERT]%s1 (%d2, bereits entstanden)</German>
 		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Culla:[SPACE][COLOR_REVERT]%s1 (%d2, gi&#224; nata)</Italian>
 		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Cuna:[SPACE][COLOR_REVERT]%s1 (%d2, ya nacida)</Spanish>
-		<Portuguese>[COLOR_PLAYER_DARK_GRAY_TEXT]Spawn zone:[SPACE][COLOR_REVERT]%s1 (%d2, already born)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_RESPAWN_ZONE_CIV</Tag>
@@ -1772,6 +1576,5 @@
 		<German>[COLOR_PLAYER_DARK_GRAY_TEXT]Land der Wiedergeburt:[SPACE][COLOR_REVERT]%s1</German>
 		<Italian>[COLOR_PLAYER_DARK_GRAY_TEXT]Terra di rinascita:[SPACE][COLOR_REVERT]%s1</Italian>
 		<Spanish>[COLOR_PLAYER_DARK_GRAY_TEXT]Tierra de renacimiento:[SPACE][COLOR_REVERT]%s1</Spanish>
-		<Portuguese>[COLOR_PLAYER_DARK_GRAY_TEXT]Respawn zone:[SPACE][COLOR_REVERT]%s1</Portuguese>
 	</TEXT>
 </Civ4GameText>

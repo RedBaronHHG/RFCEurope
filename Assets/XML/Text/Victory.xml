@@ -24,11 +24,6 @@
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</Spanish>
-		<Portuguese>
-			<Text>Hist&#243;rica</Text>
-			<Gender>Female</Gender>
-			<Plural>0</Plural>
-		</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GOALS</Tag>
@@ -37,7 +32,6 @@
 		<German>Historische Siegbedingungen</German>
 		<Italian>Obiettivi per le vittorie storiche</Italian>
 		<Spanish>Objetivos de la victoria hist&#243;rica</Spanish>
-		<Portuguese>Objetivos da Vit&#243;ria Hist&#243;rica</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ICON_BULLET</Tag>
@@ -46,7 +40,6 @@
 		<German>[ICON_BULLET]</German>
 		<Italian>[ICON_BULLET]</Italian>
 		<Spanish>[ICON_BULLET]</Spanish>
-		<Portuguese>[ICON_BULLET]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_VICTORY_SCREEN_ACCOMPLISHED</Tag>
@@ -55,7 +48,6 @@
 		<German>Ziel erf&#252;llt!</German>
 		<Italian>Obiettivo raggiunto!</Italian>
 		<Spanish>&#161;Objetivo cumplido!</Spanish>
-		<Portuguese>Goal accomplished!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_VICTORY_SCREEN_FAILED</Tag>
@@ -64,7 +56,6 @@
 		<German>Ziel verfehlt!</German>
 		<Italian>Obiettivo fallito!</Italian>
 		<Spanish>&#161;Objetivo fallido!</Spanish>
-		<Portuguese>Goal Failed!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_VICTORY_SCREEN_YES</Tag>
@@ -73,7 +64,6 @@
 		<German>JA</German>
 		<Italian>S&#204;</Italian>
 		<Spanish>S&#205;</Spanish>
-		<Portuguese>SIM</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_VICTORY_SCREEN_NO</Tag>
@@ -82,7 +72,6 @@
 		<German>NEIN</German>
 		<Italian>NO</Italian>
 		<Spanish>NO</Spanish>
-		<Portuguese>N&#195;O</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_VICTORY_SCREEN_NOTYET</Tag>
@@ -91,7 +80,6 @@
 		<German>Noch nicht</German>
 		<Italian>Non ancora</Italian>
 		<Spanish>A&#250;n no</Spanish>
-		<Portuguese>Ainda n&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_VICTORY_INTERMEDIATE</Tag>
@@ -100,7 +88,6 @@
 		<German>Wir haben 2 von 3 Historischen Siegbedingungen erf&#252;llt. In unserer Hauptstadt wurde ein Triumphbogen erbaut.</German>
 		<Italian>Abbiamo raggiunto 2 obiettivi storici su 3. &#200; stato costruito un arco di trionfo nella nostra capitale</Italian>
 		<Spanish>Hemos conseguido 2 de los 3 objetivos hist&#243;ricos. Se ha erigido un Arco de Triunfo en nuestra capital</Spanish>
-		<Portuguese>N&#243;s cumprimos 2 dos 3 Objetivos Hist&#243;ricos. Um Arco do Triunfo foi erguido em nossa capital</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_VICTORY_RIVAL_CIVS</Tag>
@@ -109,7 +96,6 @@
 		<German>Einige Rivalen sind neidisch auf unsere Erfolge und verb&#252;nden sich gegen uns!</German>
 		<Italian>Alcuni dei nostri rivali invidiano i nostri successi e si alleano contro di noi!</Italian>
 		<Spanish>&#161;Algunos de nuestros rivales envidian nuestros logros y se al&#237;an contra nosotros!</Spanish>
-		<Portuguese>Some of our rivals envy our accomplishments, and they are ganging up on us!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_VICTORY_ACCOMPLISHED</Tag>
@@ -118,7 +104,6 @@
 		<German>Erreichte historische Siegbedingungen:</German>
 		<Italian>Obiettivi storici raggiunti:</Italian>
 		<Spanish>Objetivos hist&#243;ricos conseguidos:</Spanish>
-		<Portuguese>Objetivos hist&#243;ricos cumpridos:</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_VICTORY_UHV_GOAL_WON</Tag>
@@ -127,7 +112,6 @@
 		<German>Freut Euch! Das %s1 Ziel f&#252;r Euren historischen Sieg wurde erreicht!</German>
 		<Italian>Esulta! Il %s1 obiettivo della tua vittoria storica &#232; stato raggiunto!</Italian>
 		<Spanish>&#161;Al&#233;grate! &#161;Has cumplido el %s1 objetivo de tu victoria hist&#243;rica!</Spanish>
-		<Portuguese>Rejoice! The %s1 goal of your Historical Victory has been accomplished!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_VICTORY_UHV_GOAL_LOST</Tag>
@@ -136,7 +120,6 @@
 		<German>Ungl&#252;cklicherweise habt Ihr das %s1 Ziel f&#252;r Euren historischen Sieg verfehlt!</German>
 		<Italian>Purtroppo hai fallito il %s1 obiettivo della tua vittoria storica!</Italian>
 		<Spanish>&#161;Por desgracia, has fallado el %s1 objetivo de tu victoria hist&#243;rica!</Spanish>
-		<Portuguese>Unfortunately you have failed the %s1 goal of your Historical Victory!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MIN_LATITUDE</Tag>
@@ -145,7 +128,6 @@
 		<German>[COLOR_WARNING_TEXT]Wird bei Erf&#252;llung von 2 von 3 Historischen Siegbedingungen automatisch erbaut[COLOR_REVERT]</German>
 		<Italian>[COLOR_WARNING_TEXT]Viene automaticamente costruito al raggiungimento di 2 obiettivi storici su 3[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_WARNING_TEXT]Se construye autom&#225;ticamente tras la consecuci&#243;n de 2 de los 3 objetivos hist&#243;ricos[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_WARNING_TEXT]&#201; automaticamente constru&#237;do na sua capital quando voc&#234; cumpre 2 dos 3 Objetivos Hist&#243;ricos[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BYZ1</Tag>
@@ -154,7 +136,6 @@
 		<German>[COLOR_YELLOW]Justinians Bestrebungen:[COLOR_REVERT] Besitzt 632 n.Chr. mindestens 6 St&#228;dte in Italien, Dalmatien, Sizilien, Sardinien, Korsika und Nordafrika.</German>
 		<Italian>[COLOR_YELLOW]Le ambizioni di Giustiniano:[COLOR_REVERT] Possiedi nel 632 d.C. almeno 6 citt&#224; in Italia, Dalmazia, Sicilia, Sardegna, Corsica e Nordafrica.</Italian>
 		<Spanish>[COLOR_YELLOW]Las ambiciones de Justiniano:[COLOR_REVERT] Posee en 632 d.C. al menos 6 ciudades en Italia, Dalmacia, Sicilia, Cerde&#241;a, C&#243;rcega y el norte de &#193;frica.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Justinian's Ambitions:[COLOR_REVERT] Own at least 6 cities in Italy, Dalmatia, Sicily, Sardinia, Corsica and North Africa in 632AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BYZ1_1200AD</Tag>
@@ -163,7 +144,6 @@
 		<German>[COLOR_YELLOW]Die palaiologische Renaissance:[COLOR_REVERT] Beginnt bis 1347 n.Chr. ein Goldenes Zeitalter.</German>
 		<Italian>[COLOR_YELLOW]La rinascenza paleologa:[COLOR_REVERT] Inizia un'et&#224; dell'oro entro il 1347 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El renacimiento pale&#243;logo:[COLOR_REVERT] Inicia una edad de oro antes de 1347 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Palaiologan Renaissance:[COLOR_REVERT] Start a golden age by 1347AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BYZ2</Tag>
@@ -172,7 +152,6 @@
 		<German>[COLOR_YELLOW]Wiederbelebung des r&#246;mischen Glanzes:[COLOR_REVERT] Kontrolliert 1282 n.Chr. den Balkan, Anatolien und Antiochia.</German>
 		<Italian>[COLOR_YELLOW]Rivivere la gloria romana:[COLOR_REVERT] Controlla nel 1282 d.C. i Balcani, l'Anatolia e Antiochia.</Italian>
 		<Spanish>[COLOR_YELLOW]Revivir la gloria romana:[COLOR_REVERT] Controla en 1282 d.C. los Balcanes, Anatolia y Antioqu&#237;a.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Reliving the Roman Glory:[COLOR_REVERT] Control the Balkans, Anatolia and Antioch in 1282AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BYZ2_1200AD</Tag>
@@ -181,7 +160,6 @@
 		<German>[COLOR_YELLOW]Wiederbelebung des r&#246;mischen Glanzes:[COLOR_REVERT] Kontrolliert 1282 n.Chr. Konstantinopel, Thrakien, Thessaloniki, Thessalien und Anatolien.</German>
 		<Italian>[COLOR_YELLOW]Rivivere la gloria romana:[COLOR_REVERT] Controlla nel 1282 d.C. Costantinopoli, la Tracia, Salonicco, la Tessaglia e l'Anatolia.</Italian>
 		<Spanish>[COLOR_YELLOW]Revivir la gloria romana:[COLOR_REVERT] Controla en 1282 d.C. Constantinopla, Tracia, Sal&#243;nica, Tesalia y Anatolia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Reliving the Roman Glory:[COLOR_REVERT] Control Constantinople, Thrace, Thessaloniki, Thessaly and Anatolia in 1282AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BYZ3</Tag>
@@ -190,7 +168,6 @@
 		<German>[COLOR_YELLOW]Das Zweite Rom:[COLOR_REVERT] Macht Konstantinopel 1453 n.Chr. zur gr&#246;&#223;ten und kulturreichsten Stadt und Euer Reich zum reichsten der Welt.</German>
 		<Italian>[COLOR_YELLOW]La seconda Roma:[COLOR_REVERT] Fai di Costantinopoli la citt&#224; pi&#249; grande e pi&#249; colta e del tuo impero il pi&#249; ricco del mondo nel 1453 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]La segunda Roma:[COLOR_REVERT] Haz de Constantinopla la ciudad m&#225;s grande y m&#225;s culta, y de tu imperio el m&#225;s rico del mundo en 1453 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Second Rome:[COLOR_REVERT] Make Constantinople the largest and most cultured city while being the richest empire in the world in 1453AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BUL1</Tag>
@@ -199,7 +176,6 @@
 		<German>[COLOR_YELLOW]Bulgarien an Drei Meeren:[COLOR_REVERT] Kontrolliert bis 917 n.Chr. M&#246;sien, Thrakien, Konstantinopel, Makedonien, Serbien und Arberia.</German>
 		<Italian>[COLOR_YELLOW]La Bulgaria dei tre mari:[COLOR_REVERT] Controlla entro il 917 d.C. la Mesia, la Tracia, Costantinopoli, la Macedonia, la Serbia e l'Arberia.</Italian>
 		<Spanish>[COLOR_YELLOW]Bulgaria en tres mares:[COLOR_REVERT] Controla antes de 917 d.C. Mesia, Tracia, Constantinopla, Macedonia, Serbia y Arberia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Bulgaria on Three Seas:[COLOR_REVERT] Control Moesia, Thrace, Constantinople, Macedonia, Serbia and Arberia by 917AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BUL1_1200AD</Tag>
@@ -208,7 +184,6 @@
 		<German>[COLOR_YELLOW]Herr &#252;ber Thrakien:[COLOR_REVERT] Kontrolliert Thrakien bis 1304 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]Signore della Tracia:[COLOR_REVERT] Controlla la Tracia entro il 1304 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]Se&#241;or de Tracia:[COLOR_REVERT] Controla Tracia antes de 1304 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Lord of Thrace:[COLOR_REVERT] Control Thrace by 1304AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BUL2</Tag>
@@ -217,7 +192,6 @@
 		<German>[COLOR_YELLOW]Der Beginn der Renaissance:[COLOR_REVERT] Sammelt mindestens 100 orthodoxe Glaubenspunkte bis 1259 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]L'inizio del Rinascimento:[COLOR_REVERT] Accumula almeno 100 punti fede ortodossi entro il 1259 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El comienzo del Renacimiento:[COLOR_REVERT] Acumula al menos 100 puntos de fe ortodoxa antes de 1259 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]O Come&#231;o da Renascen&#231;a:[COLOR_REVERT] Acumule pelo menos 100 Pontos de F&#233; Ortodoxa at&#233; 1259DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BUL2_1200AD</Tag>
@@ -226,7 +200,6 @@
 		<German>[COLOR_YELLOW]Die Tarnovoer Schule:[COLOR_REVERT] Baut bis 1350 n.Chr. eine orthodoxe Kathedrale in Tarnovo.</German>
 		<Italian>[COLOR_YELLOW]La scuola di Tarnovo:[COLOR_REVERT] Costruisci una cattedrale ortodossa a Tarnovo entro il 1350 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]La escuela de Tarnovo:[COLOR_REVERT] Construye una catedral ortodoxa en Tarnovo antes de 1350 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Tarnovo School:[COLOR_REVERT] Build an Orthodox Cathedral in Tarnovo by 1350AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BUL3</Tag>
@@ -235,7 +208,6 @@
 		<German>[COLOR_YELLOW]Nicht einmal die V&#246;gel k&#246;nnen hindurchfliegen:[COLOR_REVERT] Verliert keine Stadt an die Barbaren, die Mongolen, die Byzantiner oder die Osmanen vor 1396 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]Neanche gli uccelli possono passare:[COLOR_REVERT] Non perdere nessuna citt&#224; contro i barbari, i mongoli, i bizantini o gli ottomani prima del 1396 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]Ni siquiera los p&#225;jaros pueden pasar:[COLOR_REVERT] No pierdas ninguna ciudad ante los b&#225;rbaros, los mongoles, los bizantinos o los otomanos antes de 1396 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Nem Mesmo os P&#225;ssaros Conseguem Passar:[COLOR_REVERT] N&#227;o perca cidades para os b&#225;rbaros (Mong&#243;is), Bizantinos, ou Otomanos antes de 1396DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_FRA1</Tag>
@@ -244,7 +216,6 @@
 		<German>[COLOR_YELLOW]Imperium des Westens:[COLOR_REVERT] Kontrolliert bis 840 n.Chr. das Frankenreich, das Langobardenreich, Schwaben, Sachsen und die Spanische Mark.</German>
 		<Italian>[COLOR_YELLOW]L'Impero d'Occidente:[COLOR_REVERT] Controlla entro l'840 d.C. il regno franco, il regno longobardo, la Svevia, la Sassonia e la Marca di Spagna.</Italian>
 		<Spanish>[COLOR_YELLOW]El Imperio de Occidente:[COLOR_REVERT] Controla antes de 840 d.C. el reino franco, el reino lombardo, Suabia, Sajonia y la Marca Hisp&#225;nica.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Empire of the West:[COLOR_REVERT] Control the Frankish realm, the Lombard kingdom, Swabia, Saxony and the Spanish March by 840AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_FRA1_1200AD</Tag>
@@ -253,7 +224,6 @@
 		<German>[COLOR_YELLOW]Der Hundertj&#228;hrige Krieg:[COLOR_REVERT] Kontrolliert 1453 n.Chr. alle von England beanspruchten Provinzen in Frankreich.</German>
 		<Italian>[COLOR_YELLOW]La guerra dei Cent'anni:[COLOR_REVERT] Controlla nel 1453 d.C. tutte le province della Francia rivendicate dall'Inghilterra.</Italian>
 		<Spanish>[COLOR_YELLOW]La guerra de los Cien A&#241;os:[COLOR_REVERT] Controla en 1453 d.C. todas las provincias de Francia reclamadas por Inglaterra.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Hundred Years' War:[COLOR_REVERT] Control all provinces in France claimed by England in 1453AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_FRA2</Tag>
@@ -262,7 +232,6 @@
 		<German>[COLOR_YELLOW]Imperium des Heiligen Landes:[COLOR_REVERT] Kontrolliert 1291 n.Chr. Jerusalem.</German>
 		<Italian>[COLOR_YELLOW]L'Impero di Terrasanta:[COLOR_REVERT] Controlla Gerusalemme nel 1291 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El Imperio de Tierra Santa:[COLOR_REVERT] Controla Jerusal&#233;n en 1291 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Imp&#233;rio da Terra Santa:[COLOR_REVERT] Controle Jerusal&#233;m em 1291DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_FRA3</Tag>
@@ -271,7 +240,6 @@
 		<German>[COLOR_YELLOW]Imperium der Welt:[COLOR_REVERT] Gr&#252;ndet 5 Kolonien.</German>
 		<Italian>[COLOR_YELLOW]L'Impero del mondo:[COLOR_REVERT] Fonda 5 colonie.</Italian>
 		<Spanish>[COLOR_YELLOW]El Imperio del mundo:[COLOR_REVERT] Funda 5 colonias.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Imp&#233;rio do Mundo:[COLOR_REVERT] Construa 5 Projetos Coloniais.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BUR1</Tag>
@@ -280,7 +248,6 @@
 		<German>[COLOR_YELLOW]Die Burgundische Lebensart:[COLOR_REVERT] Produziert 12000 [ICON_CULTURE] in Euren St&#228;dten bis 1336 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]Lo stile di vita borgognone:[COLOR_REVERT] Produci 12000 [ICON_CULTURE] nelle tue citt&#224; entro il 1336 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El estilo de vida borgo&#241;&#243;n:[COLOR_REVERT] Produce 12000 [ICON_CULTURE] en tus ciudades antes de 1336 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Estilo de vida Burg&#250;ndio:[COLOR_REVERT] Produza 12.000 pontos de cultura at&#233; 1336DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BUR2</Tag>
@@ -289,7 +256,6 @@
 		<German>[COLOR_YELLOW]Das K&#246;nigreich Burgund:[COLOR_REVERT] Kontrolliert 1376 n.Chr. die burgundischen Lande von Flandern bis zur Provence.</German>
 		<Italian>[COLOR_YELLOW]Il regno di Borgogna:[COLOR_REVERT] Controlla nel 1376 d.C. le terre borgognone, dalle Fiandre alla Provenza.</Italian>
 		<Spanish>[COLOR_YELLOW]El reino de Borgo&#241;a:[COLOR_REVERT] Controla en 1376 d.C. las tierras borgo&#241;onas, de Flandes a Provenza.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Kingdom of Burgundy:[COLOR_REVERT] Control the Burgundian lands from Flanders to Provence in 1376AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BUR3</Tag>
@@ -298,7 +264,6 @@
 		<German>[COLOR_YELLOW]Die Macht im Westen:[COLOR_REVERT] Erreicht 1473 n.Chr. eine h&#246;here Punktzahl als Frankreich, England und das Heilige R&#246;mische Reich.</German>
 		<Italian>[COLOR_YELLOW]La potenza dell'Occidente:[COLOR_REVERT] Abbi nel 1473 d.C. un punteggio pi&#249; alto di Francia, Inghilterra e Sacro Romano Impero.</Italian>
 		<Spanish>[COLOR_YELLOW]La potencia de Occidente:[COLOR_REVERT] Ten en 1473 d.C. una puntuaci&#243;n m&#225;s alta que Francia, Inglaterra y el Sacro Imperio Romano.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A Pot&#234;ncia Ocidental:[COLOR_REVERT] Tenha uma coloca&#231;&#227;o (score) melhor que Fran&#231;a, Inglaterra e Alemanha em 1473DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ARA1</Tag>
@@ -307,7 +272,6 @@
 		<German>[COLOR_YELLOW]Das Schwert des Islam:[COLOR_REVERT] Kontrolliert 850 n.Chr. Arabien, die Levante, &#196;gypten, den Maghreb, Zypern, Kreta und Sizilien.</German>
 		<Italian>[COLOR_YELLOW]La spada dell'Islam:[COLOR_REVERT] Controlla nell'850 d.C. l'Arabia, il Levante, l'Egitto, il Maghreb, Cipro, Creta e la Sicilia.</Italian>
 		<Spanish>[COLOR_YELLOW]La espada del islam:[COLOR_REVERT] Controla en 850 d.C. Arabia, el Levante, Egipto, el Magreb, Chipre, Creta y Sicilia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Sword of Islam:[COLOR_REVERT] Control Arabia, the Levant, Egypt, the Maghreb, Cyprus, Crete and Sicily in 850AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ARA1_1200AD</Tag>
@@ -316,7 +280,6 @@
 		<German>[COLOR_YELLOW]Der Dschihad:[COLOR_REVERT] Vernichtet bis 1365 n.Chr. 25 Einheiten christlicher Zivilisationen.</German>
 		<Italian>[COLOR_YELLOW]La jihad:[COLOR_REVERT] Distruggi 25 unit&#224; di civilt&#224; cristiane entro il 1365 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]La yihad:[COLOR_REVERT] Destruye 25 unidades de civilizaciones cristianas antes de 1365 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Jihad:[COLOR_REVERT] Destroy 25 units of Christian civilizations by 1365AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ARA2</Tag>
@@ -325,7 +288,6 @@
 		<German>[COLOR_YELLOW]Das Haus des Islam:[COLOR_REVERT] Kontrolliert 1291 n.Chr. Arabien, die Levante und &#196;gypten als fortschrittlichste Zivilisation.</German>
 		<Italian>[COLOR_YELLOW]La casa dell'Islam:[COLOR_REVERT] Controlla nel 1291 d.C. l'Arabia, il Levante e l'Egitto essendo la civilt&#224; pi&#249; avanzata.</Italian>
 		<Spanish>[COLOR_YELLOW]La casa del islam:[COLOR_REVERT] Controla en 1291 d.C. Arabia, el Levante y Egipto siendo la civilizaci&#243;n m&#225;s avanzada.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The House of Islam:[COLOR_REVERT] Control Arabia, the Levant and Egypt in 1291AD while being the most advanced civilization.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ARA3</Tag>
@@ -334,7 +296,6 @@
 		<German>[COLOR_YELLOW]Die Welt des Islam:[COLOR_REVERT] Verbreitet den Islam unter mindestens 35% der Weltbev&#246;lkerung.</German>
 		<Italian>[COLOR_YELLOW]Il mondo dell'Islam:[COLOR_REVERT] Diffondi l'Islam ad almeno il 35% della popolazione mondiale.</Italian>
 		<Spanish>[COLOR_YELLOW]El mundo del islam:[COLOR_REVERT] Difunde el islam a al menos el 35% de la poblaci&#243;n mundial.</Spanish>
-		<Portuguese>[COLOR_YELLOW]O Mundo do Isl&#227;:[COLOR_REVERT] Espalhe o Isl&#227; para 35% da popula&#231;&#227;o total.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_COR1</Tag>
@@ -343,7 +304,6 @@
 		<German>[COLOR_YELLOW]Juwel der Welt:[COLOR_REVERT] Macht C&#243;rdoba 961 n.Chr. zur gr&#246;&#223;ten Stadt der Welt.</German>
 		<Italian>[COLOR_YELLOW]Gioiello del mondo:[COLOR_REVERT] Fai di Cordova la citt&#224; pi&#249; grande del mondo nel 961 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]Joya del mundo:[COLOR_REVERT] Haz de C&#243;rdoba la ciudad m&#225;s grande del mundo en 961 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A J&#243;ia do Mundo:[COLOR_REVERT] Fa&#231;a C&#243;rdoba ser a cidade mais populosa do mundo em 961DC</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_COR2</Tag>
@@ -352,7 +312,6 @@
 		<German>[COLOR_YELLOW]Die &#252;berragende Architektur der Mauren:[COLOR_REVERT] Errichtet die Alhambra, die G&#228;rten von Al-Andalus und die Mezquita bis 1309 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]Lo splendore dell'architettura moresca:[COLOR_REVERT] Costruisci l'Alhambra, i Giardini di al-Andalus e la Mezquita entro il 1309 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]La excelencia de la arquitectura morisca:[COLOR_REVERT] Construye la Alhambra, los Jardines de al-&#193;ndalus y la Mezquita antes de 1309 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A Arquiteture Superior Moura:[COLOR_REVERT] Construa Alhambra, os Jardins de Al-Andalus, e La Mezquita at&#233; 1309DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_COR3</Tag>
@@ -361,7 +320,6 @@
 		<German>[COLOR_YELLOW]Ummah von Iberien:[COLOR_REVERT] Sorgt daf&#252;r, dass 1492 n.Chr. der Islam in jeder Stadt der Iberischen Halbinsel vertreten ist.</German>
 		<Italian>[COLOR_YELLOW]L'umma d'Iberia:[COLOR_REVERT] Fai in modo che l'Islam sia presente in ogni citt&#224; della penisola iberica nel 1492 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]La umma de Iberia:[COLOR_REVERT] Aseg&#250;rate de que el islam est&#233; presente en cada ciudad de la pen&#237;nsula ib&#233;rica en 1492 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Ummah da Ib&#233;ria:[COLOR_REVERT] Garanta a presen&#231;a do Isl&#227; em todas cidades em Pen&#237;nsula Ib&#233;rica em 1492DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SPN1</Tag>
@@ -370,7 +328,6 @@
 		<German>[COLOR_YELLOW]Die Reconquista:[COLOR_REVERT] Sorgt daf&#252;r, dass 1492 n.Chr. jede Stadt der Iberischen Halbinsel, gleich wem sie geh&#246;rt, katholisch ist und keine andere Religion hat.</German>
 		<Italian>[COLOR_YELLOW]La Reconquista:[COLOR_REVERT] Fai in modo che nel 1492 d.C. ogni citt&#224; della penisola iberica, chiunque la possieda, sia cattolica e non abbia altre religioni.</Italian>
 		<Spanish>[COLOR_YELLOW]La Reconquista:[COLOR_REVERT] Aseg&#250;rate de que en 1492 d.C. cada ciudad de la pen&#237;nsula ib&#233;rica, sea de quien sea, es cat&#243;lica y no tiene ninguna otra religi&#243;n.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A Reconquista:[COLOR_REVERT] Fa&#231;a do Catolicismo a &#250;nica religi&#227;o presente na Pen&#237;nsula Ib&#233;rica, e espalhe o catolicismo para todas as cidades em Pen&#237;nsula Ib&#233;rica em 1492DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SPN2</Tag>
@@ -379,7 +336,6 @@
 		<German>[COLOR_YELLOW]Die Sonne geht in meinem Reich nicht unter:[COLOR_REVERT] Besitzt 1588 n.Chr. mindestens 3 Kolonien und mehr als jede andere Zivilisation.</German>
 		<Italian>[COLOR_YELLOW]Sul mio regno non tramonta mai il sole:[COLOR_REVERT] Possiedi nel 1588 d.C. almeno 3 colonie e pi&#249; di qualunque altra civilt&#224;.</Italian>
 		<Spanish>[COLOR_YELLOW]En mis dominios no se pone el sol:[COLOR_REVERT] Posee en 1588 d.C. al menos 3 colonias y m&#225;s que cualquier otra civilizaci&#243;n.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A Armada Espanhola:[COLOR_REVERT] Tenha mais col&#244;nias que qualquer outro em 1588DC (enquanto tem pelo menos 3).</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SPN3</Tag>
@@ -388,7 +344,6 @@
 		<German>[COLOR_YELLOW]Verteidiger des katholischen Europas:[COLOR_REVERT] Seid 1648 n.Chr. katholisch und sichert die katholische Dominanz bei Land und Bev&#246;lkerung.</German>
 		<Italian>[COLOR_YELLOW]Difensore dell'Europa cattolica:[COLOR_REVERT] Sii cattolico e assicura il predominio cattolico per territorio e popolazione nel 1648 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]Defensor de la Europa cat&#243;lica:[COLOR_REVERT] S&#233; cat&#243;lico y asegura el predominio cat&#243;lico en territorio y poblaci&#243;n en 1648 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Defender of Catholic Europe:[COLOR_REVERT] Be Catholic and secure Catholic dominance in land and population in 1648AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_VEN1</Tag>
@@ -397,7 +352,6 @@
 		<German>[COLOR_YELLOW]Dominanz des Adriatischen Meeres:[COLOR_REVERT] Kontrolliert bis 1004 n.Chr. die dalmatinische K&#252;ste bis Epirus.</German>
 		<Italian>[COLOR_YELLOW]Il dominio dell'Adriatico:[COLOR_REVERT] Controlla entro il 1004 d.C. la costa dalmata fino all'Epiro.</Italian>
 		<Spanish>[COLOR_YELLOW]El dominio del Adri&#225;tico:[COLOR_REVERT] Controla antes de 1004 d.C. la costa d&#225;lmata hasta Epiro.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Domination of the Adriatic Sea:[COLOR_REVERT] Control the Dalmatian coast down to Epirus by 1004AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_VEN1_1200AD</Tag>
@@ -406,7 +360,6 @@
 		<German>[COLOR_YELLOW]Die R&#252;ckkehr nach Dalmatien:[COLOR_REVERT] Kontrolliert Dalmatien bis 1420 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]Il ritorno in Dalmazia:[COLOR_REVERT] Controlla la Dalmazia entro il 1420 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El regreso a Dalmacia:[COLOR_REVERT] Controla Dalmacia antes de 1420 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Return to Dalmatia:[COLOR_REVERT] Control Dalmatia by 1420AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_VEN2</Tag>
@@ -415,7 +368,6 @@
 		<German>[COLOR_YELLOW]Dominanz des Mittelmeeres:[COLOR_REVERT] Kontrolliert bis 1204 n.Chr. Thessalien, Morea, Konstantinopel, Kreta und Zypern.</German>
 		<Italian>[COLOR_YELLOW]Il dominio del Mediterraneo:[COLOR_REVERT] Controlla entro il 1204 d.C. la Tessaglia, la Morea, Costantinopoli, Creta e Cipro.</Italian>
 		<Spanish>[COLOR_YELLOW]El dominio del Mediterr&#225;neo:[COLOR_REVERT] Controla antes de 1204 d.C. Tesalia, Morea, Constantinopla, Creta y Chipre.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Domination of the Mediterranean Sea:[COLOR_REVERT] Control Thessaly, Morea, Constantinople, Crete and Cyprus by 1204AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_VEN2_1200AD</Tag>
@@ -424,7 +376,6 @@
 		<German>[COLOR_YELLOW]Dominanz des Mittelmeeres:[COLOR_REVERT] Kontrolliert bis 1261 n.Chr. Morea und Kreta.</German>
 		<Italian>[COLOR_YELLOW]Il dominio del Mediterraneo:[COLOR_REVERT] Controlla la Morea e Creta entro il 1261 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El dominio del Mediterr&#225;neo:[COLOR_REVERT] Controla Morea y Creta antes de 1261 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Domination of the Mediterranean Sea:[COLOR_REVERT] Control Morea and Crete by 1261AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_VEN3</Tag>
@@ -433,7 +384,6 @@
 		<German>[COLOR_YELLOW]Dominanz der Weltmeere:[COLOR_REVERT] Gr&#252;ndet als erste Zivilisation im Zeitalter der Entdeckungen eine Kolonie.</German>
 		<Italian>[COLOR_YELLOW]Il dominio degli oceani:[COLOR_REVERT] Sii il primo a fondare una colonia nell'et&#224; delle scoperte.</Italian>
 		<Spanish>[COLOR_YELLOW]El dominio de los oc&#233;anos:[COLOR_REVERT] S&#233; el primero en fundar una colonia en la era de los descubrimientos.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Domination of the World Ocean:[COLOR_REVERT] Be the first to build a Colony in the Age of Discovery.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_KIE1</Tag>
@@ -442,7 +392,6 @@
 		<German>[COLOR_YELLOW]Lavra:[COLOR_REVERT] Baut 2 orthodoxe Kathedralen und 8 orthodoxe Kl&#246;ster bis 1250 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]Lavra:[COLOR_REVERT] Costruisci 2 cattedrali ortodosse e 8 monasteri ortodossi entro il 1250 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]Lavra:[COLOR_REVERT] Construye 2 catedrales ortodoxas y 8 monasterios ortodoxos antes de 1250 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Lavra[COLOR_REVERT] Construa 2 Catedrais Ortodoxas e 8 Mosteiros Ortodoxos at&#233; 1250DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_KIE1_1200AD</Tag>
@@ -451,7 +400,6 @@
 		<German>[COLOR_YELLOW]Lavra:[COLOR_REVERT] Siedelt 2 Gro&#223;e Theologen in Kyiv an.</German>
 		<Italian>[COLOR_YELLOW]Lavra:[COLOR_REVERT] Insedia 2 grandi teologi a Kiev.</Italian>
 		<Spanish>[COLOR_YELLOW]Lavra:[COLOR_REVERT] Asienta a 2 grandes te&#243;logos en Kiev.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Lavra:[COLOR_REVERT] Settle 2 Great Theologians in Kyiv.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_KIE2</Tag>
@@ -460,7 +408,6 @@
 		<German>[COLOR_YELLOW]Vorherrschaft &#252;ber die Rus':[COLOR_REVERT] Kontrolliert 1288 n.Chr. 10 Provinzen der Rus'.</German>
 		<Italian>[COLOR_YELLOW]Il dominio sulla Rus':[COLOR_REVERT] Controlla 10 province della Rus' nel 1288 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El dominio de la Rus':[COLOR_REVERT] Controla 10 provincias de la Rus' en 1288 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Dominance of the Rus':[COLOR_REVERT] Control 10 provinces of the Rus' in 1288AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_KIE2_1200AD</Tag>
@@ -469,7 +416,6 @@
 		<German>[COLOR_YELLOW]Der Mongolensturm:[COLOR_REVERT] Kontrolliert 1362 n.Chr. 6 Provinzen.</German>
 		<Italian>[COLOR_YELLOW]La tempesta mongola:[COLOR_REVERT] Controlla 6 province nel 1362 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]La tormenta mongola:[COLOR_REVERT] Controla 6 provincias en 1362 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Mongol Storm:[COLOR_REVERT] Control 6 provinces in 1362AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_KIE3</Tag>
@@ -478,7 +424,6 @@
 		<German>[COLOR_YELLOW]Die Fruchtbare Schwarzerde:[COLOR_REVERT] Produziert 25000 [ICON_FOOD] bis 1300 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]La fertile terra nera:[COLOR_REVERT] Produci 25000 [ICON_FOOD] entro il 1300 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]La f&#233;rtil tierra negra:[COLOR_REVERT] Produce 25000 [ICON_FOOD] antes de 1300 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A F&#233;rtil Terra Roxa:[COLOR_REVERT] Produza 25000 de comida at&#233; 1300DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_LIT1</Tag>
@@ -487,7 +432,6 @@
 		<German>[COLOR_YELLOW]Der letzte heidnische Staat:[COLOR_REVERT] Sammelt 2500 [ICON_CULTURE] ohne Staatsreligion bis 1386 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]L'ultimo Stato pagano:[COLOR_REVERT] Accumula 2500 [ICON_CULTURE] senza religione di Stato entro il 1386 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El &#250;ltimo Estado pagano:[COLOR_REVERT] Acumula 2500 [ICON_CULTURE] sin religi&#243;n de Estado antes de 1386 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Paganismo:[COLOR_REVERT] Acumule 2500 pontos de cultura sem declarar religi&#227;o estatal antes de 1386DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_LIT2</Tag>
@@ -496,7 +440,6 @@
 		<German>[COLOR_YELLOW]Das Gro&#223;herzogtum:[COLOR_REVERT] Kontrolliert 1430 n.Chr. das gr&#246;&#223;te Gebiet in Europa.</German>
 		<Italian>[COLOR_YELLOW]Il granducato:[COLOR_REVERT] Controlla il territorio pi&#249; vasto d'Europa nel 1430 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El gran ducado:[COLOR_REVERT] Controla el mayor territorio de Europa en 1430 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Grand Duchy:[COLOR_REVERT] Control the most territory in Europe in 1430AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_LIT3</Tag>
@@ -505,7 +448,6 @@
 		<German>[COLOR_YELLOW]Die Dominanz Osteuropas:[COLOR_REVERT] Zerst&#246;rt oder vasallisiert Moskau, Nowgorod und Preu&#223;en bis 1795 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]Il dominio dell'Europa orientale:[COLOR_REVERT] Distruggi o rendi vassalli la Moscovia, Novgorod e la Prussia entro il 1795 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El dominio de Europa del Este:[COLOR_REVERT] Destruye o vasalliza Moscovia, N&#243;vgorod y Prusia antes de 1795 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Domination of Eastern Europe:[COLOR_REVERT] Destroy or Vassalize Muscovy, Novgorod and Prussia by 1795AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_HUN1</Tag>
@@ -514,7 +456,6 @@
 		<German>[COLOR_YELLOW]Schwarze Armee:[COLOR_REVERT] Kontrolliert 1490 n.Chr. &#214;sterreich, K&#228;rnten, die b&#246;hmischen L&#228;nder, Bosnien, Dalmatien, das Banat, die Walachei und Moldawien.</German>
 		<Italian>[COLOR_YELLOW]L'Esercito nero:[COLOR_REVERT] Controlla nel 1490 d.C. l'Austria, la Carinzia, le terre della corona di Boemia, la Bosnia, la Dalmazia, il Banato, la Valacchia e la Moldavia.</Italian>
 		<Spanish>[COLOR_YELLOW]El Ej&#233;rcito Negro:[COLOR_REVERT] Controla en 1490 d.C. Austria, Carintia, las tierras de la corona de Bohemia, Bosnia, Dalmacia, el Banato, Valaquia y Moldavia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Black Army:[COLOR_REVERT] Control Austria, Carinthia, the Bohemian lands, Bosnia, Dalmatia, the Banat, Wallachia and Moldova in 1490AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_HUN2</Tag>
@@ -523,7 +464,6 @@
 		<German>[COLOR_YELLOW]Verteidiger Europas:[COLOR_REVERT] Duldet 1541 n.Chr. keine osmanische Stadt auf dem europ&#228;ischen Festland.</German>
 		<Italian>[COLOR_YELLOW]Difensore d'Europa:[COLOR_REVERT] Non tollerare alcuna citt&#224; ottomana nell'Europa continentale nel 1541 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]Defensor de Europa:[COLOR_REVERT] No toleres ninguna ciudad otomana en la Europa continental en 1541 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Defensor da Europa:[COLOR_REVERT] N&#227;o permita nenhuma cidade Otomana em Europa continental em 1541DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_HUN3</Tag>
@@ -532,7 +472,6 @@
 		<German>[COLOR_YELLOW]Edikt von Torda:[COLOR_REVERT] F&#252;hrt als erste Zivilisation die Sozialform Religionsduldung ein.</German>
 		<Italian>[COLOR_YELLOW]L'editto di Torda:[COLOR_REVERT] Sii il primo ad adottare la tolleranza religiosa.</Italian>
 		<Spanish>[COLOR_YELLOW]El edicto de Torda:[COLOR_REVERT] S&#233; el primero en adoptar la tolerancia religiosa.</Spanish>
-		<Portuguese>[COLOR_YELLOW]O Edito de Torda:[COLOR_REVERT] Seja o primeiro a adotar o Livre Culto.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GER1</Tag>
@@ -541,7 +480,6 @@
 		<German>[COLOR_YELLOW]Das Heilige R&#246;mische Reich:[COLOR_REVERT] Kontrolliert 1167 n.Chr. die deutschen Lande und das K&#246;nigreich Italien.</German>
 		<Italian>[COLOR_YELLOW]Il Sacro Romano Impero:[COLOR_REVERT] Controlla nel 1167 d.C. le terre tedesche e il regno d'Italia.</Italian>
 		<Spanish>[COLOR_YELLOW]El Sacro Imperio Romano:[COLOR_REVERT] Controla en 1167 d.C. las tierras alemanas y el reino de Italia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Holy Roman Empire:[COLOR_REVERT] Control the German lands and the Kingdom of Italy in 1167AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GER1_1200AD</Tag>
@@ -550,7 +488,6 @@
 		<German>[COLOR_YELLOW]Der Reichstag:[COLOR_REVERT] Baut den Reichstag bis 1495 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]La Dieta imperiale:[COLOR_REVERT] Costruisci la Dieta imperiale entro il 1495 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]La Dieta imperial:[COLOR_REVERT] Construye la Dieta imperial antes de 1495 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Imperial Diet:[COLOR_REVERT] Build the Imperial Diet by 1495AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GER2</Tag>
@@ -559,7 +496,6 @@
 		<German>[COLOR_YELLOW]Die Reformation:[COLOR_REVERT] Begr&#252;ndet den Protestantismus.</German>
 		<Italian>[COLOR_YELLOW]La Riforma:[COLOR_REVERT] Fonda il protestantesimo.</Italian>
 		<Spanish>[COLOR_YELLOW]La Reforma:[COLOR_REVERT] Funda el protestantismo.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A Reforma:[COLOR_REVERT] Funde o Protestantismo.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GER3</Tag>
@@ -568,7 +504,6 @@
 		<German>[COLOR_YELLOW]Der Drei&#223;igj&#228;hrige Krieg:[COLOR_REVERT] Kontrolliert 1648 n.Chr. die deutschen Lande, Flandern, die &#246;sterreichischen Erblande und die b&#246;hmischen L&#228;nder.</German>
 		<Italian>[COLOR_YELLOW]La guerra dei Trent'anni:[COLOR_REVERT] Controlla nel 1648 d.C. le terre tedesche, le Fiandre, i territori ereditari austriaci e le terre della corona di Boemia.</Italian>
 		<Spanish>[COLOR_YELLOW]La guerra de los Treinta A&#241;os:[COLOR_REVERT] Controla en 1648 d.C. las tierras alemanas, Flandes, las tierras hereditarias austriacas y las tierras de la corona de Bohemia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Thirty Years' War:[COLOR_REVERT] Control the German lands, Flanders, the Austrian hereditary lands and the Bohemian lands in 1648AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_POL1</Tag>
@@ -577,7 +512,6 @@
 		<German>[COLOR_YELLOW]Die Kornkammer Europas:[COLOR_REVERT] Produziert in mindestens einem Jahr zwischen 1500 und 1520 n.Chr. die meiste [ICON_FOOD].</German>
 		<Italian>[COLOR_YELLOW]Il granaio d'Europa:[COLOR_REVERT] Produci pi&#249; [ICON_FOOD] di tutti in almeno un anno tra il 1500 e il 1520 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El granero de Europa:[COLOR_REVERT] Produce la mayor cantidad de [ICON_FOOD] en al menos un a&#241;o entre 1500 y 1520 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]O Celeiro da Europa:[COLOR_REVERT] Produza o maior volume de comida pelo menos 1 ano entre 1500 e 1520 DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_POL2</Tag>
@@ -586,7 +520,6 @@
 		<German>[COLOR_YELLOW]Die Realunion:[COLOR_REVERT] Besitzt 1569 n.Chr. mindestens 12 St&#228;dte in den L&#228;ndern der Jagiellonen au&#223;erhalb Polens.</German>
 		<Italian>[COLOR_YELLOW]La Confederazione polacco-lituana:[COLOR_REVERT] Possiedi nel 1569 d.C. almeno 12 citt&#224; nelle terre degli Jagelloni fuori dalla Polonia.</Italian>
 		<Spanish>[COLOR_YELLOW]La Mancomunidad:[COLOR_REVERT] Posee en 1569 d.C. al menos 12 ciudades en las tierras de los Jagell&#243;n fuera de Polonia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Commonwealth:[COLOR_REVERT] Own at least 12 cities in the Jagiellonian lands outside Poland in 1569AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_POL3</Tag>
@@ -595,7 +528,6 @@
 		<German>[COLOR_YELLOW]Die Goldene Freiheit:[COLOR_REVERT] Errichtet 3 katholische und 3 orthodoxe Kathedralen, 2 protestantische Kathedralen und 2 j&#252;dische Viertel.</German>
 		<Italian>[COLOR_YELLOW]La libert&#224; dorata:[COLOR_REVERT] Costruisci 3 cattedrali cattoliche e 3 ortodosse, 2 cattedrali protestanti e 2 quartieri ebraici.</Italian>
 		<Spanish>[COLOR_YELLOW]La libertad dorada:[COLOR_REVERT] Construye 3 catedrales cat&#243;licas y 3 ortodoxas, 2 catedrales protestantes y 2 barrios jud&#237;os.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Golden Liberty:[COLOR_REVERT] Construct 3 Catholic and 3 Orthodox Cathedrals, 2 Protestant Cathedrals and 2 Jewish Quarters.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_MOS1</Tag>
@@ -604,7 +536,6 @@
 		<German>[COLOR_YELLOW]Das Vaterland:[COLOR_REVERT] Sorgt daf&#252;r, dass es 1482 n.Chr. in Russland und der Ukraine keine mongolischen oder anderen barbarischen St&#228;dte gibt.</German>
 		<Italian>[COLOR_YELLOW]La patria:[COLOR_REVERT] Fai in modo che nel 1482 d.C. non ci siano citt&#224; mongole (n&#233; di altri barbari) in Russia e in Ucraina.</Italian>
 		<Spanish>[COLOR_YELLOW]La patria:[COLOR_REVERT] Aseg&#250;rate de que en 1482 d.C. no haya ciudades mongolas (ni de otros b&#225;rbaros) en Rusia y Ucrania.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A Terra Natal:[COLOR_REVERT] Garanta que n&#227;o haja cidades Mong&#243;is (B&#225;rbaras) em R&#250;ssia e Ucr&#226;nia em 1482DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_MOS2</Tag>
@@ -613,7 +544,6 @@
 		<German>[COLOR_YELLOW]Das Endlose Land:[COLOR_REVERT] Kontrolliert mindestens 25% der Landfl&#228;che.</German>
 		<Italian>[COLOR_YELLOW]La terra infinita:[COLOR_REVERT] Controlla almeno il 25% di tutte le terre.</Italian>
 		<Spanish>[COLOR_YELLOW]La tierra sin fin:[COLOR_REVERT] Controla al menos el 25% de toda la tierra.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A Terra Infinita:[COLOR_REVERT] Tenha 25% do territ&#243;rio total.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_MOS3</Tag>
@@ -622,7 +552,6 @@
 		<German>[COLOR_YELLOW]Die Warmen Meere:[COLOR_REVERT] Erobert Konstantinopel oder kontrolliert einen Atlantikzugang.</German>
 		<Italian>[COLOR_YELLOW]I mari caldi:[COLOR_REVERT] Conquista Costantinopoli o controlla una risorsa Accesso all'Atlantico.</Italian>
 		<Spanish>[COLOR_YELLOW]Los mares c&#225;lidos:[COLOR_REVERT] Conquista Constantinopla o controla un recurso Acceso al Atl&#225;ntico.</Spanish>
-		<Portuguese>[COLOR_YELLOW]As &#193;guas Mornas:[COLOR_REVERT] Conquiste Constantinopla ou controle um recurso de Acesso Atl&#226;ntico.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GEN1</Tag>
@@ -631,7 +560,6 @@
 		<German>[COLOR_YELLOW]La Superba:[COLOR_REVERT] Kontrolliert 1400 n.Chr. die westlichen Inseln, die &#196;g&#228;is, Zypern und die Krim.</German>
 		<Italian>[COLOR_YELLOW]La Superba:[COLOR_REVERT] Controlla nel 1400 d.C. le isole occidentali, l'Egeo, Cipro e la Crimea.</Italian>
 		<Spanish>[COLOR_YELLOW]La Superba:[COLOR_REVERT] Controla en 1400 d.C. las islas occidentales, el Egeo, Chipre y Crimea.</Spanish>
-		<Portuguese>[COLOR_YELLOW]La Superba:[COLOR_REVERT] Control the western islands, the Aegean, Cyprus and the Crimea in 1400AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GEN2</Tag>
@@ -640,7 +568,6 @@
 		<German>[COLOR_YELLOW]Handel &#252;ber alles:[COLOR_REVERT] Erzielt 1566 n.Chr. die h&#246;chsten Einnahmen aus Export und Import &#252;ber Handelswege mit dem Ausland.</German>
 		<Italian>[COLOR_YELLOW]Il commercio sopra ogni cosa:[COLOR_REVERT] Ottieni nel 1566 d.C. il maggior reddito da esportazioni e importazioni sulle rotte commerciali con l'estero.</Italian>
 		<Spanish>[COLOR_YELLOW]El comercio ante todo:[COLOR_REVERT] Obt&#233;n en 1566 d.C. los mayores ingresos por exportaciones e importaciones de las rutas comerciales con el extranjero.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Trade above everything else:[COLOR_REVERT] Have the largest total amount of commerce from foreign Trade Route Exports and Imports in 1566AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GEN3</Tag>
@@ -649,7 +576,6 @@
 		<German>[COLOR_YELLOW]Die Bank Europas:[COLOR_REVERT] Besitzt 1625 n.Chr. 8 Banken und alle St&#228;dte der Banco di San Giorgio.</German>
 		<Italian>[COLOR_YELLOW]La banca d'Europa:[COLOR_REVERT] Possiedi nel 1625 d.C. 8 banche e tutte le citt&#224; del Banco di San Giorgio.</Italian>
 		<Spanish>[COLOR_YELLOW]La banca de Europa:[COLOR_REVERT] Posee en 1625 d.C. 8 bancos y todas las ciudades del Banco de San Jorge.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Bank of Europe:[COLOR_REVERT] Have 8 Banks and own all Bank of St. George cities in 1625AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ENG1</Tag>
@@ -658,7 +584,6 @@
 		<German>[COLOR_YELLOW]Die Krone:[COLOR_REVERT] Kontrolliert 1452 n.Chr. England, Wales, Schottland, Irland und Eure Anspr&#252;che in Frankreich.</German>
 		<Italian>[COLOR_YELLOW]La Corona:[COLOR_REVERT] Controlla nel 1452 d.C. l'Inghilterra, il Galles, la Scozia, l'Irlanda e i tuoi territori rivendicati in Francia.</Italian>
 		<Spanish>[COLOR_YELLOW]La Corona:[COLOR_REVERT] Controla en 1452 d.C. Inglaterra, Gales, Escocia, Irlanda y tus territorios reclamados en Francia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Crown:[COLOR_REVERT] Control England, Wales, Scotland, Ireland and your claims in France in 1452AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ENG2</Tag>
@@ -667,7 +592,6 @@
 		<German>[COLOR_YELLOW]Juwel der Krone:[COLOR_REVERT] Gr&#252;ndet 7 Kolonien.</German>
 		<Italian>[COLOR_YELLOW]Il gioiello della Corona:[COLOR_REVERT] Fonda 7 colonie.</Italian>
 		<Spanish>[COLOR_YELLOW]La joya de la Corona:[COLOR_REVERT] Funda 7 colonias.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A J&#243;ia da Coroa:[COLOR_REVERT] Construa 7 Projetos Coloniais.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ENG3</Tag>
@@ -676,7 +600,6 @@
 		<German>[COLOR_YELLOW]Erfinder der Krone:[COLOR_REVERT] Erreicht als erste Zivilisation die Industrielle Revolution.</German>
 		<Italian>[COLOR_YELLOW]Gli inventori della Corona:[COLOR_REVERT] Sii il primo a scoprire la Rivoluzione industriale.</Italian>
 		<Spanish>[COLOR_YELLOW]Los inventores de la Corona:[COLOR_REVERT] S&#233; el primero en descubrir la Revoluci&#243;n Industrial.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Inventors of the Crown:[COLOR_REVERT] Be the first to discover the Industrial Revolution.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_POR1</Tag>
@@ -685,7 +608,6 @@
 		<German>[COLOR_YELLOW]Die Navigatoren:[COLOR_REVERT] Gr&#252;ndet 3 St&#228;dte auf den atlantischen Inseln und 2 in Nordafrika.</German>
 		<Italian>[COLOR_YELLOW]I navigatori:[COLOR_REVERT] Fonda 3 citt&#224; sulle isole atlantiche e 2 in Nordafrica.</Italian>
 		<Spanish>[COLOR_YELLOW]Los navegantes:[COLOR_REVERT] Funda 3 ciudades en las islas atl&#225;nticas y 2 en el norte de &#193;frica.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Navigators:[COLOR_REVERT] Settle 3 cities on the Atlantic islands and 2 in North Africa.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_POR2</Tag>
@@ -694,7 +616,6 @@
 		<German>[COLOR_YELLOW]Verteidigung f&#252;hrt zu Ruhm:[COLOR_REVERT] Verliert keine einzige Stadt vor 1640 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]La difesa porta alla gloria:[COLOR_REVERT] Non perdere nessuna citt&#224; prima del 1640 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]La defensa conduce a la gloria:[COLOR_REVERT] No pierdas ninguna ciudad antes de 1640 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A Defesa Leva &#224; Gl&#243;ria:[COLOR_REVERT] N&#227;o perca nenhuma cidade antes de 1640DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_POR3</Tag>
@@ -703,7 +624,6 @@
 		<German>[COLOR_YELLOW]Feitorias in aller Welt:[COLOR_REVERT] Gr&#252;ndet 5 Kolonien.</German>
 		<Italian>[COLOR_YELLOW]Feitorie in tutto il mondo:[COLOR_REVERT] Fonda 5 colonie.</Italian>
 		<Spanish>[COLOR_YELLOW]Factor&#237;as en todo el mundo:[COLOR_REVERT] Funda 5 colonias.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Feitorias por todo o Mundo:[COLOR_REVERT] Construa 5 Projetos Coloniais.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_AUS1</Tag>
@@ -712,7 +632,6 @@
 		<German>[COLOR_YELLOW]Die Habsburgermonarchie:[COLOR_REVERT] Kontrolliert 1617 n.Chr. die &#246;sterreichischen Erblande, die b&#246;hmischen L&#228;nder, das K&#246;nigreich Ungarn und Bayern.</German>
 		<Italian>[COLOR_YELLOW]La monarchia asburgica:[COLOR_REVERT] Controlla nel 1617 d.C. i territori ereditari austriaci, le terre della corona di Boemia, il regno d'Ungheria e la Baviera.</Italian>
 		<Spanish>[COLOR_YELLOW]La monarqu&#237;a de los Habsburgo:[COLOR_REVERT] Controla en 1617 d.C. las tierras hereditarias austriacas, las tierras de la corona de Bohemia, el reino de Hungr&#237;a y Baviera.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Habsburg Monarchy:[COLOR_REVERT] Control the Austrian hereditary lands, the Bohemian lands, the Kingdom of Hungary and Bavaria in 1617AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_AUS2</Tag>
@@ -721,7 +640,6 @@
 		<German>[COLOR_YELLOW]Habsburger Allianzen:[COLOR_REVERT] Habt 1700 n.Chr. mindestens 3 Vasallen.</German>
 		<Italian>[COLOR_YELLOW]Le alleanze asburgiche:[COLOR_REVERT] Abbi almeno 3 vassalli nel 1700 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]Las alianzas de los Habsburgo:[COLOR_REVERT] Ten al menos 3 vasallos en 1700 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Alian&#231;as Habsburgas:[COLOR_REVERT] Tenha 3 vassalos em 1700DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_AUS3</Tag>
@@ -730,7 +648,6 @@
 		<German>[COLOR_YELLOW]Habsburger Dominanz:[COLOR_REVERT] Erreicht 1780 n.Chr. die h&#246;chste Punktzahl.</German>
 		<Italian>[COLOR_YELLOW]Il dominio asburgico:[COLOR_REVERT] Abbi il punteggio pi&#249; alto nel 1780 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El dominio de los Habsburgo:[COLOR_REVERT] Ten la puntuaci&#243;n m&#225;s alta en 1780 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Dom&#237;nio Habsburgo:[COLOR_REVERT] Tenha a maior coloca&#231;&#227;o (score) em 1780DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_TUR1</Tag>
@@ -739,7 +656,6 @@
 		<German>[COLOR_YELLOW]Osmans Traum:[COLOR_REVERT] Kontrolliert 1517 n.Chr. Konstantinopel, den Balkan, Anatolien, die Levante und &#196;gypten.</German>
 		<Italian>[COLOR_YELLOW]Il sogno di Osman:[COLOR_REVERT] Controlla nel 1517 d.C. Costantinopoli, i Balcani, l'Anatolia, il Levante e l'Egitto.</Italian>
 		<Spanish>[COLOR_YELLOW]El sue&#241;o de Osm&#225;n:[COLOR_REVERT] Controla en 1517 d.C. Constantinopla, los Balcanes, Anatolia, el Levante y Egipto.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Sonho de Osm&#227;:[COLOR_REVERT] Conquiste Anatolia, o Levante e Egito em 1517DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_TUR2</Tag>
@@ -748,7 +664,6 @@
 		<German>[COLOR_YELLOW]Osmanische &#220;berlegenheit:[COLOR_REVERT] Errichtet den Topkapi-Palast, die Blaue Moschee, die Selimiye-Moschee und das Grab des al-Walid bis 1616 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]La superiorit&#224; ottomana:[COLOR_REVERT] Costruisci il palazzo Topkapi, la Moschea blu, la moschea Selimiye e la tomba di al-Walid entro il 1616 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]La superioridad otomana:[COLOR_REVERT] Construye el palacio de Topkapi, la Mezquita Azul, la mezquita Selimiye y la tumba de al-Walid antes de 1616 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Ottoman Superiority:[COLOR_REVERT] Construct the Topkapi Palace, the Blue Mosque, the Selimiye Mosque and the Tomb of al-Walid by 1616AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_TUR3</Tag>
@@ -757,7 +672,6 @@
 		<German>[COLOR_YELLOW]Sieg &#252;ber Europa:[COLOR_REVERT] Kontrolliert bis 1683 n.Chr. die Provinzen um Buda, Wien und Krakau.</German>
 		<Italian>[COLOR_YELLOW]La vittoria sull'Europa:[COLOR_REVERT] Controlla entro il 1683 d.C. le province intorno a Buda, Vienna e Cracovia.</Italian>
 		<Spanish>[COLOR_YELLOW]La victoria sobre Europa:[COLOR_REVERT] Controla antes de 1683 d.C. las provincias en torno a Buda, Viena y Cracovia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Victory over Europe:[COLOR_REVERT] Control the provinces around Buda, Vienna and Krak&#243;w by 1683AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_DUT1</Tag>
@@ -766,7 +680,6 @@
 		<German>[COLOR_YELLOW]Das Finanzzentrum:[COLOR_REVERT] Siedelt bis 1750 n.Chr. 5 Gro&#223;e H&#228;ndler in Amsterdam an.</German>
 		<Italian>[COLOR_YELLOW]Il centro finanziario:[COLOR_REVERT] Insedia 5 grandi mercanti ad Amsterdam entro il 1750 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El centro financiero:[COLOR_REVERT] Asienta a 5 grandes comerciantes en &#193;msterdam antes de 1750 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]O Centro Financeiro:[COLOR_REVERT] Estacione 5 Grandes Mercadores em Amsterd&#227; at&#233; 1750DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_DUT2</Tag>
@@ -775,7 +688,6 @@
 		<German>[COLOR_YELLOW]Die Indien-Kompanien:[COLOR_REVERT] Gr&#252;ndet 3 Kolonien und stellt beide Handelskompanien fertig.</German>
 		<Italian>[COLOR_YELLOW]Le Compagnie delle Indie:[COLOR_REVERT] Fonda 3 colonie e completa entrambe le compagnie commerciali.</Italian>
 		<Spanish>[COLOR_YELLOW]Las compa&#241;&#237;as de las Indias:[COLOR_REVERT] Funda 3 colonias y completa las dos compa&#241;&#237;as comerciales.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The India Companies:[COLOR_REVERT] Build 3 Colonies and complete both Trading Companies.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_DUT3</Tag>
@@ -784,7 +696,6 @@
 		<German>[COLOR_YELLOW]Die Finanzielle Dominanz:[COLOR_REVERT] Werdet das reichste Land Europas.</German>
 		<Italian>[COLOR_YELLOW]Il dominio finanziario:[COLOR_REVERT] Diventa il paese pi&#249; ricco d'Europa.</Italian>
 		<Spanish>[COLOR_YELLOW]El dominio financiero:[COLOR_REVERT] Convi&#233;rtete en el pa&#237;s m&#225;s rico de Europa.</Spanish>
-		<Portuguese>[COLOR_YELLOW]A Domina&#231;&#227;o Financeira:[COLOR_REVERT] Torne-se o pa&#237;s mais rico da Europa.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SWE1</Tag>
@@ -793,7 +704,6 @@
 		<German>[COLOR_YELLOW]Die &#214;stlichen L&#228;nder:[COLOR_REVERT] Besitzt 1323 n.Chr. 6 St&#228;dte in &#214;sterland, Norrland und Karelien.</German>
 		<Italian>[COLOR_YELLOW]Le terre dell'Est:[COLOR_REVERT] Possiedi nel 1323 d.C. 6 citt&#224; in &#214;sterland, Norrland e Carelia.</Italian>
 		<Spanish>[COLOR_YELLOW]Las tierras del Este:[COLOR_REVERT] Posee en 1323 d.C. 6 ciudades en &#214;sterland, Norrland y Carelia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Eastern Lands:[COLOR_REVERT] Own 6 cities in &#214;sterland, Norrland and Karelia in 1323AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SWE2</Tag>
@@ -802,7 +712,6 @@
 		<German>[COLOR_YELLOW]L&#246;we des Nordens:[COLOR_REVERT] Schleift als Protestant 5 katholische St&#228;dte bis 1660 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]Il leone del Nord:[COLOR_REVERT] Rade al suolo 5 citt&#224; cattoliche da protestante entro il 1660 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El le&#243;n del Norte:[COLOR_REVERT] Arrasa 5 ciudades cat&#243;licas siendo protestante antes de 1660 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Lion of the North:[COLOR_REVERT] Raze 5 Catholic cities while being Protestant by 1660AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SWE3</Tag>
@@ -811,7 +720,6 @@
 		<German>[COLOR_YELLOW]Dominium Maris Baltici:[COLOR_REVERT] Kontrolliert 1750 n.Chr. jede K&#252;stenstadt an der Ostsee.</German>
 		<Italian>[COLOR_YELLOW]Dominium Maris Baltici:[COLOR_REVERT] Controlla nel 1750 d.C. tutte le citt&#224; costiere del mar Baltico.</Italian>
 		<Spanish>[COLOR_YELLOW]Dominium Maris Baltici:[COLOR_REVERT] Controla en 1750 d.C. todas las ciudades costeras del mar B&#225;ltico.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Dominium Maris Baltici:[COLOR_REVERT] Control every coastal city on the Baltic Sea in 1750AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOR1</Tag>
@@ -820,7 +728,6 @@
 		<German>[COLOR_YELLOW]Wikinger:[COLOR_REVERT] Erzielt 100 Wikingerpunkte und gr&#252;ndet Vinland bis 1066 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]I vichinghi:[COLOR_REVERT] Ottieni 100 punti vichinghi e fonda il Vinland entro il 1066 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]Los vikingos:[COLOR_REVERT] Consigue 100 puntos vikingos y funda Vinlandia antes de 1066 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Vikings:[COLOR_REVERT] Ganhe 100 pontos Vikings at&#233; 1066DC.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOR1_1200AD</Tag>
@@ -829,7 +736,6 @@
 		<German>[COLOR_YELLOW]Der Alte Vertrag:[COLOR_REVERT] Kontrolliert Island bis 1262 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]Il Patto antico:[COLOR_REVERT] Controlla l'Islanda entro il 1262 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El Pacto Antiguo:[COLOR_REVERT] Controla Islandia antes de 1262 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Old Covenant:[COLOR_REVERT] Control Iceland by 1262AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOR2</Tag>
@@ -838,7 +744,6 @@
 		<German>[COLOR_YELLOW]Eroberer:[COLOR_REVERT] Kontrolliert bis 1194 n.Chr. Schottland, Irland, die Inseln, Island, die Normandie und das normannische S&#252;ditalien.</German>
 		<Italian>[COLOR_YELLOW]I conquistatori:[COLOR_REVERT] Controlla entro il 1194 d.C. la Scozia, l'Irlanda, le Isole, l'Islanda, la Normandia e l'Italia meridionale normanna.</Italian>
 		<Spanish>[COLOR_YELLOW]Los conquistadores:[COLOR_REVERT] Controla antes de 1194 d.C. Escocia, Irlanda, las Islas, Islandia, Normand&#237;a y el sur de Italia normando.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Conquerors:[COLOR_REVERT] Control Scotland, Ireland, the Isles, Iceland, Normandy and Norman southern Italy by 1194AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOR2_1200AD</Tag>
@@ -847,7 +752,6 @@
 		<German>[COLOR_YELLOW]Das Doppelk&#246;nigreich:[COLOR_REVERT] Macht Schweden zu Eurem Vasallen.</German>
 		<Italian>[COLOR_YELLOW]Il doppio regno:[COLOR_REVERT] Rendi la Svezia tuo vassallo.</Italian>
 		<Spanish>[COLOR_YELLOW]El doble reino:[COLOR_REVERT] Haz de Suecia tu vasallo.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Double Kingdom:[COLOR_REVERT] Make Sweden your vassal.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOR3</Tag>
@@ -856,7 +760,6 @@
 		<German>[COLOR_YELLOW]Staatsm&#228;nner:[COLOR_REVERT] Erreicht 1320 n.Chr. eine h&#246;here Punktzahl als Schweden, D&#228;nemark, Schottland, England, das Heilige R&#246;mische Reich und Frankreich.</German>
 		<Italian>[COLOR_YELLOW]Gli statisti:[COLOR_REVERT] Abbi nel 1320 d.C. un punteggio pi&#249; alto di Svezia, Danimarca, Scozia, Inghilterra, Sacro Romano Impero e Francia.</Italian>
 		<Spanish>[COLOR_YELLOW]Los estadistas:[COLOR_REVERT] Ten en 1320 d.C. una puntuaci&#243;n m&#225;s alta que Suecia, Dinamarca, Escocia, Inglaterra, el Sacro Imperio Romano y Francia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Statesmen:[COLOR_REVERT] Have a higher score than Sweden, Denmark, Scotland, England, the Holy Roman Empire and France in 1320AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_DEN1</Tag>
@@ -865,7 +768,6 @@
 		<German>[COLOR_YELLOW]Nordseereich:[COLOR_REVERT] Kontrolliert 1050 n.Chr. D&#228;nemark, Schonen, Schweden und das Danelag.</German>
 		<Italian>[COLOR_YELLOW]L'impero del Mare del Nord:[COLOR_REVERT] Controlla nel 1050 d.C. la Danimarca, la Scania, la Svezia e il Danelaw.</Italian>
 		<Spanish>[COLOR_YELLOW]El imperio del mar del Norte:[COLOR_REVERT] Controla en 1050 d.C. Dinamarca, Escania, Suecia y el Danelaw.</Spanish>
-		<Portuguese>[COLOR_YELLOW]North Sea Empire:[COLOR_REVERT] Control Denmark, Skaneland, Sweden and the Danelaw in 1050AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_DEN1_1200AD</Tag>
@@ -874,7 +776,6 @@
 		<German>[COLOR_YELLOW]Der Vertrag von Ripen:[COLOR_REVERT] Kontrolliert 1460 n.Chr. Holstein.</German>
 		<Italian>[COLOR_YELLOW]Il trattato di Ribe:[COLOR_REVERT] Controlla l'Holstein nel 1460 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El tratado de Ribe:[COLOR_REVERT] Controla Holstein en 1460 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Treaty of Ribe:[COLOR_REVERT] Control Holstein in 1460AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_DEN2</Tag>
@@ -883,7 +784,6 @@
 		<German>[COLOR_YELLOW]Kalmarer Union:[COLOR_REVERT] Kontrolliert 1523 n.Chr. die drei nordischen K&#246;nigreiche, Island und Estland.</German>
 		<Italian>[COLOR_YELLOW]L'Unione di Kalmar:[COLOR_REVERT] Controlla nel 1523 d.C. i tre regni nordici, l'Islanda e l'Estonia.</Italian>
 		<Spanish>[COLOR_YELLOW]La Uni&#243;n de Kalmar:[COLOR_REVERT] Controla en 1523 d.C. los tres reinos n&#243;rdicos, Islandia y Estonia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Kalmar Union:[COLOR_REVERT] Control the three Nordic kingdoms, Iceland and Estonia in 1523AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_DEN3</Tag>
@@ -892,7 +792,6 @@
 		<German>[COLOR_YELLOW]Ostindisk Kompagni:[COLOR_REVERT] Gr&#252;ndet 3 Kolonien und stellt beide Handelskompanien fertig.</German>
 		<Italian>[COLOR_YELLOW]Ostindisk Kompagni:[COLOR_REVERT] Fonda 3 colonie e completa entrambe le compagnie commerciali.</Italian>
 		<Spanish>[COLOR_YELLOW]Ostindisk Kompagni:[COLOR_REVERT] Funda 3 colonias y completa las dos compa&#241;&#237;as comerciales.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Ostindisk Kompagni:[COLOR_REVERT] Build 3 Colonies and complete both Trading Companies.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOV1</Tag>
@@ -901,7 +800,6 @@
 		<German>[COLOR_YELLOW]Verteidiger der Rus':[COLOR_REVERT] Kontrolliert 1284 n.Chr. das Nowgoroder Land, Rostow, Estland, Livland und &#214;sterland.</German>
 		<Italian>[COLOR_YELLOW]Difensore della Rus':[COLOR_REVERT] Controlla nel 1284 d.C. le terre di Novgorod, Rostov, l'Estonia, la Livonia e l'&#214;sterland.</Italian>
 		<Spanish>[COLOR_YELLOW]Defensor de la Rus':[COLOR_REVERT] Controla en 1284 d.C. las tierras de N&#243;vgorod, Rostov, Estonia, Livonia y &#214;sterland.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Defender of Rus':[COLOR_REVERT] Control the Novgorod lands, Rostov, Estonia, Livonia and &#214;sterland in 1284AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOV2</Tag>
@@ -910,7 +808,6 @@
 		<German>[COLOR_YELLOW]Der Pelzhandel:[COLOR_REVERT] Kontrolliert 11 Vorkommen von Fellen bis 1397 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]Il commercio delle pellicce:[COLOR_REVERT] Controlla 11 fonti di pellicce entro il 1397 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]El comercio de pieles:[COLOR_REVERT] Controla 11 fuentes de pieles antes de 1397 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Fur Trade:[COLOR_REVERT] Control 11 sources of fur by 1397AD.</Portuguese>
 	</TEXT>
  	<TEXT>
  		<Tag>TXT_KEY_UHV_NOV3</Tag>
@@ -919,7 +816,6 @@
  		<German>[COLOR_YELLOW]Die Republik Russland:[COLOR_REVERT] Kontrolliert 1478 n.Chr. die Provinz Moskau oder vasallisiert die Moskowiter.</German>
  		<Italian>[COLOR_YELLOW]The Great Hinterlands:[COLOR_REVERT] Have seven cities in Karelia and Vologda in 1478AD.</Italian>
  		<Spanish>[COLOR_YELLOW]The Great Hinterlands:[COLOR_REVERT] Have seven cities in Karelia and Vologda in 1478AD.</Spanish>
- 		<Portuguese>[COLOR_YELLOW]The Great Hinterlands:[COLOR_REVERT] Have seven cities in Karelia and Vologda in 1478AD.</Portuguese>
  	</TEXT>
  	<TEXT>
 		<Tag>TXT_KEY_UHV_PRU1</Tag>
@@ -928,7 +824,6 @@
 		<German>[COLOR_YELLOW]Die N&#246;rdlichen Kreuzz&#252;ge:[COLOR_REVERT] Kontrolliert 1410 n.Chr. den Ordensstaat und Litauen.</German>
 		<Italian>[COLOR_YELLOW]Le crociate del Nord:[COLOR_REVERT] Controlla nel 1410 d.C. lo Stato monastico dei Cavalieri teutonici e la Lituania.</Italian>
 		<Spanish>[COLOR_YELLOW]Las cruzadas del Norte:[COLOR_REVERT] Controla en 1410 d.C. el Estado mon&#225;stico de los caballeros teut&#243;nicos y Lituania.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Northern Crusades:[COLOR_REVERT] Control the Teutonic Order's state and Lithuania in 1410AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_PRU2</Tag>
@@ -937,7 +832,6 @@
 		<German>[COLOR_YELLOW]Siebenj&#228;hriger Krieg:[COLOR_REVERT] Erobert zwischen 1650 und 1763 n.Chr. je zwei St&#228;dte von &#214;sterreich, Moskau, dem Heiligen R&#246;mischen Reich, Schweden, Frankreich und Spanien, sofern diese noch bestehen.</German>
 		<Italian>[COLOR_YELLOW]La guerra dei Sette anni:[COLOR_REVERT] Conquista tra il 1650 e il 1763 d.C. due citt&#224; a ciascuno di questi paesi, se esistono ancora: Austria, Moscovia, Sacro Romano Impero, Svezia, Francia e Spagna.</Italian>
 		<Spanish>[COLOR_YELLOW]La guerra de los Siete A&#241;os:[COLOR_REVERT] Conquista entre 1650 y 1763 d.C. dos ciudades a cada uno de estos pa&#237;ses, si a&#250;n existen: Austria, Moscovia, el Sacro Imperio Romano, Suecia, Francia y Espa&#241;a.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Seven Years' War:[COLOR_REVERT] Conquer two cities from each of Austria, Muscovy, the Holy Roman Empire, Sweden, France and Spain between 1650AD and 1763AD, if they are still alive.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_PRU3</Tag>
@@ -946,7 +840,6 @@
 		<German>[COLOR_YELLOW]Aufgekl&#228;rter Absolutismus:[COLOR_REVERT] Siedelt insgesamt 15 Gro&#223;e Pers&#246;nlichkeiten in Eurer Hauptstadt an.</German>
 		<Italian>[COLOR_YELLOW]Il dispotismo illuminato:[COLOR_REVERT] Insedia in totale 15 grandi personaggi nella tua capitale.</Italian>
 		<Spanish>[COLOR_YELLOW]El despotismo ilustrado:[COLOR_REVERT] Asienta un total de 15 grandes personajes en tu capital.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Enlightened Despotism:[COLOR_REVERT] Settle a total of 15 Great People in your capital.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SCO1</Tag>
@@ -955,7 +848,6 @@
 		<German>[COLOR_YELLOW]Befestigung:[COLOR_REVERT] Baut 10 Festungen und 4 Burgen bis 1296 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]Le fortificazioni:[COLOR_REVERT] Abbi 10 forti e 4 castelli entro il 1296 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]Las fortificaciones:[COLOR_REVERT] Ten 10 fuertes y 4 castillos antes de 1296 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Fortification:[COLOR_REVERT] Have 10 Forts and 4 Castles by 1296AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SCO2</Tag>
@@ -964,7 +856,6 @@
 		<German>[COLOR_YELLOW]Die Auld Alliance:[COLOR_REVERT] Erreicht 1500 Gesinnungspunkte mit Frankreich bis 1560 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]L'Auld Alliance:[COLOR_REVERT] Ottieni 1500 punti di atteggiamento con la Francia entro il 1560 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]La Auld Alliance:[COLOR_REVERT] Consigue 1500 puntos de actitud con Francia antes de 1560 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Auld Alliance:[COLOR_REVERT] Have 1500 Attitude Points with France by 1560AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SCO3</Tag>
@@ -973,7 +864,6 @@
 		<German>[COLOR_YELLOW]Die Keltische Union:[COLOR_REVERT] Kontrolliert 1700 n.Chr. Schottland, Irland, die Inseln, Wales und die Bretagne.</German>
 		<Italian>[COLOR_YELLOW]L'unione celtica:[COLOR_REVERT] Controlla nel 1700 d.C. la Scozia, l'Irlanda, le Isole, il Galles e la Bretagna.</Italian>
 		<Spanish>[COLOR_YELLOW]La uni&#243;n celta:[COLOR_REVERT] Controla en 1700 d.C. Escocia, Irlanda, las Islas, Gales y Breta&#241;a.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Celtic Union:[COLOR_REVERT] Control Scotland, Ireland, the Isles, Wales and Brittany in 1700AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ARG1</Tag>
@@ -982,7 +872,6 @@
 		<German>[COLOR_YELLOW]Die Sizilianische Vesper:[COLOR_REVERT] Kontrolliert 1282 n.Chr. Katalonien, Valenzia, die Balearen und Sizilien.</German>
 		<Italian>[COLOR_YELLOW]I Vespri siciliani:[COLOR_REVERT] Controlla nel 1282 d.C. la Catalogna, Valencia, le Baleari e la Sicilia.</Italian>
 		<Spanish>[COLOR_YELLOW]Las V&#237;speras sicilianas:[COLOR_REVERT] Controla en 1282 d.C. Catalu&#241;a, Valencia, las Baleares y Sicilia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Sicilian Vespers:[COLOR_REVERT] Control Catalonia, Valencia, the Balearics and Sicily in 1282AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ARG2</Tag>
@@ -991,7 +880,6 @@
 		<German>[COLOR_YELLOW]Thalassokratie:[COLOR_REVERT] Besitzt 1444 n.Chr. 12 Seegerichtsh&#246;fe und 30 Handelsschiffe.</German>
 		<Italian>[COLOR_YELLOW]Talassocrazia:[COLOR_REVERT] Abbi 12 consolati del mare e 30 navi mercantili nel 1444 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]Talasocracia:[COLOR_REVERT] Ten 12 consulados del mar y 30 barcos mercantes en 1444 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Thalassocracy:[COLOR_REVERT] Have 12 Consulates of the Sea and 30 Trade Ships in 1444AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ARG3</Tag>
@@ -1000,7 +888,6 @@
 		<German>[COLOR_YELLOW]Reiche der Krone:[COLOR_REVERT] Kontrolliert 1474 n.Chr. die Krone Aragonien, die Provence, die tyrrhenischen Inseln, Neapel und Thessalien.</German>
 		<Italian>[COLOR_YELLOW]I regni della Corona:[COLOR_REVERT] Controlla nel 1474 d.C. la Corona d'Aragona, la Provenza, le isole tirreniche, Napoli e la Tessaglia.</Italian>
 		<Spanish>[COLOR_YELLOW]Los reinos de la Corona:[COLOR_REVERT] Controla en 1474 d.C. la Corona de Arag&#243;n, Provenza, las islas del Tirreno, N&#225;poles y Tesalia.</Spanish>
-		<Portuguese>[COLOR_YELLOW]Realms of the Crown:[COLOR_REVERT] Control the Crown of Aragon, Provence, the Tyrrhenian islands, Naples and Thessaly in 1474AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_MOR1</Tag>
@@ -1009,7 +896,6 @@
 		<German>[COLOR_YELLOW]Die Almohaden:[COLOR_REVERT] Kontrolliert 1248 n.Chr. den Maghreb und al-Andalus.</German>
 		<Italian>[COLOR_YELLOW]Gli almohadi:[COLOR_REVERT] Controlla nel 1248 d.C. il Maghreb e al-Andalus.</Italian>
 		<Spanish>[COLOR_YELLOW]Los almohades:[COLOR_REVERT] Controla en 1248 d.C. el Magreb y al-&#193;ndalus.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Almohads:[COLOR_REVERT] Control the Maghreb and al-Andalus in 1248AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_MOR2</Tag>
@@ -1018,7 +904,6 @@
 		<German>[COLOR_YELLOW]Die Meriniden:[COLOR_REVERT] Besitzt 1465 n.Chr. drei St&#228;dte mit jeweils 5000 [ICON_CULTURE].</German>
 		<Italian>[COLOR_YELLOW]I merinidi:[COLOR_REVERT] Possiedi nel 1465 d.C. tre citt&#224; con 5000 [ICON_CULTURE] ciascuna.</Italian>
 		<Spanish>[COLOR_YELLOW]Los benimerines:[COLOR_REVERT] Posee en 1465 d.C. tres ciudades con 5000 [ICON_CULTURE] cada una.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Marinids:[COLOR_REVERT] Have three cities with 5000 [ICON_CULTURE] each in 1465AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_MOR3</Tag>
@@ -1027,7 +912,6 @@
 		<German>[COLOR_YELLOW]Die Saadier:[COLOR_REVERT] Zerst&#246;rt oder vasallisiert Portugal, Spanien und Aragonien bis 1578 n.Chr.</German>
 		<Italian>[COLOR_YELLOW]I saadiani:[COLOR_REVERT] Distruggi o rendi vassalli il Portogallo, la Spagna e l'Aragona entro il 1578 d.C.</Italian>
 		<Spanish>[COLOR_YELLOW]Los saad&#237;es:[COLOR_REVERT] Destruye o vasalliza Portugal, Espa&#241;a y Arag&#243;n antes de 1578 d.C.</Spanish>
-		<Portuguese>[COLOR_YELLOW]The Saadis:[COLOR_REVERT] Destroy or vassalize Portugal, Spain, and Aragon by 1578AD.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_POP1</Tag>
@@ -1036,7 +920,6 @@
 		<German>[COLOR_YELLOW]Zerschmettert die Ungl&#228;ubigen[COLOR_REVERT]</German>
 		<Italian>[COLOR_YELLOW]Distruggi gli infedeli[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_YELLOW]Castiga a los infieles[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_YELLOW]Pulverize os Infieis[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_POP2</Tag>
@@ -1045,7 +928,6 @@
 		<German>[COLOR_YELLOW]Stellt sicher dass Jerusalem katholisch ist[COLOR_REVERT]</German>
 		<Italian>[COLOR_YELLOW]Assicurati che Gerusalemme sia Cattolica[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_YELLOW]Aseg&#250;rate de que Jerusal&#233;n sea cat&#243;lica[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_YELLOW]Garanta que Jerusal&#233;m seja Cat&#243;lica[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_POPE</Tag>
@@ -1054,7 +936,6 @@
 		<German>[COLOR_YELLOW]Prophet der Welt[COLOR_REVERT]</German>
 		<Italian>[COLOR_YELLOW]Profeta del Mondo[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_YELLOW]Profeta del mundo[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_YELLOW]Profeta do Mundo[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CULTURE</Tag>
@@ -1063,7 +944,6 @@
 		<German>Kultur</German>
 		<Italian>Cultura</Italian>
 		<Spanish>Cultura</Spanish>
-		<Portuguese>Cultura</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ISLAM</Tag>
@@ -1072,7 +952,6 @@
 		<German>Islamisch</German>
 		<Italian>Islamico</Italian>
 		<Spanish>Isl&#225;mica</Spanish>
-		<Portuguese>Isl&#226;mico</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_VIKING</Tag>
@@ -1081,7 +960,6 @@
 		<German>Wikinger</German>
 		<Italian>Vichingo</Italian>
 		<Spanish>Vikingo</Spanish>
-		<Portuguese>Viking</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_FOOD</Tag>
@@ -1090,7 +968,6 @@
 		<German>Nahrung</German>
 		<Italian>Cibo</Italian>
 		<Spanish>Comida</Spanish>
-		<Portuguese>Alimento</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_COLONIES</Tag>
@@ -1099,7 +976,6 @@
 		<German>Kolonien</German>
 		<Italian>Colonie</Italian>
 		<Spanish>Colonias</Spanish>
-		<Portuguese>Col&#244;nias</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CONQUERED</Tag>
@@ -1108,7 +984,6 @@
 		<German>Erobert</German>
 		<Italian>Conquistati</Italian>
 		<Spanish>Conquistado</Spanish>
-		<Portuguese>Conquistado</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BUILD</Tag>
@@ -1117,7 +992,6 @@
 		<German>Errichtet</German>
 		<Italian>Costruito</Italian>
 		<Spanish>Construido</Spanish>
-		<Portuguese>Built</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOT_YET</Tag>
@@ -1126,7 +1000,6 @@
 		<German>Noch nicht</German>
 		<Italian>Non Ancora</Italian>
 		<Spanish>Todav&#237;a no</Spanish>
-		<Portuguese>Ainda N&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_EXPLORED</Tag>
@@ -1135,7 +1008,6 @@
 		<German>Erkundet</German>
 		<Italian>Esplorato</Italian>
 		<Spanish>Explorado</Spanish>
-		<Portuguese>Explored</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOT_EXPLORED</Tag>
@@ -1144,7 +1016,6 @@
 		<German>Nicht Erkundet</German>
 		<Italian>Non esplorato</Italian>
 		<Spanish>No explorado</Spanish>
-		<Portuguese>Not Explored</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CURRENTLY</Tag>
@@ -1153,7 +1024,6 @@
 		<German>Momentan</German>
 		<Italian>Attualmente</Italian>
 		<Spanish>Actualmente</Spanish>
-		<Portuguese>Currently</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_FURS</Tag>
@@ -1162,7 +1032,6 @@
 		<German>Felle</German>
 		<Italian>Pellicce</Italian>
 		<Spanish>Pieles</Spanish>
-		<Portuguese>Furs</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_FRENCH</Tag>
@@ -1171,7 +1040,6 @@
 		<German>Franz&#246;sisch</German>
 		<Italian>Francese</Italian>
 		<Spanish>Franc&#233;s</Spanish>
-		<Portuguese>French</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GREAT_PEOPLE</Tag>
@@ -1180,7 +1048,6 @@
 		<German>Gro&#223;e Pers&#246;nlichkeiten</German>
 		<Italian>Grandi personaggi</Italian>
 		<Spanish>Grandes personajes</Spanish>
-		<Portuguese>Great People</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_RAZED</Tag>
@@ -1189,7 +1056,6 @@
 		<German>Geschleift</German>
 		<Italian>Rasa al suolo</Italian>
 		<Spanish>Arrasada</Spanish>
-		<Portuguese>Razed</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BALTIC_CITIES</Tag>
@@ -1198,7 +1064,6 @@
 		<German>fremde K&#252;stenst&#228;dte an der Ostsee</German>
 		<Italian>citt&#224; straniere sulla costa del Baltico</Italian>
 		<Spanish>ciudades extranjeras en la costa del B&#225;ltico</Spanish>
-		<Portuguese>foreign cities on the coast of the Baltic Sea</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_MOST_POPULATION</Tag>
@@ -1207,7 +1072,6 @@
 		<German>Religion mit der gr&#246;&#223;ten Bev&#246;lkerung:</German>
 		<Italian>Religione con la maggiore popolazione:</Italian>
 		<Spanish>Religi&#243;n con la mayor poblaci&#243;n:</Spanish>
-		<Portuguese>Religion with the biggest population:</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_MOST_LAND</Tag>
@@ -1216,7 +1080,6 @@
 		<German>Religion mit dem meisten Land:</German>
 		<Italian>Religione con il territorio pi&#249; vasto:</Italian>
 		<Spanish>Religi&#243;n con m&#225;s territorio:</Spanish>
-		<Portuguese>Religion with the most land:</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_PAGAN</Tag>
@@ -1225,7 +1088,6 @@
 		<German>Heidentum</German>
 		<Italian>Pagano</Italian>
 		<Spanish>Pagan</Spanish>
-		<Portuguese>Pag&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BIGGEST_TRADER</Tag>
@@ -1234,7 +1096,6 @@
 		<German>Der Gr&#246;&#223;te H&#228;ndler ist: </German>
 		<Italian>Il Commerciante maggiore &#232;: </Italian>
 		<Spanish>El mayor comerciante es: </Spanish>
-		<Portuguese>O maior Comerciante &#233;: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GOLD</Tag>
@@ -1243,7 +1104,6 @@
 		<German>Goldmenge im Staatss&#228;ckel</German>
 		<Italian>Oro nel tesoro</Italian>
 		<Spanish>Oro en el tesoro</Spanish>
-		<Portuguese>Amount of gold in treasury</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CITIES_CONTROLLED</Tag>
@@ -1252,7 +1112,6 @@
 		<German>St&#228;dte unter Kontrolle: </German>
 		<Italian>Citt&#224; sotto il controllo: </Italian>
 		<Spanish>Ciudades controladas: </Spanish>
-		<Portuguese>Cidades sob controle: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CITIES_HIGH_CULTURE</Tag>
@@ -1261,7 +1120,6 @@
 		<German>St&#228;dte mit der gr&#246;&#223;ten Kultur:</German>
 		<Italian>Citt&#224; con la cultura pi&#249; alta:</Italian>
 		<Spanish>Ciudades con la cultura m&#225;s alta:</Spanish>
-		<Portuguese>Cities with the highest culture:</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ARG2_HELP</Tag>
@@ -1270,7 +1128,6 @@
 		<German>Schiffe mit mindestens einem Laderaum z&#228;hlen als Handelsschiffe.</German>
 		<Italian>Le navi con almeno uno spazio di carico contano come navi mercantili.</Italian>
 		<Spanish>Los barcos con al menos un espacio de carga cuentan como barcos mercantes.</Spanish>
-		<Portuguese>Ships with at least one cargo space count as Trade Ships.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_VEN3_HELP</Tag>
@@ -1279,7 +1136,6 @@
 		<German>Vinland ist aus der Wikingerzeit, alle anderen Kolonien sind aus dem Zeitalter der Enteckungen.</German>
 		<Italian>Il Vinland appartiene all'et&#224; vichinga, tutte le altre colonie all'et&#224; delle scoperte.</Italian>
 		<Spanish>Vinlandia pertenece a la era vikinga; todas las dem&#225;s colonias, a la era de los descubrimientos.</Spanish>
-		<Portuguese>Vinland is from the Viking Age, all other Colonies are from the Age of Discovery.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOR1_HELP</Tag>
@@ -1288,7 +1144,6 @@
 		<German>Wikingerpunkte erhaltet Ihr f&#252;r eroberte St&#228;dte (+1 je Bev&#246;lkerungspunkt), gepl&#252;nderte Verbesserungen (+1) und versenkte Schiffe (+2).</German>
 		<Italian>Guadagni punti conquistando citt&#224; (+1pt per abitante), distruggendo miglioramenti (+1pt) e affondando navi (+2pts).</Italian>
 		<Spanish>Ganas puntos vikingos conquistando ciudades (+1 punto por poblaci&#243;n), saqueando mejoras (+1 punto) y hundiendo barcos (+2 puntos).</Spanish>
-		<Portuguese>Voc&#234; ganha pontos por conquistar cidades (+1pt por popula&#231;&#227;o), pilhagem de melhorias (+1pt) e afundando navios (+2pts).</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SCO2_HELP</Tag>
@@ -1297,7 +1152,6 @@
 		<German>Ihr bekommt jede Runde Gesinnungspunkte f&#252;r gute Beziehungen (max 3), offene Grenzen (1), Defensivb&#252;ndnis (2), geteilte Religion (1), Importe und Exporte (1/2 pro Ressource), gemeinsame Kriege (2 pro Krieg). Schlechte Beziehungen, Krieg mit Frankreich oder unterschiedliche Staatsreligion verschlechtern erheblich den Fortschritt!</German>
 		<Italian>Ottieni ogni turno punti di atteggiamento per buone relazioni (al massimo 3), frontiere aperte (1), patto difensivo (2), religione comune (1), importazioni ed esportazioni (1/2 per risorsa) e guerre comuni (2 per guerra). Cattive relazioni, una guerra contro la Francia o una religione di Stato diversa danneggiano gravemente i tuoi progressi!</Italian>
 		<Spanish>Cada turno ganas puntos de actitud por buenas relaciones (3 como m&#225;ximo), fronteras abiertas (1), pacto defensivo (2), religi&#243;n com&#250;n (1), importaciones y exportaciones (1/2 por recurso) y guerras comunes (2 por guerra). &#161;Las malas relaciones, una guerra contra Francia o una religi&#243;n de Estado distinta perjudican gravemente tu progreso!</Spanish>
-		<Portuguese>You gain Attitude Points in each turn for good relations (max 3), open borders (1), defensive pact (2), sharing a religion (1), imports and exports (1/2 per resource), common wars (2 per war). Bad relations, war with France, or having a different State Religion will seriously hurt your progress!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOV2_HELP</Tag>
@@ -1306,7 +1160,6 @@
 		<German>Kontrollierte Ressource bedeutet, dass diese verbessert und innerhalb der Kulturgrenzen ist. Denkt daran, dass St&#228;dte und Forts ebenfalls Ressourcen verbessern.</German>
 		<Italian>Una risorsa controllata &#232; migliorata e si trova entro i tuoi confini culturali. Anche le citt&#224; e i forti migliorano le risorse.</Italian>
 		<Spanish>Un recurso controlado est&#225; mejorado y dentro de tus fronteras culturales. Las ciudades y los fuertes tambi&#233;n mejoran los recursos.</Spanish>
-		<Portuguese>Controlled resource means that it is improved and inside your cultural borders. Keep in mind that cities and forts also improve resources.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_MOS3_HELP</Tag>
@@ -1315,7 +1168,6 @@
 		<German>Kontrollierte Ressource bedeutet, dass diese verbessert und innerhalb der Kulturgrenzen ist.</German>
 		<Italian>Una risorsa controllata &#232; migliorata e si trova entro i tuoi confini culturali.</Italian>
 		<Spanish>Un recurso controlado est&#225; mejorado y dentro de tus fronteras culturales.</Spanish>
-		<Portuguese>Controlled resource means that it is improved and inside your cultural borders.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GEN2_HELP</Tag>
@@ -1324,7 +1176,6 @@
 		<German>Export basiert auf Handelswegen von eigenen zu fremden St&#228;dten, Import basiert auf Handelswegen von fremden zu eigenen St&#228;dten.</German>
 		<Italian>L'esportazione si basa sulle rotte commerciali delle tue citt&#224; verso citt&#224; straniere, l'importazione sulle rotte commerciali di citt&#224; straniere verso le tue.</Italian>
 		<Spanish>La exportaci&#243;n se basa en las rutas comerciales de tus ciudades con ciudades extranjeras; la importaci&#243;n, en las rutas comerciales de ciudades extranjeras con las tuyas.</Spanish>
-		<Portuguese>Export is based on your cities' trade routes with foreign cities, import is based on foreign cities' trade routes with your cities.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_GER2_HELP</Tag>
@@ -1333,7 +1184,6 @@
 		<German>Die erste Zivilisation mit katholischer Staatsreligion, die den Buchdruck erforscht, begr&#252;ndet den Protestantismus.</German>
 		<Italian>La prima civilt&#224; con il cattolicesimo come religione di Stato che scopre la stampa fonda il protestantesimo.</Italian>
 		<Spanish>La primera civilizaci&#243;n con el catolicismo como religi&#243;n de Estado que descubre la imprenta funda el protestantismo.</Spanish>
-		<Portuguese>The first civilization with Catholic as its state religion to discover the Printing Press founds Protestantism.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SPN1_HELP</Tag>
@@ -1342,7 +1192,6 @@
 		<German>Verbreitet den Katholizismus mit Missionaren und vertreibt andere Religionen mit Inquisitoren (nur in eigenen St&#228;dten).</German>
 		<Italian>Diffondi il cattolicesimo con i missionari ed elimina le altre religioni con gli inquisitori (solo nelle tue citt&#224;).</Italian>
 		<Spanish>Difunde el catolicismo con misioneros y purga las dem&#225;s religiones con inquisidores (solo en tus propias ciudades).</Spanish>
-		<Portuguese>Spread Catholicism with missionaries and purge other religions with Inquisitors (only in your own cities).</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SPN3_HELP</Tag>
@@ -1351,7 +1200,6 @@
 		<German>Barbaren z&#228;hlen als Heiden; unabh&#228;ngige St&#228;dte werden nach ihren Religionen aufgeteilt.</German>
 		<Italian>I barbari contano come pagani; le citt&#224; indipendenti sono ripartite tra le religioni presenti.</Italian>
 		<Spanish>Los b&#225;rbaros cuentan como paganos; las ciudades independientes se reparten entre las religiones presentes en ellas.</Spanish>
-		<Portuguese>Barbarians count as pagans; independent cities are split between the religions present in them.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_PRU3_HELP</Tag>
@@ -1360,25 +1208,30 @@
 		<German>Alle Arten Gro&#223;er Pers&#246;nlichkeiten z&#228;hlen, auch [COLOR_UNIT_TEXT]Gro&#223;e Feldherren[COLOR_REVERT]. Sie k&#246;nnen in beliebiger Kombination angesiedelt werden.</German>
 		<Italian>Contano tutti i tipi di grandi personaggi, compresi i [COLOR_UNIT_TEXT]grandi generali[COLOR_REVERT]. Possono essere insediati in qualsiasi combinazione.</Italian>
 		<Spanish>Cuentan todos los tipos de grandes personajes, incluidos los [COLOR_UNIT_TEXT]grandes generales[COLOR_REVERT]. Pueden asentarse en cualquier combinaci&#243;n.</Spanish>
-		<Portuguese>All types of Great People count, including [COLOR_UNIT_TEXT]Great Generals[COLOR_REVERT]. They can be settled in any combination.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BUL3_HELP</Tag>
-		<English>Apart from conquered and flipped cities, traded cities also count as lost, unless the trade happens while you are at peace with these major civs.</English>
-		<French>Outre les villes conquises ou pass&#233;es &#224; l'ennemi, les villes c&#233;d&#233;es par &#233;change comptent aussi comme perdues, sauf si l'&#233;change a lieu en paix avec ces civilisations majeures.</French>
-		<German>Neben eroberten und &#252;bergelaufenen St&#228;dten z&#228;hlen auch gehandelte St&#228;dte als verloren, wenn dieser Handel nicht in Friedenszeiten mit der Hauptzivilisation erfolgt.</German>
-		<Italian>Oltre alle citt&#224; conquistate o passate al nemico, contano come perse anche le citt&#224; cedute negli scambi, a meno che lo scambio avvenga in pace con queste civilt&#224; maggiori.</Italian>
-		<Spanish>Adem&#225;s de las ciudades conquistadas o que se pasan al enemigo, las ciudades cedidas en un intercambio tambi&#233;n cuentan como perdidas, salvo que el intercambio se haga en paz con estas civilizaciones principales.</Spanish>
-		<Portuguese>Apart from conquered and flipped cities, traded cities also count as lost, unless the trade happens while you are at peace with these major civs.</Portuguese>
+		<English>Conquered cities always count as lost. Cities handed over by trade or lost to a culture flip only count if you are at war with Byzantium or the Ottomans at that moment.</English>
+		<French>Les villes conquises comptent toujours comme perdues. Les villes c&#233;d&#233;es par &#233;change ou perdues par basculement culturel ne comptent que si vous &#234;tes en guerre avec Byzance ou les Ottomans &#224; ce moment-l&#224;.</French>
+		<German>Eroberte St&#228;dte z&#228;hlen immer als verloren. St&#228;dte, die Ihr durch Handel abgebt oder die kulturell &#252;bertreten, z&#228;hlen nur, wenn Ihr in diesem Moment mit Byzanz oder den Osmanen im Krieg seid.</German>
+		<Italian>Le citt&#224; conquistate contano sempre come perse. Le citt&#224; cedute in uno scambio o perse per un passaggio culturale contano solo se in quel momento sei in guerra con Bisanzio o con gli Ottomani.</Italian>
+		<Spanish>Las ciudades conquistadas siempre cuentan como perdidas. Las ciudades cedidas en un intercambio o perdidas por un cambio cultural solo cuentan si en ese momento est&#225;s en guerra con Bizancio o con los otomanos.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UHV_POR1_HELP</Tag>
+		<English>Only cities you found count. Where no spot is free, a city can be conquered and razed to found your own.</English>
+		<French>Seules les villes que vous fondez comptent. L&#224; o&#249; aucun emplacement n'est libre, une ville peut &#234;tre conquise et ras&#233;e pour y fonder la v&#244;tre.</French>
+		<German>Nur selbst gegr&#252;ndete St&#228;dte z&#228;hlen. Wo kein Platz frei ist, kann eine Stadt erobert und geschleift werden, um dort eine eigene zu gr&#252;nden.</German>
+		<Italian>Contano solo le citt&#224; che fondi tu. Dove non c'&#232; un posto libero, si pu&#242; conquistare e radere al suolo una citt&#224; per fondarne una tua.</Italian>
+		<Spanish>Solo cuentan las ciudades que fundas t&#250;. Donde no queda sitio libre, se puede conquistar y arrasar una ciudad para fundar la tuya.</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_POR2_HELP</Tag>
-		<English>Apart from conquered and flipped cities, traded cities also count as lost, unless the trade happens while you are at peace with all major civs.</English>
-		<French>Outre les villes conquises ou pass&#233;es &#224; l'ennemi, les villes c&#233;d&#233;es par &#233;change comptent aussi comme perdues, sauf si l'&#233;change a lieu en paix avec toutes les civilisations majeures.</French>
-		<German>Neben eroberten und &#252;bergelaufenen St&#228;dten z&#228;hlen auch gehandelte St&#228;dte als verloren, wenn dieser Handel nicht in Friedenszeiten mit allen Hauptzivilisation erfolgt.</German>
-		<Italian>Oltre alle citt&#224; conquistate o passate al nemico, contano come perse anche le citt&#224; cedute negli scambi, a meno che lo scambio avvenga in pace con tutte le civilt&#224; maggiori.</Italian>
-		<Spanish>Adem&#225;s de las ciudades conquistadas o que se pasan al enemigo, las ciudades cedidas en un intercambio tambi&#233;n cuentan como perdidas, salvo que el intercambio se haga en paz con todas las civilizaciones principales.</Spanish>
-		<Portuguese>Apart from conquered and flipped cities, traded cities also count as lost, unless the trade happens while you are at peace with all major civs.</Portuguese>
+		<English>Conquered cities always count as lost. Cities handed over by trade or lost to a culture flip only count if you are at war with a major civilization at that moment.</English>
+		<French>Les villes conquises comptent toujours comme perdues. Les villes c&#233;d&#233;es par &#233;change ou perdues par basculement culturel ne comptent que si vous &#234;tes en guerre avec une civilisation majeure &#224; ce moment-l&#224;.</French>
+		<German>Eroberte St&#228;dte z&#228;hlen immer als verloren. St&#228;dte, die Ihr durch Handel abgebt oder die kulturell &#252;bertreten, z&#228;hlen nur, wenn Ihr in diesem Moment mit einer Hauptzivilisation im Krieg seid.</German>
+		<Italian>Le citt&#224; conquistate contano sempre come perse. Le citt&#224; cedute in uno scambio o perse per un passaggio culturale contano solo se in quel momento sei in guerra con una civilt&#224; maggiore.</Italian>
+		<Spanish>Las ciudades conquistadas siempre cuentan como perdidas. Las ciudades cedidas en un intercambio o perdidas por un cambio cultural solo cuentan si en ese momento est&#225;s en guerra con una civilizaci&#243;n principal.</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CONTROLLER_OF</Tag>
@@ -1387,7 +1240,6 @@
 		<German>Kontrolleur von</German>
 		<Italian>Padrone di</Italian>
 		<Spanish>Due&#241;o de</Spanish>
-		<Portuguese>Controller of</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CITY_NOT_EXIST</Tag>
@@ -1396,7 +1248,6 @@
 		<German> existiert nicht</German>
 		<Italian> non esiste</Italian>
 		<Spanish> no existe</Spanish>
-		<Portuguese> does not exist</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_JERUSALEM</Tag>
@@ -1405,7 +1256,6 @@
 		<German>Jerusalem</German>
 		<Italian>Gerusalemme</Italian>
 		<Spanish>Jerusal&#233;n</Spanish>
-		<Portuguese>Jerusalem</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CITY_NOT_OWNED</Tag>
@@ -1414,7 +1264,6 @@
 		<German>Ihr besitzt nicht </German>
 		<Italian>Non possiedi </Italian>
 		<Spanish>No posees </Spanish>
-		<Portuguese>You do not own </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_IS_LARGEST</Tag>
@@ -1423,7 +1272,6 @@
 		<German> ist die gr&#246;&#223;te Stadt</German>
 		<Italian> &#232; la citt&#224; pi&#249; grande</Italian>
 		<Spanish> es la ciudad m&#225;s grande</Spanish>
-		<Portuguese> is the largest city</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_IS_NOT_LARGEST</Tag>
@@ -1432,7 +1280,6 @@
 		<German> ist nicht die gr&#246;&#223;te Stadt</German>
 		<Italian> non &#232; la citt&#224; pi&#249; grande</Italian>
 		<Spanish> no es la ciudad m&#225;s grande</Spanish>
-		<Portuguese> is not the largest city</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_IS_CULTURAL</Tag>
@@ -1441,7 +1288,6 @@
 		<German> ist die kulturreichste Stadt</German>
 		<Italian> &#232; la citt&#224; pi&#249; colta</Italian>
 		<Spanish> es la ciudad m&#225;s culta</Spanish>
-		<Portuguese> is the most cultural city</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_IS_NOT_CULTURAL</Tag>
@@ -1450,7 +1296,6 @@
 		<German> ist nicht die kulturreichste Stadt</German>
 		<Italian> non &#232; la citt&#224; pi&#249; colta</Italian>
 		<Spanish> no es la ciudad m&#225;s culta</Spanish>
-		<Portuguese> is not the most cultural city</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_FAITH_POINTS</Tag>
@@ -1459,16 +1304,30 @@
 		<German>Aktuelle Glaubenspunkte</German>
 		<Italian>Punti fede attuali</Italian>
 		<Spanish>Puntos de fe actuales</Spanish>
-		<Portuguese>Current faith points</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NO_CITIES_LOST</Tag>
-		<English>No cities have been lost</English>
-		<French>No cities lost</French>
-		<German>Keine St&#228;dte verloren</German>
-		<Italian>No cities lost</Italian>
-		<Spanish>No cities lost</Spanish>
-		<Portuguese>No cities lost</Portuguese>
+		<English>No cities lost</English>
+		<French>Aucune ville perdue</French>
+		<German>Keine Stadt verloren</German>
+		<Italian>Nessuna citt&#224; persa</Italian>
+		<Spanish>Ninguna ciudad perdida</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UHV_CITIES_UNDER_THREAT_ONE</Tag>
+		<English>, but 1 is under threat</English>
+		<French>, mais 1 est menac&#233;e</French>
+		<German>, aber 1 ist bedroht</German>
+		<Italian>, ma 1 &#232; minacciata</Italian>
+		<Spanish>, pero 1 est&#225; amenazada</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UHV_CITIES_UNDER_THREAT</Tag>
+		<English>, but %d1 are under threat</English>
+		<French>, mais %d1 sont menac&#233;es</French>
+		<German>, aber %d1 sind bedroht</German>
+		<Italian>, ma %d1 sono minacciate</Italian>
+		<Spanish>, pero %d1 est&#225;n amenazadas</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NO_COLONIES_YET</Tag>
@@ -1477,7 +1336,6 @@
 		<German>Noch keine Kolonie gegr&#252;ndet</German>
 		<Italian>Nessuna colonia &#232; stata ancora fondata</Italian>
 		<Spanish>A&#250;n no se ha fundado ninguna colonia</Spanish>
-		<Portuguese>No colonies have been built yet</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_LOWER_SCORE</Tag>
@@ -1486,7 +1344,6 @@
 		<German>Zivs mit geringerer Punktezahl</German>
 		<Italian>Civilt&#224; con punteggio inferiore</Italian>
 		<Spanish>Civilizaciones con menor puntuaci&#243;n</Spanish>
-		<Portuguese>Civs with a lower score</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_HIGHER_SCORE</Tag>
@@ -1495,7 +1352,6 @@
 		<German>Zivs mit h&#246;hrer Punktezahl</German>
 		<Italian>Civilt&#224; con punteggio superiore</Italian>
 		<Spanish>Civilizaciones con mayor puntuaci&#243;n</Spanish>
-		<Portuguese>Civs with a higher score</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_UNKNOWN_SCORE</Tag>
@@ -1504,7 +1360,6 @@
 		<German>Unbekannte Zivs</German>
 		<Italian>Civilt&#224; sconosciute</Italian>
 		<Spanish>Civilizaciones desconocidas</Spanish>
-		<Portuguese>Unknown civs</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOT_FOUND_YET</Tag>
@@ -1513,7 +1368,6 @@
 		<German>ist noch nicht gegr&#252;ndet</German>
 		<Italian>non &#232; ancora stata fondata</Italian>
 		<Spanish>a&#250;n no se ha fundado</Spanish>
-		<Portuguese>is not founded yet</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_PRESENT</Tag>
@@ -1522,7 +1376,6 @@
 		<German>sind anwesend in</German>
 		<Italian>sono presenti in</Italian>
 		<Spanish>est&#225;n presentes en</Spanish>
-		<Portuguese>are present in</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOT_PRESENT</Tag>
@@ -1531,7 +1384,6 @@
 		<German>sind nicht anwesend in</German>
 		<Italian>non sono presenti in</Italian>
 		<Spanish>no est&#225;n presentes en</Spanish>
-		<Portuguese>are not present in</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CONTROL_TERRITORY</Tag>
@@ -1540,7 +1392,6 @@
 		<German>Gebiet in Europa</German>
 		<Italian>Territorio in Europa</Italian>
 		<Spanish>Territorio en Europa</Spanish>
-		<Portuguese>Territory in Europe</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NO_ADOPTION_YET</Tag>
@@ -1549,7 +1400,6 @@
 		<German>Noch niemand hat diese Sozialform eingef&#252;hrt</German>
 		<Italian>Nessuno ha ancora adottato questo ordinamento</Italian>
 		<Spanish>Nadie ha adoptado a&#250;n este principio</Spanish>
-		<Portuguese>No one has adopted this civic yet</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_MOST_COLONIES</Tag>
@@ -1558,7 +1408,6 @@
 		<German>Ihr kontrolliert die meisten Kolonien</German>
 		<Italian>Controlli il maggior numero di colonie</Italian>
 		<Spanish>Controlas la mayor cantidad de colonias</Spanish>
-		<Portuguese>You control the most colonies</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NOT_MOST_COLONIES</Tag>
@@ -1567,7 +1416,6 @@
 		<German>Ihr kontrolliert nicht die meisten Kolonien</German>
 		<Italian>Non controlli il maggior numero di colonie</Italian>
 		<Spanish>No controlas la mayor cantidad de colonias</Spanish>
-		<Portuguese>You do not control the most colonies</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_COLLAPSE_OR_VASSALIZE</Tag>
@@ -1576,7 +1424,6 @@
 		<German>Zerst&#246;rt oder vassalisiert</German>
 		<Italian>Distrutto o reso vassallo</Italian>
 		<Spanish>Destruido o vasallizado</Spanish>
-		<Portuguese>Destroyed or vassalized</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CONQUER_OR_VASSALIZE</Tag>
@@ -1585,7 +1432,6 @@
 		<German>Erobert oder vassalisiert</German>
 		<Italian>Conquistato o reso vassallo</Italian>
 		<Spanish>Conquistado o vasallizado</Spanish>
-		<Portuguese>Conquered or vassalized</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NO_INDUSTRIAL</Tag>
@@ -1594,7 +1440,6 @@
 		<German>Noch niemand hat diese Technologie erforscht</German>
 		<Italian>Nessuno ha ancora scoperto questa tecnologia</Italian>
 		<Spanish>Nadie ha descubierto a&#250;n esta tecnolog&#237;a</Spanish>
-		<Portuguese>No one has discovered this technology yet</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CITIES_IN_ISLANDS</Tag>
@@ -1603,7 +1448,6 @@
 		<German>St&#228;dte auf den Azoren, Kanaren und Madeira</German>
 		<Italian>Citt&#224; nelle Azzorre, nelle Canarie e a Madera</Italian>
 		<Spanish>Ciudades en las Azores, las Canarias y Madeira</Spanish>
-		<Portuguese>Cities on the Azores, Canaries and Madeira</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CITIES_IN_AFRICA</Tag>
@@ -1612,7 +1456,6 @@
 		<German>St&#228;dte in Marokko, Tetouan und Oran</German>
 		<Italian>Citt&#224; in Marocco, a Tetuan e a Orano</Italian>
 		<Spanish>Ciudades en Marruecos, Tetu&#225;n y Or&#225;n</Spanish>
-		<Portuguese>Cities in Morocco, Tetouan and Oran</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_HIGHEST_SCORE</Tag>
@@ -1621,7 +1464,6 @@
 		<German>Zivilisation mit der h&#246;chsten Punktezahl</German>
 		<Italian>Civilt&#224; con il punteggio pi&#249; alto</Italian>
 		<Spanish>Civilizaci&#243;n con la puntuaci&#243;n m&#225;s alta</Spanish>
-		<Portuguese>Civilization with the highest score</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_MOST_ADVANCED_CIV</Tag>
@@ -1630,7 +1472,6 @@
 		<German>Die fortschrittlichste Zivilisation</German>
 		<Italian>La civilt&#224; pi&#249; avanzata</Italian>
 		<Spanish>La civilizaci&#243;n m&#225;s avanzada</Spanish>
-		<Portuguese>The most advanced Civilization</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NO_MOST_ADVANCED_CIV</Tag>
@@ -1639,7 +1480,6 @@
 		<German>Noch kein klarer Sieger</German>
 		<Italian>Nessun chiaro vincitore per ora</Italian>
 		<Spanish>Por ahora no hay un claro vencedor</Spanish>
-		<Portuguese>No clear winner currently</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_TOO_EARLY</Tag>
@@ -1648,7 +1488,6 @@
 		<German>Das aktuelle Jahr liegt vor dem Beginn des UHV</German>
 		<Italian>L'anno attuale precede l'inizio dell'obiettivo</Italian>
 		<Spanish>El a&#241;o actual es anterior al inicio del objetivo</Spanish>
-		<Portuguese>The current year is before the start of the UHV</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_FOOD_PRODUCTION</Tag>
@@ -1657,7 +1496,6 @@
 		<German>Aktuelle Nahrungsproduktion</German>
 		<Italian>Produzione di cibo attuale</Italian>
 		<Spanish>Producci&#243;n de comida actual</Spanish>
-		<Portuguese>Current food production</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SEAPORTS</Tag>
@@ -1666,7 +1504,6 @@
 		<German>Seeh&#228;fen</German>
 		<Italian>Porti marittimi</Italian>
 		<Spanish>Puertos mar&#237;timos</Spanish>
-		<Portuguese>Seaports</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_TRADE_SHIPS</Tag>
@@ -1675,7 +1512,6 @@
 		<German>Handelsschiffe</German>
 		<Italian>Trade ships</Italian>
 		<Spanish>Trade ships</Spanish>
-		<Portuguese>Trade ships</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BANKS</Tag>
@@ -1684,7 +1520,6 @@
 		<German>Banken</German>
 		<Italian>Banche</Italian>
 		<Spanish>Bancos</Spanish>
-		<Portuguese>Banks</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_COMPANIES</Tag>
@@ -1693,7 +1528,6 @@
 		<German>Kompanien</German>
 		<Italian>Compagnie</Italian>
 		<Spanish>Compa&#241;&#237;as</Spanish>
-		<Portuguese>Companies</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_IMPORT_EXPORT</Tag>
@@ -1702,7 +1536,6 @@
 		<German>Aktueller Import und Export</German>
 		<Italian>Importazioni ed esportazioni attuali</Italian>
 		<Spanish>Importaciones y exportaciones actuales</Spanish>
-		<Portuguese>Current import and export</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SATISFY</Tag>
@@ -1711,7 +1544,6 @@
 		<German>Kriterium erf&#252;llt</German>
 		<Italian>Criterio soddisfatto</Italian>
 		<Spanish>Criterio cumplido</Spanish>
-		<Portuguese>Criteria fulfilled</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BEST</Tag>
@@ -1720,7 +1552,6 @@
 		<German>Beste</German>
 		<Italian>Migliore</Italian>
 		<Spanish>Mejor</Spanish>
-		<Portuguese>Best</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BEST_COMPETITOR</Tag>
@@ -1729,7 +1560,6 @@
 		<German>Bester Konkurrent</German>
 		<Italian>Miglior concorrente</Italian>
 		<Spanish>Mejor competidor</Spanish>
-		<Portuguese>Best competitor</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_PART</Tag>
@@ -1738,7 +1568,6 @@
 		<German>Teilsieg</German>
 		<Italian>Vittoria parziale</Italian>
 		<Spanish>Victoria parcial</Spanish>
-		<Portuguese>Subvictory</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_1</Tag>
@@ -1747,7 +1576,6 @@
 		<German>Kaiser</German>
 		<Italian>Imperatore</Italian>
 		<Spanish>Emperador</Spanish>
-		<Portuguese>Imperador</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_2</Tag>
@@ -1756,7 +1584,6 @@
 		<German>K&#246;nig</German>
 		<Italian>Re</Italian>
 		<Spanish>Rey</Spanish>
-		<Portuguese>Rei</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_3</Tag>
@@ -1765,7 +1592,6 @@
 		<German>Prinz</German>
 		<Italian>Principe</Italian>
 		<Spanish>Pr&#237;ncipe</Spanish>
-		<Portuguese>Pr&#237;ncipe</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_4</Tag>
@@ -1774,7 +1600,6 @@
 		<German>Gro&#223;herzog</German>
 		<Italian>Arciduca</Italian>
 		<Spanish>Gran duque</Spanish>
-		<Portuguese>Gr&#227;o-Duque</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_5</Tag>
@@ -1783,7 +1608,6 @@
 		<German>Baron</German>
 		<Italian>Barone</Italian>
 		<Spanish>Bar&#243;n</Spanish>
-		<Portuguese>Bar&#227;o</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_6</Tag>
@@ -1792,7 +1616,6 @@
 		<German>Herzog</German>
 		<Italian>Duca</Italian>
 		<Spanish>Duque</Spanish>
-		<Portuguese>Duque</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_7</Tag>
@@ -1801,7 +1624,6 @@
 		<German>Marquis</German>
 		<Italian>Marchese</Italian>
 		<Spanish>Marqu&#233;s</Spanish>
-		<Portuguese>Marqu&#234;s</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_8</Tag>
@@ -1810,7 +1632,6 @@
 		<German>Graf</German>
 		<Italian>Conte</Italian>
 		<Spanish>Conde</Spanish>
-		<Portuguese>Conde</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_9</Tag>
@@ -1819,7 +1640,6 @@
 		<German>Ritter</German>
 		<Italian>Cavaliere</Italian>
 		<Spanish>Caballero</Spanish>
-		<Portuguese>Cavaleiro</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_10</Tag>
@@ -1828,7 +1648,6 @@
 		<German>Gildenmeister</German>
 		<Italian>Maestro della Gilda</Italian>
 		<Spanish>Maestro de gremio</Spanish>
-		<Portuguese>Mestre de Guilda</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_11</Tag>
@@ -1837,7 +1656,6 @@
 		<German>Kaufmann</German>
 		<Italian>Mercante</Italian>
 		<Spanish>Mercader</Spanish>
-		<Portuguese>Mercador</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_12</Tag>
@@ -1846,7 +1664,6 @@
 		<German>Gutsherr</German>
 		<Italian>Scudiero</Italian>
 		<Spanish>Escudero</Spanish>
-		<Portuguese>Escudeiro</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_13</Tag>
@@ -1855,7 +1672,6 @@
 		<German>Dorfb&#252;rgermeister</German>
 		<Italian>Sindaco di Villaggio</Italian>
 		<Spanish>Alcalde de aldea</Spanish>
-		<Portuguese>Prefeito do Vilarejo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_14</Tag>
@@ -1864,7 +1680,6 @@
 		<German>Hufschmied</German>
 		<Italian>Fabbro</Italian>
 		<Spanish>Herrero</Spanish>
-		<Portuguese>Ferreiro</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_15</Tag>
@@ -1873,7 +1688,6 @@
 		<German>Hausierer</German>
 		<Italian>Venditore Ambulante</Italian>
 		<Spanish>Buhonero</Spanish>
-		<Portuguese>Vendedor Ambulante</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_16</Tag>
@@ -1882,7 +1696,6 @@
 		<German>Lehrling</German>
 		<Italian>Apprendista</Italian>
 		<Spanish>Aprendiz</Spanish>
-		<Portuguese>Aprendiz</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_17</Tag>
@@ -1891,7 +1704,6 @@
 		<German>Bauer</German>
 		<Italian>Contadino</Italian>
 		<Spanish>Campesino</Spanish>
-		<Portuguese>Campon&#234;s</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_18</Tag>
@@ -1900,7 +1712,6 @@
 		<German>Hofnarr</German>
 		<Italian>Giullare</Italian>
 		<Spanish>Buf&#243;n</Spanish>
-		<Portuguese>Bobo da Corte</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_19</Tag>
@@ -1909,7 +1720,6 @@
 		<German>Leibeigener</German>
 		<Italian>Servo della Gleba</Italian>
 		<Spanish>Siervo</Spanish>
-		<Portuguese>Servo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_LEADER_NAME_20</Tag>
@@ -1918,7 +1728,6 @@
 		<German>Bettler</German>
 		<Italian>Mendicante</Italian>
 		<Spanish>Mendigo</Spanish>
-		<Portuguese>Mendigo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_DQ_TEXT_STRING</Tag>
@@ -1927,7 +1736,6 @@
 		<German>%s1_leader, ihr habt in dieser Partie den Rang %s2_leader erreicht!</German>
 		<Italian>%s1_leader, durante questa partita hai raggiunto il livello di %s2_leader!</Italian>
 		<Spanish>&#161;%s1_leader, en esta partida has alcanzado el rango de %s2_leader!</Spanish>
-		<Portuguese>%s1_leader, durante esse jogo voc&#234; alcan&#231;ou a posi&#231;&#227;o de %s2_leader!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ORDINAL_1</Tag>
@@ -1936,7 +1744,6 @@
 		<German>erste</German>
 		<Italian>primo</Italian>
 		<Spanish>primer</Spanish>
-		<Portuguese>first</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ORDINAL_2</Tag>
@@ -1945,7 +1752,6 @@
 		<German>zweite</German>
 		<Italian>secondo</Italian>
 		<Spanish>segundo</Spanish>
-		<Portuguese>second</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_ORDINAL_3</Tag>
@@ -1954,7 +1760,6 @@
 		<German>dritte</German>
 		<Italian>terzo</Italian>
 		<Spanish>tercer</Spanish>
-		<Portuguese>third</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_WITHOUT_CITIES</Tag>
@@ -1963,7 +1768,6 @@
 		<German>Ohne St&#228;dte:</German>
 		<Italian>Senza citt&#224;:</Italian>
 		<Spanish>Sin ciudades:</Spanish>
-		<Portuguese>Without cities:</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CITY_RULER</Tag>
@@ -1972,7 +1776,6 @@
 		<German>%s1 beherrscht von %s2</German>
 		<Italian>%s1, governata da %s2</Italian>
 		<Spanish>%s1, gobernada por %s2</Spanish>
-		<Portuguese>%s1 ruled by %s2</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_TOP_COMPETITOR_SIZE</Tag>
@@ -1981,7 +1784,6 @@
 		<German>St&#228;rkste Konkurrenz: %s1, Gr&#246;&#223;e %s2</German>
 		<Italian>Principale concorrente: %s1, dimensione %s2</Italian>
 		<Spanish>Principal competidor: %s1, tama&#241;o %s2</Spanish>
-		<Portuguese>Top competitor: %s1, size %s2</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_TOP_COMPETITOR_CULTURE</Tag>
@@ -1990,7 +1792,6 @@
 		<German>St&#228;rkste Konkurrenz: %s1, Kultur %s2</German>
 		<Italian>Principale concorrente: %s1, cultura %s2</Italian>
 		<Spanish>Principal competidor: %s1, cultura %s2</Spanish>
-		<Portuguese>Top competitor: %s1, culture %s2</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_TURNS_LEFT</Tag>
@@ -1999,7 +1800,6 @@
 		<German>(noch %d1 [NUM1:Runde:Runden])</German>
 		<Italian>(ancora %d1 [NUM1:turno:turni])</Italian>
 		<Spanish>(%d1 [NUM1:turno:turnos] restantes)</Spanish>
-		<Portuguese>(%d1 [NUM1:turn:turns] left)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SHOW_ON_MAP</Tag>
@@ -2008,7 +1808,6 @@
 		<German>Auf der Karte zeigen</German>
 		<Italian>Mostra sulla mappa</Italian>
 		<Spanish>Mostrar en el mapa</Spanish>
-		<Portuguese>Show on map</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_PROVINCES</Tag>
@@ -2017,7 +1816,6 @@
 		<German>Provinzen</German>
 		<Italian>Province</Italian>
 		<Spanish>Provincias</Spanish>
-		<Portuguese>Provinces</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BAR_CITIES</Tag>
@@ -2026,7 +1824,6 @@
 		<German>St&#228;dte</German>
 		<Italian>Citt&#224;</Italian>
 		<Spanish>Ciudades</Spanish>
-		<Portuguese>Cities</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BAR_VIKING</Tag>
@@ -2035,7 +1832,6 @@
 		<German>Wikingerpunkte</German>
 		<Italian>Punti vichinghi</Italian>
 		<Spanish>Puntos vikingos</Spanish>
-		<Portuguese>Viking Points</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BAR_ATTITUDE</Tag>
@@ -2044,7 +1840,6 @@
 		<German>Gesinnungspunkte</German>
 		<Italian>Punti di atteggiamento</Italian>
 		<Spanish>Puntos de actitud</Spanish>
-		<Portuguese>Attitude Points</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BAR_PER_TURN</Tag>
@@ -2053,7 +1848,6 @@
 		<German>(%s1 pro Runde)</German>
 		<Italian>(%s1 per turno)</Italian>
 		<Spanish>(%s1 por turno)</Spanish>
-		<Portuguese>(%s1 per turn)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BAR_FOOD</Tag>
@@ -2062,7 +1856,6 @@
 		<German>Erzeugte Nahrung</German>
 		<Italian>Cibo prodotto</Italian>
 		<Spanish>Comida producida</Spanish>
-		<Portuguese>Food produced</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BAR_ISLAM</Tag>
@@ -2071,7 +1864,6 @@
 		<German>Islamische Bev&#246;lkerung (%)</German>
 		<Italian>Popolazione musulmana (%)</Italian>
 		<Spanish>Poblaci&#243;n musulmana (%)</Spanish>
-		<Portuguese>Islamic population (%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BAR_LAND</Tag>
@@ -2080,7 +1872,6 @@
 		<German>Anteil an der Landfl&#228;che (%)</German>
 		<Italian>Quota di tutte le terre (%)</Italian>
 		<Spanish>Parte de toda la tierra (%)</Spanish>
-		<Portuguese>Share of all land (%)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_RANK_SIZE</Tag>
@@ -2089,7 +1880,6 @@
 		<German>Gr&#246;&#223;e</German>
 		<Italian>Dimensione</Italian>
 		<Spanish>Tama&#241;o</Spanish>
-		<Portuguese>Size</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_RANK_CULTURE</Tag>
@@ -2098,7 +1888,6 @@
 		<German>Kultur der Stadt</German>
 		<Italian>Cultura della citt&#224;</Italian>
 		<Spanish>Cultura de la ciudad</Spanish>
-		<Portuguese>City culture</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_RANK_TECHS</Tag>
@@ -2107,7 +1896,6 @@
 		<German>Technologien</German>
 		<Italian>Tecnologie</Italian>
 		<Spanish>Tecnolog&#237;as</Spanish>
-		<Portuguese>Technologies</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_RANK_SCORE</Tag>
@@ -2116,7 +1904,6 @@
 		<German>Punkte</German>
 		<Italian>Punteggio</Italian>
 		<Spanish>Puntuaci&#243;n</Spanish>
-		<Portuguese>Score</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_TECH_PATH</Tag>
@@ -2125,7 +1912,6 @@
 		<German>%s1: noch %d2 [NUM2:Technologie:Technologien], ca. %d3 [NUM3:Runde:Runden]</German>
 		<Italian>%s1: ancora %d2 [NUM2:tecnologia:tecnologie], circa %d3 [NUM3:turno:turni]</Italian>
 		<Spanish>%s1: faltan %d2 [NUM2:tecnolog&#237;a:tecnolog&#237;as], unos %d3 [NUM3:turno:turnos]</Spanish>
-		<Portuguese>%s1: %d2 [NUM2:technology:technologies] to go, about %d3 [NUM3:turn:turns]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BALTIC_FOREIGN</Tag>
@@ -2134,7 +1920,6 @@
 		<German>Fremde K&#252;stenst&#228;dte an der Ostsee</German>
 		<Italian>Citt&#224; costiere straniere sul Baltico</Italian>
 		<Spanish>Ciudades costeras extranjeras en el B&#225;ltico</Spanish>
-		<Portuguese>Foreign coastal cities on the Baltic</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BALTIC_ALL_OWN</Tag>
@@ -2143,7 +1928,6 @@
 		<German>Alle K&#252;stenst&#228;dte an der Ostsee geh&#246;ren Euch</German>
 		<Italian>Tutte le citt&#224; costiere del Baltico sono tue</Italian>
 		<Spanish>Todas las ciudades costeras del B&#225;ltico son tuyas</Spanish>
-		<Portuguese>Every coastal city on the Baltic is yours</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_OTTOMAN_CITIES</Tag>
@@ -2152,7 +1936,6 @@
 		<German>Osmanische St&#228;dte auf dem europ&#228;ischen Festland</German>
 		<Italian>Citt&#224; ottomane nell'Europa continentale</Italian>
 		<Spanish>Ciudades otomanas en la Europa continental</Spanish>
-		<Portuguese>Ottoman cities in mainland Europe</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_NO_OTTOMAN_CITIES</Tag>
@@ -2161,7 +1944,6 @@
 		<German>Keine osmanische Stadt auf dem europ&#228;ischen Festland</German>
 		<Italian>Nessuna citt&#224; ottomana nell'Europa continentale</Italian>
 		<Spanish>Ninguna ciudad otomana en la Europa continental</Spanish>
-		<Portuguese>No Ottoman city in mainland Europe</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BAR_GREAT_PEOPLE</Tag>
@@ -2170,7 +1952,6 @@
 		<German>Gro&#223;e Pers&#246;nlichkeiten</German>
 		<Italian>Grandi personaggi</Italian>
 		<Spanish>Grandes personajes</Spanish>
-		<Portuguese>Great People</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_BAR_UNITS_DESTROYED</Tag>
@@ -2179,7 +1960,6 @@
 		<German>Vernichtete Einheiten</German>
 		<Italian>Unit&#224; distrutte</Italian>
 		<Spanish>Unidades destruidas</Spanish>
-		<Portuguese>Units destroyed</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_VASSAL</Tag>
@@ -2188,7 +1968,6 @@
 		<German>Vasall</German>
 		<Italian>Vassallo</Italian>
 		<Spanish>Vasallo</Spanish>
-		<Portuguese>Vassal</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_LIST_AND</Tag>
@@ -2197,7 +1976,6 @@
 		<German>und</German>
 		<Italian>e</Italian>
 		<Spanish>y</Spanish>
-		<Portuguese>e</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SEG_LAND</Tag>
@@ -2206,7 +1984,6 @@
 		<German>Land: %s1</German>
 		<Italian>Territorio: %s1</Italian>
 		<Spanish>Territorio: %s1</Spanish>
-		<Portuguese>Land: %s1</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_SEG_POPULATION</Tag>
@@ -2215,7 +1992,6 @@
 		<German>Bev&#246;lkerung: %s1</German>
 		<Italian>Popolazione: %s1</Italian>
 		<Spanish>Poblaci&#243;n: %s1</Spanish>
-		<Portuguese>Population: %s1</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_OWNER</Tag>
@@ -2224,7 +2000,6 @@
 		<German>Besitzer: %s1</German>
 		<Italian>Proprietario: %s1</Italian>
 		<Spanish>Propietario: %s1</Spanish>
-		<Portuguese>Owner: %s1</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_OWNER_NONE</Tag>
@@ -2233,7 +2008,6 @@
 		<German>keiner</German>
 		<Italian>nessuno</Italian>
 		<Spanish>ninguno</Spanish>
-		<Portuguese>none</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_TECHS_LEFT</Tag>
@@ -2242,7 +2016,6 @@
 		<German>noch %d1 [NUM1:Technologie:Technologien]</German>
 		<Italian>ancora %d1 [NUM1:tecnologia:tecnologie]</Italian>
 		<Spanish>faltan %d1 [NUM1:tecnolog&#237;a:tecnolog&#237;as]</Spanish>
-		<Portuguese>%d1 [NUM1:technology:technologies] to go</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_UNTIL_START</Tag>
@@ -2251,7 +2024,6 @@
 		<German>... bis zum Startjahr %s1</German>
 		<Italian>... fino all'anno di inizio %s1</Italian>
 		<Spanish>... hasta el a&#241;o de inicio %s1</Spanish>
-		<Portuguese>... until the start year %s1</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UHV_CITY_TOOLTIP</Tag>
@@ -2260,7 +2032,6 @@
 		<German>%s1 (%s2), Gr&#246;&#223;e %d3, %s4</German>
 		<Italian>%s1 (%s2), dimensione %d3, %s4</Italian>
 		<Spanish>%s1 (%s2), tama&#241;o %d3, %s4</Spanish>
-		<Portuguese>%s1 (%s2), size %d3, %s4</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CITY_PROVINCE_LINE</Tag>
@@ -2269,6 +2040,5 @@
 		<German>Provinz: %s1</German>
 		<Italian>Provincia: %s1</Italian>
 		<Spanish>Provincia: %s1</Spanish>
-		<Portuguese>Province: %s1</Portuguese>
 	</TEXT>
 </Civ4GameText>

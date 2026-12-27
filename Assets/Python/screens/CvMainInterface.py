@@ -130,6 +130,7 @@ SPECIALIST_AREA_MARGIN = 45
 # BUG - city specialist - end
 
 import WidgetUtil
+from Modifiers import getBirthGraceTurnsLeft  # HHG: own-row peace sign during the birth grace period
 
 g_NumEmphasizeInfos = 0
 g_NumCityTabTypes = 0
@@ -1119,10 +1120,15 @@ class CvMainInterface:
         screen.setStyle("MiniMapPanel", "Panel_Game_HudMap_Style")
         screen.hide("MiniMapPanel")
 
-        screen.initMinimap(
-            xResolution - 210, xResolution - 9, yResolution - 131, yResolution - 9, -0.1
-        )
-        gc.getMap().updateMinimapColor()
+        # HHG (user 2026-12-23, "idle crash"): after the graphics device was lost and restored (screen locked, window
+        # inactive) the game program can fail while creating the minimap; the rest of the main screen must still be built
+        try:
+            screen.initMinimap(
+                xResolution - 210, xResolution - 9, yResolution - 131, yResolution - 9, -0.1
+            )
+            gc.getMap().updateMinimapColor()
+        except RuntimeError:
+            CvUtil.pyPrint("initMinimap failed (graphics device restored?) - main screen built without the minimap")
 
         self.createMinimapButtons()
 
@@ -5482,22 +5488,35 @@ class CvMainInterface:
                         gc.getPlayer(ePlayer).getCurrentResearch()
                     )
                     researchRate = gc.getPlayer(ePlayer).calculateResearchRate(-1)
+                    # HHG (user 2026-12-23): the bar against this turn's price (dark = your beakers); the light green is one
+                    # turn's share of the rest (rest / turns left, with the DLL forecast in hundredths of a turn, so it follows
+                    # the research slider smoothly), so light green : grey = 1 : (turns left - 1) and the light green reaches
+                    # the edge in the last turn. Needed because the price moves every turn (3Miro timeline:
+                    # ahead of the historical date it falls, sometimes faster than the research), so this turn's beakers
+                    # alone never matched the turns left. Without a timeline effect this is practically the stock bar.
+                    iTech = gc.getPlayer(ePlayer).getCurrentResearch()
+                    iTurnsLeft100 = gc.getPlayer(ePlayer).getResearchTurnsLeftTimes100(iTech, True)
+                    fTurnsLeft = 0.0
+                    if 0 < iTurnsLeft100 < 100000:
+                        fTurnsLeft = max(1.0, iTurnsLeft100 / 100.0)
 
-                    iFirst = float(researchProgress + overflowResearch) / float(researchCost)
+                    iFirst = min(1.0, float(researchProgress + overflowResearch) / float(researchCost))
 
                     screen.setBarPercentage(szResearchBar, InfoBarTypes.INFOBAR_STORED, iFirst)
-                    if iFirst == 1:
-                        screen.setBarPercentage(
-                            szResearchBar,
-                            InfoBarTypes.INFOBAR_RATE,
-                            (float(researchRate) / float(researchCost)),
-                        )
+                    if iFirst >= 1:
+                        screen.setBarPercentage(szResearchBar, InfoBarTypes.INFOBAR_RATE, 1.0)
+                    elif fTurnsLeft > 0:
+                        # the rate part is given relative to the free space: 1 / turns left of it
+                        screen.setBarPercentage(szResearchBar, InfoBarTypes.INFOBAR_RATE, 1.0 / fTurnsLeft)
                     else:
                         screen.setBarPercentage(
                             szResearchBar,
                             InfoBarTypes.INFOBAR_RATE,
                             ((float(researchRate) / float(researchCost))) / (1 - iFirst),
                         )
+                    # the tick marks below use the same per-turn step (rest / turns left)
+                    if fTurnsLeft > 0 and iFirst < 1:
+                        researchRate = max(1, int((researchCost - (researchProgress + overflowResearch)) / fTurnsLeft))
 
                     screen.show(szResearchBar)
                     # BUG - Progress Bar - Tick Marks - start
@@ -8825,6 +8844,28 @@ class CvMainInterface:
                                                     ).isForcePeace(eTeam):
                                                         if bAlignIcons:
                                                             scores.setPeace()
+                                                    elif eTeam == gc.getGame().getActiveTeam() and getBirthGraceTurnsLeft(ePlayer) > 0:
+                                                        # HHG (user 2026-12-24): your own row shows the peace sign during your grace period after birth/respawn
+                                                        if bAlignIcons:
+                                                            scores.setPeaceNoTreaty(ePlayer)
+                                                    elif (
+                                                        # HHG (user 2026-12-23): also when war cannot be declared for
+                                                        # another reason (the 5-turn protection of a newborn civ); not
+                                                        # where war can never be declared: the Pope, your own vassals,
+                                                        # and while you are a vassal yourself; other civs' vassals keep
+                                                        # the branch below (their master's peace treaty)
+                                                        ePlayer != Civ.POPE
+                                                        and not gc.getTeam(eTeam).isAVassal()
+                                                        and eTeam != gc.getGame().getActiveTeam()  # not your own row
+                                                        and not gc.getTeam(eTeam).isVassal(gc.getGame().getActiveTeam())
+                                                        and not gc.getTeam(gc.getGame().getActiveTeam()).isAVassal()
+                                                        and gc.getTeam(gc.getGame().getActiveTeam()).isHasMet(eTeam)
+                                                        and not gc.getTeam(gc.getGame().getActiveTeam()).canDeclareWar(
+                                                            eTeam
+                                                        )
+                                                    ):
+                                                        if bAlignIcons:
+                                                            scores.setPeaceNoTreaty(ePlayer)
                                                     elif gc.getTeam(eTeam).isAVassal():
                                                         for iOwnerTeam in range(gc.getMAX_TEAMS()):
                                                             if gc.getTeam(eTeam).isVassal(

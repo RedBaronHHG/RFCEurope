@@ -9,6 +9,7 @@ This fork enhances the original mod with some changes:
 - add [Blue Marble](https://www.civfanatics.net/bluemarble/content/index.php) mod (v4.50)
 - add [RFC DoC soundtrack](https://github.com/dguenms/DoC-Soundtrack/) for middle east civilizations
 - v1.7.0: many bug fixes, faster turns, own goals for the 1200AD scenario, provinces and regions as XML data, a rebuilt Victory screen, a complete German translation and new French, Italian and Spanish translations
+- v1.7.0-1: bug fixes (scenario trade routes, espionage settings after loading, independent cities near Rome and others), Byzantium's 1200AD unique power, and fixes from the Unofficial Patch 1.6 and Better BTS AI
 
 More information about the original mod can be found on the [CivFanatics forum](https://forums.civfanatics.com/forums/rhyes-and-fall-europe.386/).
 
@@ -16,12 +17,18 @@ Check the file [`ChangeLog.txt`](ChangeLog.txt) for all modifications.
 
 ## ️⚙️ Installation
 
-Download the zip archive 'RFCEurope-1.7.0.zip' from the [release section](https://github.com/RedBaronHHG/RFCEurope/releases).
+Download the zip archive `RFCEurope-1.7.0-1.zip` from the [release section](https://github.com/RedBaronHHG/RFCEurope/releases).
 
-1. Unpack the zip archive into `My Games/Beyond the Sword/Mods/`, so that you get the folder `My Games/Beyond the Sword/Mods/RFCEurope`.
-2. Optional, for the better readable Tahoma interface font: copy the file `RFCEurope/Resource/Themes/Civ4/Civ4Theme_Common.thm` into the same path under the Civilization IV install folder (`Beyond the Sword/Mods/RFCEurope/Resource/Themes/Civ4/`). Without this step the game keeps RFCE's original font.
+1. Unpack the zip archive into `My Games/Beyond the Sword/Mods/`, so that you get the folder `My Games/Beyond the Sword/Mods/RFCEurope`. The folder must be named exactly `RFCEurope`, without a version number.
+2. If the Civilization IV install folder has no `Beyond the Sword/Mods/RFCEurope/Resource` folder yet, copy the folder `RFCEurope/Resource` there. The install folder is where Civilization IV itself is installed, for example:
+   - CD/DVD: `C:/Program Files (x86)/Firaxis Games/Sid Meier's Civilization 4/Beyond the Sword/Mods/RFCEurope/Resource`
+   - Steam: `steamapps/common/Sid Meier's Civilization IV Beyond the Sword/Beyond the Sword/Mods/RFCEurope/Resource`
 
-Saves of 1.6.6 load in 1.7.0; saves made with 1.7.0 do not load in 1.6.6.
+   The game reads the interface theme from the install folder only: without it the game stops at launch with "GFC Error: failed to initialize the primary control theme".
+
+   If an RFCEurope with its `Resource` folder is already there, this step is optional: copying `RFCEurope/Resource/Themes/Civ4/Civ4Theme_Common.thm` into it only switches the font to the better readable Tahoma.
+
+Saves of 1.6.6 and 1.7.0 load in 1.7.0-1; saves made with 1.7.0-1 do not load in 1.6.6.
 
 ## Translations
 

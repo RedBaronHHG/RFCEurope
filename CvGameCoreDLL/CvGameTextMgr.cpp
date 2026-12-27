@@ -6667,7 +6667,7 @@ void CvGameTextMgr::parseCivInfos(CvWStringBuffer &szInfoText, CivilizationTypes
     szInfoText.append(szTempString);
 
     //szText = gDLL->getText(uniquePower[eCivilization][1]);
-    szText = gDLL->getText(GC.getCivilizationInfo(eCivilization).getUP2());
+    szText = gDLL->getText(CvPlayer::getScenarioTextKey(GC.getCivilizationInfo(eCivilization).getUP2()).c_str()); // HHG: 1200AD power line where one exists
     swprintf(szTempString, L"%s" NEWLINE, szText.GetCString());
     szInfoText.append(szTempString);
 
@@ -11719,6 +11719,8 @@ void CvGameTextMgr::buildBuildingRequiresString(CvWStringBuffer &szBuffer, Build
     // HHG: required buildings not on the Civilopedia page - its "Voraussetzungen" block shows them as buttons
     for (int iI = 0; !bCivilopediaText && iI < GC.getNumBuildingClassInfos(); ++iI)
     {
+      // HHG: Unofficial Patch 1.6 (EmperorFool): show "Requires X in this city" also once "Requires X (n/m)" is met
+      bool bShowedPrereq = false;
       if (ePlayer == NO_PLAYER && kBuilding.getPrereqNumOfBuildingClass((BuildingClassTypes)iI) > 0)
       {
         eLoopBuilding = (BuildingTypes)GC.getBuildingClassInfo((BuildingClassTypes)iI).getDefaultBuildingIndex();
@@ -11729,6 +11731,7 @@ void CvGameTextMgr::buildBuildingRequiresString(CvWStringBuffer &szBuffer, Build
                                 .c_str());
 
         szBuffer.append(szTempBuffer);
+        bShowedPrereq = true;
       }
       else if (ePlayer != NO_PLAYER &&
                GET_PLAYER(ePlayer).getBuildingClassPrereqBuilding(eBuilding, ((BuildingClassTypes)iI)) > 0)
@@ -11763,10 +11766,11 @@ void CvGameTextMgr::buildBuildingRequiresString(CvWStringBuffer &szBuffer, Build
             }
 
             szBuffer.append(szTempBuffer);
+            bShowedPrereq = true;
           }
         }
       }
-      else if (kBuilding.isBuildingClassNeededInCity(iI))
+      if (!bShowedPrereq && kBuilding.isBuildingClassNeededInCity(iI)) // HHG: was "else if" (Unofficial Patch 1.6)
       {
         if (NO_PLAYER != ePlayer)
         {

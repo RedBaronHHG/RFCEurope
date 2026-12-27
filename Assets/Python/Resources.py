@@ -134,7 +134,18 @@ def remove_resource_with_forest_cut_down(pPlot, pCity, iFeatureType):
                 ):  # camp is only buildable on resources, while lumbermills are removed by default on forest removal
                     pPlot.setImprovementType(-1)
                 # Absinthe: message for the human player if it was inside it's territory
+                # HHG: to the owner of the chopping worker - the tile owner, or on an unowned tile the unit standing on it
+                # whose build removes the feature (was the tile owner only: -1 on unowned tiles = Python exception)
                 iOwner = pPlot.getOwner()
+                if iOwner < 0:
+                    for iUnit in range(pPlot.getNumUnits()):
+                        pUnit = pPlot.getUnit(iUnit)
+                        iBuild = pUnit.getBuildType()
+                        if iBuild >= 0 and gc.getBuildInfo(iBuild).isFeatureRemove(iFeatureType):
+                            iOwner = pUnit.getOwner()
+                            break
+                if iOwner < 0:
+                    return
                 message(
                     iOwner,
                     text(

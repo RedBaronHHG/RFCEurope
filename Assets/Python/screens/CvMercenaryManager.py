@@ -154,6 +154,10 @@ class CvMercenaryManager:
             # Absinthe: religion and culture will be checked on the hire button, so the mercs appear on the list even if you can't hire them
             if lMerc[4] not in lProvList:  # we have no matching provinces, skip
                 continue
+            # HHG: mercs that refuse the player's state religion are not listed (they cannot be hired while it holds;
+            # e.g. the Catholic orders in the Levant filled an Arab player's list); gold, culture and coast stay on the button
+            if iStateReligion in lMercList[iMerc][5]:
+                continue
 
             # screen needs unique internal names
             szUniqueInternalName = "HiredMercID" + self.numToStr(iMerc)

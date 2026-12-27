@@ -12459,6 +12459,7 @@ void CvCity::popOrder(int iNum, bool bFinish, bool bChoose)
         changeOverflowProduction(iOverflow, getProductionModifier(eTrainUnit));
       }
       setUnitProduction(eTrainUnit, 0);
+      setUnitProductionTime(eTrainUnit, 0); // HHG: Unofficial Patch 1.6 (EmperorFool): restart the decay counter for the next unit of this type
 
       // BUG - Overflow Gold Fix - start
       iLostProduction *= getBaseYieldRateModifier(YIELD_PRODUCTION);
@@ -12557,6 +12558,7 @@ void CvCity::popOrder(int iNum, bool bFinish, bool bChoose)
         changeOverflowProduction(iOverflow, getProductionModifier(eConstructBuilding));
       }
       setBuildingProduction(eConstructBuilding, 0);
+      setBuildingProductionTime(eConstructBuilding, 0); // HHG: Unofficial Patch 1.6 (EmperorFool): restart the decay counter
 
       // BUG - Overflow Gold Fix - start
       iLostProduction *= getBaseYieldRateModifier(YIELD_PRODUCTION);
@@ -13282,7 +13284,11 @@ void CvCity::doProduction(bool bAllowNoProduction)
     // city flipped to the player and the production question came only at the next turn start)
     if (isHuman() && !isProductionAutomated() && !isDisorder())
     {
+      // HHG: at most one turn's production is kept (the bank grew every turn: dismissing the question for 20 turns
+      // and then picking a wonder finished it at once); an overflow already there from a finished item stays
+      int iOldOverflow = getOverflowProduction();
       changeOverflowProduction(getCurrentProductionDifference(false, false), getProductionModifier());
+      setOverflowProduction(std::max(iOldOverflow, getOverflowProduction() - iOldOverflow));
     }
     return;
   }

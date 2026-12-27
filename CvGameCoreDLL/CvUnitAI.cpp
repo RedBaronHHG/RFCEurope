@@ -11659,7 +11659,9 @@ bool CvUnitAI::AI_targetMinorCity(int iMinorCiv)
   int iLoop;
   int iI;
 
-  if (getID() == (PlayerTypes)iMinorCiv)
+  // HHG: only minors the unit's team is at war with (was getID() = the unit's ID compared with the player: never equal,
+  // so independents targeted their own cities, and majors parked next to independent cities they are at peace with)
+  if (!atWar(getTeam(), GET_PLAYER((PlayerTypes)iMinorCiv).getTeam()))
   {
     return false;
   }

@@ -8,7 +8,6 @@
 		<German>Die St&#228;dte in der Gegend haben sich unserem aufstrebenden Reich angeschlossen!</German>
 		<Italian>Le citt&#224; di questa regione si sono unite al nostro impero!</Italian>
 		<Spanish>&#161;Las ciudades de la zona se han unido a nuestro naciente imperio!</Spanish>
-		<Portuguese>Cidades na regi&#227;o juntaram-se ao nosso Imp&#233;rio nascente!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_NEWCIV_TITLE</Tag>
@@ -17,16 +16,14 @@
 		<German>Eine neue Zivilisation entsteht</German>
 		<Italian>Nasce una nuova civilt&#224;</Italian>
 		<Spanish>Ha nacido una nueva civilizaci&#243;n</Spanish>
-		<Portuguese>Uma nova na&#231;&#227;o est&#225; nascendo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_NEWCIV_MESSAGE</Tag>
-		<English>Do you wish to take permanent control of %s1?</English>
-		<French>Voulez-vous prendre d&#233;finitivement le contr&#244;le de %s1 ?</French>
-		<German>Wollt Ihr unwiderruflich die F&#252;hrung von %s1 &#252;bernehmen?</German>
-		<Italian>Vuoi assumere definitivamente il controllo di %s1?</Italian>
-		<Spanish>&#191;Quieres tomar el control definitivo de %s1?</Spanish>
-		<Portuguese>Do you wish to take permanent control of %s1?</Portuguese>
+		<English>Do you wish to give up your realm and take over the leadership of [COLOR_HIGHLIGHT_TEXT]%s1[COLOR_REVERT]?</English>
+		<French>Voulez-vous abandonner votre royaume et prendre la t&#234;te de [COLOR_HIGHLIGHT_TEXT]%s1[COLOR_REVERT] ?</French>
+		<German>Wollt Ihr Euer Reich aufgeben und die F&#252;hrung von [COLOR_HIGHLIGHT_TEXT]%s1[COLOR_REVERT] &#252;bernehmen?</German>
+		<Italian>Vuoi abbandonare il tuo regno e assumere la guida di [COLOR_HIGHLIGHT_TEXT]%s1[COLOR_REVERT]?</Italian>
+		<Spanish>&#191;Quieres abandonar tu reino y tomar el mando de [COLOR_HIGHLIGHT_TEXT]%s1[COLOR_REVERT]?</Spanish>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_NEWCIV_MESSAGE1</Tag>
@@ -35,7 +32,6 @@
 		<German>Wollt Ihr die permanente Kontrolle &#252;ber </German>
 		<Italian>Vuoi assumere il controllo permanente di </Italian>
 		<Spanish>&#191;Deseas tener el control permanente sobre </Spanish>
-		<Portuguese>Desejas tomar o controle permanente de </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_NEWCIV_MESSAGE2</Tag>
@@ -44,7 +40,6 @@
 		<German> Volk &#252;bernehmen?</German>
 		<Italian> ?</Italian>
 		<Spanish> ?</Spanish>
-		<Portuguese> ?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FLIPMESSAGE1</Tag>
@@ -53,7 +48,6 @@
 		<German>Die folgenden St&#228;dte:[NEWLINE][NEWLINE]</German>
 		<Italian>Le seguenti citt&#224;:[NEWLINE][NEWLINE]</Italian>
 		<Spanish>Las ciudades de[NEWLINE][NEWLINE]</Spanish>
-		<Portuguese>As seguintes cidades:[NEWLINE][NEWLINE]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FLIPMESSAGE2</Tag>
@@ -62,7 +56,6 @@
 		<German>[NEWLINE]wollen sich einer aufstrebenden Zivilisation anschlie&#223;en. Wenn wir es ihnen verweigern, h&#228;tte das einen Krieg zur Folge und einige unserer Truppen k&#246;nnten sich dem Feind anschlie&#223;en. Sollen wir die St&#228;dte ziehen lassen?</German>
 		<Italian>[NEWLINE]vogliono passare a una nuova civilt&#224;. Il nostro rifiuto potrebbe portare alla guerra e alcune nostre truppe potrebbero unirsi a loro. Le lasciamo andare?</Italian>
 		<Spanish>[NEWLINE]quieren unirse a la incipiente civilizaci&#243;n. Una negativa por nuestra parte podr&#237;a provocar la guerra y parte de nuestras tropas podr&#237;an unirse a ella. &#191;Debemos permitir que se unan?</Spanish>
-		<Portuguese>[NEWLINE]querem unir-se &#224; civiliza&#231;&#227;o nascente. Nossa recusa pode levar &#224; guerra e algumas de nossas tropas podem juntar-se &#224; nova na&#231;&#227;o. Devemos deix&#225;-los ir?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FLIP_AGREED</Tag>
@@ -71,7 +64,6 @@
 		<German>Wir lassen sie ziehen!</German>
 		<Italian>Siamo d'accordo sul passaggio!</Italian>
 		<Spanish>&#161;Hemos accedido a la cesi&#243;n!</Spanish>
-		<Portuguese>N&#243;s concordamos com a secess&#227;o!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FLIP_REFUSED</Tag>
@@ -80,7 +72,6 @@
 		<German>Wir lassen sie nicht ziehen. Das bedeutet Krieg!</German>
 		<Italian>Abbiamo rifiutato il passaggio: ci&#242; significa guerra!</Italian>
 		<Spanish>Nos hemos negado a la cesi&#243;n, &#161;esto significa la guerra!</Spanish>
-		<Portuguese>N&#243;s recusamos a secess&#227;o, isso significa guerra!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FLIP_BETRAYAL</Tag>
@@ -89,7 +80,6 @@
 		<German>Einige unserer Streitkr&#228;fte schlie&#223;en sich dem Feind an, um ihm bei seinem Befreiungskrieg zu helfen!</German>
 		<Italian>Alcune delle nostre forze si uniscono al nemico per aiutarne la guerra di liberazione!</Italian>
 		<Spanish>&#161;Algunas de nuestras unidades se han unido al enemigo para luchar en su guerra de liberaci&#243;n!</Spanish>
-		<Portuguese>Algumas de nossas for&#231;as est&#227;o juntando-se ao inimigo para ajud&#225;-lo na sua guerra de liberta&#231;&#227;o!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FLIP_BETRAYAL_NEW</Tag>
@@ -98,7 +88,6 @@
 		<German>Einige feindliche Streitkr&#228;fte schlie&#223;en sich uns an, um uns bei unserem Befreiungskrieg zu helfen!</German>
 		<Italian>Alcune forze del nemico si uniscono a noi per aiutarci nella guerra di liberazione!</Italian>
 		<Spanish>&#161;Algunas de las unidades del enemigo se han unido a nosotros para apoyarnos en nuestra guerra de liberaci&#243;n!</Spanish>
-		<Portuguese>Algumas das for&#231;as de nossos inimigos est&#227;o juntando se a n&#243;s para ajudar na guerra de liberta&#231;&#227;o!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_CIV_IS_BORN</Tag>
@@ -107,7 +96,6 @@
 		<German>Eine neue Zivilisation wurde geboren: %s1_CityName</German>
 		<Italian>&#200; nata una nuova civilt&#224;: %s1_CityName</Italian>
 		<Spanish>Ha nacido una nueva civilizaci&#243;n: %s1_CityName</Spanish>
-		<Portuguese>Nasceu uma nova civiliza&#231;&#227;o: %s1_CityName</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_CITY_WAS_TRADED_TO</Tag>
@@ -116,7 +104,6 @@
 		<German>Die Stadt %s1_CityName wurde an das %s2:2_CivName &#252;bereignet!!!</German>
 		<Italian>%s1_CityName &#232; stata ceduta a %s2_CivName!!!</Italian>
 		<Spanish>&#161;%s1_CityName ha sido cedida al %s2_CivName!</Spanish>
-		<Portuguese>%s1_CityName foi cedida a %s2_CivName!!!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INDEPENDENCE_TEXT</Tag>
@@ -125,7 +112,6 @@
 		<German>%s1:3 St&#228;dte haben ihre Unabh&#228;ngigkeit von der Fremdherrschaft erkl&#228;rt!</German>
 		<Italian>Le citt&#224; %s1:4 hanno dichiarato la propria indipendenza dal dominio straniero!</Italian>
 		<Spanish>Las ciudades %s1:4 han declarado su independencia del dominio extranjero.</Spanish>
-		<Portuguese>As cidades %s1:4 declararam sua independ&#234;ncia do dom&#237;nio estrangeiro.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_TITLE</Tag>
@@ -134,7 +120,6 @@
 		<German>Unabh&#228;ngigkeit!</German>
 		<Italian>Indipendenza!</Italian>
 		<Spanish>&#161;Independencia!</Spanish>
-		<Portuguese>Independ&#234;ncia!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_HUMAN</Tag>
@@ -143,7 +128,6 @@
 		<German>Die Einwohner von %s1_CivName versuchen ihre Unabh&#228;ngigkeit wiederzuerlangen und ihre Nation wieder aufzubauen. St&#228;dte aus unserem Reich m&#246;chten sich ihnen anschlie&#223;en!</German>
 		<Italian>Il popolo di %s1_CivName cerca di riconquistare l'indipendenza e di ricostruire la sua nazione. Alcune citt&#224; del nostro impero vogliono unirsi a lui!</Italian>
 		<Spanish>&#161;El pueblo de %s1_CivName intenta recuperar su independencia y reconstruir su naci&#243;n. Algunas ciudades de nuestro imperio quieren unirse a &#233;l!</Spanish>
-		<Portuguese>O povo de %s1_CivName est&#225; tentando reconquistar sua independ&#234;ncia e reconstruir sua na&#231;&#227;o. Cidades do nosso imp&#233;rio podem querer juntar-se a eles!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_LETGO</Tag>
@@ -152,7 +136,6 @@
 		<German>Ein Anzeichen von Schw&#228;che: Lasst sie ziehen, sie tragen nichts zu unserem gloreichen Reich bei und sind den &#196;rger nicht Wert.</German>
 		<Italian>Un segno di debolezza: lasciali andare, non danno nulla al nostro glorioso impero e non valgono il disturbo.</Italian>
 		<Spanish>Una se&#241;al de debilidad: d&#233;jalos marchar, no aportan nada a nuestro glorioso imperio y no merecen la molestia.</Spanish>
-		<Portuguese>Um sinal de fraqueza: Deixe-os ir, eles n&#227;o contribuem em nada ao nosso glorioso imp&#233;rio.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_DONOTHING</Tag>
@@ -161,7 +144,6 @@
 		<German>In die L&#228;nge ziehen: Wir k&#246;nnen uns im Moment nicht um sie k&#252;mmern. Die &#246;rtliche Besatzung soll das beste aus der Situation machen.</German>
 		<Italian>Troppo dispersi: ora non possiamo occuparcene. Che la guarnigione locale affronti la situazione come meglio pu&#242;.</Italian>
 		<Spanish>Demasiado dispersos: ahora no podemos ocuparnos de ellos. Que la guarnici&#243;n local resuelva la situaci&#243;n lo mejor que pueda.</Spanish>
-		<Portuguese>Desgaste geral: N&#227;o podemos lidar com eles agora. Deixe as guarni&#231;&#245;es locais lidarem da melhor forma poss&#237;vel por si s&#243;s.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_CRACK</Tag>
@@ -170,7 +152,6 @@
 		<German>Die Peitsche: Lasst sie die St&#228;rke unseres Reiches sp&#252;ren, kein Rebell gegen meine Herrschaft!</German>
 		<Italian>La frusta: che sentano la forza del nostro impero, nessuno si ribella al mio dominio!</Italian>
 		<Spanish>El l&#225;tigo: que sientan la fuerza de nuestro imperio, &#161;nadie se rebela contra mi autoridad!</Spanish>
-		<Portuguese>O chicote: Deixe-os sentir a for&#231;a de nosso Imp&#233;rio, ningu&#233;m se rebela contra meu dom&#237;nio!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_BRIBE</Tag>
@@ -179,7 +160,6 @@
 		<German>Der loyale Prinz: Bestecht die &#246;rtlichen F&#252;rsten, mit ihnen auf unserer Seite m&#252;ssen wir uns um die Bauern keine Sorge machen. Bestechungsgeld: </German>
 		<Italian>Il prezzo della lealt&#224;: corrompi i signori locali; con loro dalla nostra parte non dovremo preoccuparci dei contadini. Tangente: </Italian>
 		<Spanish>El precio de la lealtad: soborna a los se&#241;ores locales; con ellos de nuestro lado, los campesinos no nos dar&#225;n problemas. Soborno: </Spanish>
-		<Portuguese>O pr&#237;ncipe da lealdade: Suborne os lordes locais, com eles do nosso lado n&#227;o teremos de nos preocupar com camponeses. Suborno: </Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_BOTH</Tag>
@@ -188,7 +168,6 @@
 		<German>Zuckerbrot und Peitsche: Unternehmt alles was m&#246;glich ist, aber haltet diese St&#228;dte loyal und unterworfen.</German>
 		<Italian>Il bastone e la carota: fai tutto il necessario, ma mantieni queste citt&#224; leali e sottomesse.</Italian>
 		<Spanish>Palo y zanahoria: haz lo que haga falta, pero mant&#233;n esas ciudades leales y sometidas.</Spanish>
-		<Portuguese>Cenoura na Vara: Fa&#231;a tudo que se pode, mas mantenha estas cidades leais e subjugadas</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SUPPRESSED_RESURRECTION</Tag>
@@ -197,7 +176,6 @@
 		<German>Wunderbare Nachrichten! Unsere Bem&#252;hungen, den Aufstand niederzuschlagen, waren erfolgreich, die St&#228;dte bleiben in unserer Hand!</German>
 		<Italian>Splendide notizie! La repressione ha avuto successo, le citt&#224; sono rimaste nelle nostre mani!</Italian>
 		<Spanish>&#161;Magn&#237;ficas noticias! La represi&#243;n ha tenido &#233;xito, &#161;las ciudades siguen en nuestras manos!</Spanish>
-		<Portuguese>Wonderful news! Our suppression efforts were successful, the cities remained in our hands!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_TEXT</Tag>
@@ -206,7 +184,6 @@
 		<German>%s1:3 St&#228;dte haben ihre Unabh&#228;ngigkeit von uns erkl&#228;rt und unsere Garnisonen vertrieben. Sollen wir sie gew&#228;hren lassen?</German>
 		<Italian>Le citt&#224; %s1:4 hanno dichiarato la propria indipendenza, espellendo le nostre guarnigioni. Dobbiamo lasciarle libere?</Italian>
 		<Spanish>Las ciudades %s1:4 han declarado su independencia de nosotros y han expulsado a nuestras guarniciones. &#191;Debemos permitir su libertad?</Spanish>
-		<Portuguese>As cidades %s1:4 declararam sua independ&#234;ncia de n&#243;s e expulsaram nossas guarni&#231;&#245;es. Devemos deix&#225;-las livres?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REBELLION_MESSAGE</Tag>
@@ -215,7 +192,6 @@
 		<German>St&#228;dte haben ihre Unabh&#228;ngigkeit von uns erkl&#228;rt und unsere Garnisonen vertrieben. Sollen wir sie gew&#228;hren lassen?</German>
 		<Italian>citt&#224; hanno dichiarato la propria indipendenza, espellendo le nostre guarnigioni. Dobbiamo lasciarle libere?</Italian>
 		<Spanish>ciudades han declarado su independencia de nosotros y han expulsado a nuestras guarniciones. &#191;Debeos permitir su libertad?</Spanish>
-		<Portuguese>cidades declararam sua independ&#234;ncia de n&#243;s e expulsaram nossas guarni&#231;&#245;es. Devemos deix&#225;-las livres?</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_EXILE_TITLE</Tag>
@@ -224,7 +200,6 @@
 		<German>Exil!</German>
 		<Italian>Esilio!</Italian>
 		<Spanish>&#161;Al exilio!</Spanish>
-		<Portuguese>Ex&#237;lio!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_EXILE_TEXT</Tag>
@@ -233,7 +208,6 @@
 		<German>Ihr wurdet vom %s1:2 Volk gefangen genommen und seid ins Exil geschickt worden - in das unbedeutende %s2:3 Reich. Es bleibt Euch nur wenig Zeit, um Eure Hauptstadt zur&#252;ckzuerobern und Eure Position wiederzuerlangen.</German>
 		<Italian>Sei stato catturato dai %s1:3 ed esiliato nelle insignificanti terre di %s2. Hai un breve periodo di tempo per riprendere la tua capitale e riguadagnare la tua posizione.</Italian>
 		<Spanish>Hab&#233;is sido capturado por los %s1:3 y exiliado a las insignificantes tierras de %s2. Dispon&#233;is de un breve periodo de tiempo para recuperar vuestra capital y vuestra posici&#243;n.</Spanish>
-		<Portuguese>Voc&#234; foi capturado pelos %s1:3 e exilado &#224;s terras desimportantes de %s2. Voc&#234; tem um curto per&#237;odo de tempo para retomar sua capital e ganhar de volta sua posi&#231;&#227;o.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_EXILE_TEXT1</Tag>
@@ -242,7 +216,6 @@
 		<German>Ihr wurdet von den</German>
 		<Italian>Sei stato catturato dai</Italian>
 		<Spanish>El</Spanish>
-		<Portuguese>Foste capturado por</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_EXILE_TEXT2</Tag>
@@ -251,7 +224,6 @@
 		<German>gefangen genommen und seid ins Exil geschickt worden - in das unbedeutende Land von</German>
 		<Italian>ed esiliato nelle insignificanti terre di</Italian>
 		<Spanish>os ha capturado y exiliado a las insignificantes tierras de</Spanish>
-		<Portuguese>e exilado &#224;s terras desimportantes de</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_EXILE_TEXT3</Tag>
@@ -260,7 +232,6 @@
 		<German>. Es bleibt Euch nur wenig Zeit, um Eure Hauptstadt zur&#252;ckzuerobern und Eure Position wiederzuerlangen.</German>
 		<Italian>. Hai un breve periodo di tempo per riprendere la tua capitale e riguadagnare la tua posizione.</Italian>
 		<Spanish>. Dispon&#233;is de un breve periodo de tiempo para recuperar vuestra capital y vuestra posici&#243;n.</Spanish>
-		<Portuguese>. Tens um curto per&#237;odo de tempo para retomar sua capital e ganhar de volta sua posi&#231;&#227;o.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ESCAPE_TITLE</Tag>
@@ -269,7 +240,6 @@
 		<German>Ihr seid entkommen!</German>
 		<Italian>Sei riuscito a fuggire!</Italian>
 		<Spanish>&#161;Hab&#233;is escapado!</Spanish>
-		<Portuguese>Voc&#234; escapou!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ESCAPE_TEXT</Tag>
@@ -278,7 +248,6 @@
 		<German>Ihr seid entkommen und habt die Kontrolle &#252;ber das %s1:3 Gebiet wiedererlangt. Nun sollten wir unseren Feinden eine Lektion erteilen!</German>
 		<Italian>Sei riuscito a fuggire e a riguadagnare il controllo del territorio %s1. Ora diamo una bella lezione ai nostri nemici!</Italian>
 		<Spanish>Hab&#233;is escapado y recuperado el control del territorio %s1:1. &#161;D&#233;mosles una lecci&#243;n a nuestros enemigos!</Spanish>
-		<Portuguese>Voc&#234; escapou e reconquistou o controle do territ&#243;rio %s1:1. Agora vamos ensinar nossos inimigos uma li&#231;&#227;o!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ESCAPE_TEXT1</Tag>
@@ -287,7 +256,6 @@
 		<German>Ihr seid entkommen und habt die Kontrolle &#252;ber das </German>
 		<Italian>Sei riuscito a fuggire e a riguadagnare il controllo del territorio</Italian>
 		<Spanish>Hab&#233;is escapado y recuperado el control del territorio</Spanish>
-		<Portuguese>Voc&#234; escapou e reconquistou o controle do territ&#243;rio</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ESCAPE_TEXT2</Tag>
@@ -296,7 +264,6 @@
 		<German>Territorium wiedererlangt. Nun sollten wir unseren Feinden eine Lektion erteilen!</German>
 		<Italian>. Ora diamo una bella lezione ai nostri nemici!</Italian>
 		<Spanish>. &#161;D&#233;mosles una lecci&#243;n a nuestros enemigos!</Spanish>
-		<Portuguese>. Agora vamos ensinar nossos inimigos uma li&#231;&#227;o!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REDUCE_CITY_1</Tag>
@@ -305,7 +272,6 @@
 		<German>Durch das Wachstum anderer St&#228;dte hat</German>
 		<Italian>A causa della crescita di altre citt&#224;,</Italian>
 		<Spanish>Debido al crecimiento de otras ciudades,</Spanish>
-		<Portuguese>Due to the growth of other cities,</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_REDUCE_CITY_2</Tag>
@@ -314,7 +280,6 @@
 		<German>stark an Bedeutung verloren.</German>
 		<Italian>ha perso gran parte della sua importanza.</Italian>
 		<Spanish>ha perdido la mayor parte de su importancia.</Spanish>
-		<Portuguese>has lost most of its significance.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_LEADER_SWITCH</Tag>
@@ -323,7 +288,6 @@
 		<German>%s2: %s1 ist der neue Herrscher!</German>
 		<Italian>%s2: %s1 &#232; il nuovo sovrano!</Italian>
 		<Spanish>%s2: &#161;%s1 es el nuevo gobernante!</Spanish>
-		<Portuguese>%s1 has risen as the new leader of the %s2!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GLORY_ON_CONQUEST</Tag>
@@ -332,6 +296,5 @@
 		<German>Unsere Heere haben gesiegt, und Konstantinopel, die K&#246;nigin der St&#228;dte, ist in unserer Hand! Als neue Erben des R&#246;mischen Reiches sind wir dazu bestimmt, die Welt zu beherrschen! Die Stabilit&#228;t unseres Reiches w&#228;chst!</German>
 		<Italian>I nostri eserciti hanno trionfato e Costantinopoli, la regina delle citt&#224;, &#232; nelle nostre mani! Come nuovi eredi dell'Impero romano siamo destinati a dominare il mondo! La stabilit&#224; del nostro regno cresce!</Italian>
 		<Spanish>&#161;Nuestros ej&#233;rcitos han triunfado y Constantinopla, la reina de las ciudades, est&#225; en nuestras manos! &#161;Como nuevos herederos del Imperio romano, estamos destinados a dominar el mundo! &#161;La estabilidad de nuestro reino aumenta!</Spanish>
-		<Portuguese>Our armies have triumphed and now Constantinople, the Queen of Cities, is in our hands! As the new heirs to the Roman Empire, we are clearly destined to dominate the world! Stability is on the rise in our realm!</Portuguese>
 	</TEXT>
 </Civ4GameText>

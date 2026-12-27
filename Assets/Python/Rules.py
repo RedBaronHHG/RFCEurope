@@ -1,6 +1,7 @@
 import Barbs
 from Core import civilizations, location, player, plot
-from CoreTypes import Building, Improvement
+from CvPythonExtensions import CyGlobalContext  # HHG: 1.7.0-1 papal culture at game start
+from CoreTypes import Building, Civ, Colony, Improvement  # HHG: + Civ, Colony
 from Events import handler
 from RFCUtils import getUniqueBuilding, spreadMajorCulture
 
@@ -86,3 +87,60 @@ def reduce_stability_with_pillage(pUnit, iImprovement, iRoute, iOwner):
     if owner > -1 and owner < civilizations().majors().len():
         pPlayer = player(owner)
         pPlayer.setStabilitySwing(pPlayer.getStabilitySwing() - 2)
+
+# HHG - start: 1.7.0-1 papal culture at game start
+gc = CyGlobalContext()
+
+
+@handler("GameStart")
+def restrict_papal_culture_on_start():
+    # Loading the scenario spreads Rome's culture (2000 = Refined, radius 4) before the DLL's papal rule takes effect
+    # (CvPlot::setCulture "3MiroPAPAL": the Pope's culture only within 2 tiles of his capital in each direction and at
+    # most 3 tiles in sum; outside it is set to 0, but only at the next culture change of the tile). The turn-1 founding
+    # of the Naples group (Barbs, 504) therefore refused Neapolis (59,24) as papal land, so 40% of the 500AD games had no
+    # city in Apulia. Apply the same rule here, before any scripted founding.
+    pCapital = gc.getPlayer(Civ.POPE).getCapitalCity()
+    if pCapital.isNone():
+        return
+    iCapX = pCapital.getX()
+    iCapY = pCapital.getY()
+    for iDX in range(-6, 7):
+        for iDY in range(-6, 7):
+            if abs(iDX) <= 2 and abs(iDY) <= 2 and abs(iDX) + abs(iDY) <= 3:
+                continue
+            pPlot = gc.getMap().plot(iCapX + iDX, iCapY + iDY)
+            if pPlot.isNone():
+                continue
+            if pPlot.getCulture(Civ.POPE) > 0:
+                pPlot.setCulture(Civ.POPE, 0, True)
+
+
+# HHG - end
+
+
+# HHG - start: colony count for the colony upkeep (CvPlayer.cpp, "add colony upkeep" in the gold costs); the DLL
+# raised it for every project (also the Encyclopedie and the East/West India Companies), now it is the number of colony
+# projects of the player's team (the Colony list, Vinland included); set when a project is built and on load/start
+def updateColonyCount(iPlayer):
+    pPlayer = gc.getPlayer(iPlayer)
+    pTeam = gc.getTeam(pPlayer.getTeam())
+    iCount = 0
+    for iColony in Colony:
+        iCount += pTeam.getProjectCount(iColony)
+    pPlayer.setNumColonies(iCount)
+
+
+@handler("projectBuilt")
+def update_colony_count(city, project):
+    if city.getOwner() < civilizations().majors().len():
+        updateColonyCount(city.getOwner())
+
+
+@handler("OnLoad")
+def update_colony_counts_on_load():
+    for iPlayer in civilizations().majors().ids():
+        if gc.getPlayer(iPlayer).isAlive():
+            updateColonyCount(iPlayer)
+
+
+# HHG - end

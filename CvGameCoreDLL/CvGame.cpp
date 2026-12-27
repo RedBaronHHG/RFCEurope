@@ -3910,7 +3910,7 @@ void CvGame::initScoreCalculation()
   // 3MiroProjects: max projects score
   for (int i = 0; i < GC.getNumProjectInfos(); i++)
   {
-    m_iMaxWonders += getWonderScore((BuildingClassTypes)i);
+    m_iMaxWonders += getProjectScore((ProjectTypes)i); // HHG: was getWonderScore((BuildingClassTypes)i)
   }
 
   if (NO_ERA != getStartEra())

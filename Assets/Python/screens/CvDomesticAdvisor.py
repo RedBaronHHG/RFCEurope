@@ -100,10 +100,13 @@ class CvDomesticAdvisor:
             (loopCity, iter) = player.nextCity(iter, False)
 
         if bCanLiberate or gc.getPlayer(gc.getGame().getActivePlayer()).canSplitEmpire():
+            # HHG: 155 px reserve left of the exit text's right edge (nScreenWidth - 25) = the longest exit text, German
+            # "VERLASSEN" (107 px in the title font, Tahoma Bold 18) + 20 px gap + the button (28 px). Was nScreenWidth - 110
+            # (the button covered the text)
             screen.setImageButton(
                 "DomesticSplit",
                 "",
-                self.nScreenWidth - 110,
+                self.nScreenWidth - 25 - 155,
                 self.nScreenHeight - 45,
                 28,
                 28,
@@ -291,6 +294,7 @@ class CvDomesticAdvisor:
         screen.setStyle("CityListBackground", "Table_StandardCiv_Style")
 
         # Loop through the cities
+        self.dRowCity = {}  # HHG: row text -> city, filled by updateTable
         i = 0
         (pLoopCity, iter) = player.firstCity(False)
         while pLoopCity:
@@ -345,6 +349,11 @@ class CvDomesticAdvisor:
                 szName += u"%c" % gc.getCorporationInfo(iCorporation).getHeadquarterChar()
             elif pLoopCity.isActiveCorporation(iCorporation):
                 szName += u"%c" % gc.getCorporationInfo(iCorporation).getChar()
+
+        # HHG: row text -> city, for the selection fallback in updateAppropriateCitySelection
+        if not hasattr(self, "dRowCity"):
+            self.dRowCity = {}
+        self.dRowCity[szName] = (pLoopCity.getOwner(), pLoopCity.getID())
 
         # City name...
         screen.setTableText(
@@ -767,6 +776,23 @@ class CvDomesticAdvisor:
         nCities = gc.getPlayer(gc.getGame().getActivePlayer()).getNumCities()
         screen = CyGInterfaceScreen("DomesticAdvisor", CvScreenEnums.DOMESTIC_ADVISOR)
         screen.updateAppropriateCitySelection("CityListBackground", nCities, 1)
+        # HHG (2026-12-23): the game matches a selected row to its city by the row text and failed for French Jerusalem
+        # ("Hi\xe9rosolyme" with the Hospitallers symbol): the city stayed unselected, so the city panel was missing.
+        # A selected row whose city the game did not select is selected here, by the row text noted in updateTable.
+        dRowCity = getattr(self, "dRowCity", {})
+        for iRow in range(nCities):
+            if not screen.isRowSelected("CityListBackground", iRow):
+                continue
+            tCity = dRowCity.get(screen.getTableText("CityListBackground", 1, iRow))
+            if tCity is None:
+                continue
+            pCity = gc.getPlayer(tCity[0]).getCity(tCity[1])
+            if pCity.isNone() or CyInterface().isCitySelected(pCity):
+                continue
+            try:
+                CyInterface().addSelectedCity(pCity)
+            except TypeError:  # exe export with the toggle flag
+                CyInterface().addSelectedCity(pCity, False)
         self.listSelectedCities = []
         for i in range(nCities):
             if screen.isRowSelected("CityListBackground", i):

@@ -1449,6 +1449,31 @@ CvCity *CvPlayer::initCity(int iX, int iY, bool bBumpUnits, bool bUpdatePlotGrou
   return pCity;
 }
 
+// HHG: the fixed (non-random) conditions of CvCity::isAutoRaze; canRaze uses only these, so the 60%/30% draw for small
+// cities is made once, at the acquisition (canRaze asked isAutoRaze again with a new draw each time)
+static bool s_bAutoRazeDrawn = false; // HHG: set while acquireCity carries out an auto-raze decided by the draw
+
+static bool isAutoRazeFixed(const CvCity *pCity)
+{
+  if (s_bAutoRazeDrawn)
+  {
+    return true;
+  }
+  if (!GC.getGameINLINE().isOption(GAMEOPTION_NO_CITY_RAZING) && GC.getGameINLINE().getMaxCityElimination() > 0)
+  {
+    return true;
+  }
+  if (GC.getGameINLINE().isOption(GAMEOPTION_ONE_CITY_CHALLENGE) && pCity->isHuman())
+  {
+    return true;
+  }
+  if ((pCity->getOwner() == PAPAL_PLAYER) && (!pCity->isCapital()))
+  {
+    return true;
+  }
+  return false;
+}
+
 void CvPlayer::acquireCity(CvCity *pOldCity, bool bConquest, bool bTrade, bool bUpdatePlotGroups)
 {
   CLLNode<IDInfo> *pUnitNode;
@@ -1872,7 +1897,7 @@ void CvPlayer::acquireCity(CvCity *pOldCity, bool bConquest, bool bTrade, bool b
       for (int iJ = 0; iJ < GC.getMAX_PLAYERS(); iJ++)
       {
         if (GET_PLAYER((PlayerTypes)iJ).isAlive() &&
-            GET_PLAYER((PlayerTypes)iI).getStateReligion() == (ReligionTypes)iI)
+            GET_PLAYER((PlayerTypes)iJ).getStateReligion() == (ReligionTypes)iI) // HHG: was player iI (the religion index)
         {
           GET_PLAYER(getID()).AI_invalidateAttitudeCache((PlayerTypes)iJ);
           GET_PLAYER((PlayerTypes)iJ).AI_invalidateAttitudeCache(getID());
@@ -2018,7 +2043,9 @@ void CvPlayer::acquireCity(CvCity *pOldCity, bool bConquest, bool bTrade, bool b
               true, true);
         }
 
+        s_bAutoRazeDrawn = true; // HHG: the raze check accepts the auto-raze decided above
         pNewCity->doTask(TASK_RAZE);
+        s_bAutoRazeDrawn = false;
       }
       else if (!isHuman())
       {
@@ -2621,7 +2648,9 @@ const wchar *CvPlayer::getCivilizationDescription(uint uiForm) const
   }
   else
   {
-    return GC.getInitCore().getCivDescription(getID(), uiForm);
+    // HHG: per-player copy - the init core builds the text in one buffer shared by all players (see getCivilizationShortDescription)
+    m_szCivDescText = GC.getInitCore().getCivDescription(getID(), uiForm);
+    return m_szCivDescText;
   }
   //Rhye (jdog) -  end -----------------------
 }
@@ -2705,7 +2734,10 @@ const wchar *CvPlayer::getCivilizationShortDescription(uint uiForm) const
   }
   else
   {
-    return GC.getInitCore().getCivShortDesc(getID(), uiForm);
+    // HHG: per-player copy. The init core builds the text in one buffer shared by all players, so a message naming two
+    // players with stored names ("X made peace with Y") lost the first name when the second overwrote the buffer.
+    m_szCivShortText = GC.getInitCore().getCivShortDesc(getID(), uiForm);
+    return m_szCivShortText;
   }
   //Rhye (jdog) -  end -----------------------
 }
@@ -2733,7 +2765,9 @@ const wchar *CvPlayer::getCivilizationAdjective(uint uiForm) const
   }
   else
   {
-    return GC.getInitCore().getCivAdjective(getID(), uiForm);
+    // HHG: per-player copy (see getCivilizationShortDescription)
+    m_szCivAdjText = GC.getInitCore().getCivAdjective(getID(), uiForm);
+    return m_szCivAdjText;
   }
   //Rhye (jdog) -  end -----------------------
 }
@@ -5036,7 +5070,7 @@ bool CvPlayer::canRaze(CvCity *pCity) const
     };
   };
 
-  if (!pCity->isAutoRaze())
+  if (!isAutoRazeFixed(pCity)) // HHG: was pCity->isAutoRaze() (a new random draw on every call)
   {
     if (GC.getGameINLINE().isOption(GAMEOPTION_NO_CITY_RAZING))
     {
@@ -5843,19 +5877,25 @@ bool CvPlayer::canTrain(UnitTypes eUnit, bool bContinue, bool bTestVisible, bool
   };
 
   // normal code starts here
-  if (GC.getGameINLINE().isUnitClassMaxedOut(eUnitClass))
+  // HHG: the instance limits count only in the full test, so a unit at its limit (e.g. 3 missionaries of a religion)
+  // stays visible greyed out in the city screen instead of vanishing; the checks below include the units in production
+  // and cover these. Was: the three checks without the bTestVisible condition.
+  if (!bTestVisible)
   {
-    return false;
-  }
+    if (GC.getGameINLINE().isUnitClassMaxedOut(eUnitClass))
+    {
+      return false;
+    }
 
-  if (GET_TEAM(getTeam()).isUnitClassMaxedOut(eUnitClass))
-  {
-    return false;
-  }
+    if (GET_TEAM(getTeam()).isUnitClassMaxedOut(eUnitClass))
+    {
+      return false;
+    }
 
-  if (isUnitClassMaxedOut(eUnitClass))
-  {
-    return false;
+    if (isUnitClassMaxedOut(eUnitClass))
+    {
+      return false;
+    }
   }
 
   if (!bTestVisible)
@@ -7856,8 +7896,10 @@ int CvPlayer::getResearchTurnsLeftTimes100(TechTypes eTech, bool bOverflow) cons
   //int iProgress = GET_TEAM(getTeam()).getResearchProgress(eTech);
   iOverflow += GET_TEAM(getTeam()).getResearchProgress(eTech);
   int iCurrentTurn = GC.getGameINLINE().getGameTurn();
-  int iAhistoric = iCurrentTurn - timelineTechDates[eTech] +
-                   1; // timeline is updated at the end of the turn, after research has complete
+  // HHG: research is compared with the cost of the current turn at the end of the turn (CvTeam::setResearchProgress), so
+  // after t turns the cost of turn T + t - 1 counts; the formula below works with iAhistoric + t, hence -1 (was +1 with
+  // the comment "timeline is updated at the end of the turn": the forecast was two turns off)
+  int iAhistoric = iCurrentTurn - timelineTechDates[eTech] - 1;
   float alpha, beta, gamma, delta;
 
   //int iBase = ( iCost - iOverflow ) / iResearchRate;
@@ -7910,14 +7952,15 @@ int CvPlayer::getResearchTurnsLeftTimes100(TechTypes eTech, bool bOverflow) cons
   // double-check the result, this shouldn't do more than +/-1 adjustment
 
   //while ( ((iTurnsLeft+99)/100) * iResearchRate + iOverflow < getModifiedTechCostForTurn( eTech, iCurrentTurn + ((iTurnsLeft+99)/100) ) ){
+  // HHG: done after n turns when n * rate + progress >= cost of turn T + n - 1 (the turn of the check); was T + n
   while (((iTurnsLeft + 99) / 100) * iResearchRate + iOverflow <
-         GET_TEAM(getTeam()).getResearchCostForTurn(eTech, iCurrentTurn + ((iTurnsLeft + 99) / 100)))
+         GET_TEAM(getTeam()).getResearchCostForTurn(eTech, iCurrentTurn - 1 + ((iTurnsLeft + 99) / 100)))
   {
     iTurnsLeft += 100;
   };
   while ((iTurnsLeft > 100) &&
          (((iTurnsLeft + 99) / 100 - 1) * iResearchRate + iOverflow >=
-          GET_TEAM(getTeam()).getResearchCostForTurn(eTech, iCurrentTurn - 1 + (iTurnsLeft + 99) / 100)))
+          GET_TEAM(getTeam()).getResearchCostForTurn(eTech, iCurrentTurn - 2 + (iTurnsLeft + 99) / 100)))
   {
     iTurnsLeft -= 100;
   };
@@ -8297,11 +8340,15 @@ void CvPlayer::convert(ReligionTypes eReligion)
 
   changeAnarchyTurns(iAnarchyLength);
   // Absinthe: 1st turn anarchy instability
-  CyArgsList argsList;
-  argsList.add(getID()); // pass the player's ID
-  long lResult = 0;
-  gDLL->getPythonIFace()->callFunction(PYGameModule, "doAnarchyInstability", argsList.makeFunctionArgs(), &lResult);
-  //delete pyPlayer;	// python fxn must not hold on to this pointer
+  // HHG: only with anarchy, as in revolution() (a conversion in a golden age cost the instability too)
+  if (iAnarchyLength > 0)
+  {
+    CyArgsList argsList;
+    argsList.add(getID()); // pass the player's ID
+    long lResult = 0;
+    gDLL->getPythonIFace()->callFunction(PYGameModule, "doAnarchyInstability", argsList.makeFunctionArgs(), &lResult);
+    //delete pyPlayer;	// python fxn must not hold on to this pointer
+  }
 
   setLastStateReligion(eReligion);
 
@@ -17279,8 +17326,35 @@ void CvPlayer::read(FDataStreamBase *pStream)
 {
   int iI;
 
+  // HHG - start: RFCE calls reset(getID()) here (stock BtS: reset()), so reset() also clears the other players' espionage
+  // weight against this team and their gold per turn from this player - players read before this one lost them on every
+  // load (espionage settings back to 0). Keep them and put them back after the reset.
+  int aiOtherEspionageWeight[MAX_PLAYERS];
+  int aiOtherGoldPerTurn[MAX_PLAYERS];
+  bool bRestoreOthers = (getID() != NO_PLAYER && getTeam() != NO_TEAM);
+  for (iI = 0; iI < MAX_PLAYERS; iI++)
+  {
+    aiOtherEspionageWeight[iI] = bRestoreOthers ? GET_PLAYER((PlayerTypes)iI).m_aiEspionageSpendingWeightAgainstTeam[getTeam()] : 0;
+    aiOtherGoldPerTurn[iI] = bRestoreOthers ? GET_PLAYER((PlayerTypes)iI).m_aiGoldPerTurnByPlayer[getID()] : 0;
+  }
+  // HHG - end
+
   // Init data before load
   reset(getID());
+
+  // HHG - start: see above
+  if (bRestoreOthers)
+  {
+    for (iI = 0; iI < MAX_PLAYERS; iI++)
+    {
+      if (iI != getID())
+      {
+        GET_PLAYER((PlayerTypes)iI).m_aiEspionageSpendingWeightAgainstTeam[getTeam()] = aiOtherEspionageWeight[iI];
+        GET_PLAYER((PlayerTypes)iI).m_aiGoldPerTurnByPlayer[getID()] = aiOtherGoldPerTurn[iI];
+      }
+    }
+  }
+  // HHG - end
 
   uint uiFlag = 0;
   pStream->Read(&uiFlag); // flags for expansion
@@ -24024,7 +24098,12 @@ void CvPlayer::changeFaith(int iChange)
   int iStateReligion = getStateReligion();
   // Absinthe: UP faith - hidden boost for the Dutch
   int iUP = UniquePowers[getID() * UP_TOTAL_NUM + UP_PIOUS];
-  m_iFaith += (iUP > 0) ? iUP * iChange : iChange;
+  // HHG: the Dutch multiplier only on gains, and faith never below 0 (losses were multiplied too, some had no bound)
+  m_iFaith += (iUP > 0 && iChange > 0) ? iUP * iChange : iChange;
+  if (m_iFaith < 0)
+  {
+    m_iFaith = 0;
+  }
   if ((iStateReligion != NO_RELIGION) && (m_iFaith > FaithPointsCap[iStateReligion]))
   {
     m_iFaith = FaithPointsCap[iStateReligion];
@@ -24129,6 +24208,12 @@ std::wstring CvPlayer::getUHVTextKey(CivilizationTypes eCivilization, int iUHV)
   {
     szKey = kCiv.getUHV3();
   }
+  return getScenarioTextKey(szKey);
+}
+
+// HHG: the 1200AD variant of a text key (goals, unique power line; user 2026-12-27 for the power) where that text exists
+std::wstring CvPlayer::getScenarioTextKey(const std::wstring &szKey)
+{
   int iScenarioTurn = GC.getGameINLINE().isFinalInitialized() ? GC.getGameINLINE().getStartTurn()
                                                                : GC.getInitCore().getGameTurn();
   if (iScenarioTurn > 0)
@@ -24344,7 +24429,8 @@ int CvPlayer::getWarPeaceChange()
   bool bPeace = true;
   for (int iPlayer = 0; iPlayer < NUM_MAJOR_PLAYERS; iPlayer++)
   {
-    if (GET_TEAM(getTeam()).isAtWar(GET_PLAYER((PlayerTypes)iPlayer).getTeam()))
+    // HHG: living enemies only (the war state with a destroyed civ is never cleared)
+    if (GET_PLAYER((PlayerTypes)iPlayer).isAlive() && GET_TEAM(getTeam()).isAtWar(GET_PLAYER((PlayerTypes)iPlayer).getTeam()))
     {
       bPeace = false;
       break;

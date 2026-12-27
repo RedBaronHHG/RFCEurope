@@ -27,14 +27,19 @@
 			<Civilopedia>TXT_KEY_CONCEPT_STABILITY_PEDIA</Civilopedia>
 		</ConceptInfo>
 		<ConceptInfo>
-			<Type>CONCEPT_RFCE_STABILITY_GUIDE</Type>
-			<Description>TXT_KEY_CONCEPT_STABILITY_GUIDE</Description>
-			<Civilopedia>TXT_KEY_CONCEPT_STABILITY_GUIDE_PEDIA</Civilopedia>
+			<Type>CONCEPT_RFCE_RELIGION_OVERHAUL</Type>
+			<Description>TXT_KEY_CONCEPT_RELIGION_OVERHAUL</Description>
+			<Civilopedia>TXT_KEY_CONCEPT_RELIGION_OVERHAUL_PEDIA</Civilopedia>
 		</ConceptInfo>
 		<ConceptInfo>
-			<Type>CONCEPT_GOLDEN_AGE</Type>
-			<Description>TXT_KEY_CONCEPT_GOLDEN_AGE</Description>
-			<Civilopedia>TXT_KEY_CONCEPT_GOLDEN_AGE_PEDIA</Civilopedia>
+			<Type>CONCEPT_RFCE_CRUSADES</Type>
+			<Description>TXT_KEY_CONCEPT_CRUSADES</Description>
+			<Civilopedia>TXT_KEY_CONCEPT_CRUSADES_PEDIA</Civilopedia>
+		</ConceptInfo>
+		<ConceptInfo>
+			<Type>CONCEPT_RFCE_INVASIONS</Type>
+			<Description>TXT_KEY_CONCEPT_INVASIONS</Description>
+			<Civilopedia>TXT_KEY_CONCEPT_INVASIONS_PEDIA</Civilopedia>
 		</ConceptInfo>
 		<ConceptInfo>
 			<Type>CONCEPT_PLAGUE</Type>
@@ -52,14 +57,9 @@
 			<Civilopedia>TXT_KEY_CONCEPT_COLONIES_PEDIA</Civilopedia>
 		</ConceptInfo>
 		<ConceptInfo>
-			<Type>CONCEPT_RFCE_RELIGION_OVERHAUL</Type>
-			<Description>TXT_KEY_CONCEPT_RELIGION_OVERHAUL</Description>
-			<Civilopedia>TXT_KEY_CONCEPT_RELIGION_OVERHAUL_PEDIA</Civilopedia>
-		</ConceptInfo>
-		<ConceptInfo>
-			<Type>CONCEPT_RFCE_CRUSADES</Type>
-			<Description>TXT_KEY_CONCEPT_CRUSADES</Description>
-			<Civilopedia>TXT_KEY_CONCEPT_CRUSADES_PEDIA</Civilopedia>
+			<Type>CONCEPT_GOLDEN_AGE</Type>
+			<Description>TXT_KEY_CONCEPT_GOLDEN_AGE</Description>
+			<Civilopedia>TXT_KEY_CONCEPT_GOLDEN_AGE_PEDIA</Civilopedia>
 		</ConceptInfo>
 		<ConceptInfo>
 			<Type>CONCEPT_ODDS</Type>

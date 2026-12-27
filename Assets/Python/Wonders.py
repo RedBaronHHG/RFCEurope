@@ -725,7 +725,10 @@ def louvre_effect(pUnit, iPlayer, pCity):
     if pPlayer.countNumBuildings(Wonder.LOUVRE) > 0:
         for loopCity in cities.owner(iPlayer).entities():
             # bigger boost for the GP city and the Louvre city
-            if loopCity.getNumActiveBuilding(Wonder.LOUVRE) or pCity == loopCity:
+            # HHG: the GP city by ID (two Python wrappers of the same city never compared equal)
+            if loopCity.getNumActiveBuilding(Wonder.LOUVRE) or (
+                not pCity.isNone() and pCity.getID() == loopCity.getID()
+            ):
                 loopCity.changeCulture(iPlayer, min(300, loopCity.getCultureThreshold() / 5), True)
             else:
                 loopCity.changeCulture(

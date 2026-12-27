@@ -1033,10 +1033,8 @@ def getSpecialRespawn(iGameTurn):
         # second Bulgarian Empire
         if year().between(1080, 1299) and every(5):
             return Civ.BULGARIA
-    if canSpecialRespawn(Civ.CORDOBA, iGameTurn):
-        # special respawn as the Hafsid dynasty in North Africa
-        if year().between(1229, 1540) and every(5):
-            return Civ.CORDOBA
+    # HHG: the special respawn of Cordoba as the Hafsids of Tunis (1229-1540) removed: a different state, after the
+    # end of the Caliphate (respawn end 1031)
     if canSpecialRespawn(Civ.BURGUNDY, iGameTurn, 20):
         # Burgundy in the 100 years war
         if year().between(1336, 1453) and every(8):
@@ -1045,10 +1043,7 @@ def getSpecialRespawn(iGameTurn):
         # respawn as the unified Prussia
         if iGameTurn > year(1618) and every(3):
             return Civ.PRUSSIA
-    if canSpecialRespawn(Civ.HUNGARY, iGameTurn):
-        # reconquest of Buda from the Ottomans
-        if iGameTurn > year(1680) and every(6):
-            return Civ.HUNGARY
+    # HHG: the special respawn of Hungary after 1680 removed (respawn end 1542)
     if canSpecialRespawn(Civ.CASTILE, iGameTurn, 25):
         # respawn as the Castile/Aragon Union
         if year().between(1470, 1580) and every(5):
@@ -1097,6 +1092,8 @@ def canSpecialRespawn(iPlayer, iGameTurn, iLastAliveInterval=10):
     if player(iPlayer).isAlive():
         return False
     if player(iPlayer).getEverRespawned():
+        return False
+    if iGameTurn > year(civilization(iPlayer).date.respawn_end):  # HHG: no respawn after the civ's respawn end
         return False
     if iGameTurn <= year(civilization(iPlayer).date.birth) + turns(25):
         return False
@@ -1269,7 +1266,7 @@ PERIOD_NAMES = (
     (Civ.FRANCE, 1190, "TXT_KEY_CIV_FRANCE_LATE_SHORT_DESC", "TXT_KEY_CIV_FRANCE_LATE_ADJECTIVE"),
     (Civ.GERMANY, 962, "TXT_KEY_CIV_GERMANY_ROMAN_SHORT_DESC", "TXT_KEY_CIV_GERMANY_IMPERIAL_ADJECTIVE"),
     (Civ.GERMANY, 1254, "TXT_KEY_CIV_GERMANY_HOLY_ROMAN_SHORT_DESC", "TXT_KEY_CIV_GERMANY_IMPERIAL_ADJECTIVE"),
-    # Spain: León at its birth (civ entry), Castile from the final union of Castile and León, Spain from the union
+    # Spain: Leon at its birth (civ entry), Castile from the final union of Castile and Leon, Spain from the union
     # of the crowns of Castile and Aragon
     (Civ.CASTILE, 1230, "TXT_KEY_CIV_SPAIN_CASTILE_SHORT_DESC", "TXT_KEY_CIV_SPAIN_CASTILE_ADJECTIVE"),
     (Civ.CASTILE, 1479, "TXT_KEY_CIV_SPAIN_LATE_SHORT_DESC", "TXT_KEY_CIV_SPAIN_LATE_ADJECTIVE"),

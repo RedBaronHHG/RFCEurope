@@ -2865,8 +2865,8 @@ bool CvSelectionGroup::canMoveThrough(CvPlot *pPlot)
     while (pUnitNode != NULL)
     {
       iCounter++; //Rhye (fix)
-      if (iCounter > 50)
-        return false; //Rhye (fix) // 3Miro: increase this to 50
+      if (iCounter > getNumUnits())
+        return false; //Rhye (fix) // 3Miro: increase this to 50 // HHG: the group's own size (stacks > 50 could not move)
 
       pLoopUnit = ::getUnit(pUnitNode->m_data);
       pUnitNode = nextUnitNode(pUnitNode);

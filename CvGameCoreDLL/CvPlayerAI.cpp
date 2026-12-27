@@ -1782,7 +1782,9 @@ int CvPlayerAI::AI_commerceWeight(CommerceTypes eCommerce, CvCity *pCity) const
     break;
   case COMMERCE_ESPIONAGE:
   {
-    int iEspMultiplier = 0;
+    // HHG - start: BBAI 0.82 (jdog5000 04/29/09): the weight dropped to 0 when leading every espionage race (the
+    // governor then ignored espionage commerce, also with the slider at 100%); smoothed emphasis
+    int iEspBehindWeight = 0;
     for (int iTeam = 0; iTeam < MAX_CIV_TEAMS; ++iTeam)
     {
       CvTeam &kLoopTeam = GET_TEAM((TeamTypes)iTeam);
@@ -1793,15 +1795,43 @@ int CvPlayerAI::AI_commerceWeight(CommerceTypes eCommerce, CvCity *pCity) const
                          GET_TEAM(getTeam()).getEspionagePointsAgainstTeam((TeamTypes)iTeam);
         if (iPointDiff > 0)
         {
-          iEspMultiplier += 1;
-          break;
+          iEspBehindWeight += 1;
+          if (GET_TEAM(getTeam()).AI_getAttitude((TeamTypes)iTeam) < ATTITUDE_CAUTIOUS)
+          {
+            iEspBehindWeight += 1;
+          }
         }
       }
     }
-    iEspMultiplier += (iEspMultiplier > 0) ? 3 : 0;
-    iWeight *= iEspMultiplier;
+
+    iWeight *= 2 * iEspBehindWeight + (3 * GET_TEAM(getTeam()).getHasMetCivCount(true)) / 4 + 1;
     iWeight *= AI_getEspionageWeight();
+    iWeight /= GET_TEAM(getTeam()).getHasMetCivCount(true) + 1;
     iWeight /= 100;
+
+    if (getCommercePercent(COMMERCE_ESPIONAGE) == 0)
+    {
+      iWeight *= 2;
+      iWeight /= 3;
+    }
+    else if (isHuman())
+    {
+      if (getCommercePercent(COMMERCE_ESPIONAGE) > 50)
+      {
+        iWeight *= getCommercePercent(COMMERCE_ESPIONAGE);
+        iWeight /= 50;
+      }
+    }
+    else
+    {
+      // AI espionage slider use maxed out at 20 percent
+      if (getCommercePercent(COMMERCE_ESPIONAGE) >= 20)
+      {
+        iWeight *= 3;
+        iWeight /= 2;
+      }
+    }
+    // HHG - end
   }
   break;
 
@@ -4762,6 +4792,7 @@ TechTypes CvPlayerAI::AI_bestTech(int iMaxPathLength, bool bIgnoreCost, bool bAs
                         iTempValue /= std::max(1, iCount);
                         iTempValue *= -kLoopBuilding.getMaintenanceModifier();
                         iTempValue /= 10 * 100;
+                        iValue += iTempValue; // HHG: Unofficial Patch 1.6 / BBAI 0.83: the computed value was dropped
                       }
 
                       //Rhye - start (embassy)
@@ -4780,21 +4811,29 @@ TechTypes CvPlayerAI::AI_bestTech(int iMaxPathLength, bool bIgnoreCost, bool bAs
                         iBuildingValue += 600;
                       }
 
-                      if (kLoopBuilding.getCommerceChange(COMMERCE_CULTURE) > 0)
+                      // HHG: Unofficial Patch 1.6 (Fuyu): obsolete-safe culture counts too (RFCE gives most building culture
+                      // that way); limited wonders are not culture buildings
+                      if (!isLimitedWonderClass((BuildingClassTypes)iJ))
                       {
-                        bIsCultureBuilding = true;
+                        if (kLoopBuilding.getCommerceChange(COMMERCE_CULTURE) > 0 ||
+                            kLoopBuilding.getObsoleteSafeCommerceChange(COMMERCE_CULTURE) > 0)
+                        {
+                          bIsCultureBuilding = true;
+                        }
                       }
 
                       if (AI_isDoStrategy(AI_STRATEGY_CULTURE2))
                       {
                         int iMultiplier = (isLimitedWonderClass((BuildingClassTypes)iJ) ? 1 : 3);
-                        iBuildingValue += (150 * kLoopBuilding.getCommerceChange(COMMERCE_CULTURE)) * iMultiplier;
+                        iBuildingValue += (150 * (kLoopBuilding.getCommerceChange(COMMERCE_CULTURE) +
+                                                  kLoopBuilding.getObsoleteSafeCommerceChange(COMMERCE_CULTURE))) *
+                                          iMultiplier; // HHG: Unofficial Patch 1.6 (Fuyu): obsolete-safe culture counts too
                         iBuildingValue += kLoopBuilding.getCommerceModifier(COMMERCE_CULTURE) * 4 * iMultiplier;
                       }
 
                       if (bFinancialTrouble)
                       {
-                        iBuildingValue += kLoopBuilding.getMaintenanceModifier() * 15;
+                        iBuildingValue += (-kLoopBuilding.getMaintenanceModifier()) * 15; // HHG: BBAI 0.83: sign (lower maintenance is good)
                         iBuildingValue += kLoopBuilding.getYieldModifier(YIELD_COMMERCE) * 8;
                         iBuildingValue += kLoopBuilding.getCommerceModifier(COMMERCE_GOLD) * 15;
                       }
@@ -4840,7 +4879,13 @@ TechTypes CvPlayerAI::AI_bestTech(int iMaxPathLength, bool bIgnoreCost, bool bAs
 
                                 if (AI_isDoStrategy(AI_STRATEGY_CULTURE1))
                                 {
-                                  iValue += 400;
+                                  // HHG: Unofficial Patch 1.6 (Fuyu): only for wonders that give culture
+                                  if (kLoopBuilding.getCommerceChange(COMMERCE_CULTURE) >= 3 ||
+                                      kLoopBuilding.getObsoleteSafeCommerceChange(COMMERCE_CULTURE) >= 3 ||
+                                      kLoopBuilding.getCommerceModifier(COMMERCE_CULTURE) >= 10)
+                                  {
+                                    iValue += 400;
+                                  }
                                 }
 
                                 if (bCapitalAlone)
@@ -5059,7 +5104,7 @@ TechTypes CvPlayerAI::AI_bestTech(int iMaxPathLength, bool bIgnoreCost, bool bAs
                                 (ReligionTypes)GC.getLeaderHeadInfo(getLeaderType()).getFavoriteReligion();
                             if (eFavorite != NO_RELIGION)
                             {
-                              if (iI == eFavorite)
+                              if (iJ == eFavorite) // HHG: BBAI 0.82: was iI (the tech), never equal to the religion
                               {
                                 iReligionValue +=
                                     1 +
@@ -10070,7 +10115,7 @@ int CvPlayerAI::AI_executiveValue(CvArea *pArea, CorporationTypes eCorporation, 
   if (iOurCitiesHave >= iOurCitiesCount)
   {
     iSpreadInternalValue = 0;
-    if (iSpreadExternalValue = 0)
+    if (iSpreadExternalValue == 0) // HHG: Unofficial Patch 1.6 (denev): was = (assignment)
     {
       return 0;
     }
@@ -10553,8 +10598,8 @@ int CvPlayerAI::AI_civicValue(CivicTypes eCivic) const
   iValue += ((kCivic.isBuildingOnlyHealthy()) ? (getNumCities() * 3) : 0);
   iValue += -((kCivic.getWarWearinessModifier() * getNumCities()) / ((bWarPlan) ? 10 : 50));
   iValue += (kCivic.getFreeSpecialist() * getNumCities() * 12);
-  iValue += ((kCivic.getTradeRoutes() * std::max(0, iConnectedForeignCities - getNumCities() * 3) * 6) +
-             (getNumCities() * 2));
+  // HHG: BBAI 0.80: the "+2 per city" belongs to the trade-route part (bracket), not to every civic
+  iValue += (kCivic.getTradeRoutes() * (std::max(0, iConnectedForeignCities - getNumCities() * 3) * 6 + (getNumCities() * 2)));
   iValue += -((kCivic.isNoForeignTrade()) ? (iConnectedForeignCities * 3) : 0);
   if (kCivic.isNoCorporations())
   {
@@ -11527,7 +11572,15 @@ int CvPlayerAI::AI_espionageVal(PlayerTypes eTargetPlayer, EspionageMissionTypes
 
   if (GC.getEspionageMissionInfo(eMission).getStealTreasuryTypes() > 0)
   {
-    int iGoldStolen = iData;
+    // HHG: BBAI 0.82/0.83: estimate the gold (iData is always 0 here, so the AI never stole gold); the city's share of
+    // the target's treasury, as the mission takes it
+    int iGoldStolen = 0;
+    if (pPlot != NULL && pPlot->getPlotCity() != NULL)
+    {
+      iGoldStolen = (GET_PLAYER(eTargetPlayer).getGold() * GC.getEspionageMissionInfo(eMission).getStealTreasuryTypes()) / 100;
+      iGoldStolen *= pPlot->getPlotCity()->getPopulation();
+      iGoldStolen /= std::max(1, GET_PLAYER(eTargetPlayer).getTotalPopulation());
+    }
     return 2 * (2 * iGoldStolen - iCost);
   }
 
@@ -15475,7 +15528,9 @@ int CvPlayerAI::AI_cultureVictoryTechValue(TechTypes eTech) const
           iValue += 100;
         }
 
-        iValue += (150 * kLoopBuilding.getCommerceChange(COMMERCE_CULTURE)) * 20;
+        // HHG: Unofficial Patch 1.6: divide by 20 (was * 20), obsolete-safe culture counts too
+        iValue += (150 * (kLoopBuilding.getCommerceChange(COMMERCE_CULTURE) +
+                          kLoopBuilding.getObsoleteSafeCommerceChange(COMMERCE_CULTURE))) / 20;
         iValue += kLoopBuilding.getCommerceModifier(COMMERCE_CULTURE) * 2;
       }
     }

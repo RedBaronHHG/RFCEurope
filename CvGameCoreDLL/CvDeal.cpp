@@ -101,7 +101,7 @@ void CvDeal::kill(bool bKillTeam, bool bPlaySound)
     }
   }
 
-  if (getLengthFirstTrades() > 0) // Absinthe: fixes a rare crash (from edead)
+  if (getLengthSecondTrades() > 0) // Absinthe: fixes a rare crash (from edead); HHG: was getLengthFirstTrades()
   {
     for (pNode = headSecondTradesNode(); (pNode != NULL); pNode = nextSecondTradesNode(pNode))
     {

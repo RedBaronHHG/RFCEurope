@@ -8,7 +8,6 @@
 		<German>Zerfallend</German>
 		<Italian>Collasso</Italian>
 		<Spanish>Al borde del colapso</Spanish>
-		<Portuguese>Colapsando</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_UNSTABLE</Tag>
@@ -17,7 +16,6 @@
 		<German>Instabil</German>
 		<Italian>Instabile</Italian>
 		<Spanish>Inestable</Spanish>
-		<Portuguese>Inst&#225;vel</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_SHAKY</Tag>
@@ -26,7 +24,6 @@
 		<German>Wankend</German>
 		<Italian>Traballante</Italian>
 		<Spanish>Incierta</Spanish>
-		<Portuguese>Shaky</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_STABLE</Tag>
@@ -35,7 +32,6 @@
 		<German>Stabil</German>
 		<Italian>Stabile</Italian>
 		<Spanish>Estable</Spanish>
-		<Portuguese>Est&#225;vel</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_SOLID</Tag>
@@ -44,7 +40,6 @@
 		<German>Solide</German>
 		<Italian>Solido</Italian>
 		<Spanish>S&#243;lida</Spanish>
-		<Portuguese>S&#243;lido</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_VERYSOLID</Tag>
@@ -53,7 +48,6 @@
 		<German>Sehr solide</German>
 		<Italian>Molto solido</Italian>
 		<Spanish>Muy s&#243;lida</Spanish>
-		<Portuguese>Muito S&#243;lido</Portuguese>
 	</TEXT>
 		<TEXT>
 		<Tag>TXT_KEY_STABILITY_OVERLAY_WIDGET</Tag>
@@ -62,7 +56,6 @@
 		<German>Stabilit&#228;ts-Overlay ein/aus</German>
 		<Italian>Mostra/nascondi la stabilit&#224;</Italian>
 		<Spanish>Mostrar/ocultar la estabilidad</Spanish>
-		<Portuguese>Toggle Stability Display</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_OVERLAY_HELP</Tag>
@@ -71,7 +64,6 @@
 		<German>Stabilit&#228;ts-Overlay der Provinzen[NEWLINE]Farben:[NEWLINE][COLOR_HIGHLIGHT_CORE]Kernprovinz:[COLOR_REVERT] sehr stabil, aber enormer Stabilit&#228;tsverlust, wenn sie Euch nicht geh&#246;rt[NEWLINE][COLOR_HIGHLIGHT_NATURAL]Historische Provinz:[COLOR_REVERT] stabiles Land, geringer Verlust, wenn sie nicht Euch geh&#246;rt[NEWLINE][COLOR_HIGHLIGHT_POTENTIAL]Potenzielle Provinz:[COLOR_REVERT] wird zur historischen Provinz, sobald Ihr dort eine Stadt gr&#252;ndet oder erobert[NEWLINE][COLOR_HIGHLIGHT_BORDER]Umstrittene Provinz:[COLOR_REVERT] anfangs geringer Stabilit&#228;tsverlust, wenn Ihr dorthin expandiert[NEWLINE][COLOR_HIGHLIGHT_FOREIGN]Fremde Provinz:[COLOR_REVERT] gro&#223;er Stabilit&#228;tsverlust und Aufstandsgefahr f&#252;r St&#228;dte dort</German>
 		<Italian>Stabilit&#224; delle province[NEWLINE]Colori:[NEWLINE][COLOR_HIGHLIGHT_CORE]Provincia centrale:[COLOR_REVERT] molto stabile, ma enorme perdita di stabilit&#224; se non &#232; tua[NEWLINE][COLOR_HIGHLIGHT_NATURAL]Provincia storica:[COLOR_REVERT] territorio stabile, piccola perdita se non &#232; tua[NEWLINE][COLOR_HIGHLIGHT_POTENTIAL]Provincia potenziale:[COLOR_REVERT] diventa provincia storica quando vi fondi o conquisti una citt&#224;[NEWLINE][COLOR_HIGHLIGHT_BORDER]Provincia contesa:[COLOR_REVERT] piccola perdita di stabilit&#224; iniziale se ti espandi l&#236;[NEWLINE][COLOR_HIGHLIGHT_FOREIGN]Provincia straniera:[COLOR_REVERT] grande perdita di stabilit&#224; e rischio di rivolta per le citt&#224; che vi si trovano</Italian>
 		<Spanish>Estabilidad de las provincias[NEWLINE]Colores:[NEWLINE][COLOR_HIGHLIGHT_CORE]Provincia central:[COLOR_REVERT] muy estable, pero enorme p&#233;rdida de estabilidad si no es tuya[NEWLINE][COLOR_HIGHLIGHT_NATURAL]Provincia hist&#243;rica:[COLOR_REVERT] territorio estable, peque&#241;a p&#233;rdida si no es tuya[NEWLINE][COLOR_HIGHLIGHT_POTENTIAL]Provincia potencial:[COLOR_REVERT] se convierte en provincia hist&#243;rica cuando fundas o conquistas all&#237; una ciudad[NEWLINE][COLOR_HIGHLIGHT_BORDER]Provincia disputada:[COLOR_REVERT] peque&#241;a p&#233;rdida inicial de estabilidad si te expandes all&#237;[NEWLINE][COLOR_HIGHLIGHT_FOREIGN]Provincia extranjera:[COLOR_REVERT] gran p&#233;rdida de estabilidad y riesgo de revuelta para las ciudades situadas all&#237;</Spanish>
-		<Portuguese>Province Stability Overlay[NEWLINE]Color code:[NEWLINE][COLOR_HIGHLIGHT_CORE]Core province:[COLOR_REVERT] Very stable, but huge stability penalty if you don't own it[NEWLINE][COLOR_HIGHLIGHT_NATURAL]Historical province:[COLOR_REVERT] Stable territory, but small penalty if it's not yours[NEWLINE][COLOR_HIGHLIGHT_POTENTIAL]Potential province:[COLOR_REVERT] Becomes a Historical province when settled or conquered[NEWLINE][COLOR_HIGHLIGHT_BORDER]Contested province:[COLOR_REVERT] Small initial stability penalty for expanding there[NEWLINE][COLOR_HIGHLIGHT_FOREIGN]Foreign province:[COLOR_REVERT] Large stability penalty and revolt risk for having cities there</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_CONQUEST_LAST_CITY</Tag>
@@ -80,7 +72,6 @@
 		<German>hat seine letzte Stadt und damit all seinen Einfluss verloren!</German>
 		<Italian>has lost all of its influence!</Italian>
 		<Spanish>has lost all of its influence!</Spanish>
-		<Portuguese>has lost all of its influence!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_CIVILWAR_BARBS_HUMAN</Tag>
@@ -89,7 +80,6 @@
 		<German>Barbaren haben weite Teile Eures fr&#252;heren Gebiets eingenommen: Euer Reich versinkt im B&#252;rgerkrieg!</German>
 		<Italian>I barbari hanno preso vaste parti del tuo antico territorio: il tuo impero sprofonda nella guerra civile!</Italian>
 		<Spanish>&#161;Los b&#225;rbaros han tomado grandes partes de tu antiguo territorio: tu imperio se hunde en la guerra civil!</Spanish>
-		<Portuguese>Barbarians have taken over huge swaths of your former territory, your empire is descending into civil war!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_CIVILWAR_BARBS</Tag>
@@ -98,7 +88,6 @@
 		<German>versinkt wegen der Barbaren im B&#252;rgerkrieg!</German>
 		<Italian>sprofonda nella guerra civile a causa dei barbari!</Italian>
 		<Spanish>&#161;se hunde en la guerra civil por culpa de los b&#225;rbaros!</Spanish>
-		<Portuguese>is descending into civil war, because of barbarian activity!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_CIVILWAR_DECLINE_HUMAN</Tag>
@@ -107,7 +96,6 @@
 		<German>Der rasche Verlust von Gebieten hat schlimme Folgen: Euer Reich versinkt im B&#252;rgerkrieg!</German>
 		<Italian>La rapida perdita di territorio ha conseguenze terribili: il tuo impero sprofonda nella guerra civile!</Italian>
 		<Spanish>&#161;La r&#225;pida p&#233;rdida de territorio tiene consecuencias terribles: tu imperio se hunde en la guerra civil!</Spanish>
-		<Portuguese>The rapid decline in your territory has dreadful consequences, your empire is descending into civil war!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_CIVILWAR_DECLINE</Tag>
@@ -116,7 +104,6 @@
 		<German>versinkt nach j&#252;ngsten Gebietsverlusten im B&#252;rgerkrieg!</German>
 		<Italian>sprofonda nella guerra civile dopo le recenti perdite di territorio!</Italian>
 		<Spanish>&#161;se hunde en la guerra civil tras sus recientes p&#233;rdidas de territorio!</Spanish>
-		<Portuguese>is descending into civil war, because of recent territory losses!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_CIVILWAR_MOTHERLAND_HUMAN</Tag>
@@ -125,7 +112,6 @@
 		<German>Vollst&#228;ndig aus seinem Kernland verdr&#228;ngt, versinkt Euer Reich im B&#252;rgerkrieg!</German>
 		<Italian>Il tuo impero sta per cadere nella guerra civile!</Italian>
 		<Spanish>&#161;Tu imperio est&#225; sufriendo una guerra civil!</Spanish>
-		<Portuguese>Seu imp&#233;rio estourou em Guerra Civil!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_CIVILWAR_MOTHERLAND</Tag>
@@ -134,7 +120,6 @@
 		<German>versinkt nach dem Verlust des Kernlands im B&#252;rgerkrieg!</German>
 		<Italian>sprofonda nella guerra civile dopo aver perso le sue terre centrali!</Italian>
 		<Spanish>&#161;se hunde en la guerra civil tras perder sus tierras centrales!</Spanish>
-		<Portuguese>is descending into civil war, because it lost its core lands!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_CIVILWAR_STABILITY_HUMAN</Tag>
@@ -143,7 +128,6 @@
 		<German>Euer Reich versinkt im B&#252;rgerkrieg!</German>
 		<Italian>Il tuo impero sta per cadere nella guerra civile!</Italian>
 		<Spanish>&#161;Tu imperio est&#225; sufriendo una guerra civil!</Spanish>
-		<Portuguese>Seu imp&#233;rio estourou em Guerra Civil!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_CIVILWAR_STABILITY</Tag>
@@ -152,7 +136,6 @@
 		<German>versinkt im B&#252;rgerkrieg!</German>
 		<Italian>sta cadendo nella guerra civile!</Italian>
 		<Spanish>est&#225; sufriendo una guerra civil.</Spanish>
-		<Portuguese>estourou em Guerra Civil.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_SECESSION</Tag>
@@ -161,7 +144,6 @@
 		<German>hat seine Unabh&#228;ngigkeit erkl&#228;rt!</German>
 		<Italian>ha dichiarato la propria indipendenza!</Italian>
 		<Spanish>ha declarado su independencia.</Spanish>
-		<Portuguese>declarou sua independ&#234;ncia!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_PERIOD</Tag>
@@ -170,7 +152,6 @@
 		<German>Euer Reich durchlebt eine Phase der</German>
 		<Italian>Il tuo impero sta vivendo un periodo di</Italian>
 		<Spanish>Tu imperio est&#225; pasando por un periodo de</Spanish>
-		<Portuguese>Seu imp&#233;rio est&#225; passando por um per&#237;odo de</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_DEMOCRACY</Tag>
@@ -179,7 +160,6 @@
 		<German>Instabilit&#228;t, verursacht durch den Wechsel zur Demokratie!</German>
 		<Italian>instabilit&#224;, causata dal passaggio alla democrazia!</Italian>
 		<Spanish>inestabilidad causada por la transici&#243;n a la democracia.</Spanish>
-		<Portuguese>instabilidade causada pela transi&#231;&#227;o para a democracia!</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_FINANCIAL_ADVISOR_TITLE</Tag>
@@ -188,7 +168,6 @@
 		<German>Finanz- und Stabilit&#228;tsberater</German>
 		<Italian>Consigliere delle finanze e della stabilit&#224;</Italian>
 		<Spanish>Consejero de finanzas y estabilidad</Spanish>
-		<Portuguese>Finance and Stability Advisor</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_ADVISOR_TITLE</Tag>
@@ -197,7 +176,6 @@
 		<German>STABILIT&#196;T: </German>
 		<Italian>STABILIT&#192;: </Italian>
 		<Spanish>ESTABILIDAD: </Spanish>
-		<Portuguese>ESTABILIDADE:</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_PARAMETER_CITIES</Tag>
@@ -206,7 +184,6 @@
 		<German>ST&#196;DTE</German>
 		<Italian>CITT&#192;</Italian>
 		<Spanish>CIUDADES</Spanish>
-		<Portuguese>CIDADES</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_PARAMETER_CIVICS</Tag>
@@ -215,7 +192,6 @@
 		<German>SOZIALES</German>
 		<Italian>FORME DI GOVERNO</Italian>
 		<Spanish>PRINCIPIOS</Spanish>
-		<Portuguese>REGIMES</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_PARAMETER_FOREIGN</Tag>
@@ -224,7 +200,6 @@
 		<German>AUSLAND</German>
 		<Italian>ESTERO</Italian>
 		<Spanish>ASUNTOS EXTERIORES</Spanish>
-		<Portuguese>RELA&#199;&#213;ES EXTERIORES</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_PARAMETER_ECONOMY</Tag>
@@ -233,7 +208,6 @@
 		<German>WIRTSCHAFT</German>
 		<Italian>ECONOMIA</Italian>
 		<Spanish>ECONOM&#205;A</Spanish>
-		<Portuguese>ECONOMIA</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_PARAMETER_EXPANSION</Tag>
@@ -242,7 +216,6 @@
 		<German>EXPANSION</German>
 		<Italian>ESPANSIONE</Italian>
 		<Spanish>EXPANSI&#211;N</Spanish>
-		<Portuguese>EXPANS&#195;O</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_PARAMETER_SWING</Tag>
@@ -251,7 +224,6 @@
 		<German>SCHWANKUNG</German>
 		<Italian>RITMO</Italian>
 		<Spanish>OSCILACI&#211;N</Spanish>
-		<Portuguese>PASSAGEIRO</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_SPLIT</Tag>
@@ -260,7 +232,6 @@
 		<German>%s1: %d2 (dauerhaft %d3, aktuell %d4)</German>
 		<Italian>%s1: %d2 (permanente %d3, attuale %d4)</Italian>
 		<Spanish>%s1: %d2 (permanente %d3, actual %d4)</Spanish>
-		<Portuguese>%s1: %d2 (permanent %d3, current %d4)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_PERMANENT</Tag>
@@ -269,7 +240,6 @@
 		<German>Dauerhafter Anteil (vergangene Ereignisse)</German>
 		<Italian>Parte permanente (eventi passati)</Italian>
 		<Spanish>Parte permanente (sucesos pasados)</Spanish>
-		<Portuguese>Permanent part (past events)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_POSITIVE</Tag>
@@ -278,7 +248,6 @@
 		<German>[COLOR_POSITIVE_TEXT]+%d1[COLOR_REVERT]</German>
 		<Italian>[COLOR_POSITIVE_TEXT]+%d1[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_POSITIVE_TEXT]+%d1[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_POSITIVE_TEXT]+%d1[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_NEGATIVE</Tag>
@@ -287,7 +256,6 @@
 		<German>[COLOR_NEGATIVE_TEXT]%d1[COLOR_REVERT]</German>
 		<Italian>[COLOR_NEGATIVE_TEXT]%d1[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_NEGATIVE_TEXT]%d1[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_NEGATIVE_TEXT]%d1[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_LEVEL_CITIES</Tag>
@@ -296,7 +264,6 @@
 		<German>Eigene St&#228;dte, %s1 (%d2)</German>
 		<Italian>Le tue citt&#224;, %s1 (%d2)</Italian>
 		<Spanish>Tus ciudades, %s1 (%d2)</Spanish>
-		<Portuguese>Your cities, %s1 (%d2)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_FOREIGN_CITIES</Tag>
@@ -305,7 +272,6 @@
 		<German>Fremde St&#228;dte, %s1 (%d2)</German>
 		<Italian>Citt&#224; straniere, %s1 (%d2)</Italian>
 		<Spanish>Ciudades extranjeras, %s1 (%d2)</Spanish>
-		<Portuguese>Foreign cities, %s1 (%d2)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_OCCUPATION</Tag>
@@ -314,7 +280,6 @@
 		<German>%s1: fremde St&#228;dte in Euren Provinzen z&#228;hlen nicht</German>
 		<Italian>%s1: le citt&#224; straniere nelle tue province non contano</Italian>
 		<Spanish>%s1: las ciudades extranjeras en tus provincias no cuentan</Spanish>
-		<Portuguese>%s1: foreign cities in your provinces do not count</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_UP</Tag>
@@ -323,7 +288,6 @@
 		<German>Einzigartige Macht</German>
 		<Italian>Potere unico</Italian>
 		<Spanish>Poder &#250;nico</Spanish>
-		<Portuguese>Unique power</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_MASTER</Tag>
@@ -332,7 +296,6 @@
 		<German>Vasall einer anderen Zivilisation</German>
 		<Italian>Vassallo di un'altra civilt&#224;</Italian>
 		<Spanish>Vasallo de otra civilizaci&#243;n</Spanish>
-		<Portuguese>Vassal of another civilization</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_VASSALS</Tag>
@@ -341,7 +304,6 @@
 		<German>Vasallen (%d1)</German>
 		<Italian>Vassalli (%d1)</Italian>
 		<Spanish>Vasallos (%d1)</Spanish>
-		<Portuguese>Vassals (%d1)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_SIZE</Tag>
@@ -350,7 +312,6 @@
 		<German>Gr&#246;&#223;e des Reiches (%d1 St&#228;dte)</German>
 		<Italian>Dimensione dell'impero (%d1 citt&#224;)</Italian>
 		<Spanish>Tama&#241;o del imperio (%d1 ciudades)</Spanish>
-		<Portuguese>Empire size (%d1 cities)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_SIZE_FREE</Tag>
@@ -359,7 +320,6 @@
 		<German>Gr&#246;&#223;e des Reiches (%d1 St&#228;dte, davon 5 frei)</German>
 		<Italian>Dimensione dell'impero (%d1 citt&#224;, di cui 5 gratuite)</Italian>
 		<Spanish>Tama&#241;o del imperio (%d1 ciudades, 5 de ellas gratuitas)</Spanish>
-		<Portuguese>Empire size (%d1 cities, 5 of them free)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_HAPPINESS</Tag>
@@ -368,7 +328,6 @@
 		<German>Durchschnittliche Zufriedenheit je Stadt</German>
 		<Italian>Felicit&#224; media per citt&#224;</Italian>
 		<Spanish>Felicidad media por ciudad</Spanish>
-		<Portuguese>Average happiness per city</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_ANGRY</Tag>
@@ -377,7 +336,6 @@
 		<German>St&#228;dte mit ver&#228;rgerten B&#252;rgern (%d1)</German>
 		<Italian>Citt&#224; con cittadini scontenti (%d1)</Italian>
 		<Spanish>Ciudades con ciudadanos descontentos (%d1)</Spanish>
-		<Portuguese>Cities with angry citizens (%d1)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_HEALTH</Tag>
@@ -386,7 +344,6 @@
 		<German>Durchschnittliche Gesundheit je Stadt</German>
 		<Italian>Salute media per citt&#224;</Italian>
 		<Spanish>Salud media por ciudad</Spanish>
-		<Portuguese>Average health per city</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_UNHEALTHY</Tag>
@@ -395,7 +352,6 @@
 		<German>Ungesunde St&#228;dte (%d1)</German>
 		<Italian>Citt&#224; insalubri (%d1)</Italian>
 		<Spanish>Ciudades insalubres (%d1)</Spanish>
-		<Portuguese>Unhealthy cities (%d1)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_RELIGIONS</Tag>
@@ -404,7 +360,6 @@
 		<German>Nichtstaatliche Religionen in Euren St&#228;dten</German>
 		<Italian>Religioni non di Stato nelle tue citt&#224;</Italian>
 		<Spanish>Religiones no oficiales en tus ciudades</Spanish>
-		<Portuguese>Non-state religions in your cities</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_CIVIC_RELIGION</Tag>
@@ -413,7 +368,6 @@
 		<German>Religi&#246;se Unruhe durch Eure Sozialformen</German>
 		<Italian>Tensioni religiose dovute ai tuoi ordinamenti</Italian>
 		<Spanish>Malestar religioso por tus principios</Spanish>
-		<Portuguese>Religious unrest from your civics</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_PERSECUTION</Tag>
@@ -422,7 +376,6 @@
 		<German>Unmut &#252;ber Religionsverfolgung</German>
 		<Italian>Risentimento per la persecuzione religiosa</Italian>
 		<Spanish>Resentimiento por la persecuci&#243;n religiosa</Spanish>
-		<Portuguese>Resentment from Religious Persecution</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_HURRY</Tag>
@@ -431,7 +384,6 @@
 		<German>St&#228;dte mit Unmut &#252;ber beschleunigte Produktion (%d1)</German>
 		<Italian>Citt&#224; scontente per la produzione accelerata (%d1)</Italian>
 		<Spanish>Ciudades descontentas por la producci&#243;n acelerada (%d1)</Spanish>
-		<Portuguese>Cities angry about hurried production (%d1)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_GARRISON</Tag>
@@ -440,7 +392,6 @@
 		<German>St&#228;dte ohne Garnison (%d1)</German>
 		<Italian>Citt&#224; senza guarnigione (%d1)</Italian>
 		<Spanish>Ciudades sin guarnici&#243;n (%d1)</Spanish>
-		<Portuguese>Cities without a garrison (%d1)</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_WAR</Tag>
@@ -449,7 +400,6 @@
 		<German>Kriegsm&#252;digkeit</German>
 		<Italian>Stanchezza della guerra</Italian>
 		<Spanish>Cansancio de la guerra</Spanish>
-		<Portuguese>War weariness</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_CULTURE</Tag>
@@ -458,7 +408,6 @@
 		<German>St&#228;dte mit wenig eigener Kultur</German>
 		<Italian>Citt&#224; con poca della tua cultura</Italian>
 		<Spanish>Ciudades con poca de tu cultura</Spanish>
-		<Portuguese>Cities with little of your culture</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_LIMIT</Tag>
@@ -467,7 +416,6 @@
 		<German>Begrenzung</German>
 		<Italian>Limite</Italian>
 		<Spanish>L&#237;mite</Spanish>
-		<Portuguese>Limit</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_FAITH</Tag>
@@ -476,7 +424,6 @@
 		<German>Glauben</German>
 		<Italian>Fede</Italian>
 		<Spanish>Fe</Spanish>
-		<Portuguese>Faith</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_GOLDEN_AGE</Tag>
@@ -485,7 +432,6 @@
 		<German>Goldenes Zeitalter</German>
 		<Italian>Et&#224; dell'oro</Italian>
 		<Spanish>Edad de oro</Spanish>
-		<Portuguese>Golden age</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_CIVIC_PAIR</Tag>
@@ -494,7 +440,6 @@
 		<German>%s1 + %s2</German>
 		<Italian>%s1 + %s2</Italian>
 		<Spanish>%s1 + %s2</Spanish>
-		<Portuguese>%s1 + %s2</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_CITY_LIMIT</Tag>
@@ -503,7 +448,6 @@
 		<German>%s1 mit %d2 St&#228;dten</German>
 		<Italian>%s1 con %d2 citt&#224;</Italian>
 		<Spanish>%s1 con %d2 ciudades</Spanish>
-		<Portuguese>%s1 with %d2 cities</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_PRODUCTION</Tag>
@@ -512,7 +456,6 @@
 		<German>Nahrung und Produktion je B&#252;rger</German>
 		<Italian>Cibo e produzione per cittadino</Italian>
 		<Spanish>Comida y producci&#243;n por ciudadano</Spanish>
-		<Portuguese>Food and production per citizen</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_FINANCES</Tag>
@@ -521,7 +464,6 @@
 		<German>Finanzen je B&#252;rger</German>
 		<Italian>Finanze per cittadino</Italian>
 		<Spanish>Finanzas por ciudadano</Spanish>
-		<Portuguese>Finances per citizen</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_LEVEL_ABOVE</Tag>
@@ -530,7 +472,6 @@
 		<German>%s1: ab %d2</German>
 		<Italian>%s1: %d2 o pi&#249;</Italian>
 		<Spanish>%s1: %d2 o m&#225;s</Spanish>
-		<Portuguese>%s1: %d2 or more</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_LEVEL_BELOW</Tag>
@@ -539,7 +480,6 @@
 		<German>%s1: unter %d2</German>
 		<Italian>%s1: meno di %d2</Italian>
 		<Spanish>%s1: menos de %d2</Spanish>
-		<Portuguese>%s1: below %d2</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_LEVEL_RANGE</Tag>
@@ -548,7 +488,6 @@
 		<German>%s1: %d2 bis %d3</German>
 		<Italian>%s1: da %d2 a %d3</Italian>
 		<Spanish>%s1: de %d2 a %d3</Spanish>
-		<Portuguese>%s1: %d2 to %d3</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_CURRENT_LEVEL</Tag>
@@ -557,7 +496,6 @@
 		<German>[COLOR_YELLOW]%s1[COLOR_REVERT]</German>
 		<Italian>[COLOR_YELLOW]%s1[COLOR_REVERT]</Italian>
 		<Spanish>[COLOR_YELLOW]%s1[COLOR_REVERT]</Spanish>
-		<Portuguese>[COLOR_YELLOW]%s1[COLOR_REVERT]</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_SECESSION</Tag>
@@ -566,7 +504,6 @@
 		<German>Unter -2 spaltet sich alle 3 Runden mit 10%% Wahrscheinlichkeit je Punkt unter -2 eine Eurer St&#228;dte ab. Unter -15 mit mehr als 10 St&#228;dten k&#246;nnen sich mehrere St&#228;dte auf einmal abspalten.</German>
 		<Italian>Sotto -2, ogni 3 turni c'&#232; una probabilit&#224; del 10%% per ogni punto sotto -2 che una delle tue citt&#224; si separi. Sotto -15 con pi&#249; di 10 citt&#224;, pi&#249; citt&#224; possono separarsi in una volta.</Italian>
 		<Spanish>Por debajo de -2, cada 3 turnos hay un 10%% de probabilidad por cada punto por debajo de -2 de que una de tus ciudades se separe. Por debajo de -15 con m&#225;s de 10 ciudades, varias ciudades pueden separarse a la vez.</Spanish>
-		<Portuguese>Below -2, every 3 turns there is a 10%% chance per point below -2 that one of your cities secedes. Below -15 with more than 10 cities, several cities can secede at once.</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_STABILITY_HELP_SWING</Tag>
@@ -575,6 +512,5 @@
 		<German>Kurzfristige Folgen von Ereignissen wie Eroberungen, verlorenen St&#228;dten, Krieg, Pl&#252;nderungen und Anarchie. &#220;ber 3 oder unter -3 halbiert sich der Wert jede Runde, sonst n&#228;hert er sich um 2 Punkte der 0.</German>
 		<Italian>Effetti a breve termine di eventi come conquiste, citt&#224; perse, guerra, saccheggi e anarchia. Sopra 3 o sotto -3 il valore si dimezza ogni turno, altrimenti si avvicina a 0 di 2 punti.</Italian>
 		<Spanish>Efectos a corto plazo de sucesos como conquistas, ciudades perdidas, guerra, saqueos y anarqu&#237;a. Por encima de 3 o por debajo de -3 el valor se reduce a la mitad cada turno; si no, se acerca a 0 en 2 puntos.</Spanish>
-		<Portuguese>Short-term effects of events such as conquests, lost cities, war, pillaging and anarchy. Above 3 or below -3 it halves every turn, otherwise it moves 2 points toward 0.</Portuguese>
 	</TEXT>
 </Civ4GameText>

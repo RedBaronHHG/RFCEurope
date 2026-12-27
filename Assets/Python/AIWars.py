@@ -149,7 +149,7 @@ def initWar(iCiv, iTargetCiv, iGameTurn, iMaxInterval, iMinInterval):
         data.next_turn_ai_war = iGameTurn + iMinInterval + rand(iMaxInterval - iMinInterval)
     # Absinthe: if not, next try will come the 1/2 of this time later
     else:
-        data.next_turn_ai_war = iGameTurn + (iMinInterval + rand(iMaxInterval - iMinInterval) / 2)
+        data.next_turn_ai_war = iGameTurn + (iMinInterval + rand(iMaxInterval - iMinInterval)) / 2  # HHG: half of the whole interval
 
 
 def chooseAttackingPlayer():

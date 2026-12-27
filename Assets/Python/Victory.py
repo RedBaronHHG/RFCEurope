@@ -723,7 +723,22 @@ def checkBulgaria(iGameTurn):
             wonUHV(Civ.BULGARIA, 2)
 
 
+# HHG: a wonder goal can no longer be won when a goal wonder was built elsewhere before the civ was born (the check in
+# onBuildingBuilt runs only for living civs): lost in the first turns after the birth (no own wonder is possible yet)
+def loseWonderGoalBuiltBeforeBirth(iCiv, iUHV, lWonders, iGameTurn):
+    if iGameTurn > year(civilization(iCiv).date.birth) + turns(2):
+        return
+    if not isPossibleUHV(iCiv, iUHV, True):
+        return
+    for iWonder in lWonders:
+        iClass = gc.getBuildingInfo(iWonder).getBuildingClassType()
+        if gc.getGame().getBuildingClassCreatedCount(iClass) > 0:
+            lostUHV(iCiv, iUHV)
+            return
+
+
 def checkCordoba(iGameTurn):
+    loseWonderGoalBuiltBeforeBirth(Civ.CORDOBA, 1, tCordobaWonders, iGameTurn)  # HHG
 
     # UHV 1: Make Cordoba the largest city in the world in 961
     if iGameTurn == year(961):
@@ -1205,7 +1220,12 @@ def getScotlandAttitudeGain():
         for iEnemy in civilizations().majors().ids():
             if iEnemy in [Civ.SCOTLAND, Civ.FRANCE]:
                 continue
-            if team(Civ.FRANCE).isAtWar(iEnemy) and team(Civ.SCOTLAND).isAtWar(iEnemy):
+            # HHG: living enemies only (the war state with a destroyed civ is never cleared)
+            if (
+                gc.getPlayer(iEnemy).isAlive()
+                and team(Civ.FRANCE).isAtWar(iEnemy)
+                and team(Civ.SCOTLAND).isAtWar(iEnemy)
+            ):
                 iScore += 2
     # Different religion from France also gives a penalty, same religion gives a bonus (but only if both have a state religion)
     if (
@@ -1467,6 +1487,17 @@ def checkPrussia(iGameTurn):
 
     # UHV 2: Conquer two cities from each of Austria, Muscovy, Germany, Sweden, France and Spain between 1650 and 1763, if they are still alive
     # Controlled in the onCityAcquired function
+    # HHG: also each turn of the period from the stored counter, so a rival that dies instead of losing its second city
+    # completes the goal too (it was judged only on a Prussian conquest)
+    if year(1650) <= iGameTurn <= year(1763) and isPossibleUHV(Civ.PRUSSIA, 1, True):
+        iConqRaw = player(Civ.PRUSSIA).getUHVCounter(1)
+        bConq = True
+        for iI in range(len(tPrussiaDefeat)):
+            if (iConqRaw / pow(10, iI)) % 10 < 2 and gc.getPlayer(tPrussiaDefeat[iI]).isAlive():
+                bConq = False
+                break
+        if bConq:
+            wonUHV(Civ.PRUSSIA, 1)
     if iGameTurn == year(1763) + turns(1):
         expireUHV(Civ.PRUSSIA, 1)
 
@@ -1580,6 +1611,7 @@ def checkAustria(iGameTurn):
 
 
 def checkTurkey(iGameTurn):
+    loseWonderGoalBuiltBeforeBirth(Civ.OTTOMAN, 1, tOttomanWonders, iGameTurn)  # HHG
 
     # UHV 1: Control Constantinople, the Balkans, Anatolia, the Levant and Egypt in 1517
     if iGameTurn == year(1517):
@@ -1989,7 +2021,7 @@ def checkPlayerTurn(iGameTurn, iPlayer):
                     # Absinthe: maximum 3 of your rivals declare war on you
                     lCivs = [
                         iCiv
-                        for iCiv in civilizations().main().ids()
+                        for iCiv in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids()  # HHG: was main() (playable civs only)
                         if iCiv != iPlayer and gc.getPlayer(iCiv).isAlive()
                     ]
                     iWarCounter = 0

@@ -8,7 +8,6 @@
 		<German>Gro&#223;er Theologe</German>
 		<Italian>Grande teologo</Italian>
 		<Spanish>Gran te&#243;logo</Spanish>
-		<Portuguese>Grande Te&#243;logo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALIST_GREAT_THEOLOGIAN</Tag>
@@ -17,7 +16,6 @@
 		<German>Gro&#223;er Theologe</German>
 		<Italian>Grande teologo</Italian>
 		<Spanish>Gran te&#243;logo</Spanish>
-		<Portuguese>Grande Te&#243;logo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALIST_SCHOLAR</Tag>
@@ -26,7 +24,6 @@
 		<German>Gelehrter</German>
 		<Italian>Erudito</Italian>
 		<Spanish>Erudito</Spanish>
-		<Portuguese>Intelectual</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALIST_GREAT_SCHOLAR</Tag>
@@ -35,7 +32,6 @@
 		<German>Gro&#223;er Gelehrter</German>
 		<Italian>Grande erudito</Italian>
 		<Spanish>Gran erudito</Spanish>
-		<Portuguese>Grande Intelectual</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ROBERT_THE_PIOUS</Tag>
@@ -44,7 +40,6 @@
 		<German>Robert der Fromme</German>
 		<Italian>Roberto il Pio</Italian>
 		<Spanish>Robert the Pious</Spanish>
-		<Portuguese>Roberto o Pio</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_THOMAS_MAGISTER</Tag>
@@ -53,7 +48,6 @@
 		<German>Thomas Magister</German>
 		<Italian>Thomas Magister</Italian>
 		<Spanish>Thomas Magister</Spanish>
-		<Portuguese>Thomas Magister</Portuguese>
 	</TEXT>
 	<!-- currently a leader -->
 	<!--<TEXT>
@@ -63,7 +57,6 @@
 		<German>Jeanne d'Arc</German>
 		<Italian>Jeanne d'Arc</Italian>
 		<Spanish>Jeanne d'Arc</Spanish>
-		<Portuguese>Jeanne d'Arc</Portuguese>
 	</TEXT>-->
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ABD_ALLAH_IBN_SENA</Tag>
@@ -72,7 +65,6 @@
 		<German>Avicenna</German>
 		<Italian>Ibn Sina</Italian>
 		<Spanish>Ibn Sina</Spanish>
-		<Portuguese>Ibn Sina</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CLEMENT_OF_OHRID</Tag>
@@ -81,7 +73,6 @@
 		<German>Kliment von Ohrid</German>
 		<Italian>Clement of Ohrid</Italian>
 		<Spanish>Clement of Ohrid</Spanish>
-		<Portuguese>Clement of Ohrid</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AL_MAIMONIDES</Tag>
@@ -90,7 +81,6 @@
 		<German>Maimonides</German>
 		<Italian>Maimonides</Italian>
 		<Spanish>Maimonides</Spanish>
-		<Portuguese>Maimonides</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IGNATIUS_LOYOLA</Tag>
@@ -99,7 +89,6 @@
 		<German>Ignatius von Loyola</German>
 		<Italian>Ignatius of Loyola</Italian>
 		<Spanish>Ignatius of Loyola</Spanish>
-		<Portuguese>Ignatius of Loyola</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GISBERTUS_VOETIS</Tag>
@@ -108,7 +97,6 @@
 		<German>Gisbertus Voetius</German>
 		<Italian>Gisbertus Voetius</Italian>
 		<Spanish>Gisbertus Voetius</Spanish>
-		<Portuguese>Gisbertus Voetius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCESCO_PETRARCA</Tag>
@@ -117,7 +105,6 @@
 		<German>Francesco Petrarca</German>
 		<Italian>Francesco Petrarca</Italian>
 		<Spanish>Francesco Petrarca</Spanish>
-		<Portuguese>Francesco Petrarca</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_VLADIMIR_SVIATOSLAVICH</Tag>
@@ -126,7 +113,6 @@
 		<German>Wladimir Swjatoslawitsch</German>
 		<Italian>Vladimir Sviatoslavich</Italian>
 		<Spanish>Vladimir Sviatoslavich</Spanish>
-		<Portuguese>Vladimir Sviatoslavich</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BARUCH_SPINOZA</Tag>
@@ -135,7 +121,6 @@
 		<German>Baruch Spinoza</German>
 		<Italian>Baruch Spinoza</Italian>
 		<Spanish>Baruch Spinoza</Spanish>
-		<Portuguese>Baruch Spinoza</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ST_AUGUSTINE</Tag>
@@ -144,7 +129,6 @@
 		<German>Sankt Augustinus</German>
 		<Italian>St. Augustine</Italian>
 		<Spanish>St. Augustine</Spanish>
-		<Portuguese>St. Augustine</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MARTIN_LUTHER</Tag>
@@ -153,7 +137,6 @@
 		<German>Martin Luther</German>
 		<Italian>Martin Luther</Italian>
 		<Spanish>Martin Luther</Spanish>
-		<Portuguese>Martin Luther</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHN_CANTIUS</Tag>
@@ -162,7 +145,6 @@
 		<German>Johannes Cantius</German>
 		<Italian>John Cantius</Italian>
 		<Spanish>John Cantius</Spanish>
-		<Portuguese>John Cantius</Portuguese>
 	</TEXT>
 	<!-- currently a leader -->
 	<!--<TEXT>
@@ -172,7 +154,6 @@
 		<German>Alexander Newski</German>
 		<Italian>Alexander Nevsky</Italian>
 		<Spanish>Alexander Nevsky</Spanish>
-		<Portuguese>Alexander Nevsky</Portuguese>
 	</TEXT>-->
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ST_THOMAS_BECKETT</Tag>
@@ -181,7 +162,6 @@
 		<German>Hl. Thomas Becket</German>
 		<Italian>St. Thomas Becket</Italian>
 		<Spanish>St. Thomas Becket</Spanish>
-		<Portuguese>St. Thomas Becket</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_URIEL_DA_COSTA</Tag>
@@ -190,7 +170,6 @@
 		<German>Uriel da Costa</German>
 		<Italian>Uriel da Costa</Italian>
 		<Spanish>Uriel da Costa</Spanish>
-		<Portuguese>Uriel da Costa</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ST_THOMAS_AQUINAS</Tag>
@@ -199,7 +178,6 @@
 		<German>Sankt Thomas von Aquin</German>
 		<Italian>St. Thomas Aquinas</Italian>
 		<Spanish>St. Thomas Aquinas</Spanish>
-		<Portuguese>St. Thomas Aquinas</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ST_WENCESLAUS</Tag>
@@ -208,7 +186,6 @@
 		<German>Hl. Wenzel</German>
 		<Italian>St. Wenceslaus</Italian>
 		<Spanish>St. Wenceslaus</Spanish>
-		<Portuguese>St. Wenceslaus</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BORIS_GODUNOV</Tag>
@@ -217,7 +194,6 @@
 		<German>Boris Godunow</German>
 		<Italian>Boris Godunov</Italian>
 		<Spanish>Boris Godunov</Spanish>
-		<Portuguese>Boris Godunov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_EMMANUEL_SWEDENBORG</Tag>
@@ -226,7 +202,6 @@
 		<German>Emanuel Swedenborg</German>
 		<Italian>Emanuel Swedenborg</Italian>
 		<Spanish>Emanuel Swedenborg</Spanish>
-		<Portuguese>Emanuel Swedenborg</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_DESIDERIUS_ERASMUS</Tag>
@@ -235,7 +210,6 @@
 		<German>Erasmus von Rotterdam</German>
 		<Italian>Desiderius Erasmus</Italian>
 		<Spanish>Desiderius Erasmus</Spanish>
-		<Portuguese>Desiderius Erasmus</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_VOLTAIRE</Tag>
@@ -244,7 +218,6 @@
 		<German>Voltaire</German>
 		<Italian>Voltaire</Italian>
 		<Spanish>Voltaire</Spanish>
-		<Portuguese>Voltaire</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IBN_AL_HATHAM</Tag>
@@ -253,7 +226,6 @@
 		<German>Ibn al-Haitham</German>
 		<Italian>Ibn al-Haytham</Italian>
 		<Spanish>Ibn al-Haytham</Spanish>
-		<Portuguese>Ibn al-Haytham</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IMMANUEL_KANT</Tag>
@@ -262,7 +234,6 @@
 		<German>Immanuel Kant</German>
 		<Italian>Immanuel Kant</Italian>
 		<Spanish>Immanuel Kant</Spanish>
-		<Portuguese>Immanuel Kant</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SIR_THOMAS_MORE</Tag>
@@ -271,7 +242,6 @@
 		<German>Thomas Morus</German>
 		<Italian>Sir Thomas More</Italian>
 		<Spanish>Sir Thomas More</Spanish>
-		<Portuguese>Sir Thomas More</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAN_VAN_EYCK</Tag>
@@ -280,7 +250,6 @@
 		<German>Jan van Eyck</German>
 		<Italian>Jan van Eyck</Italian>
 		<Spanish>Jan van Eyck</Spanish>
-		<Portuguese>Jan van Eyck</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_THEOPHANES</Tag>
@@ -289,7 +258,6 @@
 		<German>Theophanes</German>
 		<Italian>Theophanes</Italian>
 		<Spanish>Theophanes</Spanish>
-		<Portuguese>Theophanes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCOIS_RABELAIS</Tag>
@@ -298,7 +266,6 @@
 		<German>Fran&#231;ois Rabelais</German>
 		<Italian>Fran&#231;ois Rabelais</Italian>
 		<Spanish>Fran&#231;ois Rabelais</Spanish>
-		<Portuguese>Fran&#231;ois Rabelais</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_OMAR_KHAYYAM</Tag>
@@ -307,7 +274,6 @@
 		<German>Omar Khayyam</German>
 		<Italian>Omar Khayyam</Italian>
 		<Spanish>Omar Khayyam</Spanish>
-		<Portuguese>Omar Khayyam</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_NAUM_OF_PRESLAV</Tag>
@@ -316,7 +282,6 @@
 		<German>Naum von Preslav</German>
 		<Italian>Naum of Preslav</Italian>
 		<Spanish>Naum of Preslav</Spanish>
-		<Portuguese>Naum of Preslav</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ABU_IBN_TUFAIL</Tag>
@@ -325,7 +290,6 @@
 		<German>Ibn Tufail</German>
 		<Italian>Ibn Tufail</Italian>
 		<Spanish>Ibn Tufail</Spanish>
-		<Portuguese>Ibn Tufail</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MIGUEL_DE_CERVANTES</Tag>
@@ -334,7 +298,6 @@
 		<German>Miguel de Cervantes</German>
 		<Italian>Miguel de Cervantes</Italian>
 		<Spanish>Miguel de Cervantes</Spanish>
-		<Portuguese>Miguel de Cervantes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GUSTAVE_VIGELAND</Tag>
@@ -343,7 +306,6 @@
 		<German>Gustave Vigeland</German>
 		<Italian>Gustave Vigeland</Italian>
 		<Spanish>Gustave Vigeland</Spanish>
-		<Portuguese>Gustave Vigeland</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JACOBO_TINTORETTO</Tag>
@@ -352,7 +314,6 @@
 		<German>Jacopo Tintoretto</German>
 		<Italian>Jacopo Tintoretto</Italian>
 		<Spanish>Jacopo Tintoretto</Spanish>
-		<Portuguese>Jacopo Tintoretto</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MAXIM_BEREZOVSKY</Tag>
@@ -361,7 +322,6 @@
 		<German>Maxim Beresowski</German>
 		<Italian>Maxim Berezovsky</Italian>
 		<Spanish>Maxim Berezovsky</Spanish>
-		<Portuguese>Maxim Berezovsky</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_DANTE_ALIGHIERI</Tag>
@@ -370,7 +330,6 @@
 		<German>Dante Alighieri</German>
 		<Italian>Dante Alighieri</Italian>
 		<Spanish>Dante Alighieri</Spanish>
-		<Portuguese>Dante Alighieri</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ALBRECHT_DURER</Tag>
@@ -379,7 +338,6 @@
 		<German>Albrecht D&#252;rer</German>
 		<Italian>Albrecht D&#252;rer</Italian>
 		<Spanish>Albrecht D&#252;rer</Spanish>
-		<Portuguese>Albrecht D&#252;rer</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HIERONIMUS_BOSCH</Tag>
@@ -388,7 +346,6 @@
 		<German>Hieronymus Bosch</German>
 		<Italian>Hieronymus Bosch</Italian>
 		<Spanish>Hieronymus Bosch</Spanish>
-		<Portuguese>Hieronymus Bosch</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANDREI_RUBLEV</Tag>
@@ -397,7 +354,6 @@
 		<German>Andrei Rubljow</German>
 		<Italian>Andrei Rublev</Italian>
 		<Spanish>Andrei Rublev</Spanish>
-		<Portuguese>Andrei Rublev</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MICHAELANGELO</Tag>
@@ -406,7 +362,6 @@
 		<German>Michelangelo</German>
 		<Italian>Michaelangelo</Italian>
 		<Spanish>Michaelangelo</Spanish>
-		<Portuguese>Michaelangelo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GEOFFREY_CHAUCER</Tag>
@@ -415,7 +370,6 @@
 		<German>Geoffrey Chaucer</German>
 		<Italian>Geoffrey Chaucer</Italian>
 		<Spanish>Geoffrey Chaucer</Spanish>
-		<Portuguese>Geoffrey Chaucer</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PETER_PAUL_RUBENS</Tag>
@@ -424,7 +378,6 @@
 		<German>Peter Paul Rubens</German>
 		<Italian>Peter Paul Rubens</Italian>
 		<Spanish>Peter Paul Rubens</Spanish>
-		<Portuguese>Peter Paul Rubens</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOSEPH_HAYDN</Tag>
@@ -433,7 +386,6 @@
 		<German>Joseph Haydn</German>
 		<Italian>Joseph Haydn</Italian>
 		<Spanish>Joseph Haydn</Spanish>
-		<Portuguese>Joseph Haydn</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_WILLIAM_SHAKESPEARE</Tag>
@@ -442,7 +394,6 @@
 		<German>William Shakespeare</German>
 		<Italian>William Shakespeare</Italian>
 		<Spanish>William Shakespeare</Spanish>
-		<Portuguese>William Shakespeare</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHANNES_VERMEER</Tag>
@@ -451,7 +402,6 @@
 		<German>Johannes Vermeer</German>
 		<Italian>Johannes Vermeer</Italian>
 		<Spanish>Johannes Vermeer</Spanish>
-		<Portuguese>Johannes Vermeer</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JACOBUS_VIDE</Tag>
@@ -460,7 +410,6 @@
 		<German>Jacobus Vide</German>
 		<Italian>Jacobus Vide</Italian>
 		<Spanish>Jacobus Vide</Spanish>
-		<Portuguese>Jacobus Vide</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ZAMAN_AL_HAMADHANI</Tag>
@@ -469,7 +418,6 @@
 		<German>Al-Hamadhani</German>
 		<Italian>Al-Hamadhani</Italian>
 		<Spanish>Al-Hamadhani</Spanish>
-		<Portuguese>Al-Hamadhani</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAN_ALEXANDER</Tag>
@@ -478,7 +426,6 @@
 		<German>Iwan Alexander</German>
 		<Italian>Ivan Alexander</Italian>
 		<Spanish>Ivan Alexander</Spanish>
-		<Portuguese>Ivan Alexander</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ABU_IBN_GUARSIYA</Tag>
@@ -487,7 +434,6 @@
 		<German>Abu Ibn Guarsiya</German>
 		<Italian>Abu Ibn Guarsiya</Italian>
 		<Spanish>Abu Ibn Guarsiya</Spanish>
-		<Portuguese>Abu Ibn Guarsiya</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_DIEGO_VELASQUEZ</Tag>
@@ -496,7 +442,6 @@
 		<German>Diego Vel&#225;zquez</German>
 		<Italian>Diego Vel&#225;zquez</Italian>
 		<Spanish>Diego Vel&#225;zquez</Spanish>
-		<Portuguese>Diego Vel&#225;zquez</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TIZIANO_VERCELLI</Tag>
@@ -505,7 +450,6 @@
 		<German>Tizian</German>
 		<Italian>Tiziano Vecellio</Italian>
 		<Spanish>Tiziano Vecellio</Spanish>
-		<Portuguese>Tiziano Vecellio</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HANS_HOLBEIN</Tag>
@@ -514,7 +458,6 @@
 		<German>Hans Holbein</German>
 		<Italian>Hans Holbein</Italian>
 		<Spanish>Hans Holbein</Spanish>
-		<Portuguese>Hans Holbein</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHANN_SEBASTIAN_BACH</Tag>
@@ -523,7 +466,6 @@
 		<German>Johann Sebastian Bach</German>
 		<Italian>Johann Sebastian Bach</Italian>
 		<Spanish>Johann Sebastian Bach</Spanish>
-		<Portuguese>Johann Sebastian Bach</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAN_KOCHANOWSKI</Tag>
@@ -532,7 +474,6 @@
 		<German>Jan Kochanowski</German>
 		<Italian>Jan Kochanowski</Italian>
 		<Spanish>Jan Kochanowski</Spanish>
-		<Portuguese>Jan Kochanowski</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHN_MILTON</Tag>
@@ -541,7 +482,6 @@
 		<German>John Milton</German>
 		<Italian>John Milton</Italian>
 		<Spanish>John Milton</Spanish>
-		<Portuguese>John Milton</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCISCO_ZUBARAN</Tag>
@@ -550,7 +490,6 @@
 		<German>Francisco de Zurbar&#225;n</German>
 		<Italian>Francisco de Zurbar&#225;n</Italian>
 		<Spanish>Francisco de Zurbar&#225;n</Spanish>
-		<Portuguese>Francisco de Zurbar&#225;n</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ALEXANDRE_DUMAS</Tag>
@@ -559,7 +498,6 @@
 		<German>Alexandre Dumas</German>
 		<Italian>Alexandre Dumas</Italian>
 		<Spanish>Alexandre Dumas</Spanish>
-		<Portuguese>Alexandre Dumas</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_VASILY_TEDIAKOVSKY</Tag>
@@ -568,7 +506,6 @@
 		<German>Wassili Trediakowski</German>
 		<Italian>Vasily Trediakovsky</Italian>
 		<Spanish>Vasily Trediakovsky</Spanish>
-		<Portuguese>Vasily Trediakovsky</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANS_HALS</Tag>
@@ -577,7 +514,6 @@
 		<German>Frans Hals</German>
 		<Italian>Frans Hals</Italian>
 		<Spanish>Frans Hals</Spanish>
-		<Portuguese>Frans Hals</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_WOLFGANG_AMADEUS_MOZART</Tag>
@@ -586,7 +522,6 @@
 		<German>Wolfgang Amadeus Mozart</German>
 		<Italian>Wolfgang Amadeus Mozart</Italian>
 		<Spanish>Wolfgang Amadeus Mozart</Spanish>
-		<Portuguese>Wolfgang Amadeus Mozart</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GREGORY_CHONIADES</Tag>
@@ -595,7 +530,6 @@
 		<German>Gregory Choniades</German>
 		<Italian>Gregory Choniades</Italian>
 		<Spanish>Gregory Choniades</Spanish>
-		<Portuguese>Gregory Choniades</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_RENE_DESCARTES</Tag>
@@ -604,7 +538,6 @@
 		<German>Ren&#233; Descartes</German>
 		<Italian>Rene Descartes</Italian>
 		<Spanish>Rene Descartes</Spanish>
-		<Portuguese>Rene Descartes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IBN_AL_KHARIZMI</Tag>
@@ -613,7 +546,6 @@
 		<German>Al-Chwarizmi</German>
 		<Italian>Al-Khwarizmi</Italian>
 		<Spanish>Al-Khwarizmi</Spanish>
-		<Portuguese>Al-Khwarizmi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHN_EXARCH</Tag>
@@ -622,7 +554,6 @@
 		<German>John Exarch</German>
 		<Italian>John Exarch</Italian>
 		<Spanish>John Exarch</Spanish>
-		<Portuguese>John Exarch</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ABU_AL_QASIM</Tag>
@@ -631,7 +562,6 @@
 		<German>Abu al-Qasim</German>
 		<Italian>Abu al-Qasim</Italian>
 		<Spanish>Abu al-Qasim</Spanish>
-		<Portuguese>Abu al-Qasim</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOSE_DE_ACOSTA</Tag>
@@ -640,7 +570,6 @@
 		<German>Jos&#233; de Acosta</German>
 		<Italian>Jos&#233; de Acosta</Italian>
 		<Spanish>Jos&#233; de Acosta</Spanish>
-		<Portuguese>Jos&#233; de Acosta</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TYCHO_BRAHE</Tag>
@@ -649,7 +578,6 @@
 		<German>Tycho Brahe</German>
 		<Italian>Tycho Brahe</Italian>
 		<Spanish>Tycho Brahe</Spanish>
-		<Portuguese>Tycho Brahe</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_LEONARDO_DA_VINCI</Tag>
@@ -658,7 +586,6 @@
 		<German>Leonardo da Vinci</German>
 		<Italian>Leonardo da Vinci</Italian>
 		<Spanish>Leonardo da Vinci</Spanish>
-		<Portuguese>Leonardo da Vinci</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAN_SHUVALOV</Tag>
@@ -667,7 +594,6 @@
 		<German>Iwan Schuwalow</German>
 		<Italian>Ivan Shuvalov</Italian>
 		<Spanish>Ivan Shuvalov</Spanish>
-		<Portuguese>Ivan Shuvalov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHANNES_KEPLER</Tag>
@@ -676,7 +602,6 @@
 		<German>Johannes Kepler</German>
 		<Italian>Johannes Kepler</Italian>
 		<Spanish>Johannes Kepler</Spanish>
-		<Portuguese>Johannes Kepler</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHANNES_GUTENBERG</Tag>
@@ -685,7 +610,6 @@
 		<German>Johannes Gutenberg</German>
 		<Italian>Johannes Gutenberg</Italian>
 		<Spanish>Johannes Gutenberg</Spanish>
-		<Portuguese>Johannes Gutenberg</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_NICOLAUS_COPERNICUS</Tag>
@@ -694,7 +618,6 @@
 		<German>Nikolaus Kopernikus</German>
 		<Italian>Nicolaus Copernicus</Italian>
 		<Spanish>Nicolaus Copernicus</Spanish>
-		<Portuguese>Nicolaus Copernicus</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GALILEO_GALILEI</Tag>
@@ -703,7 +626,6 @@
 		<German>Galileo Galilei</German>
 		<Italian>Galileo Galilei</Italian>
 		<Spanish>Galileo Galilei</Spanish>
-		<Portuguese>Galileo Galilei</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ABU_AL_BIRUNI</Tag>
@@ -712,7 +634,6 @@
 		<German>Al-Biruni</German>
 		<Italian>Al-Biruni</Italian>
 		<Spanish>Al-Biruni</Spanish>
-		<Portuguese>Al-Biruni</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MIKHAIL_LOMONOSOV</Tag>
@@ -721,7 +642,6 @@
 		<German>Michail Lomonossow</German>
 		<Italian>Mikhail Lomonosov</Italian>
 		<Spanish>Mikhail Lomonosov</Spanish>
-		<Portuguese>Mikhail Lomonosov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ISSAC_NEWTON</Tag>
@@ -730,7 +650,6 @@
 		<German>Isaac Newton</German>
 		<Italian>Isaac Newton</Italian>
 		<Spanish>Isaac Newton</Spanish>
-		<Portuguese>Isaac Newton</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GARCIA_DE_ORTA</Tag>
@@ -739,7 +658,6 @@
 		<German>Garcia de Orta</German>
 		<Italian>Garcia de Orta</Italian>
 		<Spanish>Garcia de Orta</Spanish>
-		<Portuguese>Garcia de Orta</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_WOLFGANG_LAZIUS</Tag>
@@ -748,7 +666,6 @@
 		<German>Wolfgang Lazius</German>
 		<Italian>Wolfgang Lazius</Italian>
 		<Spanish>Wolfgang Lazius</Spanish>
-		<Portuguese>Wolfgang Lazius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_QAZI_ZEDAH</Tag>
@@ -757,7 +674,6 @@
 		<German>Qadizade</German>
 		<Italian>Qadizade</Italian>
 		<Spanish>Qadizade</Spanish>
-		<Portuguese>Qadizade</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANDERS_CELSIUS</Tag>
@@ -766,7 +682,6 @@
 		<German>Anders Celsius</German>
 		<Italian>Anders Celsius</Italian>
 		<Spanish>Anders Celsius</Spanish>
-		<Portuguese>Anders Celsius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CHRISTIAN_HUYGENS</Tag>
@@ -775,7 +690,6 @@
 		<German>Christiaan Huygens</German>
 		<Italian>Christiaan Huygens</Italian>
 		<Spanish>Christiaan Huygens</Spanish>
-		<Portuguese>Christiaan Huygens</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GEORGIUS_GEMISTUS</Tag>
@@ -784,7 +698,6 @@
 		<German>Georgius Gemistus</German>
 		<Italian>Georgius Gemistus</Italian>
 		<Spanish>Georgius Gemistus</Spanish>
-		<Portuguese>Georgius Gemistus</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANTOINE_LEVOISIER</Tag>
@@ -793,7 +706,6 @@
 		<German>Antoine Lavoisier</German>
 		<Italian>Antoine Lavoisier</Italian>
 		<Spanish>Antoine Lavoisier</Spanish>
-		<Portuguese>Antoine Lavoisier</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IBRAHIM_AL_ZARQALI</Tag>
@@ -802,7 +714,6 @@
 		<German>Al-Zarqali</German>
 		<Italian>Al-Zarqali</Italian>
 		<Spanish>Al-Zarqali</Spanish>
-		<Portuguese>Al-Zarqali</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GREGOR_TSAMBLAK</Tag>
@@ -811,7 +722,6 @@
 		<German>Gregor Tsamblak</German>
 		<Italian>Gregor Tsamblak</Italian>
 		<Spanish>Gregor Tsamblak</Spanish>
-		<Portuguese>Gregor Tsamblak</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BLASCO_DE_GARAY</Tag>
@@ -820,7 +730,6 @@
 		<German>Blasco de Garay</German>
 		<Italian>Blasco de Garay</Italian>
 		<Spanish>Blasco de Garay</Spanish>
-		<Portuguese>Blasco de Garay</Portuguese>
 	</TEXT>
 	<!-- currently a leader -->
 	<!--<TEXT>
@@ -830,7 +739,6 @@
 		<German>Gustav Vasa</German>
 		<Italian>Gustav Vasa</Italian>
 		<Spanish>Gustav Vasa</Spanish>
-		<Portuguese>Gustav Vasa</Portuguese>
 	</TEXT>-->
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FILIPPO_BRUNNELLESCHI</Tag>
@@ -839,7 +747,6 @@
 		<German>Filippo Brunelleschi</German>
 		<Italian>Filippo Brunelleschi</Italian>
 		<Spanish>Filippo Brunelleschi</Spanish>
-		<Portuguese>Filippo Brunelleschi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GOTTFRIED_LEIBNITZ</Tag>
@@ -848,7 +755,6 @@
 		<German>Gottfried Wilhelm Leibniz</German>
 		<Italian>Gottfried Wilhelm Leibniz</Italian>
 		<Spanish>Gottfried Wilhelm Leibniz</Spanish>
-		<Portuguese>Gottfried Wilhelm Leibniz</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MICHAEL_SEDZIWJ</Tag>
@@ -857,7 +763,6 @@
 		<German>Michael Sendivogius</German>
 		<Italian>Michael Sendivogius</Italian>
 		<Spanish>Michael Sendivogius</Spanish>
-		<Portuguese>Michael Sendivogius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_LOUIS_PASTEUR</Tag>
@@ -866,7 +771,6 @@
 		<German>Louis Pasteur</German>
 		<Italian>Louis Pasteur</Italian>
 		<Spanish>Louis Pasteur</Spanish>
-		<Portuguese>Louis Pasteur</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCESCO_GRIMALDI</Tag>
@@ -875,7 +779,6 @@
 		<German>Francesco Grimaldi</German>
 		<Italian>Francesco Grimaldi</Italian>
 		<Spanish>Francesco Grimaldi</Spanish>
-		<Portuguese>Francesco Grimaldi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MICHAEL_FARADAY</Tag>
@@ -884,7 +787,6 @@
 		<German>Michael Faraday</German>
 		<Italian>Michael Faraday</Italian>
 		<Spanish>Michael Faraday</Spanish>
-		<Portuguese>Michael Faraday</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PEDRO_NUNES</Tag>
@@ -893,7 +795,6 @@
 		<German>Pedro Nunes</German>
 		<Italian>Pedro Nunes</Italian>
 		<Spanish>Pedro Nunes</Spanish>
-		<Portuguese>Pedro Nunes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GEORG_TANNSTETTER</Tag>
@@ -902,7 +803,6 @@
 		<German>Georg Tannstetter</German>
 		<Italian>Georg Tannstetter</Italian>
 		<Spanish>Georg Tannstetter</Spanish>
-		<Portuguese>Georg Tannstetter</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_OKTAY_SANANOGLU</Tag>
@@ -911,7 +811,6 @@
 		<German>Oktay Sananoglu</German>
 		<Italian>Oktay Sananoglu</Italian>
 		<Spanish>Oktay Sananoglu</Spanish>
-		<Portuguese>Oktay Sananoglu</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CHRISTOPHER_POLHEM</Tag>
@@ -920,7 +819,6 @@
 		<German>Christopher Polhem</German>
 		<Italian>Christopher Polhem</Italian>
 		<Spanish>Christopher Polhem</Spanish>
-		<Portuguese>Christopher Polhem</Portuguese>
 	</TEXT>
 	<!-- currently a leader -->
 	<!--<TEXT>
@@ -930,7 +828,6 @@
 		<German>Johan De Witt</German>
 		<Italian>Johan De Witt</Italian>
 		<Spanish>Johan De Witt</Spanish>
-		<Portuguese>Johan De Witt</Portuguese>
 	</TEXT>-->
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SERGEI_STROGANOFF</Tag>
@@ -939,7 +836,6 @@
 		<German>Sergei Stroganow</German>
 		<Italian>Sergei Stroganov</Italian>
 		<Spanish>Sergei Stroganov</Spanish>
-		<Portuguese>Sergei Stroganov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOSEPH_PRIESTLEY</Tag>
@@ -948,7 +844,6 @@
 		<German>Joseph Priestley</German>
 		<Italian>Joseph Priestley</Italian>
 		<Spanish>Joseph Priestley</Spanish>
-		<Portuguese>Joseph Priestley</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BERTRAND_DE_LA_BROQUIRE</Tag>
@@ -957,7 +852,6 @@
 		<German>Bertrandon de la Broqui&#232;re</German>
 		<Italian>Bertrandon de la Broqui&#232;re</Italian>
 		<Spanish>Bertrandon de la Broqui&#232;re</Spanish>
-		<Portuguese>Bertrandon de la Broqui&#232;re</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HIEROCLES_OF_ATHENS</Tag>
@@ -966,7 +860,6 @@
 		<German>Hierocles von Athen</German>
 		<Italian>Hierocles of Athens</Italian>
 		<Spanish>Hierocles of Athens</Spanish>
-		<Portuguese>Hierocles of Athens</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JACQUES_CARTIER</Tag>
@@ -975,7 +868,6 @@
 		<German>Jacques Cartier</German>
 		<Italian>Jacques Cartier</Italian>
 		<Spanish>Jacques Cartier</Spanish>
-		<Portuguese>Jacques Cartier</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AHMAD_IBN_FADLAN</Tag>
@@ -984,7 +876,6 @@
 		<German>Ahmad Ibn Fadlan</German>
 		<Italian>Ahmad Ibn Fadlan</Italian>
 		<Spanish>Ahmad Ibn Fadlan</Spanish>
-		<Portuguese>Ahmad Ibn Fadlan</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANDREY_DAMYANOV</Tag>
@@ -993,7 +884,6 @@
 		<German>Andrey Damyanov</German>
 		<Italian>Andrey Damyanov</Italian>
 		<Spanish>Andrey Damyanov</Spanish>
-		<Portuguese>Andrey Damyanov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MOHAMMED_IBN_BATTUTA</Tag>
@@ -1002,7 +892,6 @@
 		<German>Ibn Battuta</German>
 		<Italian>Ibn Battuta</Italian>
 		<Spanish>Ibn Battuta</Spanish>
-		<Portuguese>Ibn Battuta</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FERNANDO_DE_SOTO</Tag>
@@ -1011,7 +900,6 @@
 		<German>Hernando de Soto</German>
 		<Italian>Hernando de Soto</Italian>
 		<Spanish>Hernando de Soto</Spanish>
-		<Portuguese>Hernando de Soto</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_LEIF_ERICKSON</Tag>
@@ -1020,7 +908,6 @@
 		<German>Leif Eriksson</German>
 		<Italian>Leif Erickson</Italian>
 		<Spanish>Leif Erickson</Spanish>
-		<Portuguese>Leif Erickson</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MARCO_POLO</Tag>
@@ -1029,7 +916,6 @@
 		<German>Marco Polo</German>
 		<Italian>Marco Polo</Italian>
 		<Spanish>Marco Polo</Spanish>
-		<Portuguese>Marco Polo</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AFANASIJ_NIKITIN</Tag>
@@ -1038,7 +924,6 @@
 		<German>Afanassi Nikitin</German>
 		<Italian>Afanasy Nikitin</Italian>
 		<Spanish>Afanasy Nikitin</Spanish>
-		<Portuguese>Afanasy Nikitin</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SANDOR_KOROSI_CSOMA</Tag>
@@ -1047,7 +932,6 @@
 		<German>S&#225;ndor K&#246;r&#246;si Csoma</German>
 		<Italian>S&#225;ndor K&#246;r&#246;si Csoma</Italian>
 		<Spanish>S&#225;ndor K&#246;r&#246;si Csoma</Spanish>
-		<Portuguese>S&#225;ndor K&#246;r&#246;si Csoma</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JACOB_FUGGER</Tag>
@@ -1056,7 +940,6 @@
 		<German>Jakob Fugger</German>
 		<Italian>Jacob Fugger</Italian>
 		<Spanish>Jacob Fugger</Spanish>
-		<Portuguese>Jacob Fugger</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JANUSZ_RADZIWILL</Tag>
@@ -1065,7 +948,6 @@
 		<German>Janusz Radziwill</German>
 		<Italian>Janusz Radziwill</Italian>
 		<Spanish>Janusz Radziwill</Spanish>
-		<Portuguese>Janusz Radziwill</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_VITUS_BERING</Tag>
@@ -1074,7 +956,6 @@
 		<German>Vitus Bering</German>
 		<Italian>Vitus Bering</Italian>
 		<Spanish>Vitus Bering</Spanish>
-		<Portuguese>Vitus Bering</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CHRISTOBAL_COLON</Tag>
@@ -1083,7 +964,6 @@
 		<German>Christoph Kolumbus</German>
 		<Italian>Crist&#243;bal Col&#243;n</Italian>
 		<Spanish>Crist&#243;bal Col&#243;n</Spanish>
-		<Portuguese>Crist&#243;bal Col&#243;n</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCIS_DRAKE</Tag>
@@ -1092,7 +972,6 @@
 		<German>Francis Drake</German>
 		<Italian>Francis Drake</Italian>
 		<Spanish>Francis Drake</Spanish>
-		<Portuguese>Francis Drake</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_VASCO_DA_GAMA</Tag>
@@ -1101,7 +980,6 @@
 		<German>Vasco da Gama</German>
 		<Italian>Vasco da Gama</Italian>
 		<Spanish>Vasco da Gama</Spanish>
-		<Portuguese>Vasco da Gama</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JUSTUS_PERTHES</Tag>
@@ -1110,7 +988,6 @@
 		<German>Justus Perthes</German>
 		<Italian>Justus Perthes</Italian>
 		<Spanish>Justus Perthes</Spanish>
-		<Portuguese>Justus Perthes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AYDIN_DOGAN</Tag>
@@ -1119,7 +996,6 @@
 		<German>Aydin Dogan</German>
 		<Italian>Aydin Dogan</Italian>
 		<Spanish>Aydin Dogan</Spanish>
-		<Portuguese>Aydin Dogan</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ARVID_HORN</Tag>
@@ -1128,7 +1004,6 @@
 		<German>Arvid Horn</German>
 		<Italian>Arvid Horn</Italian>
 		<Spanish>Arvid Horn</Spanish>
-		<Portuguese>Arvid Horn</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANTONIE_VAN_DIEMAN</Tag>
@@ -1137,7 +1012,6 @@
 		<German>Anthony van Diemen</German>
 		<Italian>Anthony van Diemen</Italian>
 		<Spanish>Anthony van Diemen</Spanish>
-		<Portuguese>Anthony van Diemen</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SAMUEL_DE_CHAMPLAIN</Tag>
@@ -1146,7 +1020,6 @@
 		<German>Samuel de Champlain</German>
 		<Italian>Samuel de Champlain</Italian>
 		<Spanish>Samuel de Champlain</Spanish>
-		<Portuguese>Samuel de Champlain</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AHMAD_IBN_RUSTAH</Tag>
@@ -1155,7 +1028,6 @@
 		<German>Ahmad Ibn Rustah</German>
 		<Italian>Ahmad Ibn Rustah</Italian>
 		<Spanish>Ahmad Ibn Rustah</Spanish>
-		<Portuguese>Ahmad Ibn Rustah</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PONCE_DE_LEON</Tag>
@@ -1164,7 +1036,6 @@
 		<German>Juan Ponce de Le&#243;n</German>
 		<Italian>Juan Ponce de Le&#243;n</Italian>
 		<Spanish>Juan Ponce de Le&#243;n</Spanish>
-		<Portuguese>Juan Ponce de Le&#243;n</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANTONIO_GRIMALDI</Tag>
@@ -1173,7 +1044,6 @@
 		<German>Antonio Grimaldi</German>
 		<Italian>Antonio Grimaldi</Italian>
 		<Spanish>Antonio Grimaldi</Spanish>
-		<Portuguese>Antonio Grimaldi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HENRY_HUDSON</Tag>
@@ -1182,7 +1052,6 @@
 		<German>Henry Hudson</German>
 		<Italian>Henry Hudson</Italian>
 		<Spanish>Henry Hudson</Spanish>
-		<Portuguese>Henry Hudson</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BARTHOLOMEW_DIAZ</Tag>
@@ -1191,7 +1060,6 @@
 		<German>Bartolomeu Dias</German>
 		<Italian>Bartolomeu Dias</Italian>
 		<Spanish>Bartolomeu Dias</Spanish>
-		<Portuguese>Bartolomeu Dias</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MEHMET_ASIF_ERSOY</Tag>
@@ -1200,7 +1068,6 @@
 		<German>Mehmet Asif Ersoy</German>
 		<Italian>Mehmet Asif Ersoy</Italian>
 		<Spanish>Mehmet Asif Ersoy</Spanish>
-		<Portuguese>Mehmet Asif Ersoy</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GRIGORIJ_STROGANOFF</Tag>
@@ -1209,7 +1076,6 @@
 		<German>Grigori Stroganow</German>
 		<Italian>Grigory Stroganov</Italian>
 		<Spanish>Grigory Stroganov</Spanish>
-		<Portuguese>Grigory Stroganov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ABEL_TASMAN</Tag>
@@ -1218,7 +1084,6 @@
 		<German>Abel Tasman</German>
 		<Italian>Abel Tasman</Italian>
 		<Spanish>Abel Tasman</Spanish>
-		<Portuguese>Abel Tasman</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SIMON_STEVIN</Tag>
@@ -1227,7 +1092,6 @@
 		<German>Simon Stevin</German>
 		<Italian>Simon Stevin</Italian>
 		<Spanish>Simon Stevin</Spanish>
-		<Portuguese>Simon Stevin</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANTHEMIUS_OF_TRALLES</Tag>
@@ -1236,7 +1100,6 @@
 		<German>Anthemius von Tralles</German>
 		<Italian>Anthemius of Tralles</Italian>
 		<Spanish>Anthemius of Tralles</Spanish>
-		<Portuguese>Anthemius of Tralles</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MAURICE_DE_SULLY</Tag>
@@ -1245,7 +1108,6 @@
 		<German>Maurice De Sully</German>
 		<Italian>Maurice De Sully</Italian>
 		<Spanish>Maurice De Sully</Spanish>
-		<Portuguese>Maurice De Sully</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JABIR_IBN_HAYYAM</Tag>
@@ -1254,7 +1116,6 @@
 		<German>Dschabir ibn Hayyan</German>
 		<Italian>Jabir ibn Hayyan</Italian>
 		<Spanish>Jabir ibn Hayyan</Spanish>
-		<Portuguese>Jabir ibn Hayyan</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_KOLYU_FICHETO</Tag>
@@ -1263,7 +1124,6 @@
 		<German>Kolyu Ficheto</German>
 		<Italian>Kolyu Ficheto</Italian>
 		<Spanish>Kolyu Ficheto</Spanish>
-		<Portuguese>Kolyu Ficheto</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_QASIM_IBN_FIRNAS</Tag>
@@ -1272,7 +1132,6 @@
 		<German>Qasim Ibn Firnas</German>
 		<Italian>Qasim Ibn Firnas</Italian>
 		<Spanish>Qasim Ibn Firnas</Spanish>
-		<Portuguese>Qasim Ibn Firnas</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FELIZ_DE_AZARA</Tag>
@@ -1281,7 +1140,6 @@
 		<German>F&#233;lix de Azara</German>
 		<Italian>F&#233;lix de Azara</Italian>
 		<Spanish>F&#233;lix de Azara</Spanish>
-		<Portuguese>F&#233;lix de Azara</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAR_GIAVER</Tag>
@@ -1290,7 +1148,6 @@
 		<German>Ivar Giaver</German>
 		<Italian>Ivar Giaver</Italian>
 		<Spanish>Ivar Giaver</Spanish>
-		<Portuguese>Ivar Giaver</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANDREA_PALLADIO</Tag>
@@ -1299,7 +1156,6 @@
 		<German>Andrea Palladio</German>
 		<Italian>Andrea Palladio</Italian>
 		<Spanish>Andrea Palladio</Spanish>
-		<Portuguese>Andrea Palladio</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_VASILY_STASOV</Tag>
@@ -1308,7 +1164,6 @@
 		<German>Wassili Stassow</German>
 		<Italian>Vasily Stasov</Italian>
 		<Spanish>Vasily Stasov</Spanish>
-		<Portuguese>Vasily Stasov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOZSEF_HILD</Tag>
@@ -1317,7 +1172,6 @@
 		<German>J&#243;zsef Hild</German>
 		<Italian>J&#243;zsef Hild</Italian>
 		<Spanish>J&#243;zsef Hild</Spanish>
-		<Portuguese>J&#243;zsef Hild</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PETER_VISCHER</Tag>
@@ -1326,7 +1180,6 @@
 		<German>Peter Vischer</German>
 		<Italian>Peter Vischer</Italian>
 		<Spanish>Peter Vischer</Spanish>
-		<Portuguese>Peter Vischer</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_STANISLAV_STASZIC</Tag>
@@ -1335,7 +1188,6 @@
 		<German>Stanislav Staszic</German>
 		<Italian>Stanislav Staszic</Italian>
 		<Spanish>Stanislav Staszic</Spanish>
-		<Portuguese>Stanislav Staszic</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_POSTNIAK_YAKOVLEV</Tag>
@@ -1344,7 +1196,6 @@
 		<German>Postnik Jakowlew</German>
 		<Italian>Postnik Yakovlev</Italian>
 		<Spanish>Postnik Yakovlev</Spanish>
-		<Portuguese>Postnik Yakovlev</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GIOVANNI_CASSINI</Tag>
@@ -1353,7 +1204,6 @@
 		<German>Giovanni Cassini</German>
 		<Italian>Giovanni Cassini</Italian>
 		<Spanish>Giovanni Cassini</Spanish>
-		<Portuguese>Giovanni Cassini</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CHRISTOPHER_WREN</Tag>
@@ -1362,7 +1212,6 @@
 		<German>Christopher Wren</German>
 		<Italian>Christopher Wren</Italian>
 		<Spanish>Christopher Wren</Spanish>
-		<Portuguese>Christopher Wren</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MATEUS_FERNANDES</Tag>
@@ -1371,7 +1220,6 @@
 		<German>Mateus Fernandes</German>
 		<Italian>Mateus Fernandes</Italian>
 		<Spanish>Mateus Fernandes</Spanish>
-		<Portuguese>Mateus Fernandes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHAN_VON_HILDEBRANDT</Tag>
@@ -1380,7 +1228,6 @@
 		<German>Johann Lucas von Hildebrandt</German>
 		<Italian>Johann Lucas von Hildebrandt</Italian>
 		<Spanish>Johann Lucas von Hildebrandt</Spanish>
-		<Portuguese>Johann Lucas von Hildebrandt</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TEKEN_DERECI</Tag>
@@ -1389,7 +1236,6 @@
 		<German>Teken Dereci</German>
 		<Italian>Teken Dereci</Italian>
 		<Spanish>Teken Dereci</Spanish>
-		<Portuguese>Teken Dereci</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_NICOMEDUS_TESSIN</Tag>
@@ -1398,7 +1244,6 @@
 		<German>Nicodemus Tessin</German>
 		<Italian>Nicodemus Tessin</Italian>
 		<Spanish>Nicodemus Tessin</Spanish>
-		<Portuguese>Nicodemus Tessin</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HUGO_GROTIUS</Tag>
@@ -1407,7 +1252,6 @@
 		<German>Hugo Grotius</German>
 		<Italian>Hugo Grotius</Italian>
 		<Spanish>Hugo Grotius</Spanish>
-		<Portuguese>Hugo Grotius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MARQUIS_DE_VAUBAN</Tag>
@@ -1416,7 +1260,6 @@
 		<German>Marquis de Vauban</German>
 		<Italian>Marquis de Vauban</Italian>
 		<Spanish>Marquis de Vauban</Spanish>
-		<Portuguese>Marquis de Vauban</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TAQI_AL_DIN</Tag>
@@ -1425,7 +1268,6 @@
 		<German>Taqi ad-Din</German>
 		<Italian>Taqi ad-Din</Italian>
 		<Spanish>Taqi ad-Din</Spanish>
-		<Portuguese>Taqi ad-Din</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GIACOMO_LEONE</Tag>
@@ -1434,7 +1276,6 @@
 		<German>Giacomo Leone</German>
 		<Italian>Giacomo Leone</Italian>
 		<Spanish>Giacomo Leone</Spanish>
-		<Portuguese>Giacomo Leone</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IMRE_STEINDL</Tag>
@@ -1443,7 +1284,6 @@
 		<German>Imre Steindl</German>
 		<Italian>Imre Steindl</Italian>
 		<Spanish>Imre Steindl</Spanish>
-		<Portuguese>Imre Steindl</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ADAM_KOCHANSKI</Tag>
@@ -1452,7 +1292,6 @@
 		<German>Adam Kochanski</German>
 		<Italian>Adam Kochanski</Italian>
 		<Spanish>Adam Kochanski</Spanish>
-		<Portuguese>Adam Kochanski</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GALLEAZO_ALLESSI</Tag>
@@ -1461,7 +1300,6 @@
 		<German>Galeazzo Alessi</German>
 		<Italian>Galeazzo Alessi</Italian>
 		<Spanish>Galeazzo Alessi</Spanish>
-		<Portuguese>Galeazzo Alessi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_DIOGO_DA_BOITACA</Tag>
@@ -1470,7 +1308,6 @@
 		<German>Diogo de Boitaca</German>
 		<Italian>Diogo de Boitaca</Italian>
 		<Spanish>Diogo de Boitaca</Spanish>
-		<Portuguese>Diogo de Boitaca</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAKOB_PRANDTAUER</Tag>
@@ -1479,7 +1316,6 @@
 		<German>Jakob Prandtauer</German>
 		<Italian>Jakob Prandtauer</Italian>
 		<Spanish>Jakob Prandtauer</Spanish>
-		<Portuguese>Jakob Prandtauer</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ERWIN_VON_STEINBACH</Tag>
@@ -1488,7 +1324,6 @@
 		<German>Erwin von Steinbach</German>
 		<Italian>Erwin von Steinbach</Italian>
 		<Spanish>Erwin von Steinbach</Spanish>
-		<Portuguese>Erwin von Steinbach</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SVEN_HEDIN</Tag>
@@ -1497,7 +1332,6 @@
 		<German>Sven Hedin</German>
 		<Italian>Sven Hedin</Italian>
 		<Spanish>Sven Hedin</Spanish>
-		<Portuguese>Sven Hedin</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CORNELIUS_DREBBEL</Tag>
@@ -1506,7 +1340,6 @@
 		<German>Cornelis Drebbel</German>
 		<Italian>Cornelis Drebbel</Italian>
 		<Spanish>Cornelis Drebbel</Spanish>
-		<Portuguese>Cornelis Drebbel</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BELISARIUS</Tag>
@@ -1515,7 +1348,6 @@
 		<German>Belisar</German>
 		<Italian>Belisarius</Italian>
 		<Spanish>Belisarius</Spanish>
-		<Portuguese>Belisarius</Portuguese>
 	</TEXT>
 	<!-- currently a leader -->
 	<!--<TEXT>
@@ -1525,7 +1357,6 @@
 		<German>Basileios II.</German>
 		<Italian>Basil II</Italian>
 		<Spanish>Basil II</Spanish>
-		<Portuguese>Basil II</Portuguese>
 	</TEXT>-->
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BALDWIN_OF_JERUSALEM</Tag>
@@ -1534,7 +1365,6 @@
 		<German>Baldwin von Jerusalem</German>
 		<Italian>Baldwin of Jerusalem</Italian>
 		<Spanish>Baldwin of Jerusalem</Spanish>
-		<Portuguese>Baldwin of jerusalem</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PHILIP_THE_GOOD</Tag>
@@ -1543,7 +1373,6 @@
 		<German>Philipp der Gute</German>
 		<Italian>Philip the Good</Italian>
 		<Spanish>Philip the Good</Spanish>
-		<Portuguese>Philip the Good</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CHARLES_MARTEL</Tag>
@@ -1552,7 +1381,6 @@
 		<German>Karl Martell</German>
 		<Italian>Charles Martel</Italian>
 		<Spanish>Charles Martel</Spanish>
-		<Portuguese>Charles Martel</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_KHALID_IBN_AL_WALID</Tag>
@@ -1561,7 +1389,6 @@
 		<German>Chalid ibn al-Walid</German>
 		<Italian>Khalid ibn al-Walid</Italian>
 		<Spanish>Khalid ibn al-Walid</Spanish>
-		<Portuguese>Khalid ibn al-Walid</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAN_ASEN</Tag>
@@ -1570,7 +1397,6 @@
 		<German>Iwan Asen</German>
 		<Italian>Ivan Asen</Italian>
 		<Spanish>Ivan Asen</Spanish>
-		<Portuguese>Ivan Asen</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TARIK_IBN_ZIHAD</Tag>
@@ -1579,7 +1405,6 @@
 		<German>Tariq ibn Ziyad</German>
 		<Italian>Tariq ibn Ziyad</Italian>
 		<Spanish>Tariq ibn Ziyad</Spanish>
-		<Portuguese>Tariq ibn Ziyad</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HERNAN_CORTES</Tag>
@@ -1588,7 +1413,6 @@
 		<German>Hern&#225;n Cort&#233;s</German>
 		<Italian>Hernan Cortes</Italian>
 		<Spanish>Hernan Cortes</Spanish>
-		<Portuguese>Hernan Cortes</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ERIC_BLOODAXE</Tag>
@@ -1597,7 +1421,6 @@
 		<German>Erik Blutaxt</German>
 		<Italian>Eric Bloodaxe</Italian>
 		<Spanish>Eric Bloodaxe</Spanish>
-		<Portuguese>Eric Bloodaxe</Portuguese>
 	</TEXT>
 	<!-- currently a leader -->
 	<!--<TEXT>
@@ -1607,7 +1430,6 @@
 		<German>Andrea Gritti</German>
 		<Italian>Andrea Gritti</Italian>
 		<Spanish>Andrea Gritti</Spanish>
-		<Portuguese>Andrea Gritti</Portuguese>
 	</TEXT>-->
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SVIATOSLAV_I</Tag>
@@ -1616,7 +1438,6 @@
 		<German>Swjatoslaw I.</German>
 		<Italian>Sviatoslav I</Italian>
 		<Spanish>Sviatoslav I</Spanish>
-		<Portuguese>Sviatoslav I</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JANOS_HUNYADI</Tag>
@@ -1625,7 +1446,6 @@
 		<German>J&#225;nos Hunyadi</German>
 		<Italian>J&#225;nos Hunyadi</Italian>
 		<Spanish>J&#225;nos Hunyadi</Spanish>
-		<Portuguese>J&#225;nos Hunyadi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GEORGE_FREDERICK_WALDECK</Tag>
@@ -1634,7 +1454,6 @@
 		<German>Georg Friedrich von Waldeck</German>
 		<Italian>George Frederick Waldeck</Italian>
 		<Spanish>George Frederick Waldeck</Spanish>
-		<Portuguese>George Frederick Waldeck</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ISTVAN_BATHORY</Tag>
@@ -1643,7 +1462,6 @@
 		<German>Istv&#225;n B&#225;thory</German>
 		<Italian>Istv&#225;n B&#225;thory</Italian>
 		<Spanish>Istv&#225;n B&#225;thory</Spanish>
-		<Portuguese>Istv&#225;n B&#225;thory</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_VLADIMIR_THE_BOLD</Tag>
@@ -1652,7 +1470,6 @@
 		<German>Vladimir der Mutige</German>
 		<Italian>Vladimir the Bold</Italian>
 		<Spanish>Vladimir the Bold</Spanish>
-		<Portuguese>Vladimir the Bold</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANDREA_DORIA</Tag>
@@ -1661,7 +1478,6 @@
 		<German>Andrea Doria</German>
 		<Italian>Andrea Doria</Italian>
 		<Spanish>Andrea Doria</Spanish>
-		<Portuguese>Andrea Doria</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_EDWARD_LONGSHANKS</Tag>
@@ -1670,7 +1486,6 @@
 		<German>Eduard I.</German>
 		<Italian>Edward Longshanks</Italian>
 		<Spanish>Edward Longshanks</Spanish>
-		<Portuguese>Edward Longshanks</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AFONSO_DE_ALBUQUERQUE</Tag>
@@ -1679,7 +1494,6 @@
 		<German>Afonso de Albuquerque</German>
 		<Italian>Afonso de Albuquerque</Italian>
 		<Spanish>Afonso de Albuquerque</Spanish>
-		<Portuguese>Afonso de Albuquerque</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_EUGENE_VON_SAVOYEN</Tag>
@@ -1688,7 +1502,6 @@
 		<German>Prinz Eugen</German>
 		<Italian>Eugene of Savoy</Italian>
 		<Spanish>Eugene of Savoy</Spanish>
-		<Portuguese>Eugene of Savoy</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ORHAN_GHAZI</Tag>
@@ -1697,7 +1510,6 @@
 		<German>Orhan Ghazi</German>
 		<Italian>Orhan Ghazi</Italian>
 		<Spanish>Orhan Ghazi</Spanish>
-		<Portuguese>Orhan Ghazi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_RICHARD_COEUR_DE_LION</Tag>
@@ -1706,7 +1518,6 @@
 		<German>Richard L&#246;wenherz</German>
 		<Italian>Richard the Lionheart</Italian>
 		<Spanish>Richard the Lionheart</Spanish>
-		<Portuguese>Richard the Lionheart</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MICHIEL_DE_RUYTER</Tag>
@@ -1715,7 +1526,6 @@
 		<German>Michiel de Ruyter</German>
 		<Italian>Michiel de Ruyter</Italian>
 		<Spanish>Michiel de Ruyter</Spanish>
-		<Portuguese>Michiel de Ruyter</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CHARLES_THE_BALD</Tag>
@@ -1724,7 +1534,6 @@
 		<German>Charles der Kahle</German>
 		<Italian>Charles the Bald</Italian>
 		<Spanish>Charles the Bald</Spanish>
-		<Portuguese>Charles the Bald</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CHARLES_THE_BOLD</Tag>
@@ -1733,7 +1542,6 @@
 		<German>Karl der K&#252;hne</German>
 		<Italian>Charles the Bold</Italian>
 		<Spanish>Charles the Bold</Spanish>
-		<Portuguese>Charles the Bold</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HERACLIUS</Tag>
@@ -1742,7 +1550,6 @@
 		<German>Herakleios</German>
 		<Italian>Heraclius</Italian>
 		<Spanish>Heraclius</Spanish>
-		<Portuguese>Heraclius</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HENRI_TURENNE</Tag>
@@ -1751,7 +1558,6 @@
 		<German>Henri de Turenne</German>
 		<Italian>Henri de Turenne</Italian>
 		<Spanish>Henri de Turenne</Spanish>
-		<Portuguese>Henri de Turenne</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AMIR_IBN_AL_AS</Tag>
@@ -1760,7 +1566,6 @@
 		<German>Amr ibn al-As</German>
 		<Italian>Amr ibn al-As</Italian>
 		<Spanish>Amr ibn al-As</Spanish>
-		<Portuguese>Amr ibn al-As</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MAURICE_OF_NASSAU</Tag>
@@ -1769,7 +1574,6 @@
 		<German>Maurice von Nassau</German>
 		<Italian>Maurice of Nassau</Italian>
 		<Spanish>Maurice of Nassau</Spanish>
-		<Portuguese>Maurice of Nassau</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_YUSUF_IBN_TASHFIN</Tag>
@@ -1778,7 +1582,6 @@
 		<German>Yusuf ibn Taschfin</German>
 		<Italian>Yusuf ibn Tashfin</Italian>
 		<Spanish>Yusuf ibn Tashfin</Spanish>
-		<Portuguese>Yusuf ibn Tashfin</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GONZALO_DE_CORDOBA</Tag>
@@ -1787,7 +1590,6 @@
 		<German>Gonzalo Fern&#225;ndez de C&#243;rdoba</German>
 		<Italian>Gonzalo Fern&#225;ndez de C&#243;rdoba</Italian>
 		<Spanish>Gonzalo Fern&#225;ndez de C&#243;rdoba</Spanish>
-		<Portuguese>Gonzalo Fern&#225;ndez de C&#243;rdoba</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SWEYN_FORKBEARD</Tag>
@@ -1796,7 +1598,6 @@
 		<German>Sven Gabelbart</German>
 		<Italian>Sweyn Forkbeard</Italian>
 		<Spanish>Sweyn Forkbeard</Spanish>
-		<Portuguese>Sweyn Forkbeard</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SEBASTIANO_VENIER</Tag>
@@ -1805,7 +1606,6 @@
 		<German>Sebastiano Venier</German>
 		<Italian>Sebastiano Venier</Italian>
 		<Spanish>Sebastiano Venier</Spanish>
-		<Portuguese>Sebastiano Venier</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ROMAN_MSTISLAVICH</Tag>
@@ -1814,7 +1614,6 @@
 		<German>Roman Mstislawitsch</German>
 		<Italian>Roman Mstislavich</Italian>
 		<Spanish>Roman Mstislavich</Spanish>
-		<Portuguese>Roman Mstislavich</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PAL_KINIZSI</Tag>
@@ -1823,7 +1622,6 @@
 		<German>P&#225;l Kinizsi</German>
 		<Italian>P&#225;l Kinizsi</Italian>
 		<Spanish>P&#225;l Kinizsi</Spanish>
-		<Portuguese>P&#225;l Kinizsi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GEBHARD_VON_BLUCHER</Tag>
@@ -1832,7 +1630,6 @@
 		<German>Gebhard Leberecht von Bl&#252;cher</German>
 		<Italian>Gebhard von Bl&#252;cher</Italian>
 		<Spanish>Gebhard von Bl&#252;cher</Spanish>
-		<Portuguese>Gebhard von Bl&#252;cher</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SELIM_I</Tag>
@@ -1841,7 +1638,6 @@
 		<German>Selim I.</German>
 		<Italian>Selim I</Italian>
 		<Spanish>Selim I</Spanish>
-		<Portuguese>Selim I</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MIKHAIL_KUTUZOV</Tag>
@@ -1850,7 +1646,6 @@
 		<German>Michail Kutusow</German>
 		<Italian>Mikhail Kutuzov</Italian>
 		<Spanish>Mikhail Kutuzov</Spanish>
-		<Portuguese>Mikhail Kutuzov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AMBROGIO_SPINOLA</Tag>
@@ -1859,7 +1654,6 @@
 		<German>Ambrogio Spinola</German>
 		<Italian>Ambrogio Spinola</Italian>
 		<Spanish>Ambrogio Spinola</Spanish>
-		<Portuguese>Ambrogio Spinola</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_OLIVER_CROMWELL</Tag>
@@ -1868,7 +1662,6 @@
 		<German>Oliver Cromwell</German>
 		<Italian>Oliver Cromwell</Italian>
 		<Spanish>Oliver Cromwell</Spanish>
-		<Portuguese>Oliver Cromwell</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ALBRECHT_VON_WALLENSTEIN</Tag>
@@ -1877,7 +1670,6 @@
 		<German>Albrecht von Wallenstein</German>
 		<Italian>Albrecht von Wallenstein</Italian>
 		<Spanish>Albrecht von Wallenstein</Spanish>
-		<Portuguese>Albrecht von Wallenstein</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_LENNART_TORSTENSON</Tag>
@@ -1886,7 +1678,6 @@
 		<German>Lennart Torstenson</German>
 		<Italian>Lennart Torstenson</Italian>
 		<Spanish>Lennart Torstenson</Spanish>
-		<Portuguese>Lennart Torstenson</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_MAARTEN_TROMP</Tag>
@@ -1895,7 +1686,6 @@
 		<German>Maarten Tromp</German>
 		<Italian>Maarten Tromp</Italian>
 		<Spanish>Maarten Tromp</Spanish>
-		<Portuguese>Maarten Tromp</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAN_BREYDAL</Tag>
@@ -1904,7 +1694,6 @@
 		<German>Jan Breydel</German>
 		<Italian>Jan Breydel</Italian>
 		<Spanish>Jan Breydel</Spanish>
-		<Portuguese>Jan Breydel</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOHN_KINNAMOS</Tag>
@@ -1913,7 +1702,6 @@
 		<German>John Kinnamos</German>
 		<Italian>John Kinnamos</Italian>
 		<Spanish>John Kinnamos</Spanish>
-		<Portuguese>John Kinnamos</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CHEVALIER_D'EON</Tag>
@@ -1922,7 +1710,6 @@
 		<German>Chevalier D'eon</German>
 		<Italian>Chevalier D'eon</Italian>
 		<Spanish>Chevalier D'eon</Spanish>
-		<Portuguese>Chevalier D'eon</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HASSAN_IBN_SABAH</Tag>
@@ -1931,7 +1718,6 @@
 		<German>Hassan-i Sabbah</German>
 		<Italian>Hassan-i Sabbah</Italian>
 		<Spanish>Hassan-i Sabbah</Spanish>
-		<Portuguese>Chevalier D'eon</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVANKO_OF_PRESLAV</Tag>
@@ -1940,7 +1726,6 @@
 		<German>Ivanko von Preslav</German>
 		<Italian>Ivanko of Preslav</Italian>
 		<Spanish>Ivanko of Preslav</Spanish>
-		<Portuguese>Ivanko of Preslav</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_AHMAD_AL_TIFASHI</Tag>
@@ -1949,7 +1734,6 @@
 		<German>Ahmad Al Tifashi</German>
 		<Italian>Ahmad Al Tifashi</Italian>
 		<Spanish>Ahmad Al Tifashi</Spanish>
-		<Portuguese>Ahmad Al Tifashi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TORQUEMADA</Tag>
@@ -1958,7 +1742,6 @@
 		<German>Tom&#225;s de Torquemada</German>
 		<Italian>Tom&#225;s de Torquemada</Italian>
 		<Spanish>Tom&#225;s de Torquemada</Spanish>
-		<Portuguese>Tom&#225;s de Torquemada</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAR_THE_BONELESS</Tag>
@@ -1967,7 +1750,6 @@
 		<German>Ivar der Knochenlose</German>
 		<Italian>Ivar the Boneless</Italian>
 		<Spanish>Ivar the Boneless</Spanish>
-		<Portuguese>Ivar the Boneless</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GIOVANNI_MANUCCI</Tag>
@@ -1976,7 +1758,6 @@
 		<German>Giovanni Manucci</German>
 		<Italian>Giovanni Manucci</Italian>
 		<Spanish>Giovanni Manucci</Spanish>
-		<Portuguese>Giovanni Manucci</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_COUNT_RAZUMOVSKY</Tag>
@@ -1985,7 +1766,6 @@
 		<German>Graf Rasumowski</German>
 		<Italian>Count Razumovsky</Italian>
 		<Spanish>Count Razumovsky</Spanish>
-		<Portuguese>Count Razumovsky</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GASPAR_GRAZIANI</Tag>
@@ -1994,7 +1774,6 @@
 		<German>Gaspar Graziani</German>
 		<Italian>Gaspar Graziani</Italian>
 		<Spanish>Gaspar Graziani</Spanish>
-		<Portuguese>Gaspar Graziani</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PHILIP_OF_SWABIA</Tag>
@@ -2003,7 +1782,6 @@
 		<German>Philip von Swabia</German>
 		<Italian>Philip of Swabia</Italian>
 		<Spanish>Philip of Swabia</Spanish>
-		<Portuguese>Philip of Swabia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JERZY_KULCZYCKI</Tag>
@@ -2012,7 +1790,6 @@
 		<German>Jerzy Kulczycki</German>
 		<Italian>Jerzy Kulczycki</Italian>
 		<Spanish>Jerzy Kulczycki</Spanish>
-		<Portuguese>Jerzy Kulczycki</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_VASILY_DOLGORUKOV</Tag>
@@ -2021,7 +1798,6 @@
 		<German>Wassili Dolgorukow</German>
 		<Italian>Vasily Dolgorukov</Italian>
 		<Spanish>Vasily Dolgorukov</Spanish>
-		<Portuguese>Vasily Dolgorukov</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SINBALDO_FIESCHI</Tag>
@@ -2030,7 +1806,6 @@
 		<German>Sinbaldo Fieschi</German>
 		<Italian>Sinbaldo Fieschi</Italian>
 		<Spanish>Sinbaldo Fieschi</Spanish>
-		<Portuguese>Sinbaldo Fieschi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCIS_BACON</Tag>
@@ -2039,7 +1814,6 @@
 		<German>Francis Bacon</German>
 		<Italian>Francis Bacon</Italian>
 		<Spanish>Francis Bacon</Spanish>
-		<Portuguese>Francis Bacon</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PERO_DA_COVILHA</Tag>
@@ -2048,7 +1822,6 @@
 		<German>P&#234;ro da Covilh&#227;</German>
 		<Italian>P&#234;ro da Covilh&#227;</Italian>
 		<Spanish>P&#234;ro da Covilh&#227;</Spanish>
-		<Portuguese>P&#234;ro da Covilh&#227;</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAN_ZIZKA</Tag>
@@ -2057,7 +1830,6 @@
 		<German>Jan Ziska</German>
 		<Italian>Jan Zizka</Italian>
 		<Spanish>Jan Zizka</Spanish>
-		<Portuguese>Jan Zizka</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_HAYREDDIN</Tag>
@@ -2066,7 +1838,6 @@
 		<German>Chaireddin Barbarossa</German>
 		<Italian>Hayreddin Barbarossa</Italian>
 		<Spanish>Hayreddin Barbarossa</Spanish>
-		<Portuguese>Hayreddin Barbarossa</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PER_BRAHE</Tag>
@@ -2075,7 +1846,6 @@
 		<German>Per Brahe</German>
 		<Italian>Per Brahe</Italian>
 		<Spanish>Per Brahe</Spanish>
-		<Portuguese>Hayreddin</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAN_COEN</Tag>
@@ -2084,7 +1854,6 @@
 		<German>Jan Pieterszoon Coen</German>
 		<Italian>Jan Pieterszoon Coen</Italian>
 		<Spanish>Jan Pieterszoon Coen</Spanish>
-		<Portuguese>Jan Pieterszoon Coen</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_PIETER_DE_CONNICK</Tag>
@@ -2093,7 +1862,6 @@
 		<German>Pieter de Coninck</German>
 		<Italian>Pieter de Coninck</Italian>
 		<Spanish>Pieter de Coninck</Spanish>
-		<Portuguese>Pieter de Coninck</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_THEODOSIUS_OF_NICEA</Tag>
@@ -2102,7 +1870,6 @@
 		<German>Theodosius von Nicea</German>
 		<Italian>Theodosius of Nicea</Italian>
 		<Spanish>Theodosius of Nicea</Spanish>
-		<Portuguese>Theodosius of Nicea</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_RASHID_AD_DIN_SINAN</Tag>
@@ -2111,7 +1878,6 @@
 		<German>Raschid ad-Din Sinan</German>
 		<Italian>Rashid ad-Din Sinan</Italian>
 		<Spanish>Rashid ad-Din Sinan</Spanish>
-		<Portuguese>Rashid ad-Din Sinan</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ENRICO_DE_CANDIA</Tag>
@@ -2120,7 +1886,6 @@
 		<German>Enrico De Candia</German>
 		<Italian>Enrico De Candia</Italian>
 		<Spanish>Enrico De Candia</Spanish>
-		<Portuguese>Enrico De Candia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_SIMON_CAROCHE</Tag>
@@ -2129,7 +1894,6 @@
 		<German>Simon Caroche</German>
 		<Italian>Simon Caroche</Italian>
 		<Spanish>Simon Caroche</Spanish>
-		<Portuguese>Simon Caroche</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_COUNT_RAZUMOVSKY</Tag>
@@ -2138,7 +1902,6 @@
 		<German>Graf Rasumowski</German>
 		<Italian>Count Razumovsky</Italian>
 		<Spanish>Count Razumovsky</Spanish>
-		<Portuguese>Count Razumovsky</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IBRAHIM_AYA</Tag>
@@ -2147,7 +1910,6 @@
 		<German>Ibrahim Aya</German>
 		<Italian>Ibrahim Aya</Italian>
 		<Spanish>Ibrahim Aya</Spanish>
-		<Portuguese>Ibrahim Aya</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ALONSO_DE_CONTRERAS</Tag>
@@ -2156,7 +1918,6 @@
 		<German>Alonso De Contreras</German>
 		<Italian>Alonso De Contreras</Italian>
 		<Spanish>Alonso De Contreras</Spanish>
-		<Portuguese>Alonso De Contreras</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BRITA_TOTT</Tag>
@@ -2165,7 +1926,6 @@
 		<German>Brita Tott</German>
 		<Italian>Brita Tott</Italian>
 		<Spanish>Brita Tott</Spanish>
-		<Portuguese>Brita Tott</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GIACOMO_CASANOVA</Tag>
@@ -2174,7 +1934,6 @@
 		<German>Giacomo Casanova</German>
 		<Italian>Giacomo Casanova</Italian>
 		<Spanish>Giacomo Casanova</Spanish>
-		<Portuguese>Giacomo Casanova</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_IVAN_SUSHANIN</Tag>
@@ -2183,7 +1942,6 @@
 		<German>Iwan Sussanin</German>
 		<Italian>Ivan Susanin</Italian>
 		<Spanish>Ivan Susanin</Spanish>
-		<Portuguese>Ivan Susanin</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ZRINYI_PETER</Tag>
@@ -2192,7 +1950,6 @@
 		<German>P&#233;ter Zr&#237;nyi</German>
 		<Italian>P&#233;ter Zr&#237;nyi</Italian>
 		<Spanish>P&#233;ter Zr&#237;nyi</Spanish>
-		<Portuguese>P&#233;ter Zr&#237;nyi</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_BUVAR_KUND</Tag>
@@ -2201,7 +1958,6 @@
 		<German>Buvar Kund</German>
 		<Italian>Buvar Kund</Italian>
 		<Spanish>Buvar Kund</Spanish>
-		<Portuguese>Buvar Kund</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_KONRAD_OF_MASOVIA</Tag>
@@ -2210,7 +1966,6 @@
 		<German>Konrad von Masovia</German>
 		<Italian>Konrad of Masovia</Italian>
 		<Spanish>Konrad of Masovia</Spanish>
-		<Portuguese>Konrad of Masovia</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JAN_DLUGOSZ</Tag>
@@ -2219,7 +1974,6 @@
 		<German>Jan Dlugosz</German>
 		<Italian>Jan Dlugosz</Italian>
 		<Spanish>Jan Dlugosz</Spanish>
-		<Portuguese>Jan Dlugosz</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ALEXANDER_BEZBORODKO</Tag>
@@ -2228,7 +1982,6 @@
 		<German>Alexander Besborodko</German>
 		<Italian>Alexander Bezborodko</Italian>
 		<Spanish>Alexander Bezborodko</Spanish>
-		<Portuguese>Alexander Bezborodko</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GIOVANNI_GUISTIANI</Tag>
@@ -2237,7 +1990,6 @@
 		<German>Giovanni Giustiniani</German>
 		<Italian>Giovanni Giustiniani</Italian>
 		<Spanish>Giovanni Giustiniani</Spanish>
-		<Portuguese>Giovanni Giustiniani</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_FRANCIS_WALSINGHAM</Tag>
@@ -2246,7 +1998,6 @@
 		<German>Francis Walsingham</German>
 		<Italian>Francis Walsingham</Italian>
 		<Spanish>Francis Walsingham</Spanish>
-		<Portuguese>Francis Walsingham</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_JOAO_ESTEVES</Tag>
@@ -2255,7 +2006,6 @@
 		<German>Jo&#227;o Esteves</German>
 		<Italian>Jo&#227;o Esteves</Italian>
 		<Spanish>Jo&#227;o Esteves</Spanish>
-		<Portuguese>Jo&#227;o Esteves</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_GEORGE_VON_FRUNDSBERG</Tag>
@@ -2264,7 +2014,6 @@
 		<German>Georg von Frundsberg</German>
 		<Italian>Georg von Frundsberg</Italian>
 		<Spanish>Georg von Frundsberg</Spanish>
-		<Portuguese>Georg von Frundsberg</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TURGUT_REIS</Tag>
@@ -2273,7 +2022,6 @@
 		<German>Turgut Reis</German>
 		<Italian>Turgut Reis</Italian>
 		<Spanish>Turgut Reis</Spanish>
-		<Portuguese>Turgut Reis</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_CORNELIUS_JOL</Tag>
@@ -2282,7 +2030,6 @@
 		<German>Cornelis Jol</German>
 		<Italian>Cornelis Jol</Italian>
 		<Spanish>Cornelis Jol</Spanish>
-		<Portuguese>Cornelis Jol</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_OMURTAG</Tag>
@@ -2291,7 +2038,6 @@
 		<German>Omurtag</German>
 		<Italian>Omurtag</Italian>
 		<Spanish>Omurtag</Spanish>
-		<Portuguese>Omurtag</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_KRUM</Tag>
@@ -2300,7 +2046,6 @@
 		<German>Krum</German>
 		<Italian>Krum</Italian>
 		<Spanish>Krum</Spanish>
-		<Portuguese>Krum</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_KALOYAN</Tag>
@@ -2309,7 +2054,6 @@
 		<German>Kaloyan</German>
 		<Italian>Kaloyan</Italian>
 		<Spanish>Kaloyan</Spanish>
-		<Portuguese>Kaloyan</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_TELERIG</Tag>
@@ -2318,7 +2062,6 @@
 		<German>Telerig</German>
 		<Italian>Telerig</Italian>
 		<Spanish>Telerig</Spanish>
-		<Portuguese>Telerig</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ST_KIRIL</Tag>
@@ -2327,7 +2070,6 @@
 		<German>Hl. Kyrill</German>
 		<Italian>St. Cyril</Italian>
 		<Spanish>St. Cyril</Spanish>
-		<Portuguese>St. Cyril</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ST_KLIMENT</Tag>
@@ -2336,7 +2078,6 @@
 		<German>Hl. Kliment von Ohrid</German>
 		<Italian>St. Clement of Ohrid</Italian>
 		<Spanish>St. Clement of Ohrid</Spanish>
-		<Portuguese>St. Clement of Ohrid</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GREAT_PERSON_ANREI_RUBLEV</Tag>
@@ -2345,7 +2086,6 @@
 		<German>Andrei Rubljow</German>
 		<Italian>Andrei Rublev</Italian>
 		<Spanish>Andrei Rublev</Spanish>
-		<Portuguese>Andrei Rublev</Portuguese>
 	</TEXT>
 	<!-- currently a leader -->
 	<!--<TEXT>
@@ -2355,6 +2095,5 @@
 		<German>Afonso Henriques</German>
 		<Italian>Afonso Henriques</Italian>
 		<Spanish>Afonso Henriques</Spanish>
-		<Portuguese>Afonso Henriques</Portuguese>
 	</TEXT>-->
 </Civ4GameText>

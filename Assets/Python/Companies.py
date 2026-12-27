@@ -639,9 +639,13 @@ def checkTurn(iGameTurn):
             iMaxCompanies = 0
 
     # loop through all cities, check the company value for each and add the good ones to a list of tuples (city, value)
+    # HHG: independent cities with the company are checked too (limit, dissolution); they never get a new spread
     cityValueList = []
-    for iPlayer in civilizations().majors().ids():
+    for iPlayer in civilizations().majors().ids() + civilizations().independents().ids():
+        bIndependent = iPlayer not in civilizations().majors().ids()
         for city in cities.owner(iPlayer).entities():
+            if bIndependent and not city.isHasCorporation(iCompany):
+                continue
             iValue = getCityValue(city, iCompany)
             if iValue > 0:
                 sCityName = city.getName()
@@ -664,6 +668,9 @@ def checkTurn(iGameTurn):
     # count the number of companies
     iCompanyCount = 0
     for civ in civilizations().majors():
+        if civ.player.isAlive():
+            iCompanyCount += civ.player.countCorporations(iCompany)
+    for civ in civilizations().independents():  # HHG: independent cities count towards the limit
         if civ.player.isAlive():
             iCompanyCount += civ.player.countCorporations(iCompany)
 
@@ -705,6 +712,17 @@ def checkTurn(iGameTurn):
                 announceHuman(iCompany, city, True)
                 # one change at a time, only add the lowest ranked city
                 break
+
+
+# HHG: barbarian cities never hold a company (lost when a city falls to the barbarians)
+@handler("cityAcquired")
+def onCityAcquired(owner, iPlayer, city, bConquest, bTrade):
+    if iPlayer != Civ.BARBARIAN:
+        return
+    for iCompany in companies.ids():
+        if city.isHasCorporation(iCompany):
+            city.setHasCorporation(iCompany, False, True, True)
+            city.setHasRealBuilding(COMPANY_BUILDINGS[iCompany], False)
 
 
 @handler("playerChangeStateReligion")

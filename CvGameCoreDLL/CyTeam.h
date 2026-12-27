@@ -68,6 +68,7 @@ public:
   int countEnemyDangerByArea(CyArea *pArea);
 
   int getResearchCost(int /*TechTypes*/ eTech);
+  int getResearchCostForTurn(int /*TechTypes*/ eTech, int iTurn); // HHG: the timeline cost in a given turn (research bar)
   int getResearchLeft(int /*TechTypes*/ eTech);
 
   bool hasHolyCity(int /*ReligionTypes*/ eReligion);

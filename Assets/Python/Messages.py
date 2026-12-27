@@ -174,7 +174,7 @@ def announce_invaders(iGameTurn, iPlayer):
         # Seljuks
         if iGameTurn == year(1064) - turns(7):
             if iPlayer == Civ.BYZANTIUM:
-                show(text("TXT_KEY_EVENT_BARBARIAN_INVASION_START"))  # HHG: the key was shown as raw text (text() missing)
+                show(text("TXT_KEY_EVENT_SELJUK_INVASION_START"))  # HHG: own Seljuk warning (was the shared BARBARIAN_INVASION_START)
         elif iGameTurn == year(1094) + 1:
             if iPlayer == Civ.BYZANTIUM:
                 sText = text("TXT_KEY_INVASION_NAME_SELJUK")  # HHG: was "Seljuk" (English literal)
@@ -187,7 +187,7 @@ def announce_invaders(iGameTurn, iPlayer):
                 Civ.POLAND,
                 Civ.BULGARIA,
             ]:
-                show(text("TXT_KEY_EVENT_BARBARIAN_INVASION_START"))
+                show(text("TXT_KEY_EVENT_MONGOL_INVASION_START"))  # HHG: own Mongol warning (was the shared BARBARIAN_INVASION_START)
         elif iGameTurn == year(1288) + turns(1):
             if iPlayer in [
                 Civ.KIEV,
@@ -205,3 +205,41 @@ def announce_invaders(iGameTurn, iPlayer):
             if iPlayer in [Civ.ARABIA, Civ.OTTOMAN, Civ.BYZANTIUM]:
                 sText = text("TXT_KEY_INVASION_NAME_TIMURID")  # HHG: was "Timurid" (English literal)
                 show(text("TXT_KEY_EVENT_BARBARIAN_INVASION_END", sText))
+
+
+# HHG (user 2026-12-23): a message when the human gets into a war with an independent player without declaring it -
+# usually through a vassal (an AI vassal sent to war by the independent-war script drags its master in), or when the
+# independents declare themselves; the human's own declarations get no message
+@handler("changeWar")
+def announce_war_with_independents(bIsWar, iTeam, iRivalTeam):
+    if not bIsWar:
+        return
+    iHuman = human()
+    iHumanTeam = gc.getPlayer(iHuman).getTeam()
+    if iHumanTeam == iTeam:
+        iOtherTeam = iRivalTeam
+    elif iHumanTeam == iRivalTeam:
+        iOtherTeam = iTeam
+    else:
+        return
+    iOther = gc.getTeam(iOtherTeam).getLeaderID()
+    if iOther not in (Civ.INDEPENDENT, Civ.INDEPENDENT_2, Civ.INDEPENDENT_3, Civ.INDEPENDENT_4):
+        return
+    sIndependents = gc.getPlayer(iOther).getCivilizationShortDescription(0)
+    # a vassal of the human already at war with them = the vassal chain
+    for iVassal in range(gc.getMAX_CIV_PLAYERS()):
+        pVassal = gc.getPlayer(iVassal)
+        if iVassal == iHuman or not pVassal.isAlive():
+            continue
+        pVassalTeam = gc.getTeam(pVassal.getTeam())
+        if pVassalTeam.isVassal(iHumanTeam) and pVassalTeam.isAtWar(iOtherTeam):
+            message(
+                iHuman,
+                text("TXT_KEY_WAR_INDEPENDENTS_VASSAL", sIndependents, pVassal.getCivilizationShortDescription(0)),
+                force=True,
+                color=MessageData.RED,
+            )
+            return
+    if iTeam == iHumanTeam:
+        return  # the human's own declaration
+    message(iHuman, text("TXT_KEY_WAR_INDEPENDENTS", sIndependents), force=True, color=MessageData.RED)

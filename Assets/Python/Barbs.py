@@ -1,7 +1,8 @@
 # Rhye's and Fall of Civilization: Europe - Barbarian units and cities
 
 from CvPythonExtensions import *
-from Consts import INDEPENDENT_CIVS, MessageData
+from Consts import INDEPENDENT_CIVS, MessageData, WORLD_HEIGHT, WORLD_WIDTH  # HHG: + world size (1.7.0-1)
+from CityMapData import CITIES_MAP  # HHG: same-name tiles of a scripted city spot (1.7.0-1)
 from Core import (
     civilizations,
     message,
@@ -15,6 +16,7 @@ from Core import (
     turns,
     year,
     cities,
+    info,  # HHG: log of scripted city foundings (1.7.0-1)
     plots,
 )
 from CoreTypes import Civ, Civic, Religion, Technology, Unit, Province
@@ -683,11 +685,11 @@ independent_cities = {
         tFlorence,
         tTripoli,
         tAugsburg,
+        tNapoli,  # HHG: back in the 500 list (as in RFCE r1282; 1.6.x had moved it to 504)
         tRagusa,
         tSeville,
         tPalermo,
     ],
-    504: [tNapoli],
     552: [tInverness],
     600: [tRhodes],
     640: [tNorwich],
@@ -1727,7 +1729,8 @@ def checkTurn(iGameTurn):
             )
 
     # Swedish Crusades
-    elif year(1150) <= iGameTurn < year(1210):
+    # HHG: own check (was chained to the Viking block, so a human Norway also switched off the Swedish crusades)
+    if year(1150) <= iGameTurn < year(1210):
         spawnVikings(
             Civ.BARBARIAN,
             (71, 62),
@@ -3250,11 +3253,17 @@ def checkTurn(iGameTurn):
 
 
 def doIndependentCities(iGameTurn):
+    # HHG - start: 1.7.0-1 scripted city founding with fallbacks (was: one drawn spot, refused spot = no city)
+    # 1. a city (any owner) on a spot of the group or on one of its same-name tiles = the city exists: stop
+    # 2. draw a spot by the chances as before (drawn before step 1: same random sequence as before in every case)
+    # 3. try the drawn spot, then its same-name tiles (city name map, fixed order)
+    # 4. groups with several spots: if nothing works, draw again among the remaining spots (chances rescaled)
     keys = [year(k) for k in independent_cities.keys()]
     if iGameTurn in keys:
         index = keys.index(iGameTurn)
         for tCity in independent_cities[independent_cities.keys()[index]]:
             lVariations, iCiv, iPop, iUnit, iNumUnits, iReligion, iWorkers = tCity
+            # the draw comes first, as before, so the random sequence stays the same in every case
             iChosenCity = -1
             iRand = percentage()
             for iCity in range(len(lVariations)):
@@ -3262,11 +3271,80 @@ def doIndependentCities(iGameTurn):
                     iChosenCity = iCity
                     break
                 iRand -= lVariations[iCity][2]
+            pExisting = None
+            for tCoords, sName, iPos in lVariations:
+                for tTile in [tCoords] + getSameNameTiles(tCoords):
+                    pPlot = gc.getMap().plot(tTile[0], tTile[1])
+                    if pPlot.isCity():
+                        pExisting = pPlot.getPlotCity()
+                        break
+                if pExisting is not None:
+                    break
+            if pExisting is not None:
+                info(
+                    "game",
+                    "independent city %s already there: %s (owner %d)",
+                    (lVariations[0][1], pExisting.getName(), pExisting.getOwner()),
+                )
+                continue
             if iChosenCity == -1:
                 continue
-            tCoords, sName, iPos = lVariations[iChosenCity]
-            foundCity(iCiv, tCoords, sName, iPop, iUnit, iNumUnits, iReligion, iWorkers)
+            lLeft = range(len(lVariations))
+            bFounded = False
+            while not bFounded:
+                tCoords, sName, iPos = lVariations[iChosenCity]
+                for tTile in [tCoords] + getSameNameTiles(tCoords):
+                    if isFreeCitySpot(tTile):
+                        foundCity(iCiv, tTile, sName, iPop, iUnit, iNumUnits, iReligion, iWorkers)
+                        bFounded = True
+                        break
+                if bFounded:
+                    break
+                lLeft.remove(iChosenCity)
+                iTotal = 0
+                for iCity in lLeft:
+                    iTotal += lVariations[iCity][2]
+                if iTotal <= 0:
+                    break
+                iRand = rand(iTotal)
+                for iCity in lLeft:
+                    if iRand < lVariations[iCity][2]:
+                        iChosenCity = iCity
+                        break
+                    iRand -= lVariations[iCity][2]
+            if not bFounded:
+                info("game", "independent city %s: no free spot", (lVariations[0][1],))
 
+
+def getSameNameTiles(tCoords):
+    # tiles next to tCoords that the city name map of any civ gives the same name as tCoords, in a fixed order
+    iX, iY = tCoords
+    lTiles = []
+    for lMap in CITIES_MAP.values():
+        sName = lMap[WORLD_HEIGHT - 1 - iY][iX]
+        if sName == "-1":
+            continue
+        for iDX in (-1, 0, 1):
+            for iDY in (-1, 0, 1):
+                iTX = iX + iDX
+                iTY = iY + iDY
+                if (iDX == 0 and iDY == 0) or iTX < 0 or iTY < 0 or iTX >= WORLD_WIDTH or iTY >= WORLD_HEIGHT:
+                    continue
+                if lMap[WORLD_HEIGHT - 1 - iTY][iTX] == sName and (iTX, iTY) not in lTiles:
+                    lTiles.append((iTX, iTY))
+    lTiles.sort()
+    return lTiles
+
+
+def isFreeCitySpot(tCoords):
+    # land, no peak, and the existing founding check (no foreign owner, no city on or next to it)
+    pPlot = gc.getMap().plot(tCoords[0], tCoords[1])
+    if pPlot.isWater() or pPlot.isPeak():
+        return False
+    return checkRegion(tCoords)
+
+
+# HHG - end
 
 def foundCity(iCiv, tCoords, name, iPopulation, iUnitType, iNumUnits, iReligion, iWorkers):
     if checkRegion(tCoords):
@@ -3445,7 +3523,7 @@ def doMinorNations(iGameTurn):
                     ):
                         lPlayersOwning[iOwner] += 1
 
-        for iPlayer in civilizations().main().ids():
+        for iPlayer in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():  # HHG: was main() (playable civs only)
             if lPlayersOwning[iPlayer] > 0:
                 if human() == iPlayer:
                     doRevoltHuman(iPlayer, iGameTurn, lNation, iRevoltIndex)
@@ -3480,7 +3558,7 @@ def doRevoltAI(iPlayer, iGameTurn, lNation, iRevoltIndex):
 
     # AI always cracks revolt: maximum 35%
     # with a crackdown you will get a turn of unrest and some unhappiness even if it succeeds.
-    iSuppressOdds = 10
+    iSuppressOdds += 10  # HHG: was "= 10", which threw away the odds computed above (r1282 too)
     iSuppressOdds += min((5 * iNumGarrison) / len(cityList), 25)
 
     # time to roll the dice

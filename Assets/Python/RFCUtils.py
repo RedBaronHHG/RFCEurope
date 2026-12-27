@@ -258,7 +258,8 @@ def flipUnitsInCitySecession(tCityPlot, iNewOwner, iOldOwner):
         Unit.CROSSBOWMAN,
     ]
     for iUnit in lUnits:
-        if pPlayer.canTrain(getUniqueUnit(iNewOwner, iUnit), False, False):
+        # HHG: the old owner's own version of the class (a unique unit replacing it made canTrain fail for the default)
+        if pPlayer.canTrain(getUniqueUnit(iOldOwner, iUnit), False, False):
             iFreeDefender = getUniqueUnit(iNewOwner, iUnit)
             break
     make_unit(iNewOwner, iFreeDefender, (28, 0))
@@ -634,8 +635,10 @@ def spreadMajorCulture(iMajorCiv, iX, iY):
             iMinorCityCulture = city.getCulture(previous_owner)
             city.changeCulture(iMajorCiv, iMinorCityCulture / iDen, True)
 
-            iMinorPlotCulture = city.getCulture(previous_owner)
-            city.changeCulture(iMajorCiv, iMinorPlotCulture / iDen, True)
+            # HHG: the city tile's culture (r1282); the city culture was read and added twice
+            pCityPlot = city.plot()
+            iMinorPlotCulture = pCityPlot.getCulture(previous_owner)
+            pCityPlot.changeCulture(iMajorCiv, iMinorPlotCulture / iDen, True)
 
 
 # UniquePowers, Crusades, RiseAndFall
@@ -812,6 +815,10 @@ def killAndFragmentCiv(iCiv, bBarbs, bAssignOneCity):
             flipUnitsInCityAfter(getTempFlippingCity(), iNewCiv)
             iCounter += 1
             flipUnitsInArea((iX - 1, iY - 1), (iX + 1, iY + 1), iNewCiv, iCiv, False, True)
+    if bAssignOneCity:
+        # HHG: the civ lives on (human civil war): the generic collapse compares with the city count after the civil war,
+        # not with the one before it (that triggered a second civil war at the next check)
+        data.players[iCiv].num_cities = gc.getPlayer(iCiv).getNumCities()
     if not bAssignOneCity:
         # flipping units may cause a bug: if a unit is inside another civ's city when it becomes independent or barbarian, may raze it
         for unit in units.owner(iCiv).live_entities():  # HHG: live_entities - a killed ship also kills its cargo
@@ -1121,8 +1128,15 @@ def prosecute(iPlotX, iPlotY, iUnitID, iReligion=-1, bDelayKill=False):
 
         # Jews may spread to another random city
         if iReligion == Religion.JUDAISM:
+            # HHG: never back into the city just purged (cities that already have Judaism stay possible)
+            pSpreadCity = None
             if percentage_chance(80, strict=True):
-                pSpreadCity = cities.majors().random_entry()
+                pSpreadCity = (
+                    cities.majors()
+                    .filter(lambda c: (c.getX(), c.getY()) != (iPlotX, iPlotY))
+                    .random_entry()
+                )
+            if pSpreadCity is not None:
                 spreadJews(location(pSpreadCity), Religion.JUDAISM)
                 if pSpreadCity.getOwner() == iOwner:
                     message(
@@ -1482,7 +1496,7 @@ def getBaseBuilding(iBuilding):
 def getMostAdvancedCiv():
     iBestCiv = -1
     iMostTechs = 0
-    for iPlayer in civilizations().main().ids():
+    for iPlayer in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():  # HHG: was main() (playable civs only)
         pPlayer = gc.getPlayer(iPlayer)
         if pPlayer.isAlive():
             iTeam = pPlayer.getTeam()
@@ -1629,23 +1643,23 @@ def _get_faith_benefits(identifier):
         ),
         FaithPointBonusCategory.REDUCE_CIVIC_UPKEEP: (
             "TXT_KEY_FAITH_CIVIC",
-            "-%i percent",
+            "-%i%%",
         ),
         FaithPointBonusCategory.FASTER_POPULATION_GROWTH: (
             "TXT_KEY_FAITH_GROWTH",
-            "+%i percent",
+            "+%i%%",
         ),
         FaithPointBonusCategory.REDUCING_COST_UNITS: (
             "TXT_KEY_FAITH_UNITS",
-            "-%i percent",
+            "-%i%%",
         ),
         FaithPointBonusCategory.REDUCING_TECH_COST: (
             "TXT_KEY_FAITH_SCIENCE",
-            "-%i percent",
+            "-%i%%",
         ),
         FaithPointBonusCategory.REDUCING_WONDER_COST: (
             "TXT_KEY_FAITH_PRODUCTION",
-            "-%i percent",
+            "-%i%%",
         ),
         FaithPointBonusCategory.BOOST_DIPLOMACY: (
             "TXT_KEY_FAITH_DIPLOMACY",
@@ -1658,7 +1672,11 @@ def _get_faith_benefits(identifier):
     for benefit, (_text, indicator) in faith_benefits_mapper.items():
         if pPlayer.isFaithBenefit(benefit):
             faith_benefit = pPlayer.getFaithBenefit(benefit)
-            indicator = indicator % faith_benefit
+            # HHG: "None" instead of +0 / -0 (few faith points round down to 0); was "percent" written out
+            if faith_benefit == 0:
+                indicator = text("TXT_KEY_NONE")
+            else:
+                indicator = indicator % faith_benefit
             faith_benefits[benefit] = faith_benefit
             faith_benefits_text += text(_text) + " " + indicator + " \n"
 

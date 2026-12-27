@@ -588,13 +588,15 @@ int CvArea::getPower(PlayerTypes eIndex) const
   FAssertMsg(eIndex >= 0, "eIndex is expected to be >= 0");
   FAssertMsg(eIndex < MAX_PLAYERS, "eIndex is expected to be < MAX_PLAYERS");
   //Rhye - start
+  // HHG: return the reduced value without storing it (was /=: every call shrank the stored power, so after a few turns
+  // the AI saw barbarians and independents at war with it as 0 or negative strength)
   if (eIndex == BARBARIAN)
-    return m_aiPower[eIndex] /= 2;
+    return m_aiPower[eIndex] / 2;
   //if (eIndex == INDEPENDENT || eIndex == INDEPENDENT2)
   if (isIndep(eIndex))
-    return m_aiPower[eIndex] /= 8;
+    return m_aiPower[eIndex] / 8;
   if (eIndex >= NUM_MAJOR_PLAYERS)
-    return m_aiPower[eIndex] /= 4;
+    return m_aiPower[eIndex] / 4;
   //Rhye - end
   return m_aiPower[eIndex];
 }

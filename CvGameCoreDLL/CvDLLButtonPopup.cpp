@@ -1564,8 +1564,7 @@ bool CvDLLButtonPopup::launchDisbandCityPopup(CvPopup *pPopup, CvPopupInfo &info
   gDLL->getInterfaceIFace()->popupSetBodyString(pPopup, szBuffer);
   gDLL->getInterfaceIFace()->popupAddGenericButton(pPopup, gDLL->getText("TXT_KEY_POPUP_KEEP_FLIPPED_CITY").c_str(),
                                                    NULL, 0, WIDGET_GENERAL);
-  gDLL->getInterfaceIFace()->popupAddGenericButton(pPopup, gDLL->getText("TXT_KEY_POPUP_DISBAND_FLIPPED_CITY").c_str(),
-                                                   NULL, 1, WIDGET_GENERAL);
+  // HHG: the unconditional "disband" button removed - it is added below only when the city may be razed
   // BUG - Examine Culture Flip - start
   gDLL->getInterfaceIFace()->popupAddGenericButton(pPopup, gDLL->getText("TXT_KEY_CITY_WARNING_ANSWER3").c_str(), NULL,
                                                    2, WIDGET_GENERAL, -1, -1);
@@ -1779,7 +1778,7 @@ bool CvDLLButtonPopup::launchChangeCivicsPopup(CvPopup *pPopup, CvPopupInfo &inf
     gDLL->getInterfaceIFace()->popupLaunch(pPopup, false, POPUPSTATE_MINIMIZED);
   }
 
-  SAFE_DELETE(paeNewCivics);
+  SAFE_DELETE_ARRAY(paeNewCivics); // HHG: array from new[] (was SAFE_DELETE)
 
   return (bValid);
 }
@@ -2754,12 +2753,14 @@ bool CvDLLButtonPopup::launchFreeColonyPopup(CvPopup *pPopup, CvPopupInfo &info)
   for (CvCity *pLoopCity = GET_PLAYER(ePlayer).firstCity(&iLoop); pLoopCity != NULL;
        pLoopCity = GET_PLAYER(ePlayer).nextCity(&iLoop))
   {
-    PlayerTypes ePlayer = pLoopCity->getLiberationPlayer(false);
-    if (NO_PLAYER != ePlayer)
+    // HHG: Unofficial Patch 1.6 (08/04/09): own variable name (it hid the popup owner ePlayer) and no offer to a
+    // civ we are at war with
+    PlayerTypes eLibPlayer = pLoopCity->getLiberationPlayer(false);
+    if (NO_PLAYER != eLibPlayer && !GET_TEAM(GET_PLAYER(ePlayer).getTeam()).isAtWar(GET_PLAYER(eLibPlayer).getTeam()))
     {
       //CvWString szCity = gDLL->getText("TXT_KEY_CITY_LIBERATE", pLoopCity->getNameKey(), GET_PLAYER(ePlayer).getNameKey()); //Rhye
       CvWString szCity = gDLL->getText("TXT_KEY_CITY_LIBERATE", pLoopCity->getNameKey(),
-                                       GET_PLAYER(ePlayer).getCivilizationShortDescription()); //Rhye
+                                       GET_PLAYER(eLibPlayer).getCivilizationShortDescription()); //Rhye
       gDLL->getInterfaceIFace()->popupAddGenericButton(
           pPopup, szCity, ARTFILEMGR.getInterfaceArtInfo("INTERFACE_BUTTONS_CITYSELECTION")->getPath(),
           -pLoopCity->getID(), WIDGET_GENERAL);

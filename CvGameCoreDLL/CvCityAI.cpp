@@ -368,7 +368,8 @@ bool CvCityAI::AI_avoidGrowth()
     return true;
   }
 
-  if (!AI_isEmphasizeYield(YIELD_FOOD) && !AI_isEmphasizeGreatPeople())
+  // HHG: BBAI 1.00: the AI avoids growth into angry citizens even when emphasizing food or Great People
+  if (!(isHuman()) || (!AI_isEmphasizeYield(YIELD_FOOD) && !AI_isEmphasizeGreatPeople()))
   {
     int iExtra = (isHuman()) ? 0 : 1;
     int iHappinessLevel = happyLevel() - unhappyLevel(iExtra);
@@ -468,6 +469,10 @@ int CvCityAI::AI_specialistValue(SpecialistTypes eSpecialist, bool bAvoidGrowth,
     //iGreatPeopleRate = ((iGreatPeopleRate * getTotalGreatPeopleRateModifier()) / 100);
     // UnitTypes iGreatPeopleType = (UnitTypes)GC.getSpecialistInfo(eSpecialist).getGreatPeopleUnitClass();
 
+    // HHG: BBAI 0.83: scale up the value for civs/civics with Great People rate bonuses
+    iGreatPeopleRate *= (100 + GET_PLAYER(getOwnerINLINE()).getGreatPeopleRateModifier());
+    iGreatPeopleRate /= 100;
+
     iTempValue = (iGreatPeopleRate * iGPPValue);
 
     //		if (isHuman() && (getGreatPeopleUnitRate(iGreatPeopleType) == 0)
@@ -552,7 +557,7 @@ int CvCityAI::AI_specialistValue(SpecialistTypes eSpecialist, bool bAvoidGrowth,
         iTempValue += ((iGreatPeopleRate * iBestSpreadValue));
       }
     }
-    iTempValue *= 100;
+    iTempValue *= getTotalGreatPeopleRateModifier(); // HHG: BBAI 0.83: was * 100 (city Great People bonuses ignored)
     iTempValue /= GET_PLAYER(getOwnerINLINE()).AI_averageGreatPeopleMultiplier();
 
     iTempValue /= (1 + iEmphasisCount);
@@ -3876,13 +3881,19 @@ int CvCityAI::AI_buildingValueThreshold(BuildingTypes eBuilding, int iFocusFlags
           }
           // Absinthe: specialist commerce change
 
-          iTempValue *= 100 + kBuilding.getCommerceModifier(iI);
+          // HHG: one factor with the summed modifiers; the BCM loop multiplied by (100 + modifier) once per resource type
+          // (53 times x100), which overflowed to 0 - the AI saw no commerce value in any building
+          int iBCMModifier = kBuilding.getCommerceModifier(iI);
           //BCM:Added 27.9.09
           for (iJ = 0; iJ < GC.getNumBonusInfos(); iJ++)
           {
-            iTempValue *= 100 + kBuilding.getBonusCommerceModifier(iJ, iI);
+            if (hasBonus((BonusTypes)iJ))
+            {
+              iBCMModifier += kBuilding.getBonusCommerceModifier(iJ, iI);
+            }
           }
           //BCM:End
+          iTempValue *= 100 + iBCMModifier;
           iTempValue /= 100;
 
           if ((CommerceTypes)iI == COMMERCE_CULTURE)
@@ -7781,6 +7792,8 @@ int CvCityAI::AI_yieldValue(short *piYields, short *piCommerceYields, bool bAvoi
   //unusually high transient production modifiers.
   //Other yields don't have transient bonuses in quite the same way.
 
+  // HHG - start: Unofficial Patch 1.6 / BBAI 1.00 (jdog5000 05/16/10): small amounts no longer round to 0, so the governor
+  // and the AI still count tiles and specialists with a little commerce
   if (AI_isEmphasizeYield(YIELD_PRODUCTION))
   {
     iProductionValue *= 130;
@@ -7792,15 +7805,17 @@ int CvCityAI::AI_yieldValue(short *piYields, short *piCommerceYields, bool bAvoi
       iFoodValue /= 100;
     }
 
-    if (!AI_isEmphasizeYield(YIELD_COMMERCE))
+    if (!AI_isEmphasizeYield(YIELD_COMMERCE) && iCommerceValue > 0)
     {
       iCommerceValue *= 60;
       iCommerceValue /= 100;
+      iCommerceValue = std::max(1, iCommerceValue);
     }
-    if (!AI_isEmphasizeYield(YIELD_FOOD))
+    if (!AI_isEmphasizeYield(YIELD_FOOD) && iFoodValue > 0)
     {
       iFoodValue *= 75;
       iFoodValue /= 100;
+      iFoodValue = std::max(1, iFoodValue);
     }
   }
   if (AI_isEmphasizeYield(YIELD_FOOD))
@@ -7817,47 +7832,59 @@ int CvCityAI::AI_yieldValue(short *piYields, short *piCommerceYields, bool bAvoi
   {
     iCommerceValue *= 130;
     iCommerceValue /= 100;
-    if (!AI_isEmphasizeYield(YIELD_PRODUCTION))
+    if (!AI_isEmphasizeYield(YIELD_PRODUCTION) && iProductionValue > 0)
     {
       iProductionValue *= 75;
       iProductionValue /= 100;
+      iProductionValue = std::max(1, iProductionValue);
     }
-    if (!AI_isEmphasizeYield(YIELD_FOOD))
+    if (!AI_isEmphasizeYield(YIELD_FOOD) && iFoodValue > 0)
     {
       //Don't supress twice.
       if (!AI_isEmphasizeYield(YIELD_PRODUCTION))
       {
         iFoodValue *= 80;
         iFoodValue /= 100;
+        iFoodValue = std::max(1, iFoodValue);
       }
     }
   }
 
-  if (isFoodProduction())
+  if (iProductionValue > 0)
   {
-    iProductionValue *= 100 + (bWorkerOptimization ? 0 : AI_specialYieldMultiplier(YIELD_PRODUCTION));
-    iProductionValue /= 100;
+    if (isFoodProduction())
+    {
+      iProductionValue *= 100 + (bWorkerOptimization ? 0 : AI_specialYieldMultiplier(YIELD_PRODUCTION));
+      iProductionValue /= 100;
+    }
+    else
+    {
+      iProductionValue *= iBaseProductionModifier;
+      iProductionValue /= (iBaseProductionModifier + iExtraProductionModifier);
+
+      iProductionValue += iSlaveryValue;
+      iProductionValue *= (100 + (bWorkerOptimization ? 0 : AI_specialYieldMultiplier(YIELD_PRODUCTION)));
+
+      iProductionValue /= GET_PLAYER(getOwnerINLINE()).AI_averageYieldMultiplier(YIELD_PRODUCTION);
+    }
+
+    iValue += std::max(1, iProductionValue);
   }
-  else
+
+  if (iCommerceValue > 0)
   {
-    iProductionValue *= iBaseProductionModifier;
-    iProductionValue /= (iBaseProductionModifier + iExtraProductionModifier);
-
-    iProductionValue += iSlaveryValue;
-    iProductionValue *= (100 + (bWorkerOptimization ? 0 : AI_specialYieldMultiplier(YIELD_PRODUCTION)));
-
-    iProductionValue /= GET_PLAYER(getOwnerINLINE()).AI_averageYieldMultiplier(YIELD_PRODUCTION);
+    iCommerceValue *= (100 + (bWorkerOptimization ? 0 : AI_specialYieldMultiplier(YIELD_COMMERCE)));
+    iCommerceValue /= GET_PLAYER(getOwnerINLINE()).AI_averageYieldMultiplier(YIELD_COMMERCE);
+    iValue += std::max(1, iCommerceValue);
   }
 
-  iValue += iProductionValue;
-
-  iCommerceValue *= (100 + (bWorkerOptimization ? 0 : AI_specialYieldMultiplier(YIELD_COMMERCE)));
-  iCommerceValue /= GET_PLAYER(getOwnerINLINE()).AI_averageYieldMultiplier(YIELD_COMMERCE);
-  iValue += iCommerceValue;
-  //
-  iFoodValue *= 100;
-  iFoodValue /= GET_PLAYER(getOwnerINLINE()).AI_averageYieldMultiplier(YIELD_FOOD);
-  iValue += iFoodValue;
+  if (iFoodValue > 0)
+  {
+    iFoodValue *= 100;
+    iFoodValue /= GET_PLAYER(getOwnerINLINE()).AI_averageYieldMultiplier(YIELD_FOOD);
+    iValue += std::max(1, iFoodValue);
+  }
+  // HHG - end
 
   return iValue;
 }
@@ -9666,6 +9693,11 @@ void CvCityAI::AI_cachePlayerCloseness(int iMaxDistance)
       for (pLoopCity = GET_PLAYER((PlayerTypes)iI).firstCity(&iLoop); pLoopCity != NULL;
            pLoopCity = GET_PLAYER((PlayerTypes)iI).nextCity(&iLoop))
       {
+        // HHG: BBAI 1.00: the city itself is not a close city of its own empire
+        if (pLoopCity == this)
+        {
+          continue;
+        }
         int iDistance = stepDistance(getX_INLINE(), getY_INLINE(), pLoopCity->getX_INLINE(), pLoopCity->getY_INLINE());
         if (area() != pLoopCity->area())
         {

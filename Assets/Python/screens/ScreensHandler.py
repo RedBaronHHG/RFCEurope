@@ -21,6 +21,7 @@ from Core import (
 )
 from MiscData import MODNET_EVENTS
 from CityMapData import CITIES_MAP
+from CityNameManager import decode_entities  # HHG
 from Events import events, handler
 
 ## Ultrapack ##
@@ -897,7 +898,7 @@ def __eventEditCityNameBegin(city, bRename):
         if szName == "-1":
             popup.createEditBox(city.getName())
         else:
-            szName = unicode(szName)
+            szName = decode_entities(szName)  # HHG: real characters (was unicode(szName): the entity text was stored)
             popup.createEditBox(szName)
     # Absinthe: end
     popup.setEditBoxMaxCharCount(15)
@@ -994,7 +995,7 @@ def __eventEditCityNameBegin(city, bRename):
         if szName == "-1":
             popup.createEditBox(city.getName())
         else:
-            szName = unicode(szName)
+            szName = decode_entities(szName)  # HHG: real characters (was unicode(szName): the entity text was stored)
             popup.createEditBox(szName)
     # Absinthe: end
     popup.setEditBoxMaxCharCount(15)

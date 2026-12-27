@@ -67,14 +67,15 @@ STATE_HELD = 0
 STATE_PART = 1
 STATE_FOREIGN = 2
 STATE_EMPTY = 3
+STATE_UNKNOWN = 4  # HHG (user 2026-12-19): no known city and a land tile of the province never revealed
 CITY_JUMP = 7800  # HHG: widget data of a goal city icon (data2 = index into lCityJumps)
 PROVINCE_JUMP = 7803  # HHG: widget data of a clickable province name (data2 = province id)
 HEADING_HELP = 7802  # HHG: widget data of a goal hint on a row label / the turn counter (data2 = index into Victory.lHeadingHelp)
 SHARE_HELP = 7801  # HHG: widget data of a share bar (data2 = index into Victory.lShareBarHelp; CvGameUtils.getWidgetHelp)
-STATE_RGB = {STATE_HELD: u"0,255,0", STATE_PART: u"255,215,0", STATE_FOREIGN: u"255,54,6", STATE_EMPTY: u"160,160,160"}
+STATE_RGB = {STATE_HELD: u"0,255,0", STATE_PART: u"255,215,0", STATE_FOREIGN: u"255,54,6", STATE_EMPTY: u"160,160,160", STATE_UNKNOWN: u"255,255,255"}
 OWN_RGB = u"255,255,0"  # HHG: your own city / civ in ranking lines and value lists (COLOR_YELLOW, user 2026-12-11)
 RANK_SEP = u" %c " % 183  # HHG: separator between the entries of a ranking line (Latin-1 middle dot)
-STATE_MAP_COLOR = {STATE_HELD: "COLOR_GREEN", STATE_PART: "COLOR_YELLOW", STATE_FOREIGN: "COLOR_RED", STATE_EMPTY: "COLOR_GREY"}
+STATE_MAP_COLOR = {STATE_HELD: "COLOR_GREEN", STATE_PART: "COLOR_YELLOW", STATE_FOREIGN: "COLOR_RED", STATE_EMPTY: "COLOR_GREY", STATE_UNKNOWN: "COLOR_WHITE"}
 # HHG: religion colours of the split bars (-1 = no religion / pagan)
 RELIGION_RGB = {
     Religion.PROTESTANTISM: (60, 110, 230),
@@ -2557,6 +2558,47 @@ class CvVictoryScreen:
             self.resetExtras()
             return self.getEmptyTexts()
 
+    # HHG - start: "lose no city" goals (POR2, BUL3): "No cities lost", plus how many own cities a visible enemy combat
+    # unit stands within 2 tiles of (only what the player can see; lEnemies = the players whose conquests count, None = any
+    # enemy at war incl. the barbarians)
+    def getNoCitiesLostLine(self, lEnemies=None):
+        pPlayer = gc.getPlayer(self.iActivePlayer)
+        iTeam = pPlayer.getTeam()
+        pTeam = gc.getTeam(iTeam)
+        iThreat = 0
+        (loopCity, it) = pPlayer.firstCity(False)
+        while loopCity:
+            if self.isCityThreatened(loopCity, iTeam, pTeam, lEnemies):
+                iThreat += 1
+            (loopCity, it) = pPlayer.nextCity(it, False)
+        sLine = text("TXT_KEY_UHV_NO_CITIES_LOST")
+        if iThreat == 1:
+            sLine += text("TXT_KEY_UHV_CITIES_UNDER_THREAT_ONE")
+        elif iThreat > 1:
+            sLine += text("TXT_KEY_UHV_CITIES_UNDER_THREAT", iThreat)
+        return sLine
+
+    def isCityThreatened(self, city, iTeam, pTeam, lEnemies):
+        iX = city.getX()
+        iY = city.getY()
+        for iDX in range(-2, 3):
+            for iDY in range(-2, 3):
+                pPlot = gc.getMap().plot(iX + iDX, iY + iDY)
+                if pPlot.isNone() or not pPlot.isVisible(iTeam, False):
+                    continue
+                for i in range(pPlot.getNumUnits()):
+                    pUnit = pPlot.getUnit(i)
+                    if pUnit.baseCombatStr() <= 0 or pUnit.isInvisible(iTeam, False):
+                        continue
+                    iOwner = pUnit.getOwner()
+                    if lEnemies is not None and iOwner not in lEnemies:
+                        continue
+                    if iOwner == Civ.BARBARIAN or pTeam.isAtWar(gc.getPlayer(iOwner).getTeam()):
+                        return True
+        return False
+
+    # HHG - end
+
     def getHelpLine(self, sKey):
         return u"<font=2><color=142,148,124>" + text(sKey) + u"</color></font>\n"  # HHG: small font for the grey help line
 
@@ -2648,7 +2690,9 @@ class CvVictoryScreen:
         else:
             self.addBar(1, pPlayer.getFaith(), Victory.getBulgariaFaithTarget(), u"", None, self.measureIcon("faith"))
         # UHV3: lose no city
-        sText3 = self.getHelpLine("TXT_KEY_UHV_BUL3_HELP")  # HHG (goal kind 13a): only the turns left
+        sText3 = self.getHelpLine("TXT_KEY_UHV_BUL3_HELP") + self.getNoCitiesLostLine(
+            [Civ.BARBARIAN, Civ.BYZANTIUM, Civ.OTTOMAN]
+        )  # HHG: + the status line (losses to the barbarians, incl. the Mongols, Byzantium and the Ottomans count)
         return [sText1, sText2, sText3]
 
     def getCordobaText(self):
@@ -3052,10 +3096,13 @@ class CvVictoryScreen:
         iCounter = pPlayer.getUHVCounter(0)
         iIslands = iCounter % 100
         iAfrica = iCounter / 100
-        sText1 += self.getCityProvinceString(Victory.tPortugalControlI, 0, 3, iIslands, text("TXT_KEY_UHV_CITIES_IN_ISLANDS"))
-        sText1 += "\n" + self.getCityProvinceString(Victory.tPortugalControlII, 0, 2, iAfrica, text("TXT_KEY_UHV_CITIES_IN_AFRICA"))
+        # HHG (user 2026-12-22): two columns - the island slots and the North Africa slots in one row, each province list
+        # under its own slots, without labels (the labels repeated the province names)
+        sText1 = self.getHelpLine("TXT_KEY_UHV_POR1_HELP")  # HHG: only founded cities count; conquer and raze where blocked
+        self.getCityProvinceString(Victory.tPortugalControlI, 0, 3, iIslands, None, True, True)
+        self.getCityProvinceString(Victory.tPortugalControlII, 0, 2, iAfrica, None, True, True)
         # UHV2: lose no city
-        sText2 = self.getHelpLine("TXT_KEY_UHV_POR2_HELP")  # HHG (goal kind 13a): only the turns left
+        sText2 = self.getHelpLine("TXT_KEY_UHV_POR2_HELP") + self.getNoCitiesLostLine()  # HHG: + the status line
         # UHV3: 5 colonies
         self.addColonySlots(2, 5)
         return [sText1, sText2, sText3]
@@ -3106,9 +3153,10 @@ class CvVictoryScreen:
         lCounts = []
         for iI in range(len(Victory.tPrussiaDefeat)):
             lCounts.append((iConqRaw / pow(10, iI)) % 10)
-        # (user 2026-12-11) before 1650: only the counter to the start year and "... bis zum Startjahr 1650 n.Chr."
-        if not self.setUntilStart(1, 1650):
-            self.addCivCityCounts(1, list(Victory.tPrussiaDefeat), lCounts, 2)
+        # (user 2026-12-21, as Poland UHV1) before 1650 the row "... bis zum Startjahr 1650 n.Chr." with the turns to it
+        # and the civ icons below it (all greyed); the row disappears in 1650
+        self.setUntilStart(1, 1650)
+        self.addCivCityCounts(1, list(Victory.tPrussiaDefeat), lCounts, 2)
         # UHV3: 15 Great People settled in the capital
         sText3 = self.getHelpLine("TXT_KEY_UHV_PRU3_HELP")
         pCapital = gc.getPlayer(iPlayer).getCapitalCity()
@@ -3128,7 +3176,8 @@ class CvVictoryScreen:
         szEmpty = ArtFileMgr.getInterfaceArtInfo("INTERFACE_BUTTONS_EMPTY").getPath()
         for i in range(max(0, 15 - iCounter)):
             self.addButton(2, szEmpty, WidgetTypes.WIDGET_GENERAL, -1, -1, "missing")
-        self.dExtras[2]["rowlabel"] = self.measureIcon("greatpeople")  # the Great People symbol as row label (user 2026-12-12)
+        # HHG (user 2026-12-21): the Great People symbol on every empty slot instead of a row label
+        self.dExtras[2]["slotsymbol"] = self.measureIcon("greatpeople")
         return [sText1, sText2, sText3]
 
     def getLithuaniaText(self):
@@ -3379,6 +3428,8 @@ class CvVictoryScreen:
             if sLabel and not sLabel.endswith(u":") and len(re.sub(u"<[^>]*>", u"", sLabel)) > 1:
                 sLabel += u":"  # a text label gets a colon, an icon label not
             lRows.append({"type": "icons", "h": self.H_GOAL_ROW, "label": sLabel})
+            if dExtras["provcolumns"]:
+                lRows.append({"type": "provcols", "h": self.H_GOAL_LINE})  # HHG: province lists under their slot groups
         if dExtras["citybars"]:
             lRows.append({"type": "citybars", "h": self.H_GOAL_ROW})
         for tBar in dExtras["bars"]:
@@ -3482,8 +3533,13 @@ class CvVictoryScreen:
             if sType == "icons":
                 self.drawGoalButtons(
                     screen, dExtras["buttons"], u"", xContent, y, iRight - xContent, szPanel, iX, iBoxY,
-                    y + (iH - self.H_GOAL_LINE) / 2,
+                    y + (iH - self.H_GOAL_LINE) / 2, dExtras.get("slotsymbol", u""),
+                    self.getColumnGroupX(dExtras, xContent),
                 )
+            elif sType == "provcols":
+                lGroupX = self.getColumnGroupX(dExtras, xContent)
+                for iCol in range(len(dExtras["provcolumns"])):
+                    self.drawProvinceList(screen, (u"", dExtras["provcolumns"][iCol]), lGroupX[iCol], y, iRight - lGroupX[iCol])
             elif sType == "citybars":
                 self.drawCityBars(screen, dExtras["citybars"], xContent, y, iRight, szPanel, iX, iBoxY)
             elif sType == "bar":
@@ -3504,22 +3560,53 @@ class CvVictoryScreen:
                 self.flowText(screen, dRow["text"], xCol2, y, iRight - xCol2, y + iH - self.Y_GOAL_BOX_PAD)
             y += iH + 4
 
+    # HHG (POR1, user 2026-12-22): x of each slot group in the column layout - a group starts after the wider of the
+    # previous group's slots and its province list (+ 24 px); None without province columns
+    def getColumnGroupX(self, dExtras, xContent):
+        lCols = dExtras["provcolumns"]
+        if not lCols:
+            return None
+        lGroups = [0]
+        for tButton in dExtras["buttons"]:
+            if tButton[4] == "sep":
+                lGroups.append(0)
+            else:
+                lGroups[-1] += 1
+        lX = []
+        x = xContent
+        for iCol in range(len(lGroups)):
+            lX.append(x)
+            iW = lGroups[iCol] * self.W_GOAL_BUTTON_STEP + 8
+            if iCol < len(lCols):
+                iListW = 0
+                for iProv, sName in lCols[iCol]:
+                    iListW += self.textWidth(sName) + self.textWidth(u", ")
+                iW = max(iW, iListW)
+            x += iW + 24
+        return lX
+
     # HHG (user 2026-12-11): a province list as single text pieces - the label, then every name (clickable) with its
     # comma - wrapped by hand into lines of the given width; returns [[(x, text, iProv or -1)]] per line
     def layoutProvinceList(self, sLabel, lNames, iWidth):
         lLines = [[]]
         x = 0
-        lPieces = [(sLabel + u" ", -1)]
+        lPieces = []
+        if sLabel:
+            lPieces.append((sLabel + u" ", -1))  # HHG: no label piece for the column lists (POR1)
         for i in range(len(lNames)):
             iProv, sName = lNames[i]
             lPieces.append((sName, iProv))
             if i < len(lNames) - 1:
                 lPieces.append((u", ", -2))  # HHG (user 2026-12-18): no comma drawn, only its width as the gap
+        # HHG (user 2026-12-19): a wrapped line starts under the first province name, not under the label
+        iIndent = 0
+        if sLabel:
+            iIndent = self.textWidth(lPieces[0][0])
         for sPiece, iProv in lPieces:
             iPieceW = self.textWidth(sPiece)
-            if x > 0 and x + iPieceW > iWidth and iProv >= 0:
+            if x > iIndent and x + iPieceW > iWidth and iProv >= 0:
                 lLines.append([])
-                x = 0
+                x = iIndent
             lLines[-1].append((x, sPiece, iProv))
             x += iPieceW
         return lLines
@@ -3645,7 +3732,8 @@ class CvVictoryScreen:
     def textWidth(self, sText):
         return CyInterface().determineWidth(re.sub(u"<[^>]*>", u"", sText))
 
-    def drawGoalButtons(self, screen, lButtons, sLabel, iRowX, iRowY, iRowW, szPanel, iPanelX, iPanelY, iLabelY):
+    def drawGoalButtons(self, screen, lButtons, sLabel, iRowX, iRowY, iRowW, szPanel, iPanelX, iPanelY, iLabelY,
+                        szSlotSymbol=u"", lGroupX=None):
         # one row of big icons as in RFC: done normal, working pulsing, the rest greyed out; a label (e.g. "Kolonien")
         # in front, on the line of the turns left; an entry with sState "sep" draws a small separator between the icon
         # groups (a chain such as state religion >> tech >> religion); returns the x after the last icon
@@ -3664,7 +3752,9 @@ class CvVictoryScreen:
         iRight = iRowX + iRowW
         for iGroup in range(len(lGroups)):
             lGroup = lGroups[iGroup]
-            if iGroup > 0 and lGaps[iGroup - 1]:
+            if lGroupX and iGroup < len(lGroupX):
+                iListX = lGroupX[iGroup]  # HHG: column layout (POR1) - each group at its column
+            elif iGroup > 0 and lGaps[iGroup - 1]:
                 iListX += 16
             elif iGroup > 0:
                 self.rowLabel(screen, szPanel, iPanelX, iPanelY, self.GOAL_CHAIN_SEP, iListX, iLabelY)
@@ -3686,6 +3776,15 @@ class CvVictoryScreen:
                     screen.enableMultiListPulse(szList, True, 0, i)
                 elif sState in ("missing", "pending"):
                     screen.disableMultiListButton(szList, 0, i, szArt)
+                    # HHG: a symbol centred on the empty slot (cells: 4 px border, step W_GOAL_BUTTON_STEP)
+                    if szSlotSymbol and sState == "missing":
+                        iCellX = iListX + 4 + i * self.W_GOAL_BUTTON_STEP + self.GOAL_BUTTON_SIZE / 2
+                        iCellY = iRowY + 2 + 2 + self.GOAL_BUTTON_SIZE / 2
+                        screen.setLabel(
+                            self.getNextWidgetName(), "Background", szSlotSymbol, CvUtil.FONT_CENTER_JUSTIFY,
+                            iCellX, iCellY - self.H_GOAL_LINE / 2, -0.3, FontTypes.GAME_FONT,
+                            WidgetTypes.WIDGET_GENERAL, -1, -1,
+                        )
             iListX += iListW
         return iListX
 
@@ -3757,11 +3856,12 @@ class CvVictoryScreen:
         # bars [(value, target, label)], segbars [([(r, g, b, percent)], label)], buttons, rowlabel (text before
         # the icons), list (the coloured province list), provinces / plots for the map
         return {"bars": [], "segbars": [], "buttons": [], "rowlabel": u"", "list": u"", "provinces": [], "plots": [],
-                "sharebars": [], "cityview": None, "grid": [], "provlists": [], "toplines": [],
+                "sharebars": [], "cityview": None, "grid": [], "provlists": [], "provcolumns": [], "toplines": [],
                 "turnsoverride": -1, "citybars": []}
 
     def resetExtras(self):
         self.dExtras = {0: self.newExtras(), 1: self.newExtras(), 2: self.newExtras()}
+        self.dProvUnexplored = {}  # HHG: province -> unexplored, recomputed each time the screen is built
 
     def addBar(self, iGoal, iValue, iTarget, sLabel, iRate=None, sIcon=u""):
         # iRate: gain per turn of a counter that grows every turn (research bar style: next turn's gain as a lighter
@@ -3802,7 +3902,9 @@ class CvVictoryScreen:
         iTeam = gc.getPlayer(self.iActivePlayer).getTeam()
         iCount = 0
         for city in cities.owner(iOwner).province(iProv).entities():
-            if iOwner == self.iActivePlayer or city.isRevealed(iTeam, False):
+            # HHG (user 2026-12-19): the tile, not the city - a city that changed owner under fog is a new city the
+            # team has not "seen", although the map shows the tile with its city and the new border
+            if iOwner == self.iActivePlayer or city.plot().isRevealed(iTeam, False):
                 iCount += 1
         return iCount
 
@@ -3822,10 +3924,61 @@ class CvVictoryScreen:
             return STATE_PART
         if self.getProvinceTotalCities(iProv) > 0:
             return STATE_FOREIGN
+        return self.getNoCityState(iProv)
+
+    # HHG (user 2026-12-19): a province without a known city - grey when every land tile (no peak) was revealed, so it
+    # is really empty (settle), white while a tile is unrevealed (a city may hide there: explore)
+    # HHG (POR1, user 2026-12-22): a tile of the province you have seen where you could found a city now (the game's
+    # founding rule: land, no peak, distance to other cities, not inside another civ's borders)
+    def hasFreeCitySpot(self, iProv):
+        self.isProvinceUnexplored(iProv)  # builds the land tile lists
+        pPlayer = gc.getPlayer(self.iActivePlayer)
+        iTeam = pPlayer.getTeam()
+        pMap = gc.getMap()
+        for x, y in self.dProvLandPlots.get(iProv, []):
+            if pMap.plot(x, y).isRevealed(iTeam, False) and pPlayer.canFound(x, y):
+                return True
+        return False
+
+    def getNoCityState(self, iProv):
+        if self.isProvinceUnexplored(iProv):
+            return STATE_UNKNOWN
         return STATE_EMPTY
 
-    def getProvinceListString(self, iGoal, sLabel, lEntries):
+    def isProvinceUnexplored(self, iProv):
+        if self.dProvUnexplored.has_key(iProv):
+            return self.dProvUnexplored[iProv]
+        if not hasattr(self, "dProvLandPlots"):
+            # the land tiles of every province, once per screen object (the map never changes)
+            self.dProvLandPlots = {}
+            pMap = gc.getMap()
+            for i in range(pMap.numPlots()):
+                pPlot = pMap.plotByIndex(i)
+                if pPlot.isWater() or pPlot.isPeak():
+                    continue
+                iP = pPlot.getProvinceID()
+                if iP >= 0:
+                    self.dProvLandPlots.setdefault(iP, []).append((pPlot.getX(), pPlot.getY()))
+        iTeam = gc.getPlayer(self.iActivePlayer).getTeam()
+        pMap = gc.getMap()
+        bUnexplored = False
+        for x, y in self.dProvLandPlots.get(iProv, []):
+            if not pMap.plot(x, y).isRevealed(iTeam, False):
+                bUnexplored = True
+                break
+        self.dProvUnexplored[iProv] = bUnexplored
+        return bUnexplored
+
+    def getProvinceListString(self, iGoal, sLabel, lEntries, bColumn=False):
         # lEntries: [(iProv, iState)]; one coloured list for the list line, the same colours on the map
+        # HHG (POR1, user 2026-12-22): bColumn - the list goes under its own group of city slots, without a label
+        if bColumn:
+            lNames = []
+            for iProv, iState in lEntries:
+                lNames.append((iProv, self.colored(self.provinceName(iProv), STATE_RGB[iState])))
+                self.dExtras[iGoal]["provinces"].append((iProv, STATE_MAP_COLOR[iState]))
+            self.dExtras[iGoal]["provcolumns"].append(lNames)
+            return u""
         if not sLabel:
             sLabel = text("TXT_KEY_UHV_PROVINCES")  # HHG: "Provinzen:" in front of a plain province list
         # (user 2026-12-11) every province name is its own click target: the map centres on the province
@@ -3850,13 +4003,25 @@ class CvVictoryScreen:
         return self.getProvinceListString(iGoal, None, lEntries)
 
     # N own cities in named provinces: the city slots, the provinces coloured as for province control
-    def getCityProvinceString(self, tProvsToCheck, iGoal, iTarget, iCount=-1, sLabel=None):
+    def getCityProvinceString(self, tProvsToCheck, iGoal, iTarget, iCount=-1, sLabel=None, bColumn=False, bFounding=False):
         pPlayer = gc.getPlayer(self.iActivePlayer)
         lEntries = []
         iOwn = 0
         for iProv in tProvsToCheck:
             iCities = pPlayer.getProvinceCityCount(iProv)
             iOwn += iCities
+            # HHG (POR1, user 2026-12-22): a founding goal - green your city there, grey a free spot you can see, white
+            # not fully explored, red no free spot now (only by conquering and razing)
+            if bFounding:
+                if iCities > 0:
+                    lEntries.append((iProv, STATE_HELD))
+                elif self.hasFreeCitySpot(iProv):
+                    lEntries.append((iProv, STATE_EMPTY))
+                elif self.isProvinceUnexplored(iProv):
+                    lEntries.append((iProv, STATE_UNKNOWN))
+                else:
+                    lEntries.append((iProv, STATE_FOREIGN))
+                continue
             # HHG (user 2026-12-18): colours as for province control - green only when every known city there is
             # yours, yellow when shared with another civ (was: green as soon as one city was yours)
             iKnown = self.getProvinceTotalCities(iProv)
@@ -3867,7 +4032,7 @@ class CvVictoryScreen:
             elif iKnown > 0:
                 lEntries.append((iProv, STATE_FOREIGN))
             else:
-                lEntries.append((iProv, STATE_EMPTY))
+                lEntries.append((iProv, self.getNoCityState(iProv)))
         if iCount < 0:
             iCount = iOwn
         # HHG (goal kind 3, user 2026-12-11): one city icon per required city - normal for every one you have,
@@ -3893,7 +4058,7 @@ class CvVictoryScreen:
                     for city in cities.owner(i).province(iProv).entities():
                         if i == self.iActivePlayer:
                             lOwn.append((city.getX(), city.getY(), city.getID()))
-                        elif city.isRevealed(iTeam, False):
+                        elif city.plot().isRevealed(iTeam, False):  # HHG (user 2026-12-19): tile known, as countSeenCities
                             lForeign.append((city.getX(), city.getY()))
                 lOwn.sort()
                 lForeign.sort()
@@ -3907,12 +4072,14 @@ class CvVictoryScreen:
                 else:
                     self.addButton(iGoal, szCity, WidgetTypes.WIDGET_GENERAL, -1, -1, "done")
             iFree = iTarget - iDone
+            if bFounding:
+                lForeignPlots = []  # HHG (POR1): conquests do not count - the missing foundings are greyed, no pulsing
             for i in range(min(iFree, len(lForeignPlots))):
                 self.lCityJumps.append(lForeignPlots[i])
                 self.addButton(iGoal, szCity, WidgetTypes.WIDGET_GENERAL, CITY_JUMP, len(self.lCityJumps) - 1, "working")
             for i in range(iFree - min(iFree, len(lForeignPlots))):
                 self.addButton(iGoal, szCity, WidgetTypes.WIDGET_GENERAL, -1, -1, "missing")
-        return self.getProvinceListString(iGoal, sLabel, lEntries)
+        return self.getProvinceListString(iGoal, sLabel, lEntries, bColumn)
 
     # a civ must not be in named provinces (green free, red occupied)
     def getNotCivProvinceString(self, iEnemy, sEnemyString, tProvsToCheck, iGoal):
@@ -4641,21 +4808,14 @@ class CvVictoryScreen:
                 self.addButton(iGoal, szFlag, WidgetTypes.WIDGET_PEDIA_JUMP_TO_CIV, iCivType, -1, "done")
                 continue
             szLeader = gc.getLeaderHeadInfo(pEnemy.getLeaderType()).getButton()
+            # HHG (user 2026-12-22): vassal = done (normal), at war = pulsing, at peace = greyed (was: progress by the cities
+            # held in its core provinces, which the screen does not show)
             if gc.getTeam(pEnemy.getTeam()).isVassal(iMyTeam):
                 sState = "done"
+            elif gc.getTeam(iMyTeam).isAtWar(pEnemy.getTeam()):
+                sState = "working"
             else:
-                iOwn = 0
-                iTheirs = 0
-                for iProv in range(gc.getNumProvinceInfos()):
-                    if pEnemy.getProvinceLevel(iProv) == ProvinceLevel.CORE:
-                        iOwn += gc.getPlayer(self.iActivePlayer).getProvinceCityCount(iProv)
-                        iTheirs += pEnemy.getProvinceCityCount(iProv)
-                if iOwn == 0:
-                    sState = "missing"
-                elif iOwn <= iTheirs:
-                    sState = "working"
-                else:
-                    sState = "done"
+                sState = "missing"
             self.addButton(iGoal, szLeader, WidgetTypes.WIDGET_LEADERHEAD, iEnemy, -1, sState)
 
     # class 13c (PRU2): one icon per civ - 0 cities greyed, 1 pulsing, all required normal; a destroyed civ as its

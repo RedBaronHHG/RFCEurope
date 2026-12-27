@@ -9388,6 +9388,15 @@ void CvPlot::doCulture()
         }
         //Rhye - end
 
+        // HHG - start: the redirected revolt goes to the city's own owner (independent culture prevails, the owner
+        // has the most culture of the living majors): nothing to revolt for (was revolt turns, damage, two messages)
+        if (eCulturalOwner == getOwnerINLINE())
+        {
+          updateCulture(true, true);
+          return;
+        }
+        // HHG - end
+
         if (!(pCity->isOccupation()))
         {
           if (GC.getGameINLINE().getSorenRandNum(100, "Revolt #1") < pCity->getRevoltTestProbability())

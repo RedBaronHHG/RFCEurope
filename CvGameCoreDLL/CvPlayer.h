@@ -259,6 +259,7 @@ public:
   bool isCurrentResearchRepeat() const;                                      // Exposed to Python
   bool isNoResearchAvailable() const;                                        // Exposed to Python
   DllExport int getResearchTurnsLeft(TechTypes eTech, bool bOverflow) const; // Exposed to Python
+  int getResearchTurnsLeftTimes100(TechTypes eTech, bool bOverflow) const; // HHG: public (was protected), exposed to Python
 
   bool isCivic(CivicTypes eCivic) const;                                    // Exposed to Python
   bool canDoCivics(CivicTypes eCivic) const;                                // Exposed to Python
@@ -1182,6 +1183,7 @@ public:
   std::wstring getUHVDescription(int iUHV) const;
   // HHG: goal text key of a civ - in a later scenario (start turn > 0) its <key>_1200AD variant where that text exists
   static std::wstring getUHVTextKey(CivilizationTypes eCivilization, int iUHV);
+  static std::wstring getScenarioTextKey(const std::wstring &szKey); // HHG: <key>_1200AD in the 1200AD scenario where it exists
   static CvWString getUHVText(CivilizationTypes eCivilization, int iUHV); // HHG: with the province lists of its regions
   std::wstring getUHVTextForPython(int iUHV) const;                         // HHG
 
@@ -1565,7 +1567,7 @@ protected:
   virtual void write(FDataStreamBase *pStream);
 
   void doUpdateCacheOnTurn();
-  int getResearchTurnsLeftTimes100(TechTypes eTech, bool bOverflow) const;
+  // HHG: getResearchTurnsLeftTimes100 moved to the public part (exported to Python for the research bar)
 
   void getTradeLayerColors(std::vector<NiColorA> &aColors,
                            std::vector<CvPlotIndicatorData> &aIndicators) const; // used by Globeview trade layer
@@ -1577,6 +1579,12 @@ protected:
                               std::vector<CvPlotIndicatorData> &aIndicators) const; // used by Globeview religion layer
   void getCultureLayerColors(std::vector<NiColorA> &aColors,
                              std::vector<CvPlotIndicatorData> &aIndicators) const; // used by Globeview culture layer
+
+  // HHG - start: per-player copies of the stored civ names (not saved); the init core returns them in one shared buffer
+  mutable CvWString m_szCivDescText;
+  mutable CvWString m_szCivShortText;
+  mutable CvWString m_szCivAdjText;
+  // HHG - end
 };
 
 #endif

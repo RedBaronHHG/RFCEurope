@@ -14,6 +14,131 @@ You can find more details in the Manual and Reference folders in the mod. A copy
 
 Changes for RFCE enhancements:
 
+v1.7.0-1: Fixes to 1.7.0.
+
+Saves and loading
+- Espionage spending weights against many civilizations dropped to 0 when a game was loaded - fixed
+- City names with special characters (e.g. Lübeck, Köln) were stored as XML entity text, so
+  such cities could not be selected in the Domestic Advisor (F1) for production - fixed: stored as real characters;
+  existing saves are converted on loading
+
+Gameplay
+- Independent cities near Rome were sometimes not founded at the start of the 500AD scenario (the Pope briefly held
+  the tiles after loading): Neapolis in 40% of the games (Apulia: goals of Byzantium and Norway), Ankon in 20%
+  (Florence group) - fixed
+- The Naples group (Neapolis, Beneventum or Tarentum) was founded one turn after the other independent cities - fixed:
+  founded together with them at the start again
+- Scripted independent cities were lost when their spot was taken - fixed: the founding tries the drawn spot, then the
+  neighbouring tiles with the same city name, then (groups with several spots) the other spots; a city already
+  standing there under any owner counts as founded. PythonDbg.log notes both cases
+- A conquered city under independent culture pressure revolted in favour of its own owner (revolt turns, half damage
+  to the defenders and the same message twice in red and green) - fixed
+- Civilizations came back after their historical end - changed: no respawn after Byzantium 1453, Cordoba 1031 (the end
+  of the Caliphate), Kiev 1300, Bulgaria 1396, Burgundy 1473, Aragon 1474, Novgorod 1478, Genoa 1500, Arabia 1517,
+  Norway 1523, Hungary 1542, Lithuania 1569, Germany 1648, Scotland 1650, Poland 1780; Cordoba's respawn as a North
+  African state and Hungary's respawn after 1680 removed
+- A respawn took cities on the tiles excluded from its area (e.g. Crete and Cyprus for Arabia, Poznan for Prussia,
+  Dublin for England) and reset its original historical provinces instead of the provinces it had grown into - fixed
+- Crusades: the number of troops a participant sends counted workers, settlers, missionaries and ships - fixed: only
+  land combat units count
+- Crusades: defensive crusades did not happen in 1200AD games - fixed
+- Crusades: a civilization already at war with Jerusalem's owner, or unable to declare war on him, could be elected
+  leader - fixed: if nobody can lead, the crusade is postponed by 5 turns before anyone is levied; if the leader
+  cannot attack when the crusade starts, the other candidate leads, else the crusade is cancelled and every
+  participant gets its units back
+- Crusades: the strongest rival candidate depended on the player order, and a redirected crusade could choose targets
+  its new leader cannot attack - fixed
+- Crusades: a civilization in its grace period after its birth or respawn (the same 15 turns in which no war can be
+  declared on it) was asked to join, lost faith, sent units, could be elected leader and lost order knights - fixed:
+  it takes no part in a crusade
+- AI: gold, research and culture buildings were valued at zero (a calculation overflow) - fixed
+- AI: independents' attack units marched to their own cities, and units besieged independent cities they were not at
+  war with - fixed
+- AI: revolt suppression against minor nations did not use the full odds, and AI Inquisitors purged religions their
+  tolerance does not allow - fixed
+- AI civilizations underrated the barbarians and independents they were at war with (their judged strength shrank to
+  nothing after a few turns) - fixed
+- Colony upkeep counted the Encyclopedie and the East and West India Companies as colonies - fixed
+- Culture flip popup: holy cities and Jerusalem could be disbanded, and the "disband" button appeared twice - fixed
+- Prussia goal 2 was not completed when a missing rival died; the Ottoman and Cordoba wonder goals did not fail at the
+  birth when a goal wonder was already built elsewhere - fixed
+- A human city with an empty build queue banked production for many turns and could finish a wonder at once - fixed:
+  it keeps at most one turn's production
+- Buildings placed in the 500AD and 1200AD scenarios (Market, Kontor, Galata Tower ...) gave no trade route (the
+  scenario loader cleared it) - fixed
+- AI and city governor errors known from the Unofficial Patch 1.6 and Better BTS AI: AI spies never stole gold, units
+  could be set to heal on Marsh or Reef, the liberation offer included civilizations at war with you, chopping did not
+  warn about a lost Lumbermill, and errors in the AI's tech, civic and specialist choices, growth into unhappiness and
+  invasions under a peace treaty - fixed
+- Smaller issues - fixed: chopping a forest with Timber, Deer or Fur on an unowned tile caused a Python error; deals
+  that ended did not end the second side's trades; stacks of more than 50 units could not move; faith could drop below
+  0; independents caught spies; Game Details did not show the current game's name; expelled Jews returned to the
+  purged city; the Louvre's extra culture missed the Great Person's city; the Reformation bonus did not go to the AI;
+  barbarian cities kept their companies; lakes showed no name when hovered (only Lake Segozero, the last of the 26
+  named lakes, kept its name); the Swedish crusade raids did not come with a human Norway
+
+1200AD scenario
+- Riga stood on the left bank of the Daugava, one tile west of its place in 500AD games and in history - fixed: right
+  bank (74,58)
+- A respawned Burgundy did not play by the normal rules (secession and collapse checks, province levels, mercenary
+  upkeep, crusade votes, minor nation revolts, city names) - fixed
+- Byzantium's unique power gave nothing: the Imperialism civic it made available from the start is open to every
+  civilization in 1200AD - changed: battles against barbarians also earn Great General points; no collapse while
+  holding Constantinople stays
+
+Stability
+- Razing a city with El Escorial, Stephansdom, the Shrine of Uppsala, the Koutoubia Mosque or the Magna Carta left the
+  razer with the wonder's effect - fixed: the effect ends for everyone
+- Civic stability was calculated with the old civics right after a civic change - fixed
+- A religion change without anarchy (golden age) cost anarchy instability - fixed
+- A war with a destroyed civilization counted as an ongoing war, so the stability loss for starting a war did not work
+  - fixed
+
+Interface
+- Victory screen: a province whose city changed owner under the fog of war (e.g. a secession) showed as empty (grey)
+  while the map showed its city and border - fixed; a province not fully explored now shows white (grey = explored, no
+  city), and wrapped province lists continue under the first province name
+- Civilopedia: the concept pages ("RFC Concepts") came last, some titles were wrong (Religion Overhaul, Colonies and
+  Access Resources ...) and Stability had two pages - changed: "Concepts" come first in the category list and in
+  reading order, titles corrected (Religion, Colonies, Willkommen bei RFC Europe ...), the welcome page tells
+  newcomers and Rhye's and Fall players what is different, Stability and the Stability Guide merged into one page
+- Civilopedia: there was no page on the invasions - added: page "Invasions" with the great invasions (Sassanids,
+  Seljuks, Danishmends, Mongols, Timurids, Nogais, Kalmyks) and the smaller ones (Vikings, Avars, Magyars), their
+  years and regions
+- Dawn of Man: the civilizations that face a great invasion got no hint of the coming threat - added: a hint for
+  Byzantium, Arabia, Bulgaria, Kiev, Hungary, Poland and the Ottomans
+- Civilization selection: the estimated loading times of the late-born civilizations were wrong - fixed: they match
+  measured autoplays (1200AD: Ottomans 2, Moscow 3, Dutch 10 minutes; 500AD: Austria 4, Ottomans 5, Moscow 6, Dutch 13
+  minutes)
+- City screen: units at their limit (missionaries 3 per religion, Inquisitors 3, order knights 5) disappeared from the
+  build buttons - changed: they stay visible greyed out
+- Domestic Advisor (F1): the Liberate Colony button covered the exit text - fixed
+- Mercenary screen: mercenaries that refuse your state religion (e.g. the Templars and Teutonic Knights for a Muslim
+  civilization) were listed for hire - fixed
+- Crusades: nobody was told when no further crusade to Jerusalem could come (after the sixth crusade or with the
+  Reformation) - added: a message to the owner of Jerusalem and to Catholic players
+- Research: the turns left to a technology were one turn short while researching ahead of or behind the historical
+  dates, and the research bar on the main screen did not fill in step with them - fixed
+
+Texts
+- Round Church: the strategy tip did not describe the real effect - fixed: -3 attitude both ways with every
+  civilization of the same state religion; the effect is lost for good when the state religion changes
+- Messages naming two civilizations (war, peace, defensive pact, vassal agreement and revolt) lost one name when both
+  civilizations carried a dynamic name (e.g. "Venice made peace with !" for a vassal) - fixed
+- Invasion warnings: the shared barbarian text played the danger of the Seljuks, Mongols and Timurids down - changed:
+  the warnings name the invaders, say when and how long they attack and how to prepare
+- City name maps: names stood on two sites or far from their site, accents were missing and real namesakes were not
+  told apart - fixed: reviewed for all civilizations, wherever a civilization can really found or conquer a city: the
+  accents of each list's own language added (e.g. Liège, Göteborg and Malmö are now written with their accents),
+  foreign accents only where that language wrote them in its time; misplaced names corrected (e.g. Troyes in the
+  German list, the Libyan coast in the Arabic, Ottoman, Iberian and Byzantine lists, Moscow in the Kievan list, Brasov
+  and Focsani in the Ottoman list); real namesakes told apart (the two Tripolis, Belgorod, Valencia and Valence, the
+  two Jerez, Heraclea, Nicopolis, Petra, Philadelphia); typos and double spellings unified; Ustyug added in the far
+  north-east for Novgorod; cities placed in the WorldBuilder get their names with real letters too
+- Portuguese text entries never showed (Beyond the Sword has no Portuguese language) - removed
+- README: copying the Resource folder into the install folder was described as optional, though it is required if no
+  RFCEurope is installed there - fixed
+
 v1.7.0: This release fixes many defects, speeds up the turns, gives the 1200AD scenario its own goals and reworks the interface and all texts.
 
 Saves and crashes
@@ -66,7 +191,7 @@ Interface
 - Strategy tips of units, buildings and techs are shown again (and with Shift in the city screen)
 - Dawn of Man screen centred, camera starts on the capital
 - Civilization selection tooltip: start year, unique unit and building, unique power and goals laid out clearly
-- Optional: interface font Tahoma for better readability (see README)
+- Interface font Tahoma for better readability (installation: see README)
 
 Texts
 - English Civilopedia pages rewritten in clear chronological order, factual errors corrected; history ends around 1800

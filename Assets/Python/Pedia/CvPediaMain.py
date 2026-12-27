@@ -214,25 +214,25 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
         # Items are: Original List Order (& therefore Pedia Page Index), New page order, graphic
         # Painful, but I see no other way.
         self.linkList = [
-            [0, 0, "TECH"],
-            [1, 1, "UNITS"],
-            [2, 9, "UNITS"],
-            [3, 10, "UNITS"],
-            [4, 2, "BUILDINGS"],
-            [5, CATEGORY_NATIONAL, "BUILDINGS"],  # HHG: national projects (once per civ) after the buildings
-            [6, 3, "BUILDINGS"],
-            [7, 16, "PROJECTS"],
-            [8, 4, "TERRAINS"],
-            [9, 5, "TERRAINS"],
-            [10, 6, "TERRAINS"],
-            [11, 7, "TERRAINS"],
-            [12, 11, "CIVS"],
-            [13, 12, "CIVS"],
-            [14, 15, "CIVS"],
-            [15, 13, "RELIGIONS"],
-            [16, 14, "CORPS"],
-            [17, 8, "SPECIALISTS"],
-            [18, 17, "HINTS"],
+            [0, 17, "CONCEPTS"],  # HHG: concepts first (as SoI): the mod's own rules are the first thing the Civilopedia shows
+            [1, 0, "TECH"],
+            [2, 1, "UNITS"],
+            [3, 9, "UNITS"],
+            [4, 10, "UNITS"],
+            [5, 2, "BUILDINGS"],
+            [6, CATEGORY_NATIONAL, "BUILDINGS"],  # HHG: national projects (once per civ) after the buildings
+            [7, 3, "BUILDINGS"],
+            [8, 16, "PROJECTS"],
+            [9, 4, "TERRAINS"],
+            [10, 5, "TERRAINS"],
+            [11, 6, "TERRAINS"],
+            [12, 7, "TERRAINS"],
+            [13, 11, "CIVS"],
+            [14, 12, "CIVS"],
+            [15, 15, "CIVS"],
+            [16, 13, "RELIGIONS"],
+            [17, 14, "CORPS"],
+            [18, 8, "SPECIALISTS"],
             [19, 18, "HINTS"],
         ]
 
@@ -247,6 +247,7 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
             "CORPS": u"%c  " % (gc.getCommerceInfo(CommerceTypes.COMMERCE_GOLD).getChar()),
             "SPECIALISTS": u"%c  " % (CyGame().getSymbolID(FontSymbols.GREAT_PEOPLE_CHAR)),
             "HINTS": u"%c  " % (gc.getYieldInfo(YieldTypes.YIELD_COMMERCE).getChar()),
+            "CONCEPTS": u"%c  " % (CyGame().getSymbolID(FontSymbols.STAR_CHAR)),  # HHG: star (was the commerce coin, user 2026-12-27)
         }
 
     def getScreen(self):
@@ -857,6 +858,12 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
         if bRemoveFwdList:
             self.pediaFuture = []
 
+        # HHG: a single page marks its own category in the left column (was the last category opened there)
+        if iScreen != CvScreenEnums.PEDIA_MAIN:
+            iCategory = self.getPageCategory(iScreen, iEntry)
+            if iCategory is not None:
+                self.iCategory = iCategory
+
         if iScreen == CvScreenEnums.PEDIA_MAIN:
             self.showScreen(iEntry)
         elif iScreen == CvScreenEnums.PEDIA_TECH:
@@ -894,6 +901,58 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
         elif iScreen == CvScreenEnums.PEDIA_HISTORY:
             self.pediaHistorical.interfaceScreen(iEntry)
 
+        self.updateBackForward()  # HHG
+
+    # HHG: Back and Forward greyed out while there is no page to go to (they were always drawn active)
+    def updateBackForward(self):
+        screen = self.getScreen()
+        for szId, szText, iX, iY, eWidget, bActive in (
+            (self.BACK_ID, self.BACK_TEXT, self.X_BACK, self.Y_BACK, WidgetTypes.WIDGET_PEDIA_BACK,
+             len(self.pediaHistory) > 1),
+            (self.NEXT_ID, self.FORWARD_TEXT, self.X_FORWARD, self.Y_FORWARD, WidgetTypes.WIDGET_PEDIA_FORWARD,
+             len(self.pediaFuture) > 0),
+        ):
+            if not bActive:
+                szText = u"<color=128,128,128>" + szText + u"</color>"
+            screen.setText(szId, "Background", szText, CvUtil.FONT_LEFT_JUSTIFY, iX, iY, 0, FontTypes.TITLE_FONT,
+                           eWidget, 1, -1)
+
+    # HHG: the left-column category of a single page (None: leave the marker as it is)
+    def getPageCategory(self, iScreen, iEntry):
+        P = CivilopediaPageTypes
+        if iScreen == CvScreenEnums.PEDIA_BUILDING:
+            iType = self.pediaBuildingScreen.getBuildingType(iEntry)
+            if iType == BUILDING_WORLD:
+                return int(P.CIVILOPEDIA_PAGE_WONDER)
+            if iType == BUILDING_NATIONAL:
+                return CATEGORY_NATIONAL
+            return int(P.CIVILOPEDIA_PAGE_BUILDING)
+        if iScreen == CvScreenEnums.PEDIA_PROJECT:
+            if isNationalProject(iEntry):
+                return CATEGORY_NATIONAL
+            return int(P.CIVILOPEDIA_PAGE_PROJECT)
+        if iScreen == CvScreenEnums.PEDIA_HISTORY:
+            return iEntry % int(P.NUM_CIVILOPEDIA_PAGE_TYPES)
+        dPages = {
+            CvScreenEnums.PEDIA_TECH: P.CIVILOPEDIA_PAGE_TECH,
+            CvScreenEnums.PEDIA_UNIT: P.CIVILOPEDIA_PAGE_UNIT,
+            CvScreenEnums.PEDIA_PROMOTION: P.CIVILOPEDIA_PAGE_PROMOTION,
+            CvScreenEnums.PEDIA_UNIT_CHART: P.CIVILOPEDIA_PAGE_UNIT_GROUP,
+            CvScreenEnums.PEDIA_BONUS: P.CIVILOPEDIA_PAGE_BONUS,
+            CvScreenEnums.PEDIA_TERRAIN: P.CIVILOPEDIA_PAGE_TERRAIN,
+            CvScreenEnums.PEDIA_FEATURE: P.CIVILOPEDIA_PAGE_FEATURE,
+            CvScreenEnums.PEDIA_IMPROVEMENT: P.CIVILOPEDIA_PAGE_IMPROVEMENT,
+            CvScreenEnums.PEDIA_CIVIC: P.CIVILOPEDIA_PAGE_CIVIC,
+            CvScreenEnums.PEDIA_CIVILIZATION: P.CIVILOPEDIA_PAGE_CIV,
+            CvScreenEnums.PEDIA_LEADER: P.CIVILOPEDIA_PAGE_LEADER,
+            CvScreenEnums.PEDIA_SPECIALIST: P.CIVILOPEDIA_PAGE_SPECIALIST,
+            CvScreenEnums.PEDIA_RELIGION: P.CIVILOPEDIA_PAGE_RELIGION,
+            CvScreenEnums.PEDIA_CORPORATION: P.CIVILOPEDIA_PAGE_CORPORATION,
+        }
+        if iScreen in dPages:
+            return int(dPages[iScreen])
+        return None
+
     def back(self):
         if len(self.pediaHistory) > 1:
             self.pediaFuture.append(self.pediaHistory.pop())
@@ -909,7 +968,14 @@ class CvPediaMain(CvPediaScreen.CvPediaScreen):
 
     def pediaShow(self):
         if not self.pediaHistory:
-            self.pediaHistory.append((CvScreenEnums.PEDIA_MAIN, 0))
+            # HHG: the first opening shows the welcome page (first concept, CONCEPT_RFCINTRO), was technologies
+            iWelcome = max(0, gc.getInfoTypeForString("CONCEPT_RFCINTRO"))
+            self.pediaHistory.append(
+                (
+                    CvScreenEnums.PEDIA_HISTORY,
+                    self.pediaHistorical.getIdFromEntryInfo(int(CivilopediaPageTypes.CIVILOPEDIA_PAGE_CONCEPT), iWelcome),
+                )
+            )
 
         current = self.pediaHistory.pop()
         # erase history so it doesn't grow too large during the game

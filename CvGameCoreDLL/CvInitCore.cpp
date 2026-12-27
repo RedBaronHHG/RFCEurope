@@ -1892,7 +1892,7 @@ const CvWString &CvInitCore::getGameName() const
 
 void CvInitCore::setGameName(const CvWString &szGameName)
 {
-  static CvWString szAppliedGameName = szGameName;
+  CvWString szAppliedGameName = szGameName; // HHG: was static - the first game name of the session stayed for later games
   static CvWString szModVersion = GC.getDefineSTRING("RFCE_MOD_VERSION");
   static CvWString szLeft = " (v";
   static CvWString szRight = ")";

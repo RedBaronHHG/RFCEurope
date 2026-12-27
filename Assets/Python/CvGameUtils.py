@@ -292,8 +292,9 @@ class CvGameUtils:
                                         break  # end the loop if found one
                         if not bWonder:
                             # for the python code below, we need to pass the city too
+                            # HHG: and the religion, so the purge removes exactly the one that passed the checks above
                             if bReportCity:
-                                return pCity
+                                return (pCity, iReligion)
                             # for the AI function in the .dll we only need to know whether such city exist
                             else:
                                 return True
@@ -302,16 +303,17 @@ class CvGameUtils:
     def doInquisitorCore_AI(self, pUnit):
 
         iOwner = pUnit.getOwner()
-        pCity = self.isHasPurgeTarget((iOwner, True))  # HHG: was (iOwner, True): TypeError, AI prosecutors never acted
-        if pCity:
+        tTarget = self.isHasPurgeTarget((iOwner, True))  # HHG: was (iOwner, True): TypeError, AI prosecutors never acted
+        if tTarget:
+            pCity, iReligion = tTarget  # HHG: city and the religion that passed the tolerance and wonder checks
             city = pCity.GetCy()
             # if we can generate a valid path to the city
             if pUnit.generatePath(city.plot(), 0, False, None):
-                self.doInquisitorMove(pUnit, city)
+                self.doInquisitorMove(pUnit, city, iReligion)
                 return True
         return False
 
-    def doInquisitorMove(self, pUnit, pCity):
+    def doInquisitorMove(self, pUnit, pCity, iReligion=-1):
         if pUnit.getX() != pCity.getX() or pUnit.getY() != pCity.getY():
             pUnit.getGroup().pushMission(
                 MissionTypes.MISSION_MOVE_TO,
@@ -325,7 +327,7 @@ class CvGameUtils:
                 pUnit,
             )
         else:
-            prosecute(pCity.getX(), pCity.getY(), pUnit.getID(), -1, True)  # HHG: delayed kill (inside the DLL unit update)
+            prosecute(pCity.getX(), pCity.getY(), pUnit.getID(), iReligion, True)  # HHG: delayed kill (inside the DLL unit update); the checked religion
 
     def AI_doWar(self, argsList):
         eTeam = argsList[0]

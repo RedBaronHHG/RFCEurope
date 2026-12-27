@@ -154,6 +154,15 @@ def getWidgetHelp(argsList):
             lHelp = getattr(Victory, "lHeadingHelp", [])
         if 0 <= iData2 < len(lHelp):
             return lHelp[iData2]
+    # HHG 2026-12-23: scoreboard peace sign without a treaty 7803 (data2 = the player): the birth protection with its turns
+    elif eWidgetType == WidgetTypes.WIDGET_GENERAL and iData1 == 7803:
+        from Modifiers import getBirthGraceTurnsLeft  # HHG: shared with the crusades (same scaling as the DLL)
+
+        pPlayer = gc.getPlayer(iData2)
+        iLeft = getBirthGraceTurnsLeft(iData2)
+        if iLeft > 0:
+            return text("TXT_KEY_SCORE_BIRTH_PEACE", pPlayer.getCivilizationShortDescription(0), iLeft)
+        return text("TXT_KEY_SCORE_NO_WAR_POSSIBLE", pPlayer.getCivilizationShortDescription(0))
     # HHG 2026-12-18: Victory screen goal city icon 7800 (foreign and named cities): name (owner), size, province
     elif eWidgetType == WidgetTypes.WIDGET_GENERAL and iData1 == 7800:
         import Victory

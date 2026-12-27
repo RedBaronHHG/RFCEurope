@@ -4859,13 +4859,8 @@ void CvTeam::changeProjectCount(ProjectTypes eIndex, int iChange)
     };
 
     // 3MiroProjects: mark as colony
-    for (iI = 0; iI < NUM_ALL_PLAYERS; iI++)
-    {
-      if (GET_PLAYER((PlayerTypes)iI).getTeam() == getID())
-      {
-        GET_PLAYER((PlayerTypes)iI).setNumColonies(GET_PLAYER((PlayerTypes)iI).getNumColonies() + iChange);
-      };
-    };
+    // HHG: removed - every project counted as a colony (also the Encyclopedie and the trading companies); the colony
+    // count is now set by Python from the colony projects (Rules.updateColonyCount: project built, game load)
 
     // 3Miro: score
     GET_PLAYER(getLeaderID()).changeWondersScore(getProjectScore(eIndex) * iChange);

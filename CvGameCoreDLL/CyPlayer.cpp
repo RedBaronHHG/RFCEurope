@@ -617,6 +617,12 @@ int CyPlayer::getResearchTurnsLeft(int /*TechTypes*/ eTech, bool bOverflow)
   return m_pPlayer ? m_pPlayer->getResearchTurnsLeft((TechTypes)eTech, bOverflow) : -1;
 }
 
+// HHG: the research forecast in hundredths of a turn (the research bar draws one turn's share of the rest with it)
+int CyPlayer::getResearchTurnsLeftTimes100(int /*TechTypes*/ eTech, bool bOverflow)
+{
+  return m_pPlayer ? m_pPlayer->getResearchTurnsLeftTimes100((TechTypes)eTech, bOverflow) : -1;
+}
+
 bool CyPlayer::isCivic(int /*CivicTypes*/ eCivic)
 {
   return m_pPlayer ? m_pPlayer->isCivic((CivicTypes)eCivic) : false;

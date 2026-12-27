@@ -2638,7 +2638,7 @@ def doMercsTurn(iGameTurn):
     # for lMerc in lGlobalPool:
 
     # Go through each of the players and deduct their mercenary maintenance amount from their gold (round up)
-    for iPlayer in civilizations().main().ids():
+    for iPlayer in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():  # HHG: was main() (playable civs only)
         pPlayer = gc.getPlayer(iPlayer)
         if pPlayer.isAlive():
             if (
@@ -2812,7 +2812,8 @@ def processMercAI(iPlayer):
 
     teamPlayer = gc.getTeam(pPlayer.getTeam())
     for iOponent in civilizations().drop(Civ.BARBARIAN).ids():
-        if teamPlayer.isAtWar(gc.getPlayer(iOponent).getTeam()):
+        # HHG: living enemies only (the war state with a destroyed civ is never cleared)
+        if gc.getPlayer(iOponent).isAlive() and teamPlayer.isAtWar(gc.getPlayer(iOponent).getTeam()):
             iWarValue += 1
             if iOponent <= Civ.POPE:
                 iWarValue += 3

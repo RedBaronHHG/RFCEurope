@@ -166,6 +166,7 @@ public:
   bool isCurrentResearchRepeat();
   bool isNoResearchAvailable();
   int getResearchTurnsLeft(int /*TechTypes*/ eTech, bool bOverflow);
+  int getResearchTurnsLeftTimes100(int /*TechTypes*/ eTech, bool bOverflow); // HHG: the forecast with two decimals (research bar)
 
   bool isCivic(int /*CivicTypes*/ eCivic);
   bool canDoCivics(int /*CivicTypes*/ eCivic);

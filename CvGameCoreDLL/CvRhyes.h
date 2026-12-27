@@ -90,7 +90,8 @@
 #define UP_IMPROVEMENT_BONUS_4 (36)
 #define UP_IMPROVEMENT_BONUS_5 (37)
 
-#define UP_TOTAL_NUM (38)
+#define UP_GREAT_GENERAL_FROM_BARBARIANS (38) // HHG: battles against barbarians count for Great Generals (Byzantium 1200AD, 2026-12-27)
+#define UP_TOTAL_NUM (39)
 
 // 3MiroFaith: define the possible bonuses here
 #define FP_STABILITY (0)

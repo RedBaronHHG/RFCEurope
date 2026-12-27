@@ -104,10 +104,10 @@ class CvPediaHistory:
             -1,
         )
 
-        if self.top.iLastScreen != CvScreenEnums.PEDIA_HISTORY or bNotActive:
-            if self.top.iLastScreen != CvScreenEnums.PEDIA_MAIN:
-                self.placeLinks()
-            self.top.iLastScreen = CvScreenEnums.PEDIA_HISTORY
+        # HHG: the two left columns are always drawn for this page (its category, its entry marked); before they were
+        # drawn only when coming from another kind of page, and then with the buildings list
+        self.placeLinks()
+        self.top.iLastScreen = CvScreenEnums.PEDIA_HISTORY
 
         self.placeText()
 
@@ -137,7 +137,13 @@ class CvPediaHistory:
     def placeLinks(self):
 
         self.top.placeLinks()
-        self.top.placeBuildings()
+        # HHG: the list of the page's own category (was always the buildings list) with the page's entry selected; the
+        # concept list keeps the XML order, so its row is the concept index
+        placeList = self.top.mapCategories.get(self.iCivilopediaPageType)
+        if placeList is not None:
+            placeList()
+            if self.iCivilopediaPageType == int(CivilopediaPageTypes.CIVILOPEDIA_PAGE_CONCEPT):
+                self.top.getScreen().setSelectedListBoxStringGFC(self.top.SUBLIST_ID, self.iEntry)
 
     def getNumInfos(self):
         if CivilopediaPageTypes.CIVILOPEDIA_PAGE_TECH == self.iCivilopediaPageType:

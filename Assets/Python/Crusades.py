@@ -12,12 +12,14 @@ from Core import (
     make_crusade_units,
     make_unit,
     player,
+    show,  # HHG
     team,
     teamtype,
     message,
     text,
     turn,
     turns,
+    info,
     year,
     cities,
     plots,
@@ -32,6 +34,7 @@ from StoredData import data
 
 from CoreTypes import City, Civ, Religion, Promotion, Technology, Unit, Province
 from LocationsData import CITIES
+from Modifiers import getBirthGraceTurnsLeft  # HHG: crusade grace period after a birth
 
 gc = CyGlobalContext()
 
@@ -205,6 +208,71 @@ def getVotingPower(iCiv):
     return data.players[iCiv].voting_power
 
 
+# HHG - start: crusade leader rules (2026-12-22)
+def canAttackForCrusade(iLeader, iTargetPlayer):
+    """The leader is at war with the target's owner or can declare war on him (an unmet owner is met first, so it
+    counts as possible)."""
+    teamLeader = gc.getTeam(player(iLeader).getTeam())
+    iTeamTarget = player(iTargetPlayer).getTeam()
+    if teamLeader.isAtWar(iTeamTarget):
+        return True
+    if not teamLeader.isHasMet(iTeamTarget):
+        return True
+    return teamLeader.canDeclareWar(iTeamTarget)
+
+
+def isEligibleCrusadeLeader(iPlayer):
+    """At the election: not at war with Jerusalem's owner and able to declare war on him."""
+    iJerusalemOwner = gc.getMap().plot(*CITIES[City.JERUSALEM]).getPlotCity().getOwner()
+    if iPlayer == iJerusalemOwner:
+        return False
+    teamPlayer = gc.getTeam(player(iPlayer).getTeam())
+    iTeamJerusalem = player(iJerusalemOwner).getTeam()
+    if teamPlayer.isAtWar(iTeamJerusalem):
+        return False
+    return canAttackForCrusade(iPlayer, iJerusalemOwner)
+
+
+def anyEligibleCrusadeLeader():
+    for iPlayer in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():
+        if getVotingPower(iPlayer) > 0 and isEligibleCrusadeLeader(iPlayer):
+            return True
+    return False
+
+
+def postponeCrusade(iActiveCrusade, iGameTurn):
+    """No voter can lead the crusade: it starts again (participation question included) 5 turns later."""
+    data.crusade_status[iActiveCrusade] = iGameTurn + turns(5)
+    data.is_participate_to_crusade = False
+    for iPlayer in civilizations().majors().ids():
+        player(iPlayer).setIsCrusader(False)
+    info("game", "crusade %d postponed to turn %d: no eligible leader", (iActiveCrusade + 1, iGameTurn + turns(5)))
+
+
+def refundCrusaders():
+    """The crusade was cancelled after the levy: each participant gets back as many units as it sent (generic crusade
+    units in its capital, alternately a knight and a long swordsman of its own type)."""
+    for iPlayer in civilizations().majors().ids():
+        iSent = data.players[iPlayer].num_crusader_units_sent
+        pPlayer = player(iPlayer)
+        if iSent <= 0 or not pPlayer.isAlive() or pPlayer.getNumCities() == 0:
+            continue
+        pCapital = pPlayer.getCapitalCity()
+        if pCapital.isNone():
+            continue
+        for i in range(iSent):
+            if i % 2 == 0:
+                iUnit = getUniqueUnit(iPlayer, Unit.KNIGHT)
+            else:
+                iUnit = getUniqueUnit(iPlayer, Unit.LONG_SWORDSMAN)
+            make_unit(iPlayer, iUnit, location(pCapital))
+        data.players[iPlayer].num_crusader_units_sent = 0
+        info("game", "crusade cancelled: %d units back to %s", (iSent, pPlayer.getCivilizationShortDescription(0)))
+
+
+# HHG - end
+
+
 def initVotePopup():
     iActiveCrusade = getActiveCrusade(turn())
     iBribe = 200 + 50 * iActiveCrusade
@@ -342,6 +410,7 @@ def deviateNewTargetPopup():
             or pPlayer.getStateReligion() == Religion.CATHOLICISM
             or not pPlayer.isAlive()
             or pPlayer.getNumCities() == 0  # HHG: no capital to target (only units left)
+            or not canAttackForCrusade(human(), iPlayer)  # HHG: only targets the new leader can attack
         ):
             data.players[iPlayer].deviate_targets = False
         else:
@@ -382,6 +451,37 @@ def endCrusades(iReligion, iFounder):
         # Absinthe: reset sent unit counter after the Crusades are over (so it won't give Company benefits forever based on the last one)
         for iPlayer in civilizations().majors().ids():
             data.players[iPlayer].num_crusader_units_sent = 0
+        # HHG: no crusade on the march and the sixth not started yet: the crusades to Jerusalem end now (otherwise the
+        # message comes when the last army goes home, announceCrusadesOver)
+        if getActiveCrusade(turn()) == -1 and data.crusade_status[-1] <= 0:
+            showCrusadesOver()
+
+
+# HHG - start: message to the human when no further crusade to Jerusalem can come (no saved data: the moments follow
+# from the crusade states): for the owner of Jerusalem (no more crusader armies) and for a Catholic realm (no more troops
+# sent away; only Catholic realms are asked to take part)
+def showCrusadesOver():
+    iHuman = human()
+    pCity = city(*CITIES[City.JERUSALEM])
+    if (pCity is not None and pCity.getOwner() == iHuman) or player(iHuman).getStateReligion() == Religion.CATHOLICISM:
+        show(text("TXT_KEY_CRUSADE_NO_MORE_CRUSADES"))
+
+
+@handler("BeginPlayerTurn")
+def announceCrusadesOver(iGameTurn, iPlayer):
+    # a crusade army went home this turn (freeCrusaders runs 9 turns after the start) and it was the sixth, or the
+    # Reformation came in an earlier turn while it was on the march
+    if iPlayer != human():
+        return
+    iReformation = gc.getGame().getReligionGameTurnFounded(Religion.PROTESTANTISM)
+    for i, iStart in enumerate(data.crusade_status):
+        if iStart > 0 and iStart + 9 == iGameTurn:
+            if i == len(data.crusade_status) - 1 or 0 <= iReformation < iGameTurn:
+                showCrusadesOver()
+            return
+
+
+# HHG - end
 
 
 @handler("BeginGameTurn")
@@ -424,7 +524,8 @@ def checkTurn(iGameTurn):
         data.crusade_status[5] = -1  # turn 219
 
     # Start of Defensive Crusades: indulgences for the Reconquista given by the Catholic Church in 1000AD
-    if iGameTurn == year(1000):
+    # HHG: from 1000AD on (was only the exact turn of 1000AD, so never in a 1200AD game); the end below still applies
+    if iGameTurn >= year(1000) and not gc.getGame().isReligionFounded(Religion.PROTESTANTISM):
         data.is_defending_crusade_active = True
 
     # End of Defensive Crusades: no more defensive crusades after Protestantism is founded
@@ -445,10 +546,21 @@ def checkTurn(iGameTurn):
             # that leave anyway when the human refuses)
             for i in range(8):
                 setSelectedUnit(i, 0)
+            # HHG: no Catholic civ could lead the crusade (all at war with Jerusalem's owner or unable to declare war):
+            # postponed before anyone is asked or levied
+            data.is_participate_to_crusade = True  # potential vote of the human for this check
+            computeVotingPower(iGameTurn)
+            if not anyEligibleCrusadeLeader():
+                postponeCrusade(iActiveCrusade, iGameTurn)
+                return
             doParticipation(iGameTurn)
 
         elif iStartDate + 1 == iGameTurn:
             computeVotingPower(iGameTurn)
+            # HHG: postponed before the levy if no voter can lead (e.g. the only eligible civ refused to take part)
+            if anyParticipate() and not anyEligibleCrusadeLeader():
+                postponeCrusade(iActiveCrusade, iGameTurn)
+                return
             setCrusaders()
             for iPlayer in civilizations().majors().ids():
                 # Absinthe: first we set all civs' unit counter to 0, then send the new round of units
@@ -500,11 +612,11 @@ def checkToStart(iGameTurn):
 
 
 def anyCatholic():
-    return civilizations().main().any(lambda c: c.has_state_religion(Religion.CATHOLICISM))
+    return civilizations().majors().filter(lambda c: c.id != Civ.POPE).any(lambda c: c.has_state_religion(Religion.CATHOLICISM))  # HHG: was main() (playable civs only)
 
 
 def anyParticipate():
-    for i in civilizations().main().ids():
+    for i in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():  # HHG: was main() (playable civs only)
         if getVotingPower(i) > 0:
             return True
     return False
@@ -586,6 +698,12 @@ def CrusadeInitVoteEvent(playerID, netUserData, popupReturn):
 
 def doParticipation(iGameTurn):
     iHuman = human()
+    # HHG: during the grace period after a birth or respawn the human is not asked (no faith loss, no order units
+    # leaving anyway) and takes no part (voting power 0, see computeVotingPower)
+    if year(civilization(iHuman).date.birth) < iGameTurn and getBirthGraceTurnsLeft(iHuman) > 0:
+        data.is_participate_to_crusade = False
+        message(iHuman, text("TXT_KEY_CRUSADE_TOO_YOUNG"), force=True, color=MessageData.LIGHT_RED)
+        return
     if year(civilization(iHuman).date.birth) < iGameTurn:
         pHuman = player(iHuman)
         if pHuman.getStateReligion() != Religion.CATHOLICISM:
@@ -603,8 +721,8 @@ def chooseCandidates(iGameTurn):
     bFound = False
     iFavorite = 0
     iFavor = 0
-    for i in civilizations().main().ids():
-        if getVotingPower(i) > 0:
+    for i in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():  # HHG: was main() (playable civs only)
+        if getVotingPower(i) > 0 and isEligibleCrusadeLeader(i):  # HHG: + eligible to lead
             if bFound:
                 iNFavor = gc.getRelationTowards(Civ.POPE, i)
                 if iNFavor > iFavor:
@@ -616,18 +734,14 @@ def chooseCandidates(iGameTurn):
                 bFound = True
     data.favorite_crusader = iFavorite
 
-    iPowerful = iFavorite
-    iPower = getVotingPower(iPowerful)
-
-    for i in civilizations().main().ids():
-        if getVotingPower(i) > iPower or (iPowerful == iFavorite and getVotingPower(i) > 0):
+    # HHG: the strongest voter other than the favourite (ties: player order); was dependent on the player order
+    iPowerful = -1
+    iPower = 0
+    for i in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():  # HHG: was main() (playable civs only)
+        if i != iFavorite and getVotingPower(i) > iPower and isEligibleCrusadeLeader(i):  # HHG: + eligible
             iPowerful = i
-            iPower = getVotingPower(iPowerful)
-
-    if iPowerful == iFavorite:
-        data.powerful_crusader = -1
-    else:
-        data.powerful_crusader = iPowerful
+            iPower = getVotingPower(i)
+    data.powerful_crusader = iPowerful
 
 
 def computeVotingPower(iGameTurn):
@@ -639,6 +753,7 @@ def computeVotingPower(iGameTurn):
         if (
             year(civilization(iPlayer).date.birth) > iGameTurn
             or not pPlayer.isAlive()
+            or getBirthGraceTurnsLeft(iPlayer) > 0  # HHG: no crusade during the grace period after a birth or respawn
             or pPlayer.getStateReligion() != Religion.CATHOLICISM
             or gc.getTeam(pPlayer.getTeam()).isVassal(iTmJerusalem)
         ):
@@ -673,7 +788,17 @@ def setCrusaders():
 
 def sendUnits(iPlayer):
     pPlayer = player(iPlayer)
-    iNumUnits = pPlayer.getNumUnits()
+    # HHG: the quota counts only the units that can be sent (land units with combat strength, no mercenaries, no units
+    # led by a Great General - the selection below); was getNumUnits() = every unit incl. workers, settlers, boats
+    iNumUnits = 0
+    for pUnit in units.owner(iPlayer).entities():
+        if (
+            pUnit.baseCombatStr() > 0
+            and pUnit.getDomainType() != DomainTypes.DOMAIN_SEA
+            and not pUnit.isHasPromotion(Promotion.MERC)
+            and not pUnit.isHasPromotion(Promotion.LEADER)
+        ):
+            iNumUnits += 1
     if year(civilization(iPlayer).date.birth) + turns(10) > turn():  # in the first 10 turns
         if iNumUnits < 10:
             iMaxToSend = 0
@@ -760,11 +885,13 @@ def sendUnits(iPlayer):
                                 sendUnit(pUnit)
                     else:
                         # Absinthe: much less chance for units currently on ships
-                        if pUnit.isCargo() and percentage_chance(
-                            unitProbability(pUnit.getUnitType()) / 2, strict=True  # HHG: was unitProbability(type / 2)
-                        ):
-                            iCrusadersSend += 1
-                            sendUnit(pUnit)
+                        # HHG: a unit on a ship gets only the half chance (a failed roll fell through to a second, full one)
+                        if pUnit.isCargo():
+                            if percentage_chance(
+                                unitProbability(pUnit.getUnitType()) / 2, strict=True  # HHG: was unitProbability(type / 2)
+                            ):
+                                iCrusadersSend += 1
+                                sendUnit(pUnit)
                         elif percentage_chance(unitProbability(pUnit.getUnitType()), strict=True):
                             iCrusadersSend += 1
                             sendUnit(pUnit)
@@ -959,7 +1086,7 @@ def decideTheRichestCatholic(iActiveCrusade):
 
     iRichest = -1
     iMoney = 0
-    for i in civilizations().main().ids():
+    for i in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():  # HHG: was main() (playable civs only)
         if getVotingPower(i) > 0:
             pPlayer = player(i)
             iPlayerMoney = pPlayer.getGold()
@@ -992,7 +1119,11 @@ def decideDeviateAI():
                 iConstantinopleOwner = pConstantinopleCity.getOwner()
                 # should check if Constantinople is their capital city to be fully correct, but we can assume that's the case
                 bIsNotAVassal = not isAVassal(Civ.BYZANTIUM)
-                if iConstantinopleOwner == Civ.BYZANTIUM and bIsNotAVassal:
+                if (
+                    iConstantinopleOwner == Civ.BYZANTIUM
+                    and bIsNotAVassal
+                    and canAttackForCrusade(iRichest, Civ.BYZANTIUM)  # HHG
+                ):
                     crusadeStolenAI(iRichest, Civ.BYZANTIUM)
                     bStolen = True
     elif iRichest in [Civ.CASTILE, Civ.PORTUGAL, Civ.ARAGON]:
@@ -1005,7 +1136,12 @@ def decideDeviateAI():
             if not pTeamRichest.isVassal(iTeamCordoba):
                 # Only if Cordoba is Muslim and not a vassal
                 bIsNotAVassal = not isAVassal(Civ.CORDOBA)
-                if pCordoba.getStateReligion() == Religion.ISLAM and bIsNotAVassal and pCordoba.getNumCities() > 0:  # HHG: + a capital to target
+                if (
+                    pCordoba.getStateReligion() == Religion.ISLAM
+                    and bIsNotAVassal
+                    and pCordoba.getNumCities() > 0  # HHG: + a capital to target
+                    and canAttackForCrusade(iRichest, Civ.CORDOBA)  # HHG: + the new leader can attack it
+                ):
                     crusadeStolenAI(iRichest, Civ.CORDOBA)
                     bStolen = True
     elif iRichest in [Civ.HUNGARY, Civ.POLAND, Civ.AUSTRIA]:
@@ -1018,7 +1154,12 @@ def decideDeviateAI():
             if not pTeamRichest.isVassal(iTeamTurkey):
                 # Only if the Ottomans are Muslim and not a vassal
                 bIsNotAVassal = not isAVassal(Civ.OTTOMAN)
-                if pTurkey.getStateReligion() == Religion.ISLAM and bIsNotAVassal and pTurkey.getNumCities() > 0:  # HHG: + a capital to target
+                if (
+                    pTurkey.getStateReligion() == Religion.ISLAM
+                    and bIsNotAVassal
+                    and pTurkey.getNumCities() > 0  # HHG: + a capital to target
+                    and canAttackForCrusade(iRichest, Civ.OTTOMAN)  # HHG: + the new leader can attack it
+                ):
                     crusadeStolenAI(iRichest, Civ.OTTOMAN)
                     bStolen = True
 
@@ -1050,18 +1191,35 @@ def startCrusade():
         data.target = CITIES[City.JERUSALEM]
         pTargetCity = city(data.target)
     iTargetPlayer = pTargetCity.getOwner()
-    # Absinthe: in case the Crusader civ has been destroyed
-    if not player(iLeader).isAlive():
-        returnCrusaders()
-        return
     # Target city can change ownership during the voting
     if player(iTargetPlayer).getStateReligion() == Religion.CATHOLICISM:
+        refundCrusaders()  # HHG: cancelled after the levy - the units go back
         returnCrusaders()
         return
-    # Absinthe: do not Crusade against themselves
-    if iTargetPlayer == iLeader:
-        returnCrusaders()
-        return
+    # HHG: the leader must be alive, not the target's owner and at war with him or able to declare war; else the other
+    # candidate of the vote leads; if neither can, the crusade is cancelled and the units go back (was: cancelled, units lost)
+    if (
+        not player(iLeader).isAlive()
+        or iTargetPlayer == iLeader
+        or not canAttackForCrusade(iLeader, iTargetPlayer)
+    ):
+        if iLeader == data.favorite_crusader:
+            iOther = data.powerful_crusader
+        else:
+            iOther = data.favorite_crusader
+        if (
+            iOther > -1
+            and iOther != iLeader
+            and iOther != iTargetPlayer
+            and player(iOther).isAlive()
+            and canAttackForCrusade(iOther, iTargetPlayer)
+        ):
+            iLeader = iOther
+            data.leader_of_crusade = iOther
+        else:
+            refundCrusaders()
+            returnCrusaders()
+            return
     if iTargetPlayer == iHuman:
         underCrusadeAttackPopup(pTargetCity.getName(), iLeader)
     elif player().isExisting():
@@ -1088,6 +1246,7 @@ def startCrusade():
             teamLeader.declareWar(iTeamTarget, True, -1)
         else:
             # we cannot declare war to the current owner of the target city
+            refundCrusaders()  # HHG
             returnCrusaders()
             return
 
@@ -1134,6 +1293,7 @@ def crusadeArrival(iActiveCrusade):
                     teamLeader.declareWar(iTeamVictim, False, -1)
                 else:
                     # we cannot declare war to the current owner of the target city
+                    refundCrusaders()  # HHG: cancelled after the levy - the units go back
                     returnCrusaders()
                     return
 
@@ -1248,8 +1408,10 @@ def crusadeMakeUnits(tPlot, iActiveCrusade):
     # Absinthe: not all units should arrive near Jerusalem
     # 			later Crusades have more units in the pool, so they should have bigger reduction
     iHuman = human()
-    pPlot = gc.getMap().plot(*CITIES[City.JERUSALEM])
-    iVictim = pPlot.getPlotCity().getOwner()
+    pPlot = gc.getMap().plot(*data.target)  # HHG: the actual target (a redirected crusade), was always Jerusalem
+    iVictim = -1
+    if pPlot.isCity():
+        iVictim = pPlot.getPlotCity().getOwner()
     # Absinthe: this reduction is very significant for an AI-controlled Jerusalem, but Crusades should remain an increasing threat to the human player
     # HHG: factors as iRougeModifier * a / b; "*= a / b" divided first in Python 2 (7 / 5 = 1), so the reductions of
     # RFCE 1.5 ("around 70% of the units will arrive for the first Crusade") never applied (also r1282)
@@ -1390,7 +1552,7 @@ def freeCrusaders(iPlayer):
                 )
 
     # benefits for the other participants on Crusade return - Faith points, GG points, Relics
-    for iCiv in civilizations().main().ids():
+    for iCiv in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():  # HHG: was main() (playable civs only)
         pCiv = player(iCiv)
         if pCiv.getStateReligion() == Religion.CATHOLICISM and pCiv.isAlive():
             iUnitNumber = data.players[iCiv].num_crusader_units_sent
@@ -1482,7 +1644,7 @@ def doDefensiveCrusade(iGameTurn):
         return
     lPotentials = [
         iPlayer
-        for iPlayer in civilizations().main().ids()
+        for iPlayer in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids()  # HHG: was main() (playable civs only)
         if canDefensiveCrusade(iPlayer, iGameTurn)
     ]
     if lPotentials:
@@ -1524,7 +1686,7 @@ def canDefensiveCrusade(iPlayer, iGameTurn):
     tPlayerDCMap = tDefensiveCrusadeMap[iPlayer]
     # Can defensive crusade if at war with a non-catholic/orthodox enemy, enemy is not a vassal
     # of a catholic/orthodox civ and has a city in the defensive crusade map
-    for iEnemy in civilizations().main().ids():
+    for iEnemy in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():  # HHG: was main() (playable civs only)
         pEnemy = player(iEnemy)
         if (
             teamPlayer.isAtWar(pEnemy.getTeam())

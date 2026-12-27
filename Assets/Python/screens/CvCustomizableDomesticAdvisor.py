@@ -1527,13 +1527,10 @@ class CvCustomizableDomesticAdvisor:
 
         # Location of Split Empire Button; make sure it leaves enough room for exit text
         self.SPLIT_NAME = "DomesticSplit"
-        nExitTextWidth = CyInterface().determineWidth(
-            localText.getText("TXT_KEY_PEDIA_SCREEN_EXIT", ()).upper()
-        )
-        # HHG: the exit text is drawn right-justified at X_EXIT in the title font, measured here in the normal font; count
-        # it twice and keep the button (28 px) and a gap of 12 px left of it (German "VERLASSEN" reached under the button;
-        # 1.5 times was not enough)
-        self.X_SPLIT = self.X_EXIT - nExitTextWidth * 2 - 28 - 12
+        # HHG: fixed reserve of 155 px left of the exit text's right edge (X_EXIT) = the longest exit text, German
+        # "VERLASSEN" (107 px in the title font, Tahoma Bold 18) + 20 px gap + the button (28 px); measuring it with
+        # determineWidth placed the button over the text
+        self.X_SPLIT = self.X_EXIT - 155
         self.Y_SPLIT = self.Y_TEXT - 8
 
         # BUG - Colony Split - end

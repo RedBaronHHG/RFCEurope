@@ -8,7 +8,6 @@
 		<German>%D1: "Der erste Eindruck z&#228;hlt."</German>
 		<Italian>%D1: "La prima impressione &#232; quella che conta."</Italian>
 		<Spanish>%D1: "La primera impresi&#243;n es la que cuenta."</Spanish>
-		<Portuguese>%D1: "A primeira impress&#227;o &#233; a que fica."</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_ATTITUDE_TEAM_SIZE</Tag>
@@ -17,7 +16,6 @@
 		<German>%D1: "Ihr habt zu viele Verb&#252;ndete."</German>
 		<Italian>%D1: "Hai troppi alleati."</Italian>
 		<Spanish>%D1: "Tu equipo es demasiado grande."</Spanish>
-		<Portuguese>%D1: "Voc&#234; tem muitos aliados."</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_ATTITUDE_BETTER_RANK</Tag>
@@ -26,7 +24,6 @@
 		<German>%D1: "Eure kleine Zivilisation ist keine Bedrohung f&#252;r uns."</German>
 		<Italian>%D1: "La tua insignificante civilt&#224; non ci pone alcuna minaccia."</Italian>
 		<Spanish>%D1: "Tu peque&#241;a civilizaci&#243;n no supone ninguna amenaza para nosotros."</Spanish>
-		<Portuguese>%D1: "Seu pequeno estado n&#227;o &#233; uma amea&#231;a para n&#243;s."</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_ATTITUDE_WORSE_RANK</Tag>
@@ -35,7 +32,6 @@
 		<German>%D1: "Wir f&#252;hlen uns von Eurer gro&#223;en Zivilisation bedroht."</German>
 		<Italian>%D1: "Ci sentiamo minacciati dalla tua grande civilt&#224;."</Italian>
 		<Spanish>%D1: "Nos sentimos amenazados por tu gran civilizaci&#243;n."</Spanish>
-		<Portuguese>%D1: "N&#243;s nos sentimos amea&#231;ados pelo seu crescente imp&#233;rio."</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_ATTITUDE_LOW_RANK</Tag>
@@ -44,7 +40,6 @@
 		<German>%D1: "Zur&#252;ckliegende Nationen sollten kooperieren um voranzukommen."</German>
 		<Italian>%D1: "Le nazioni pi&#249; arretrate dovrebbero cooperare tra loro per progredire."</Italian>
 		<Spanish>%D1: "Las naciones atrasadas deber&#237;an cooperar para salir adelante."</Spanish>
-		<Portuguese>%D1: "Pequenas na&#231;&#245;es devem trabalhar juntas."</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_ATTITUDE_LOST_WAR</Tag>
@@ -53,7 +48,6 @@
 		<German>%D1: "Dieser Krieg verl&#228;uft ung&#252;nstig f&#252;r uns."</German>
 		<Italian>%D1: "La guerra sta andando male per noi."</Italian>
 		<Spanish>%D1: "Nos va mal en esta guerra."</Spanish>
-		<Portuguese>%D1: "A guerra est&#225; indo mal para n&#243;s."</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_ATTITUDE_EXTRA_GOOD</Tag>
@@ -62,7 +56,6 @@
 		<German>%D1: "Die vergangenen Ereignisse haben Eure guten Absichten bewiesen."</German>
 		<Italian>%D1: "Gli eventi passati hanno unito i nostri popoli."</Italian>
 		<Spanish>%D1: "Los acontecimientos pasados nos han demostrado vuestra bondad."</Spanish>
-		<Portuguese>%D1: "Eventos passados aproximaram nossos povos."</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_ATTITUDE_EXTRA_BAD</Tag>
@@ -71,7 +64,6 @@
 		<German>%D1: "Die vergangenen Ereignisse haben Eure schlechten Absichten bewiesen."</German>
 		<Italian>%D1: "Gli eventi passati hanno diviso i nostri popoli."</Italian>
 		<Spanish>%D1: "Los acontecimientos pasados nos han demostrado vuestra maldad."</Spanish>
-		<Portuguese>%D1: "Eventos passados afastaram nossos povos."</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_ATTITUDE_PERSECUTION</Tag>
@@ -80,7 +72,6 @@
 		<German>%D1: "Wir k&#246;nnen die Verfolgung unserer Glaubensbr&#252;der nicht vergessen!"</German>
 		<Italian>%D1: "Non possiamo dimenticare la persecuzione dei nostri fratelli di fede!"</Italian>
 		<Spanish>%D1: "&#161;No podemos olvidar la persecuci&#243;n de nuestros hermanos en la fe!"</Spanish>
-		<Portuguese>%D1: "N&#243;s n&#227;o podemos esquecer a persegui&#231;&#227;o de nossos irm&#227;os em f&#233;!"</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MISC_ATTITUDE_FREEDOM</Tag>
@@ -89,7 +80,6 @@
 		<German>%D1: "Ihr habt uns unsere Unabh&#228;ngigkeit gegeben!"</German>
 		<Italian>%D1: "Ci hai promesso l'indipendenza!"</Italian>
 		<Spanish>%D1: "Nos hab&#233;is concedido la independencia."</Spanish>
-		<Portuguese>%D1: "Voc&#234; nos garantiu nossa independ&#234;ncia!"</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_RAZED_CITY</Tag>
@@ -98,7 +88,6 @@
 		<German>"Ihr habt unsere St&#228;dte geschleift!"</German>
 		<Italian>"Hai razziato una delle nostre citt&#224;!"</Italian>
 		<Spanish>"&#161;Arrasasteis una de nuestras ciudades!"</Spanish>
-		<Portuguese>"Voc&#234; destruiu nossas cidades!"</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_TRADED_TECH_TO_US</Tag>
@@ -107,7 +96,6 @@
 		<German>"Ihr habt Eure technologischen Errungenschaften mit uns geteilt."</German>
 		<Italian>"Avete condiviso le vostre scoperte tecnologiche con noi."</Italian>
 		<Spanish>"Compartisteis con nosotros vuestros descubrimientos tecnol&#243;gicos."</Spanish>
-		<Portuguese>"Voc&#234; compartilhou descobertas tecnol&#243;gicas conosco."</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_RECEIVED_TECH_FROM_ANY</Tag>
@@ -116,6 +104,5 @@
 		<German>"Ihr habt eine Technologie von einer anderen Zivilisation erhalten."</German>
 		<Italian>"Hai ricevuto una tecnologia da un'altra civilt&#224;."</Italian>
 		<Spanish>"Recibisteis una tecnolog&#237;a de otra civilizaci&#243;n."</Spanish>
-		<Portuguese>"Voc&#234; recebeu muitas tecnologias de outras civiliza&#231;&#245;es."</Portuguese>
 	</TEXT>
 </Civ4GameText>

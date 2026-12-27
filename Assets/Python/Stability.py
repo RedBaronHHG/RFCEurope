@@ -132,7 +132,7 @@ def setup():
 
     # Absinthe: AI stability bonus - for civs that have a hard time at the beginning
     # 			for example France, Arabia, Bulgaria, Cordoba, Ottomans
-    for iPlayer in civilizations().main().ids():
+    for iPlayer in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():  # HHG: was main() (playable civs only)
         pPlayer = gc.getPlayer(iPlayer)
         if iPlayer != human():
             pPlayer.changeStabilityBase(
@@ -446,20 +446,22 @@ def onCityRazed(city, iPlayer):
 
     pPlayer = gc.getPlayer(iPlayer)
     pPreviousOwner = gc.getPlayer(iPreviousOwner)
+    # HHG: the wonder is destroyed with the city: neither the razer (who got the effect with the conquest) nor the previous
+    # owner keeps it (was set to 1 for the razer)
     if city.hasBuilding(Wonder.ESCORIAL):
-        pPlayer.setPicklefreeParameter(SpecialParameter.HAS_ESCORIAL, 1)
+        pPlayer.setPicklefreeParameter(SpecialParameter.HAS_ESCORIAL, 0)
         pPreviousOwner.setPicklefreeParameter(SpecialParameter.HAS_ESCORIAL, 0)
     if city.hasBuilding(Wonder.STEPHANSDOM):
-        pPlayer.setPicklefreeParameter(SpecialParameter.HAS_STEPHANSDOM, 1)
+        pPlayer.setPicklefreeParameter(SpecialParameter.HAS_STEPHANSDOM, 0)
         pPreviousOwner.setPicklefreeParameter(SpecialParameter.HAS_STEPHANSDOM, 0)
     if city.hasBuilding(Wonder.SHRINE_OF_UPPSALA):
-        pPlayer.setPicklefreeParameter(SpecialParameter.HAS_UPPSALA_SHRINE, 1)
+        pPlayer.setPicklefreeParameter(SpecialParameter.HAS_UPPSALA_SHRINE, 0)
         pPreviousOwner.setPicklefreeParameter(SpecialParameter.HAS_UPPSALA_SHRINE, 0)
     if city.hasBuilding(Wonder.KOUTOUBIA_MOSQUE):
-        pPlayer.setPicklefreeParameter(SpecialParameter.HAS_KOUTOUBIA_MOSQUE, 1)
+        pPlayer.setPicklefreeParameter(SpecialParameter.HAS_KOUTOUBIA_MOSQUE, 0)
         pPreviousOwner.setPicklefreeParameter(SpecialParameter.HAS_KOUTOUBIA_MOSQUE, 0)
     if city.hasBuilding(Wonder.MAGNA_CARTA):
-        pPlayer.setPicklefreeParameter(SpecialParameter.HAS_MAGNACARTA, 1)
+        pPlayer.setPicklefreeParameter(SpecialParameter.HAS_MAGNACARTA, 0)
         pPreviousOwner.setPicklefreeParameter(SpecialParameter.HAS_MAGNACARTA, 0)
     recalcCivicCombos(iPlayer)
     recalcCivicCombos(iPreviousOwner)
@@ -559,10 +561,18 @@ def onProjectBuilt(city, project):
         recalcEpansion(iPlayer)
 
 
+# HHG: civic stability with the new civics: the DLL fires this after setting them (the anarchy instability runs before,
+# with the old civics, and a revolution with 0 or 1 anarchy turn was not recalculated until another event)
+@handler("playerChangeAllCivics")
+def onPlayerChangeAllCivics(iPlayer):
+    if iPlayer < civilizations().majors().len():
+        recalcCivicCombos(iPlayer)
+
+
 @handler("EndGameTurn")
 def checkImplosion(iGameTurn):
     if iGameTurn > 14 and iGameTurn % 6 == 3:
-        for iPlayer in civilizations().main().ids():
+        for iPlayer in civilizations().majors().filter(lambda c: c.id != Civ.POPE).ids():  # HHG: was main() (playable civs only)
             pPlayer = gc.getPlayer(iPlayer)
             # Absinthe: no city secession for 15 turns after spawn, for 10 turns after respawn
             if (
@@ -577,6 +587,8 @@ def checkImplosion(iGameTurn):
                         # 30 chance with -15, 50% with -25, 70% with -35, 100% with -50 or less
                         if not collapseImmune(iPlayer):
                             collapseCivilWar(iPlayer, iStability)
+                        else:  # HHG: immune to the collapse: a secession as on a failed roll (was nothing)
+                            revoltCity(iPlayer, False)
                     else:  # when won't collapse, secession should always happen
                         revoltCity(iPlayer, False)
                 # Absinthe: if stability is less than -3, there is a chance that the secession/revolt or collapse mechanics start

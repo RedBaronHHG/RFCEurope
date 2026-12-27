@@ -2,7 +2,7 @@
 from CvPythonExtensions import CyGlobalContext
 from Core import get_scenario, civilization, civilizations, player, plot, year, cities, turn
 from RFCUtils import refreshStabilityOverlay
-from CoreTypes import Province, Event, Scenario, ProvinceLevel
+from CoreTypes import Civ, Province, Event, Scenario, ProvinceLevel
 from Events import handler
 
 gc = CyGlobalContext()
@@ -59,7 +59,7 @@ def checkTurn(iGameTurn):
 
 
 def onCityBuilt(iPlayer, x, y):
-    if iPlayer not in civilizations().main().ids():
+    if not 0 <= iPlayer < Civ.POPE:  # HHG: was main() (playable civs: a respawned Burgundy/Cordoba in 1200 AD was left out)
         return
     civ = civilization(iPlayer)
     province = plot(x, y).getProvinceID()
@@ -70,7 +70,7 @@ def onCityBuilt(iPlayer, x, y):
 
 @handler("cityAcquired")
 def onCityAcquired(owner, iPlayer, city, bConquest, bTrade):
-    if iPlayer not in civilizations().main().ids():
+    if not 0 <= iPlayer < Civ.POPE:  # HHG: was main() (playable civs: a respawned Burgundy/Cordoba in 1200 AD was left out)
         return
     civ = civilization(iPlayer)
     province = city.getProvince()
@@ -92,7 +92,8 @@ def onRespawn(iPlayer):
     # Absinthe: reset the original potential provinces, but only if they wasn't changed to something entirely different later on
     civ = civilization(iPlayer)
     for province in Province:
-        if getStartProvinceLevel(iPlayer, province) != ProvinceLevel.HISTORICAL:
+        # HHG: was the start-HISTORICAL provinces (1.6.x refactor); r1282 reset the original potential ones
+        if getStartProvinceLevel(iPlayer, province) != ProvinceLevel.POTENTIAL:
             continue
         if civ.player.getProvinceLevel(province) == ProvinceLevel.HISTORICAL:
             civ.player.setProvinceLevel(province, ProvinceLevel.POTENTIAL)

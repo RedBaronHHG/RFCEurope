@@ -91,7 +91,6 @@
 		<German>Einzigartige Einheit und einzigartiges Geb&#228;ude</German>
 		<Italian>Unit&#224; ed edificio unici</Italian>
 		<Spanish>Unidad y edificio &#250;nicos</Spanish>
-		<Portuguese>Unique Unit and Building</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_UPGRADES_FROM</Tag>
@@ -100,7 +99,6 @@
 		<German>Modernisierung von</German>
 		<Italian>Aggiornamento da</Italian>
 		<Spanish>Mejora de</Spanish>
-		<Portuguese>Upgrades From</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_PREFERRED_BY</Tag>
@@ -109,7 +107,6 @@
 		<German>Bevorzugt von</German>
 		<Italian>Preferito da</Italian>
 		<Spanish>Preferido por</Spanish>
-		<Portuguese>Preferred By</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_CATEGORY_WORLD_WONDER</Tag>
@@ -118,7 +115,6 @@
 		<German>Weltwunder</German>
 		<Italian>Meraviglie del mondo</Italian>
 		<Spanish>Maravillas del mundo</Spanish>
-		<Portuguese>World Wonders</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_CATEGORY_NATIONAL_PROJECT</Tag>
@@ -127,7 +123,6 @@
 		<German>Nationale Projekte</German>
 		<Italian>Progetti nazionali</Italian>
 		<Spanish>Proyectos nacionales</Spanish>
-		<Portuguese>National Projects</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_CATEGORY_WORLD_PROJECT</Tag>
@@ -136,7 +131,6 @@
 		<German>Weltprojekte</German>
 		<Italian>Progetti mondiali</Italian>
 		<Spanish>Proyectos mundiales</Spanish>
-		<Portuguese>World Projects</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PEDIA_NATIONAL_BUILDING</Tag>
@@ -145,6 +139,5 @@
 		<German>Nationales Geb&#228;ude</German>
 		<Italian>Edificio nazionale</Italian>
 		<Spanish>Edificio nacional</Spanish>
-		<Portuguese>National Building</Portuguese>
 	</TEXT>
 </Civ4GameText>

@@ -8,7 +8,6 @@
 		<German>Pest</German>
 		<Italian>Peste</Italian>
 		<Spanish>Peste</Spanish>
-		<Portuguese>Praga</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PLAGUE_SPREAD_CITY</Tag>
@@ -17,7 +16,6 @@
 		<German>Die Pest breitet sich aus, diesmal in</German>
 		<Italian>La peste si &#232; diffusa a</Italian>
 		<Spanish>La peste se ha extendido por</Spanish>
-		<Portuguese>A praga se espalhou em</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PLAGUE_SPREAD_CIV</Tag>
@@ -26,7 +24,6 @@
 		<German>Die Pest breitet sich aus, diesmal in</German>
 		<Italian>La peste si &#232; diffusa a</Italian>
 		<Spanish>La peste se ha extendido por</Spanish>
-		<Portuguese>A praga se espalhou em</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PLAGUE_PROCESS_CITY</Tag>
@@ -35,7 +32,6 @@
 		<German>Die Pest fordert Opfer in</German>
 		<Italian>La peste sta uccidendo gente a</Italian>
 		<Spanish>La peste est&#225; matando gente en</Spanish>
-		<Portuguese>A praga est&#225; matando a popula&#231;&#227;o em</Portuguese>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PLAGUE_PROCESS_UNIT</Tag>
@@ -44,6 +40,5 @@
 		<German>Eine unserer Einheiten ist der Pest zum Opfer gefallen, und zwar in der N&#228;he von</German>
 		<Italian>La peste ha ucciso la nostra unit&#224; vicino a </Italian>
 		<Spanish>La peste ha matado a una unidad nuestra cerca de</Spanish>
-		<Portuguese>A praga matou nossa unidade perto de</Portuguese>
 	</TEXT>
 </Civ4GameText>
